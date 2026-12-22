@@ -2,11 +2,17 @@
 
 An independent, AI-assisted review of the Lean specifications in [anthropics/crypto-notes at `a9d52cd`](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9), dated December 22, 2026. The review asks whether the formal statements capture what the papers and standards say.
 
-**[Browse all 41 findings](FINDINGS.md)** · [New mathematical examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
+**[Browse all 46 findings](FINDINGS.md)** · [New mathematical examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
 
 The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-clause-changes-size) accepts both one and 1,000 copies of a clause. The measured size rises from 3 to 3,000 literal occurrences. In [note 162](follow-up/Further-review.md#1-note-162-allows-a-program-to-lose-part-of-its-input), two different two-bit inputs are indistinguishable to every program at an allowed word width. The index separates these examples from disclosed modeling choices, wording issues and test reporting. No main theorem has been disproved.
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
+
+## Note 14 · Standards review and test reporting
+
+Nine of 88 documents report more items in both readings than the first reading listed. The totals balance, but the records lack a matching rule that would let a reader reconstruct the lower end of the estimated 80–170 remaining omissions. [Read the analysis](note-014/readings/README.md) · [Check all 88 rows](note-014/readings/reading_counts.py) · [View results](note-014/readings/reading_counts.log)
+
+In a separate [test of the reporting tools](note-014/verdicts/README.md), turning on detailed logging changed the final counts for the same two simulated outcomes. A second example shows that a proof failure can hide a timeout. Neither example establishes how often this occurred in the published runs. [Reproduce all five checks](note-014/README.md)
 
 ## Note 15 · Processor test reporting
 

@@ -1,8 +1,8 @@
 # Findings index
 
-**41 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
+**46 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
 
-The count includes disclosed choices, differences in wording, out-of-domain examples and test reporting. A single cause gets one row even when several records or papers illustrate it. The deeper checks for notes 159, 172 and 178 and the additional standards recount update existing entries. Rows 32 and 33 are possible counter outputs demonstrated on synthetic data. The [degree check in note 217](theorem-examples/README.md#note-217--a-distinction-about-degree) confirms a distinction the specification already makes and is excluded.
+The count includes disclosed choices, differences in wording, out-of-domain examples and test reporting. A single cause gets one row even when several records or papers illustrate it. The deeper checks for notes 159, 172 and 178 and the additional standards recount update existing entries. Rows 32, 33, 45 and 46 demonstrate reporting behavior on synthetic data. The [degree check in note 217](theorem-examples/README.md#note-217--a-distinction-about-degree) confirms a distinction the specification already makes and is excluded.
 
 **No main theorem has been disproved.** A witness can satisfy the written conditions even when the upstream construction avoids that behavior. Read each linked report for the exact scope of its tests.
 
@@ -49,3 +49,8 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 39 | [154](theorem-examples/README.md#note-154-permits-perturbations-outside-the-papers-rank-domain) | Boundary | The perturbation condition permits a negative entry, making every lower bound automatic off the paper’s domain. |
 | 40 | [164](theorem-examples/README.md#note-164--one-input-bit-can-cost-a-quadratic-number-of-steps) | Disclosed | The RAM theorem counts steps. One input read can cost 3n² + 6 steps, and a direct substitution of units would fail. |
 | 41 | [216](theorem-examples/README.md#note-216--equal-individual-probabilities-can-hide-different-joint-behavior) | Disclosed | Two overlapping eligible pairs can have different joint selection probabilities under the two constructions. |
+| 42 | [14](note-014/readings/README.md#clause-counts) | Reporting | Nine of 88 reported overlaps exceed the first list’s size. Reconstructing the lower estimate of 80 remaining omissions requires the matching rule. |
+| 43 | [14](note-014/readings/README.md#sentence-counts) | Reporting | Three documents have zero missing sentences and one correction group each. The tables do not link groups to sentences. |
+| 44 | [14](note-014/readings/README.md#the-random-sample-used-earlier-tables) | Reproducibility | After the disclosed corrections, 19 of 400 sampled entries no longer match a document, clause and kind in the published tables. |
+| 45 | [14](note-014/verdicts/README.md#logging-changes-the-final-count) | Synthetic example | Turning on detailed logging moves a simulated compilation failure into the explained count because two edits share one reporting key. |
+| 46 | [14](note-014/verdicts/README.md#a-proof-failure-can-replace-a-timeout) | Synthetic example | The runner classifies a simulated proof failure as `theorem` after ten timeouts, without reaching a later failing input. |

@@ -1,0 +1,31 @@
+results/clauses.tsv
+line  document    first  second  both  excess  final  second-minus-final
+   7  Fips186        54      59    44       0     58                   1
+  36  Rfc8017        10      30    13       3     27                   3
+  40  Rfc8391        15      44    20       5     39                   5
+  43  Rfc8452         2       4     3       1      3                   1
+  47  Rfc9001        26      44    28       2     42                   2
+  60  Rfc9591        18      32    19       1     31                   1
+  63  Rfc9846       103     168   119      16    152                  16
+  69  Sec1           58      81    59       1     77                   4
+  76  Sp800208       16      36    19       3     33                   3
+  78  Sp800232       19      31    24       5     26                   5
+All 88 documents: 1616 + 1776 - 1250 - 87 = 2055 final items.
+Nine documents exceed min(first, second) by a combined 37.
+Ten documents have fewer final items than second-list entries, by a combined 41.
+The 37 and 41 are overlapping descriptions of the data. Do not add them.
+These checks test ordinary set overlap and whether all second-list items remain distinct.
+An item-level mapping could explain different counting units. No revised estimate follows.
+
+results/sentences.tsv
+line  document    missing  groups-defined  groups-stated
+   4  Fips180           0               1              0
+  12  Rfc10024          0               0              1
+  26  Rfc7515           1               1              1
+  36  Rfc8032           1               2              0
+  63  Rfc9861           0               0              1
+  71  Sp800135          3               4              0
+  83  Sp80038f          1               1              1
+All 88 sentence rows balance. 401 sentences are marked missing, 183 groups defined or stated.
+Seven documents have more non-planted groups than missing sentences. Three have zero missing.
+A sentence may contain several conditions. These counts do not disclose a grouping rule.

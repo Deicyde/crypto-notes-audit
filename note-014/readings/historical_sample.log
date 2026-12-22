@@ -1,0 +1,26 @@
+Historical sample weights imply 1993 defined and 2111 other eligible rows.
+The shares match the historical populations in all 88 documents.
+Published tables have 2397 defined and 1792 other eligible rows.
+Draw seed 0: 27 documents get a different defined-row allocation. Other weight 17.92 vs 21.11.
+Draw seed 1: 27 documents get a different defined-row allocation. Other weight 17.92 vs 21.11.
+19 sample rows without a matching document, clause and kind in the published tables:
+143	Rfc9380	H.3	defined
+312	Rfc5116	3.3	guidance
+315	Rfc7515	10.1	guidance
+317	Rfc7516	10.1.1	guidance
+318	Rfc7516	8	guidance
+319	Rfc7518	7.4.2	guidance
+323	Rfc7919	8.2	guidance
+327	Rfc8410	8	guidance
+331	Rfc9001	Table 2	guidance
+334	Rfc9180	5	guidance
+341	Rfc9420	16.8	guidance
+345	Rfc9458	4	guidance
+348	Rfc9578	8.1	guidance
+353	Rfc9846	4.5.1.1	omitted
+355	Rfc9846	Table 1	omitted
+375	Sp80038d	D	guidance
+385	Sp80090a	11.2	guidance
+386	Sp80090a	7.2	guidance
+391	Sp80090c	B.1	guidance
+SOUNDNESS.md:96 describes corrections after review. This is a reproducibility distinction.

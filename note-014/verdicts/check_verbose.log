@@ -1,0 +1,9 @@
+VERBOSE = ''
+0	2:0	1	time explained
+Example 2 changes: type 1 bound 0 vectors 0 theorem 0 time 1 survived 0
+Imported type / explained: 1 1
+VERBOSE = '1'
+0	2:0	1	time explained
+0	2:0	1	type explained
+Example 2 changes: type 1 bound 0 vectors 0 theorem 0 time 1 survived 0
+Imported type / explained: 0 2

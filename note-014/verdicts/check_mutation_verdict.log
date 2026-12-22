@@ -1,0 +1,7 @@
+timeouts final_case proof_would_pass verdict final_case_seen proof_attempted
+0 fail False vectors True False
+9 fail False vectors True False
+10 fail False theorem False True
+10 fail True time False True
+1 pass False theorem True True
+1 pass True time True True

@@ -1,0 +1,6 @@
+Source files 124 case positions 196559 unique reporting keys 182750
+Explained 1365 explanation rows 1299 distinct explanation keys 1299
+Distinct explanation keys by number of matching case positions [(1, 1232), (2, 57), (3, 3), (4, 4), (5, 3)]
+Positions with a matching explanation key 1386
+Documents with more explained cases than rows 22 excess 66
+Documents with more rows than explained cases 0 excess 0
