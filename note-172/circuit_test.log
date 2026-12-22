@@ -1,0 +1,15 @@
+Small wiring examples only. Independent Python model, not a Lean check.
+Universal table, n=3, 52 nodes, 256 targets
+  106496 projected constraints true, 255 UNSAT-to-SAT changes for U=1
+Selector, n=3, 5 old and 31 new nodes, 4 programmed rows
+  Both modes passed for 64 seed assignments on all 8 rows
+  32768 target/row/valuation cases, 30720 violating an old constraint
+  163840 copied constraints matched, 1015808 new constraints true
+Size arithmetic only. C values are illustrative, not verified lifting constants.
+  C=1, n=64, h=65536, d=1: bit lengths of table bound, budgets at u=1 and u_max
+    72, 161, 205 (fit 2^h, exceed 2^n)
+  C=65536, n=64, h=65536, d=1: bit lengths of table bound, budgets at u=1 and u_max
+    72, 321, 381 (fit 2^h, exceed 2^n)
+  Selector C1=29, h=n=1024, d=1: m=u+n rows fit the gap at u=1 and u_max
+  Selector C1=65536, h=n=1024, d=1: m=u+n rows fit the gap at u=1 and u_max
+All checks passed.

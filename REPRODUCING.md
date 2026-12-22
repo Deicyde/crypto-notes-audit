@@ -1,6 +1,22 @@
 # Reproducing the Lean specification review
 
-Both reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
+The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
+
+## Note 172, Theorem 10.3
+
+The [report](note-172/Note-172-review.md) separates the proof obligations checked in Lean from the mathematical argument connecting them to the original theorem. The [reproduction guide](note-172/README.md) covers the two Lean files, the independent Python tests and the optional extraction of definitions from upstream. The [archive](Note-172-evidence.zip) contains the same evidence as the [note-172 directory](note-172/). To verify and replay it from the repository root with Lean 4.34.1 and Python 3.11 or newer, run
+
+```sh
+(
+  set -eu
+  cd note-172
+  shasum -a 256 -c SHA256SUMS.txt
+  lean -j2 -DautoImplicit=false LiftingCheck.lean
+  lean -j2 -DautoImplicit=false SizeBounds.lean
+  python3 -B slots_test.py
+  python3 -B circuit_test.py
+)
+```
 
 ## Main theorem checks for notes 165 and 187
 

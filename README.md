@@ -2,7 +2,15 @@
 
 An independent, AI-assisted review of the Lean specifications in [anthropics/crypto-notes at `a9d52cd`](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9), dated December 22, 2026. The review asks whether the formal statements capture what the papers and standards say.
 
-**[Main theorem review](main-theorems/Main-theorem-review.md)** · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
+**[Note 172 review](note-172/Note-172-review.md)** · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
+
+## Note 172 · Theorem 10.3 and the missing guarantee
+
+The [paper](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/tex/lifting.tex#L40-L46) says a transformation preserves whether a puzzle has a solution. The [authors explain](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/README.md#L50) that the formal theorem checks only one direction.
+
+The [review](note-172/Note-172-review.md) shows how **one extra switch can turn an impossible puzzle into a solvable one** while meeting the formal conditions. A solvable puzzle has no sound proof of impossibility, so the promised lower bound on proof length holds automatically. The example concerns an alternative circuit allowed by the statement. It does not show that the authors’ circuit behaves this way or refute their main result.
+
+[Lean checks](note-172/LiftingCheck.lean) · [Size bounds](note-172/SizeBounds.lean) · [Four-row example](note-172/slots_test.py) · [Reproduction guide](note-172/README.md) · [Download the evidence](Note-172-evidence.zip)
 
 ## Main theorem findings
 
@@ -33,4 +41,4 @@ The source scan covered 222 notes and traced 3,060 named theorem entries across 
 - [Standards declaration records](results/standards-locks.tsv) and [applied project records](claim-review.csv)
 - [Compilation and audit logs](logs/) and [Lean axiom checks](rebuild/CheckDeps.lean)
 
-The [original evidence archive](Review-evidence.zip) includes the [six standards regression proofs](SpecChecks.lean) and its own checksums. The [repository checksums](SHA256SUMS.txt) cover both reviews, their source files and their downloadable archives.
+The [original evidence archive](Review-evidence.zip) includes the [six standards regression proofs](SpecChecks.lean) and its own checksums. The [repository checksums](SHA256SUMS.txt) cover the reviews, their source files and their downloadable archives.

@@ -1,0 +1,3 @@
+'LiftingAudit.sizeBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+"4.34.1"
+'LiftingAudit.twoNodes' depends on axioms: [propext, Quot.sound]

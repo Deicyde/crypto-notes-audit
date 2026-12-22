@@ -1,0 +1,5 @@
+n=2, t=1, slots=3. Source 48 nodes, with switch 50 nodes.
+Enumerated 512 and 1024 seed settings.
+Source realizes 15 of 16 targets. With switch 16 of 16. New target (1, 1, 1, 1).
+Checked 73 partial matchings and 29952 single-wire extension cases.
+All checks passed.

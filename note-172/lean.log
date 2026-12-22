@@ -1,0 +1,11 @@
+'Audit.small_reduces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.small_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.any_bound' does not depend on any axioms
+'Audit.universal' does not depend on any axioms
+'Audit.Join.preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.Join.on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.Table.length_rows' depends on axioms: [propext, Quot.sound]
+'Audit.Table.every_target' depends on axioms: [propext, Quot.sound]
+'Audit.Table.cannot_mark_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.Override.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.Slots.local_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
