@@ -2,25 +2,28 @@
 
 [Revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9) · 22 December 2026 · Lean 4.34.1
 
-**The first fix I would make is to the TLS sender specification.** It accepts 254 undefined alert levels in a case where the model intends to allow two. I also found overly narrow premises in two JSON theorems, two mathematical definitions that disagree with their descriptions, and a counting error in the standards index.
+**The TLS finding is a potential specification gap.** Lean establishes which alert levels the model accepts. The evidence does not establish an RFC violation. I also found overly narrow premises in two JSON theorems, two mathematical definitions that disagree with their descriptions, and a counting error in the standards index.
 
 I scanned the Lean source across all 222 notes and checked the links between paper claims, formal statements and proofs. I compared selected definitions directly with their papers or standards and compiled a subset of note 14. **I did not establish semantic equivalence for every theorem or independently replay every proof.** None of the examples below establishes that a headline mathematical result is false or that a deployed system is vulnerable.
 
-## Findings to fix first
+## Main findings
 
-### 1. TLS permits undefined outgoing levels
+### 1. TLS 1.3 alert levels for `user_canceled`
 
-**Confirmed in Lean against the repository definitions.** [RFC 9846 §6](https://www.rfc-editor.org/rfc/rfc9846.html#section-6) defines warning (1) and fatal (2). Under [§3.5](https://www.rfc-editor.org/rfc/rfc9846.html#section-3.5), the unnamed value 255 sets the wire width. The [project's clause table](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000014-standards/lean/Standards/Rfc9846/clauses.tsv#L93-L94) allows either level for a user cancellation. [§6.1](https://www.rfc-editor.org/rfc/rfc9846.html#section-6.1) says that cancellation generally uses warning.
+**Potential specification gap.** The earlier version of this review overstated the conclusion. The model accepts every byte as the level of a `user_canceled` alert. Whether the sender predicate should enforce the two named values depends on how the RFC’s enum definition applies to this legacy field.
 
-The [level type](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000014-standards/lean/Standards/Rfc9846.lean#L1555-L1561) admits every byte. This is useful on input because §6 lets receivers ignore the legacy level field. The [sender predicate](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000014-standards/lean/Standards/Rfc9846.lean#L1596-L1622) constrains the level only when the alert is an error or is `close_notify`. A `user_canceled` alert is neither. Both implications therefore hold for any byte, and the separate check of the description also passes.
+**What the RFC requires.** [RFC 9846 §6.1](https://www.rfc-editor.org/rfc/rfc9846.html#section-6.1) says that a sender MUST follow `user_canceled` with `close_notify`. It describes the cancellation’s level as generally `warning`, without an explicit MUST restricting it to `warning` or `fatal`. The same section explicitly requires `warning` for `close_notify`. [Section 6](https://www.rfc-editor.org/rfc/rfc9846.html#section-6) requires `fatal` for the errors listed in §6.2 and explains that receivers can ignore the legacy level field.
 
-| Outgoing case | Current checks | With explicit level membership |
+**Why the enum matters.** [Appendix B](https://www.rfc-editor.org/rfc/rfc9846.html#appendix-B) identifies the protocol types as normative. [Appendix B.2](https://www.rfc-editor.org/rfc/rfc9846.html#appendix-B.2) names `warning(1)` and `fatal(2)`. Under [§3.5](https://www.rfc-editor.org/rfc/rfc9846.html#section-3.5), the unnamed `(255)` sets the field width without defining a third level. The [project’s clause table](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000014-standards/lean/Standards/Rfc9846/clauses.tsv#L93-L94) describes cancellation as allowing either level. If the model is meant to enforce membership in that enum on every send, its cancellation check is too permissive.
+
+**What Lean proves.** The [level type](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000014-standards/lean/Standards/Rfc9846.lean#L1555-L1561) admits every byte. The [sender predicate](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000014-standards/lean/Standards/Rfc9846.lean#L1596-L1622) constrains the level for errors and for `close_notify`. Neither condition applies to `user_canceled`. In [SpecChecks.lean](SpecChecks.lean#L10-L34), `every_level_passes` proves that all 256 values pass both sender checks. The theorem `outside_enum` shows that a level-zero cancellation followed by a warning-level `close_notify` also passes the separate closure check.
+
+| Outgoing cancellation | Current Lean checks | With optional enum restriction |
 |---|---|---|
-| Cancellation, level 1 or 2 | Pass | Pass |
-| Cancellation, any of the other 254 byte values | Pass | Fail |
-| Cancellation at level 0, then a warning-level close notification | The closure check also passes | The first alert fails |
+| Level 1 or 2 | Pass | Pass |
+| Any of the other 254 byte values | Pass | Fail |
 
-**Repair.** Require `a.level = .warning ∨ a.level = .fatal` in addition to the existing sender conditions. Keep the reader capable of decoding unfamiliar bytes. In `SpecChecks.lean`, `every_level_passes` quantifies over the whole type, `outside_enum` gives the concrete trace, and `repaired_cancel` proves the corrected predicate accepts exactly the two intended levels for cancellation.
+**Modeling choice.** If the intended scope includes enum membership, add `a.level = .warning ∨ a.level = .fatal` to the sender conditions. The theorem `repaired_cancel` shows what that additional restriction enforces. If the predicate covers only the explicit level requirements in §§6–6.1, document that scope. Both choices leave the reader unchanged.
 
 ### 2. Two JSON theorems exclude equivalent representations
 

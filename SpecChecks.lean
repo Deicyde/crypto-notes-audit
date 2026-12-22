@@ -9,7 +9,7 @@ open Standards.Rfc9846
 
 def cancel (level : AlertLevel) : Alert := ⟨level, .user_canceled⟩
 
-/-- All byte values meet the two outgoing conditions, including undefined levels. -/
+/-- All byte values meet the two modeled sender conditions for user_canceled. -/
 theorem every_level_passes (level : AlertLevel) :
     PermittedLevel (cancel level) ∧ PermittedAlert (cancel level) := by
   unfold PermittedLevel PermittedAlert
@@ -24,7 +24,7 @@ theorem outside_enum :
   refine ⟨(every_level_passes 0).1, (every_level_passes 0).2, by decide, by decide, ?_⟩
   exact ⟨by decide, ⟨⟨.warning, .close_notify⟩, by simp, .inl rfl⟩⟩
 
-/-- One possible sender-side repair, leaving the reader unchanged. -/
+/-- Optional sender restriction if the model enforces enum membership. RFC interpretation is separate. -/
 def correctedLevel (a : Alert) : Prop :=
   (a.level = .warning ∨ a.level = .fatal) ∧ PermittedLevel a
 

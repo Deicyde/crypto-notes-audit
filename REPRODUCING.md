@@ -49,4 +49,4 @@ python3 name_audit.py
 
 For the six regression proofs alone, run `python3 build_selected.py focus` in a fresh copy, then run only the command for `SpecChecks.lean` with the same environment. The shorter build omits modules required by `CheckDeps.lean`. The full selection excludes kernel-vector modules and files requiring dependencies outside the two local libraries. The scripts reuse compiled files already in `rebuild`. A full rerun should report 242 built and no failures. The optional `focus` build replaces the list of built files.
 
-These checks apply to the specified revision. The source remains unchanged. The proposed TLS repair lives only in the separate test namespace.
+These checks apply to the specified revision. The source remains unchanged. The TLS checks demonstrate model behavior. The optional enum restriction in the test namespace illustrates one interpretation of RFC 9846. These proofs do not establish an RFC violation.

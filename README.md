@@ -8,7 +8,7 @@ An independent, AI-assisted review of the Lean specifications in [anthropics/cry
 
 | Area | What the review found | Evidence |
 |---|---|---|
-| TLS 1.3 | The sender predicates accept all 256 level bytes for a user cancellation. The standard defines two. | [Lean proof and proposed correction](SpecChecks.lean#L10-L34) |
+| TLS 1.3 | **Potential specification gap.** The Lean sender checks accept all 256 level bytes for `user_canceled`. [RFC 9846 §6.1](https://www.rfc-editor.org/rfc/rfc9846.html#section-6.1) gives no explicit two-value requirement for this alert. | [RFC interpretation](Specification-review.md#1-tls-13-alert-levels-for-user_canceled) · [Lean checks](SpecChecks.lean#L10-L34) |
 | JSON Web Signature and Encryption | The general readers preserve results for some input changes that the representation premises exclude. | [Lean reader checks](SpecChecks.lean#L36-L61) |
 | Locally correctable codes | An empty code satisfies both correction predicates. The paper requires a nonempty code. | [Note 205](Specification-review.md#3-an-empty-set-qualifies-as-a-locally-correctable-code) |
 | Delsarte's linear program | Changing a coordinate outside the finite input can change feasibility in the model. | [Note 201](Specification-review.md#4-a-finite-linear-program-depends-on-values-outside-its-input) |
@@ -24,4 +24,4 @@ The source scan covered 222 notes and traced 3,060 named theorem entries across 
 - [Standards declaration records](results/standards-locks.tsv) and [applied project records](claim-review.csv)
 - [Compilation and audit logs](logs/) and [Lean axiom checks](rebuild/CheckDeps.lean)
 
-The [evidence archive](Review-evidence.zip) contains the original review package and its own checksums. The same material is browsable here, with the package instructions under [REPRODUCING.md](REPRODUCING.md). The [repository checksums](SHA256SUMS.txt) cover this published layout.
+The [evidence archive](Review-evidence.zip) contains the current review package and its own checksums. The same material is browsable here, with the package instructions under [REPRODUCING.md](REPRODUCING.md). The [repository checksums](SHA256SUMS.txt) cover this published layout.
