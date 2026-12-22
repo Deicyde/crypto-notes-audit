@@ -1,0 +1,224 @@
+Note or directory	Source directory	Tracked Lean files	Tracked Lean lines	Archived Lean entries	Paper groups	Listed trusted prefixes	Statement import closure	Proof import closure	Named paper entries	Supporting steps	Applied lock rows	Build subset (modules)	README not formalized (lines)	README as printed exception (lines)	README differences headings (lines)
+000001	000001-threshold-ml-dsa	89618	13703566	0							25488	0			
+000002	000002-fast-p521-p384	4823	1038659	89284								0			
+000003	000003-fast-mlkem-mldsa	2767	119645	0							60	0			
+000004	000004-fast-frodokem	473	92797	0							1056	0			
+000005	000005-pq-voprf	4036	601655	0							6362	0			
+000006	000006-faest	1190	203759	0							638	0			
+000007	000007-verified-ml-dsa	1349	143186	0							372	0			
+000008	000008-threshold-mpc-in-the-head	324	53765	0							167	0			
+000009	000009-hash-based-ppss	68	12838	0							242	0			
+000010	000010-single-framework	834	117960	0							1503	0			
+000011	000011-bitcoin-upgrade	76	11912	0							230	0			
+000012	000012-pq-zcash	9659	1431471	0							1023	0			
+000013	000013-pq-vrf	3531	430932	0							3298	0			
+000014	000014-standards	1126	241778	0								242			
+000015	000015-processor-model	396	55951	0							42	0			
+000016	000016-fast-hash-to-group-p384-p521	261	41844	0							630	0			
+000017	000017-index-of-encryption-and-complexity-notes	1561	193368	0								0			
+000018	000018-pke-from-three-xors	893	126732	0	4	10	37	1408	22	134		0	12,57		55
+000019	000019-walking-out-of-minicrypt	153	16571	0	4	4	29	470	21	92		0	46		37
+000020	000020-unconditional-pke	78	8245	0	4	5	39	456	14	36		0	52		43
+000021	000021-shannonkem-from-random-codes	547	58570	0	2	2	29	596	41	44		0	37,47		35
+000022	000022-io-from-lpn	49	4036	0	1	3	25	1205	6	35		0	42		39
+000023	000023-pke-from-shallow-ciphers	80	6251	0	1	2	31	1304	37	42		0	39		33
+000024	000024-eitherkem-decoding-or-lwe	108	12430	0	3	2	43	772	17	19		0	35		31
+000025	000025-kem-from-constant-noise-lpn	172	23437	0	2	2	17	261	10	36		0			40
+000026	000026-ekex-from-code-equivalence	287	37679	0	1	2	24	397	14	59		0	48		36
+000027	000027-ekex-against-memory-attackers	112	13777	0	1	2	34	474	21	46		0	48,52		46
+000028	000028-ekem-from-code-equivalence	171	19766	0	1	9	17	256	6	41		0	48		56
+000029	000029-pke-from-noisy-3xor	77	7616	0	1	3	28	1290	13	37		0	40,43		35
+000030	000030-fhe-from-sparse-lpn	37	4178	0	1	2	14	190	6	36		0	28		53
+000031	000031-pke-from-near-linear-goldreich	88	9402	0	1	2	17	1030	4	45		0			38
+000032	000032-pke-from-linearly-many-equations	64	5525	0	2	2	20	353	18	26		0	40		32
+000033	000033-pke-from-small-obfuscator	74	8287	0	1	8	21	242	20	27		0			39
+000034	000034-pke-from-three-xors-uniform	232	33310	0	1	2	16	1181	5	24		0			
+000035	000035-sparse-lpn-search-to-decision	76	9944	0	1	4	16	213	29	48		0	58		45
+000036	000036-goldreich-from-sparse-lpn	39	4415	0	2	2	15	300	18	31		0	49		44
+000037	000037-dual-distance-not-sufficient	60	6866	0	1	2	16	211	13	34		0			39
+000038	000038-pke-from-spn-key-recovery	117	13540	0	1	2	14	1404	7	51		0			42
+000039	000039-pke-from-circular-shallow-cipher	57	5738	0	2	2	18	1242	15	49		0	61		54
+000040	000040-pke-from-secret-sbox-cbc-mac	81	7746	0	2	3	18	1238	17	56		0	49,61		38
+000041	000041-pke-from-many-sbox-rounds	94	9165	0	1	3	19	1095	11	21		0	36,44		
+000042	000042-pke-from-mod2-mod3-prf	70	5784	0	2	2	21	1356	10	39		0	52		45
+000043	000043-pke-from-variable-density-lpn	45	4763	0	1	2	19	217	13	36		0	51		45
+000044	000044-decoding-hardness-from-a-cipher	127	16207	0	1	2	17	317	19	31		0	58	56	44
+000045	000045-pke-from-white-box-key-hiding	99	12617	0	1	2	30	310	35	50		0	35		42
+000046	000046-code-equivalence-search-to-decision	139	15843	0	1	2	10	232	8	54		0			50
+000047	000047-key-agreement-from-any-code	246	25267	0	1	2	27	498	9	46		0	47		45
+000048	000048-key-agreement-from-tensor-isomorphism	51	6590	0	1	2	79	225	17	31		0	52		40
+000049	000049-pke-from-code-equivalence	69	7668	0	1	2	66	270	30	9		0	60		45
+000050	000050-key-agreement-from-composable-keys	118	15061	0	4	7	19	300	17	49		0	46		
+000051	000051-key-agreement-from-symmetric-actions	105	13758	0	1	2	19	336	11	26		0	41		
+000052	000052-one-way-actions-not-enough	133	16933	0	1	2	23	319	6	79		0	59		41
+000053	000053-pke-from-lpn-beyond-alekhnovich	82	8716	0	2	2	16	367	11	51		0	42		36
+000054	000054-nash-hardness-from-lpn	53	5202	0	1	2	23	1300	13	50		0	48		40
+000055	000055-lpn-to-lwe	104	12112	0	2	2	16	474	8	45		0			39
+000056	000056-decoding-to-lwe	154	16270	0	2	2	25	622	8	69		0			41
+000057	000057-one-hard-code-suffices	152	20205	0	1	2	14	446	6	43		0	68		53
+000058	000058-minrank-to-lpn	84	7727	0	2	6	29	455	8	39		0			34
+000059	000059-lwe-kem-from-one-instance	51	4798	0	1	2	20	153	14	22		0			32
+000060	000060-quantum-decoding-search-to-decision	37	4053	0	1	5	16	131	5	26		0	59,61		
+000061	000061-ring-lpn-search-to-decision	53	6200	0	1	2	10	204	13	49		0	49		35
+000062	000062-lwr-from-lwe	35	4258	0	1	2	11	114	20	23		0	51		42
+000063	000063-lpn-lwe-reduction-toolkit	98	10731	0	1	2	21	152	48	36		0			52
+000064	000064-key-agreement-from-planted-clique	224	29379	0	1	2	16	548	11	43		0	51		41
+000065	000065-pke-from-planted-xor	103	10952	0	1	2	17	274	16	47		0			38
+000066	000066-pke-from-number-partitioning	89	9689	0	1	2	27	273	12	31		0	50		33
+000067	000067-pke-from-oil-and-vinegar	69	7390	0	1	2	19	246	20	30		0	62		50
+000068	000068-pke-from-plain-minrank	139	15570	0	1	4	22	315	19	55		0	51		44
+000069	000069-lpn-from-worst-case-decoding	42	5602	0	1	2	58	296	12	35		0	70		
+000070	000070-pke-from-worst-case-sparse-lpn	62	5046	0	1	2	22	1181	11	39		0	60		39
+000071	000071-pke-from-sublinear-gap-bdd	84	8736	0	1	5	16	248	10	33		0	29		27
+000072	000072-pke-from-worst-case-equivalence	70	9137	0	1	3	27	282	10	41		0	46		
+000073	000073-pke-from-dnf-learning-hardness	85	8310	0	1	2	14	1210	9	39		0	45	40	32
+000074	000074-pke-from-3sat-refutation	105	12143	0	1	5	37	1587	25	38		0	45		43
+000075	000075-pke-from-worst-case-mcsp	93	8172	0	1	2	13	1202	11	37		0	47		45
+000076	000076-merkle-puzzles-from-3sum-apsp	121	13219	0	1	2	21	228	15	57		0	85		63
+000077	000077-key-agreement-from-triangle-detection	100	9703	0	1	7	25	280	20	39		0			53
+000078	000078-key-agreement-against-log-depth	77	9556	0	1	7	27	225	16	53		0			
+000079	000079-owf-from-worst-case-max-cut	71	7067	0	1	2	19	339	14	34		0	83		61
+000080	000080-shortened-codes-become-random	74	9572	0	1	2	11	166	21	32		0			57
+000081	000081-quantum-secure-merkle-puzzles	61	6911	0	2	4	20	248	14	38		0			56
+000082	000082-key-agreement-vs-small-memory	67	7423	0	1	4	19	240	12	27		0			48
+000083	000083-merkle-optimal-ideal-cipher	41	5907	0	1	2	6	67	18	31		0	58		48
+000084	000084-merkle-public-key-near-optimal	28	4166	0	1	2	4	66	14	32		0			57
+000085	000085-no-key-agreement-from-garbling	134	16809	0	1	8	14	177	10	39		0			36
+000086	000086-impagliazzo-rudich-one-quantum-party	51	6123	0	1	4	14	148	8	18		0			51
+000087	000087-pke-from-ro-needs-quantum-key	76	8049	0	1	2	13	312	11	58		0	53		46
+000088	000088-unconditional-key-agreement-concrete	205	27465	0	3	2	10	361	4	29		0	41		34
+000089	000089-unconditional-pke-constant-depth	68	7228	0	2	4	18	261	14	54		0	51		37
+000090	000090-broken-pke-designs	13	1664	0	1	4	4	11	34	8		0			
+000091	000091-monotone-attacks-early-warning	102	10062	0	1	2	11	155	38	7		0	65,76,78		54
+000092	000092-alekhnovich-kem-size-lower-bound	62	7481	0	1	2	11	181	12	31		0	50		44
+000093	000093-no-early-degree-falls	95	12122	0	2	4	6	138	15	53		0			35
+000094	000094-sponge-quantum-indifferentiable	105	12923	0	1	2	12	212	20	60		0	42,46		39
+000095	000095-quantum-collisions-need-memory	111	12939	0	1	4	9	215	32	15		0		43	41
+000096	000096-shamir-prime-field-leakage-resilient	87	9496	0	1	3	6	138	24	27		0			29
+000097	000097-shallow-prf-from-lpn	36	3875	0	1	5	18	244	14	21		0			48
+000098	000098-sum-of-permutations-indifferentiable	78	10936	0	1	3	6	124	13	44		0	55		46
+000099	000099-xor-backdoored-oracles-secure	35	4214	0	1	2	7	80	11	27		0			36
+000100	000100-short-collisions-stb-bound	94	11950	0	1	2	4	131	16	38		0			53
+000101	000101-quantum-advice-collision-bound	57	5822	0	1	2	8	192	17	19		0	49		42
+000102	000102-functions-harder-than-permutations	43	5477	0	1	2	4	68	8	35		0	20		
+000103	000103-o2h-constant-loss	83	11531	0	1	2	9	141	19	60		0	33		31
+000104	000104-six-round-feistel-ideal-cipher	99	16431	0	1	4	14	211	18	51		0	58		47
+000105	000105-six-round-luby-rackoff-bound	39	5092	0	1	2	5	64	12	35		0	44		36
+000106	000106-single-key-alternating-cipher	81	9771	0	1	2	4	126	18	50		0	59		50
+000107	000107-tweakable-spn-half-rounds	53	6205	0	1	2	10	94	15	41		0			55
+000108	000108-short-proof-mirror-theorem	41	4607	0	1	2	6	94	22	20		0	65		46
+000109	000109-quantum-feistel-ideal-cipher	259	38649	0	1	6	27	449	12	48		0	65	52	50
+000110	000110-quantum-secure-luby-rackoff	77	8844	0	1	3	21	256	22	45		0			50
+000111	000111-even-mansour-grover-optimal	108	12052	0	1	2	6	172	12	48		0	48		40
+000112	000112-quantum-feistel-beyond-birthday	56	6441	0	1	2	8	124	10	42		0	44		42
+000113	000113-aes-like-t-wise-independence	104	11938	0	1	4	6	149	17	16		0			49
+000114	000114-t-wise-independence-linear-rounds	101	11860	0	1	2	8	226	23	33		0			38
+000115	000115-reversible-circuits-spectral-gap	23	3590	0	1	2	4	89	14	51		0	62		52
+000116	000116-spn-prp-from-lpn	76	7885	0	1	2	16	228	4	42		0	47		36
+000117	000117-two-weak-make-one-strong	104	11767	0	1	2	29	392	32	35		0	68		50
+000118	000118-secret-sharing-superlinear-shares	31	3328	0	1	4	9	117	18	26		0	51		44
+000119	000119-low-degree-dealers-exponential-shares	26	3140	0	1	2	4	79	19	19		0	46		35
+000120	000120-long-secrets-cheap-sharing	24	3032	0	1	2	3	59	19	37		0	62		43
+000121	000121-perfect-encodings-beyond-log-depth	89	9212	0	1	4	8	146	8	48		0			
+000122	000122-private-computation-lower-bounds	40	5519	0	1	2	4	70	25	27		0	33		23
+000123	000123-no-black-box-ot-combiners	52	6133	0	1	2	11	166	8	31		0	57,74		53
+000124	000124-ot-or-bob-estimates-alice	89	9978	0	1	2	16	267	22	24		0	71		55
+000125	000125-sfe-without-ot-oracle	128	16773	0	1	2	10	202	11	27		0	66,71	63	59
+000126	000126-random-oracle-two-party-computation	89	10557	0	1	4	9	117	24	29		0		29	23
+000127	000127-permutable-prp-from-owf	59	5641	0	1	3	28	279	9	44		0			47
+000128	000128-lossy-tdf-from-io-szk	126	14317	0	2	5	26	376	10	52		0			30
+000129	000129-deniable-encryption-from-io	23	3816	0	1	2	14	173	2	38		0	44		37
+000130	000130-no-approximate-vbb-obfuscation	55	6286	0	1	2	15	214	8	34		0	70		46
+000131	000131-black-box-hypothesis-false	26	3233	0	1	2	20	278	12	33		0	38,46		36
+000132	000132-pke-perfect-correctness	66	6476	0	1	3	24	287	7	66		0	72		52
+000133	000133-statistical-difference-in-szk	52	5442	0	1	3	19	218	23	44		0			1,35
+000134	000134-owf-can-help-key-agreement	97	13083	0	1	5	13	257	13	32		0	88	75	55
+000135	000135-ggm-depth-necessary	38	4495	0	1	3	15	151	26	25		0			34
+000136	000136-nike-party-separation	46	6791	0	1	2	11	190	12	34		0	41		36
+000137	000137-collisions-unlikely-np-hard	28	4629	0	1	2	13	142	11	56		0	48		46
+000138	000138-permuted-codes-conjecture-false	57	7410	0	1	4	23	200	14	32		0			40
+000139	000139-p-needs-superlinear-circuits	184	23571	0	1	5	19	368	11	43		0	53		46
+000140	000140-aaronson-ambainis-proof	62	6456	0	1	2	17	121	29	48		0	65		57
+000141	000141-simple-tractable-csp-algorithm	52	6159	0	1	4	9	147	13	63		0	60		49
+000142	000142-four-sphere-recognition-undecidable	123	17640	0	1	2	7	200	13	47		0	28		
+000143	000143-beyond-five-n-gates	48	5244	0	2	2	15	217	10	31		0	37		36
+000144	000144-multiplicative-complexity-lower-bound	56	5683	0	1	2	9	188	23	17		0			28
+000145	000145-arbitrary-gates-superlinear-bound	65	8040	0	1	2	13	312	11	36		0	51		45
+000146	000146-inner-product-depth-two-threshold	196	26578	0	1	2	12	266	12	25		0			46
+000147	000147-parity-threshold-circuit-size	18	1986	0	1	2	6	55	9	22		0	62		
+000148	000148-forrelation-not-in-ac0p	49	6419	0	1	2	23	232	15	43		0	53		42
+000149	000149-inner-product-not-in-ac0-parity	29	3914	0	1	2	12	109	29	26		0			26
+000150	000150-depth-three-lower-bound	19	2997	0	1	2	12	114	6	34		0	43		33
+000151	000151-majority-superquadratic-formulas	86	9339	0	4	2	14	174	30	18		0	56		44
+000152	000152-tight-krw-conjecture-false	74	7408	0	1	3	13	226	22	34		0	45		38
+000153	000153-matching-monotone-exponential	67	7251	0	1	2	11	203	11	42		0			41
+000154	000154-matching-no-small-sdp	50	5370	0	1	2	9	136	16	37		0	44		38
+000155	000155-nondeterministic-bp-beyond-nechiporuk	58	7088	0	1	2	8	147	27	26		0	57		36
+000156	000156-ma-not-fixed-polynomial-size	54	5805	0	1	4	23	240	8	44		0	57		45
+000157	000157-rigid-matrices-np-oracle	199	23728	0	1	2	7	316	4	43		0	12		37
+000158	000158-range-avoidance-ma-oracle	85	10058	0	1	2	16	217	16	46		0			37
+000159	000159-rank-method-barrier	61	8211	0	1	2	4	93	31	40		0	72		58
+000160	000160-circuit-size-to-depth	61	7957	0	1	2	12	220	8	32		0	50,52,54		45
+000161	000161-shallow-functions-sums-of-products	79	9581	0	1	2	12	132	16	23		0	61		49
+000162	000162-ram-time-in-less-space	63	8762	0	1	6	15	116	20	37		0	45,46		40,48
+000163	000163-sat-time-space-lower-bound	108	13520	0	1	8	12	125	20	31		0			44
+000164	000164-branching-program-time-space	26	2659	0	1	2	12	108	11	24		0			33
+000165	000165-ram-nondeterministic-linear-time	73	9459	0	1	2	6	100	11	39		0			47
+000166	000166-sakoda-sipser-one-way-liveness	18	2536	0	1	2	2	28	15	31		0	44		35
+000167	000167-choiceless-cannot-solve-equations	57	6352	0	2	3	6	103	17	25		0	56		48
+000168	000168-unique-sink-query-lower-bound	17	2875	0	1	2	8	66	8	43		0	55		49
+000169	000169-frege-superquadratic-lower-bound	81	8870	0	2	2	17	153	9	36		0	57		53
+000170	000170-frege-mod-p-pigeonhole	69	7935	0	1	2	11	97	17	40		0			46
+000171	000171-random-cnf-bounded-depth-frege	36	4287	0	1	2	9	93	5	45		0	57		45
+000172	000172-circuit-bounds-hard-in-frege	73	8697	0	1	2	11	139	10	40		0	45,52		42
+000173	000173-frege-depth-hierarchy	64	7587	0	1	2	13	139	6	44		0	27		22
+000174	000174-random-3cnf-hard-for-res-parity	61	6272	0	1	2	15	214	19	51		0	54		46
+000175	000175-res-parity-interpolation	21	3963	0	1	2	11	146	6	36		0	64		47
+000176	000176-lovasz-schrijver-exponential-length	60	7017	0	1	4	14	183	7	53		0	57		47
+000177	000177-cutting-planes-need-large-coefficients	33	3663	0	1	3	10	126	7	39		0			46
+000178	000178-graph-isomorphism-n-log-n	102	13992	0	1	3	9	209	8	40		0			51
+000179	000179-braid-conjugacy-polynomial-time	122	19856	0	1	2	7	188	8	25		0	72		
+000180	000180-mapping-class-conjugacy-gi-equivalent	432	68919	0	1	3	11	668	9	69		0			53
+000181	000181-shift-conjugacy-decidable	175	23839	0	1	3	4	242	18	59		0			53
+000182	000182-polynomial-factoring-under-grh	134	17089	0	1	3	5	218	5	68		0			43
+000183	000183-clique-counting-beats-matrix-product	30	3259	0	1	2	7	84	11	29		0	56		41
+000184	000184-pcp-by-determinants	53	6069	0	1	2	14	181	13	50		0	39,42,43		37
+000185	000185-minimum-bisection-no-ptas	27	3450	0	1	2	12	204	6	38		0	39		32
+000186	000186-decoding-np-hard	18	2461	0	1	2	18	188	10	30		0			54
+000187	000187-3sum-worst-to-average	65	7599	0	1	2	15	250	16	58		0	83		60
+000188	000188-planted-clique-to-tensor-pca	76	9638	0	2	2	6	145	5	27		0	42		
+000189	000189-two-relators-undecidable	55	6078	0	1	3	4	134	7	47		0	45		37
+000190	000190-one-relator-membership-undecidable	44	5488	0	1	2	4	109	16	36		0	50		42
+000191	000191-matrix-mortality-undecidable	28	3446	0	1	2	3	101	7	44		0	58		49
+000192	000192-word-equations-length-undecidable	24	2523	0	1	2	3	98	7	42		0	47,49		43
+000193	000193-non-sofic-hyperbolic-group	69	8250	0	2	3	7	86	26	23		0	43,48		50
+000194	000194-wall-d2-counterexample	64	7373	0	1	2	3	69	12	11		0	29		
+000195	000195-lueck-approximation-fails	53	6132	0	1	5	5	82	23	22		0	61,62		46
+000196	000196-symmetric-group-diameter	25	2543	0	1	2	4	99	17	35		0	56		45
+000197	000197-two-source-extractors-negligible-error	60	5629	0	1	2	9	153	7	33		0			37
+000198	000198-affine-extractors-negligible-error	64	6227	0	2	2	10	166	16	35		0			
+000199	000199-ajtai-linial-optimal	56	6934	0	1	2	3	105	19	39		0	39		33
+000200	000200-adaptive-coin-flipping-bound	19	1703	0	1	2	3	58	15	11		0			40
+000201	000201-delsarte-lp-limit	90	12270	0	1	2	4	142	14	18		0	46		35
+000202	000202-random-codes-optimal-list-decoding	24	2478	0	1	2	6	80	17	27		0	60		42
+000203	000203-tanner-codes-constant-rate	58	6589	0	1	2	4	86	18	46		0	43		37
+000204	000204-testable-codes-log-redundancy	86	10053	0	1	2	11	260	9	64		0	43		38
+000205	000205-three-query-lcc-bound	71	7679	0	1	2	8	142	12	45		0	50	46	42
+000206	000206-real-ldc-superpolynomial-length	25	3381	0	1	2	4	73	13	25		0	63		48
+000207	000207-mod-three-correlation-bound	27	3635	0	1	2	10	90	24	29		0	43		32
+000208	000208-polynomial-fourier-growth	68	8971	0	1	2	22	218	16	47		0			43
+000209	000209-or-probabilistic-degree-real	29	2988	0	1	2	4	82	14	36		0	45		37
+000210	000210-gowers-u4-polynomial-inverse	33	4091	0	1	2	2	80	6	45		0	51		43
+000211	000211-partition-rank-vs-analytic-rank	41	3730	0	1	2	2	84	15	32		0			52
+000212	000212-weak-froberg-conjecture	85	9692	0	1	2	2	93	13	52		0	51		43
+000213	000213-additive-basis-conjecture-proof	23	2462	0	1	2	2	26	21	24		0	42		36
+000214	000214-list-1-2-3-conjecture	35	3392	0	1	2	5	55	28	27		0	44		34
+000215	000215-modulo-orientations-from-networks	41	4280	0	1	2	5	63	31	29		0			29
+000216	000216-cubic-bisection-tree-bound	86	8003	0	2	2	4	121	15	21		0	52		44
+000217	000217-hypercube-slicing-lower-bound	21	1663	0	1	2	7	49	13	36		0	44		38
+000218	000218-cube-essential-cover-size	17	1251	0	1	2	4	55	15	16		0			31
+000219	000219-polyhedron-diameter-bound	26	2840	0	1	2	4	36	14	48		0	47		
+000220	000220-quantum-entropy-new-inequality	29	3957	0	1	2	8	96	14	38		0	51		43
+000221	000221-quantum-oracle-polynomial-speedup	83	7760	0	1	2	32	350	23	57		0	47		41
+000222	000222-security-games-against-vcvio	200	20856	0							921	0			
+tools	tools	10	1282	0								0			

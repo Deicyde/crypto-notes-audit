@@ -1,0 +1,52 @@
+# Reproducing the Lean specification review
+
+The audited revision is [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Start with **Specification-review.md**. The repository itself and compiled binaries are excluded.
+
+## Reading the evidence
+
+- `results/coverage.tsv` has one row per note plus tools. File counts include tests and generated files. Blank counts are inapplicable. The last three columns are matching **line numbers** in each paper's Lean README. These are navigation aids. The 143 files containing “not formalized” can refer to anything from a side remark to an omitted theorem. Do not count them as errors.
+- `results/map-all.tsv` gives a repository-relative source path and line number for each of the 3,060 theorem entries and 7,808 steps. Only named paper theorems have a separate statement column. A generated step points to the generator site. The source match uses namespace and project information. Lean's elaborator has more information.
+- `results/import-review.json` lists unmatched source imports, trust-boundary discrepancies and unreached claim sites. External libraries are excluded from the graph. The two import-closure columns in the coverage table count distinct in-repository modules transitively imported from each set of roots, including the roots. Counts overlap across notes.
+- `claim-review.csv` covers the 19 applied lockfiles. “extra” means a name also appeared in the bound list, and “remaining_lock_rows” counts entries left after explicit names and those bounds. A wildcard export can overlap the bounds. The scripts check name and format consistency only. In `logs/types.log`, project code 40 denotes note 4's Rust project. In `logs/links.log`, note 2 uses a separate index format covered by `logs/types.log`.
+- `results/standards-locks.tsv` covers 170 standards claim locks. Name matches are by exact printed name. A missing match means the name was absent from this **subset** of compiled modules. Libraries for the second models and references were outside it. The last section of `logs/names.log` is a partial cross-check of the standards table. Only 1,513 of its 4,887 names were resolved as theorems by that automatic check. The two FIPS examples in the review are among the 3,374 outside that match and were checked directly in the source.
+- `results/standards.json` gives the table recount. Each per-document tuple gives the document, unique clause count, reproduced theorem count using the original suffix rule, and clauses with mixed coverage and omission rows. The reproduced theorem count inherits the reporting error described in the review.
+- `rebuild/built.txt` enumerates the selected modules. `logs/selected.log`, `logs/checkdeps.log` and `logs/general-checks.log` record compilation, dependency inspection and the six regression proofs. Four compiled modules contributed no constants under their own module names.
+- Source scanning is heuristic. `results/focus.json` lists the narrow structural checks that fired on the mapped propositions. An empty list gives no guarantee against vacuous or mis-specified theorems. The scripts can regenerate the large raw inventory and the unfiltered keyword candidates, which include deliberate test fixtures.
+
+## Reproduce the static pass
+
+Use Python 3.11 or newer and Git. Start in a fresh copy of this audit repository. The first two commands put the pinned upstream project in `source`. Skip those two commands if that checkout is already present. Retain the included module list for the coverage table. The following commands read the checkout as data. They regenerate evidence files, so work in a copy if preserving the original records matters.
+
+```sh
+git clone --filter=blob:none --no-checkout https://github.com/anthropics/crypto-notes.git source
+git -C source checkout --detach a9d52cd52f439085d5bcb306a8c318cd258878e9
+git -C source rev-parse HEAD
+python3 scan.py source results
+python3 summarize.py
+python3 archives.py source results
+python3 mapclaims.py source results
+python3 review_specs.py source results
+python3 claim-review.py
+python3 claim-review-types.py
+python3 claim-review-links.py
+python3 coverage.py
+```
+
+## Reproduce the Lean pass
+
+Lean compilation can execute commands in imported modules. Use an isolated environment with read-only sources, no network, and a writable output directory. The review used a local sandbox with those restrictions. The portable build script does not configure a sandbox. It expects the real Lean 4.34.1 binary at the absolute path in `LEAN_BIN`. Start with a fresh copy of this package, without stale compiled artifacts.
+
+```sh
+export LEAN_BIN="$(cd source/notes/000014-standards/lean && elan which lean)"
+"$LEAN_BIN" --version
+python3 build_selected.py
+export LEAN_PATH="$PWD/rebuild"
+"$LEAN_BIN" -j1 -DautoImplicit=false SpecChecks.lean
+"$LEAN_BIN" -j1 -DautoImplicit=false rebuild/CheckDeps.lean
+"$LEAN_BIN" -j1 -DautoImplicit=false rebuild/CheckNames.lean > rebuild/decls.tsv
+python3 name_audit.py
+```
+
+For the six regression proofs alone, run `python3 build_selected.py focus` in a fresh copy, then run only the command for `SpecChecks.lean` with the same environment. The shorter build omits modules required by `CheckDeps.lean`. The full selection excludes kernel-vector modules and files requiring dependencies outside the two local libraries. The scripts reuse compiled files already in `rebuild`. A full rerun should report 242 built and no failures. The optional `focus` build replaces the list of built files.
+
+These checks apply to the specified revision. The source remains unchanged. The proposed TLS repair lives only in the separate test namespace.

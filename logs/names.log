@@ -1,0 +1,4 @@
+Standards locks Counter({('lean', 'rows'): 11935, ('second', 'rows'): 9882, ('second', 'missing'): 9882, ('lean', 'missing'): 3649, ('lean', 'theorems'): 1550, ('references', 'rows'): 1462, ('references', 'missing'): 1462, ('lean', 'files'): 96, ('second', 'files'): 71, ('references', 'files'): 3, ('references', 'theorems'): 0, ('second', 'theorems'): 0})
+Nonmatches in main tree 3649 ['Standards.bit_xor', 'Standards.bitsLsb_natOfBitsLsb', 'Standards.bitsMsb_natOfBitsMsb', 'Standards.bitsOfBytesLsb_injective', 'Standards.bitsOfBytesMsb_injective']
+Table names matched against compiled subset Counter({'unmatched': 3374, 'theorem': 1513})
+Counted names with non-theorem kinds under the document namespace []

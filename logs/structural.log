@@ -1,0 +1,4 @@
+Counter({'statements': 3060}) 204
+[]
+Fips186 reproduced count 235 contains ['Example.start', 'candidate']
+Counter({'pairs': 5536, 'theorem_table': 4887, 'any_omission': 266, 'documents': 88, 'mixed': 27}) IDs discrepancies []

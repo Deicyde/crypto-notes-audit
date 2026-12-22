@@ -1,0 +1,6 @@
+'SpecReview.every_level_passes' depends on axioms: [propext]
+'SpecReview.outside_enum' depends on axioms: [propext]
+'SpecReview.repaired_cancel' depends on axioms: [propext]
+'SpecReview.jws_reordered' depends on axioms: [propext]
+'SpecReview.jws_extended' depends on axioms: [propext]
+'SpecReview.jwe_extended' depends on axioms: [propext]

@@ -1,0 +1,3 @@
+Tar archives 37 containing Lean 30 Counter({'000002-fast-p521-p384': 89284})
+files {'loose txt': Counter({'bytes': 29428, 'lines': 445, 'def': 31, 'theorem': 16, 'files': 9, 'structure': 1}), 'loose in': Counter({'bytes': 192655, 'lines': 2874, 'theorem': 261, 'def': 196, 'files': 54, 'abbrev': 3}), 'tar/': Counter({'bytes': 67098970, 'lines': 1175089, 'files': 89284, 'theorem': 58624, 'def': 16327, 'abbrev': 93, 'structure': 1})}
+warnings 76 Counter({'native_decide': 75, 'sorryAx': 1})

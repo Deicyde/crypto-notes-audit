@@ -1,0 +1,12 @@
+/source/
+__pycache__/
+*.py[cod]
+.DS_Store
+/rebuild/*
+!/rebuild/CheckDeps.lean
+!/rebuild/CheckNames.lean
+!/rebuild/built.txt
+/results/inventory.jsonl
+/results/claims.json
+/results/flags.txt
+/results/warnings.txt

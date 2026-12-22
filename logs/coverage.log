@@ -1,0 +1,6 @@
+18641 source paths, 18641 module names
+paper groups 245 declared trusted prefixes 554
+unresolved project imports 0 []
+statement imports outside trusted prefixes or libraries 0 []
+unreachable declaration sites 0 []
+README marker counts Counter({2: 186, 0: 143, 1: 8})
