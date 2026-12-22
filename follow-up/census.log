@@ -1,0 +1,26 @@
+Distinct (document, name) pairs in proved rows: 5343
+Count using upstream rule: 4887
+in-abbrev 1
+in-def 1
+in-instance 18
+in-theorem 4867
+out-abbrev 30
+out-class 12
+out-def 273
+out-inductive 7
+out-instance 36
+out-missing 1
+out-structure 25
+out-theorem 72
+All explicit theorem matches 4939 references, 4911 source sites
+Counted 4867 references, 4863 source sites
+Omitted 72 references, 60 source sites
+Omitted by document: [('Fips186', 3), ('Fips202', 3), ('Fips203', 2), ('Fips205', 1), ('Rfc6979', 1), ('Rfc8032', 3), ('Rfc8410', 1), ('Rfc9881', 1), ('Rfc9909', 1), ('Rfc9935', 1), ('Sec1', 14), ('Sp800185', 2), ('Sp800186', 34), ('Sp80038d', 3), ('Sp80056c', 2)]
+Omitted sites also counted in another row: 12
+Sites counted multiple times: [('theorems/Theorems/Rfc8032/Ed25519.lean#L24', 2), ('theorems/Theorems/Rfc8032/Ed448.lean#L23', 2), ('theorems/Theorems/Sp800186/Curves.lean#L52', 2), ('theorems/Theorems/Sp800186/Curves.lean#L54', 2)]
+Unresolved: [('Rfc9380', 'GFp2.ext_iff')]
+Omitted matches confirmed as Lean theorems: 10 references, 7 source sites
+Remaining omitted references with exact lock names: 62 references, 53 source sites
+Omitted without either corroboration: []
+Source theorem matches classified other in Lean: []
+Counted instances confirmed as Lean theorems: 0

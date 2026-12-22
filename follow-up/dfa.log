@@ -1,0 +1,5 @@
+valid [1, 1, 1, 0, 1, 0] as written = True with ID check = True
+invalid accepting ID [1, 1, 1, 0, 1, 1] as written = True with ID check = False
+invalid start [1, 1, 1, 1, 1, 0] as written = False with ID check = False
+invalid target [1, 1, 1, 0, 0, 0, 0, 1] as written = False with ID check = False
+incomplete triple [1, 1, 1, 0, 0, 0, 0] as written = False with ID check = False

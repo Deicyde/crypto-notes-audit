@@ -1,0 +1,5 @@
+'SamplerAudit.disjoint' depends on axioms: [propext, Quot.sound]
+'SamplerAudit.paperRank' depends on axioms: [propext, Quot.sound]
+'SamplerAudit.sample' does not depend on any axioms
+'SamplerAudit.halfRank' does not depend on any axioms
+"4.34.1"

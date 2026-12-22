@@ -1,0 +1,5 @@
+"4.34.1"
+[(4, 4, 16), (16, 16, 65536), (256, 256, 18446744073709551616), (1024, 1024, 1267650600228229401496703205376)]
+'OutputLengths.Tree.repeated_word' depends on axioms: [propext, Quot.sound]
+'OutputLengths.fixed' depends on axioms: [propext]
+'OutputLengths.long_answer' depends on axioms: [propext, Classical.choice, Quot.sound]

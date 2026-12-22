@@ -1,0 +1,73 @@
+Document	Name	Count and source kind	Source	Candidate full name	Lean kind in subset	Lean module in subset	Exact full name in claims.lock	Proved rows citing this name
+Fips186	Rfc6979.kOfHash_eq_kOfDRBG	out-theorem	theorems/Theorems/Rfc6979/Drbg.lean#L118	Standards.Rfc6979.kOfHash_eq_kOfDRBG			lean/Standards/Rfc6979/claims.lock#L66	lean/Standards/Fips186/clauses.tsv#L92
+Fips186	Rfc8032.Ed25519.den_ne	out-theorem	theorems/Theorems/Rfc8032/Ed25519.lean#L21	Standards.Rfc8032.Ed25519.den_ne			lean/Standards/Rfc8032/claims.lock#L25	lean/Standards/Fips186/clauses.tsv#L49
+Fips186	Rfc8032.Ed448.den_ne	out-theorem	theorems/Theorems/Rfc8032/Ed448.lean#L20	Standards.Rfc8032.Ed448.den_ne			lean/Standards/Rfc8032/claims.lock#L94	lean/Standards/Fips186/clauses.tsv#L49
+Fips202	ceilDiv_eq	out-theorem	theorems/Theorems/Basic.lean#L25	Standards.ceilDiv_eq			lean/Standards/Basic/claims.lock#L25	lean/Standards/Fips202/clauses.tsv#L8
+Fips202	length_bitsOfBytesLsb	out-theorem	lean/Standards/Basic.lean#L96	Standards.length_bitsOfBytesLsb	theorem	Standards.Basic		lean/Standards/Fips202/clauses.tsv#L64
+Fips202	mod_eq_iff	out-theorem	theorems/Theorems/Basic.lean#L16	Standards.mod_eq_iff			lean/Standards/Basic/claims.lock#L44	lean/Standards/Fips202/clauses.tsv#L8
+Fips203	foldl_loop	out-theorem	lean/Standards/Pseudocode/Lemmas.lean#L28	Standards.foldl_loop	theorem	Standards.Pseudocode.Lemmas		lean/Standards/Fips203/clauses.tsv#L13
+Fips203	loop_cond	out-theorem	lean/Standards/Pseudocode.lean#L19	Standards.loop_cond	theorem	Standards.Pseudocode		lean/Standards/Fips203/clauses.tsv#L13
+Fips205	ceilDiv_eq	out-theorem	theorems/Theorems/Basic.lean#L25	Standards.ceilDiv_eq			lean/Standards/Basic/claims.lock#L25	lean/Standards/Fips205/clauses.tsv#L12
+Rfc6979	natOfBitsMsb_eq	out-theorem	theorems/Theorems/Basic.lean#L93	Standards.natOfBitsMsb_eq			lean/Standards/Basic/claims.lock#L51	lean/Standards/Rfc6979/clauses.tsv#L12
+Rfc8032	Rfc7748.birational25519	out-theorem	theorems/Theorems/Rfc7748/Curves.lean#L30	Standards.Rfc7748.birational25519			lean/Standards/Rfc7748/claims.lock#L35	lean/Standards/Rfc8032/clauses.tsv#L17
+Rfc8032	natOfBitsLsb_bitsOfBytesLsb	out-theorem	theorems/Theorems/Basic.lean#L129	Standards.natOfBitsLsb_bitsOfBytesLsb			lean/Standards/Basic/claims.lock#L47	lean/Standards/Rfc8032/clauses.tsv#L4
+Rfc8032	natOfBytesLE_eq	out-theorem	theorems/Theorems/Basic.lean#L97	Standards.natOfBytesLE_eq			lean/Standards/Basic/claims.lock#L57	lean/Standards/Rfc8032/clauses.tsv#L23
+Rfc8410	Pkix.identify_eq_some	out-theorem	lean/Standards/Pkix/Lemmas.lean#L50	Standards.Pkix.identify_eq_some	theorem	Standards.Pkix.Lemmas		lean/Standards/Rfc8410/clauses.tsv#L5
+Rfc9881	Pkix.identify_eq_some	out-theorem	lean/Standards/Pkix/Lemmas.lean#L50	Standards.Pkix.identify_eq_some	theorem	Standards.Pkix.Lemmas		lean/Standards/Rfc9881/clauses.tsv#L5 lean/Standards/Rfc9881/clauses.tsv#L22
+Rfc9909	Pkix.identify_eq_some	out-theorem	lean/Standards/Pkix/Lemmas.lean#L50	Standards.Pkix.identify_eq_some	theorem	Standards.Pkix.Lemmas		lean/Standards/Rfc9909/clauses.tsv#L6
+Rfc9935	Pkix.identify_eq_some	out-theorem	lean/Standards/Pkix/Lemmas.lean#L50	Standards.Pkix.identify_eq_some	theorem	Standards.Pkix.Lemmas		lean/Standards/Rfc9935/clauses.tsv#L6
+Sec1	Curve.Point.val_add	out-theorem	theorems/Theorems/Domain.lean#L122	Standards.Curve.Point.val_add			lean/Standards/Domain/claims.lock#L8	lean/Standards/Sec1/clauses.tsv#L21 lean/Standards/Sec1/clauses.tsv#L24
+Sec1	Curve.card_eq	out-theorem	theorems/Theorems/Domain.lean#L81	Standards.Curve.card_eq			lean/Standards/Domain/claims.lock#L20	lean/Standards/Sec1/clauses.tsv#L21 lean/Standards/Sec1/clauses.tsv#L24
+Sec1	Domain.mul_eq_none_iff_trace	out-theorem	theorems/Theorems/Curve/BinaryTrace.lean#L77	Standards.Domain.mul_eq_none_iff_trace			lean/Standards/Curve/claims.lock#L17	lean/Standards/Sec1/clauses.tsv#L72
+Sec1	GF2.card	out-theorem	theorems/Theorems/BinaryField.lean#L46	Standards.GF2.card			lean/Standards/BinaryField/claims.lock#L2	lean/Standards/Sec1/clauses.tsv#L15
+Sec1	GF2.residue_inv	out-theorem	theorems/Theorems/BinaryField.lean#L105	Standards.GF2.residue_inv			lean/Standards/BinaryField/claims.lock#L18	lean/Standards/Sec1/clauses.tsv#L15
+Sec1	Sp800186.fullValidation_eq_partial	out-theorem	theorems/Theorems/Sp800186/Routines.lean#L49	Standards.Sp800186.fullValidation_eq_partial			lean/Standards/Sp800186/claims.lock#L313	lean/Standards/Sec1/clauses.tsv#L72
+Sec1	Sp800186.tr_sq_le	out-theorem	theorems/Theorems/Sp800186/Curves.lean#L116	Standards.Sp800186.tr_sq_le			lean/Standards/Sp800186/claims.lock#L400	lean/Standards/Sec1/clauses.tsv#L21
+Sec1	Sp800186.tr_sq_le_binary	out-theorem	theorems/Theorems/Sp800186/Curves.lean#L111	Standards.Sp800186.tr_sq_le_binary			lean/Standards/Sp800186/claims.lock#L401	lean/Standards/Sec1/clauses.tsv#L24
+Sec1	least163	out-theorem	theorems/Theorems/BinaryField/Selection.lean#L69	Standards.least163			lean/Standards/BinaryField/claims.lock#L64	lean/Standards/Sec1/clauses.tsv#L18
+Sec1	least233	out-theorem	theorems/Theorems/BinaryField/Selection.lean#L65	Standards.least233			lean/Standards/BinaryField/claims.lock#L65	lean/Standards/Sec1/clauses.tsv#L18
+Sec1	least239	out-theorem	theorems/Theorems/BinaryField/Selection.lean#L66	Standards.least239			lean/Standards/BinaryField/claims.lock#L66	lean/Standards/Sec1/clauses.tsv#L18
+Sec1	least283	out-theorem	theorems/Theorems/BinaryField/Selection.lean#L71	Standards.least283			lean/Standards/BinaryField/claims.lock#L67	lean/Standards/Sec1/clauses.tsv#L18
+Sec1	least409	out-theorem	theorems/Theorems/BinaryField/Selection.lean#L67	Standards.least409			lean/Standards/BinaryField/claims.lock#L68	lean/Standards/Sec1/clauses.tsv#L18
+Sec1	least571	out-theorem	theorems/Theorems/BinaryField/Selection.lean#L74	Standards.least571			lean/Standards/BinaryField/claims.lock#L69	lean/Standards/Sec1/clauses.tsv#L18
+Sp800185	Fips202.example_append	out-theorem	theorems/Theorems/Fips202/State.lean#L15	Standards.Fips202.example_append			lean/Standards/Fips202/claims.lock#L63	lean/Standards/Sp800185/clauses.tsv#L7
+Sp800185	Fips202.example_ceil	out-theorem	theorems/Theorems/Fips202/State.lean#L18	Standards.Fips202.example_ceil			lean/Standards/Fips202/claims.lock#L64	lean/Standards/Sp800185/clauses.tsv#L7
+Sp800186	BinaryWeierstrass.add_coords	out-theorem	theorems/Theorems/Curve/Binary.lean#L19	Standards.BinaryWeierstrass.add_coords			lean/Standards/Curve/claims.lock#L4	lean/Standards/Sp800186/clauses.tsv#L95
+Sp800186	BinaryWeierstrass.add_of_ne	out-theorem	theorems/Theorems/Curve/Binary.lean#L106	Standards.BinaryWeierstrass.add_of_ne			lean/Standards/Curve/claims.lock#L5	lean/Standards/Sp800186/clauses.tsv#L95
+Sp800186	BinaryWeierstrass.add_self	out-theorem	theorems/Theorems/Curve/Binary.lean#L113	Standards.BinaryWeierstrass.add_self			lean/Standards/Curve/claims.lock#L6	lean/Standards/Sp800186/clauses.tsv#L95
+Sp800186	BinaryWeierstrass.card_add_card_twist	out-theorem	theorems/Theorems/Curve/BinaryCount.lean#L40	Standards.BinaryWeierstrass.card_add_card_twist			lean/Standards/Curve/claims.lock#L7	lean/Standards/Sp800186/clauses.tsv#L17
+Sp800186	BinaryWeierstrass.double_x	out-theorem	theorems/Theorems/Curve/Binary.lean#L120	Standards.BinaryWeierstrass.double_x			lean/Standards/Curve/claims.lock#L9	lean/Standards/Sp800186/clauses.tsv#L95
+Sp800186	BinaryWeierstrass.neg_coords	out-theorem	theorems/Theorems/Curve/Binary.lean#L47	Standards.BinaryWeierstrass.neg_coords			lean/Standards/Curve/claims.lock#L12	lean/Standards/Sp800186/clauses.tsv#L95
+Sp800186	BinaryWeierstrass.onCurve_iff	out-theorem	theorems/Theorems/Curve/Binary.lean#L53	Standards.BinaryWeierstrass.onCurve_iff			lean/Standards/Curve/claims.lock#L15	lean/Standards/Sp800186/clauses.tsv#L17
+Sp800186	Curve.Point.val_add	out-theorem	theorems/Theorems/Domain.lean#L122	Standards.Curve.Point.val_add			lean/Standards/Domain/claims.lock#L8	lean/Standards/Sp800186/clauses.tsv#L10
+Sp800186	Edwards.Matches.map_add	out-theorem	theorems/Theorems/Curve/Edwards.lean#L295	Standards.Edwards.Matches.map_add			lean/Standards/Curve/claims.lock#L24	lean/Standards/Sp800186/clauses.tsv#L14
+Sp800186	Edwards.Point.val_nsmul	out-theorem	theorems/Theorems/Curve/Edwards.lean#L359	Standards.Edwards.Point.val_nsmul			lean/Standards/Curve/claims.lock#L34	lean/Standards/Sp800186/clauses.tsv#L92
+Sp800186	Edwards.den_ne	out-theorem	theorems/Theorems/Curve/Edwards.lean#L48	Standards.Edwards.den_ne			lean/Standards/Curve/claims.lock#L52	lean/Standards/Sp800186/clauses.tsv#L14 lean/Standards/Sp800186/clauses.tsv#L92
+Sp800186	Edwards.onCurve_add	out-theorem	theorems/Theorems/Curve/Edwards.lean#L63	Standards.Edwards.onCurve_add			lean/Standards/Curve/claims.lock#L64	lean/Standards/Sp800186/clauses.tsv#L14
+Sp800186	GF2.card	out-theorem	theorems/Theorems/BinaryField.lean#L46	Standards.GF2.card			lean/Standards/BinaryField/claims.lock#L2	lean/Standards/Sp800186/clauses.tsv#L23
+Sp800186	GF2.pow_card	out-theorem	theorems/Theorems/BinaryField.lean#L147	Standards.GF2.pow_card			lean/Standards/BinaryField/claims.lock#L13	lean/Standards/Sp800186/clauses.tsv#L23
+Sp800186	GF2.residue_inv	out-theorem	theorems/Theorems/BinaryField.lean#L105	Standards.GF2.residue_inv			lean/Standards/BinaryField/claims.lock#L18	lean/Standards/Sp800186/clauses.tsv#L23
+Sp800186	Montgomery.add_coords	out-theorem	theorems/Theorems/Curve/Chord.lean#L123	Standards.Montgomery.add_coords			lean/Standards/Curve/claims.lock#L91	lean/Standards/Sp800186/clauses.tsv#L12 lean/Standards/Sp800186/clauses.tsv#L90
+Sp800186	Montgomery.card_add_card_twist	out-theorem	theorems/Theorems/Curve/Models.lean#L61	Standards.Montgomery.card_add_card_twist			lean/Standards/Curve/claims.lock#L92	lean/Standards/Sp800186/clauses.tsv#L7
+Sp800186	Montgomery.mul_coords	out-theorem	theorems/Theorems/Curve/Chord.lean#L148	Standards.Montgomery.mul_coords			lean/Standards/Curve/claims.lock#L94	lean/Standards/Sp800186/clauses.tsv#L90
+Sp800186	Montgomery.neg_coords	out-theorem	theorems/Theorems/Curve/Chord.lean#L145	Standards.Montgomery.neg_coords			lean/Standards/Curve/claims.lock#L96	lean/Standards/Sp800186/clauses.tsv#L90
+Sp800186	Rfc7748.isogeny448	out-theorem	theorems/Theorems/Rfc7748/Isogeny.lean#L57	Standards.Rfc7748.isogeny448			lean/Standards/Rfc7748/claims.lock#L91	lean/Standards/Sp800186/clauses.tsv#L105 lean/Standards/Sp800186/clauses.tsv#L123
+Sp800186	Weierstrass.add_coords	out-theorem	theorems/Theorems/Curve/Chord.lean#L77	Standards.Weierstrass.add_coords			lean/Standards/Curve/claims.lock#L110	lean/Standards/Sp800186/clauses.tsv#L10 lean/Standards/Sp800186/clauses.tsv#L88
+Sp800186	Weierstrass.card_add_card_twist	out-theorem	theorems/Theorems/Curve/Count.lean#L98	Standards.Weierstrass.card_add_card_twist			lean/Standards/Curve/claims.lock#L111	lean/Standards/Sp800186/clauses.tsv#L7
+Sp800186	Weierstrass.mul_coords	out-theorem	theorems/Theorems/Curve/Chord.lean#L89	Standards.Weierstrass.mul_coords			lean/Standards/Curve/claims.lock#L115	lean/Standards/Sp800186/clauses.tsv#L88
+Sp800186	Weierstrass.neg_coords	out-theorem	theorems/Theorems/Curve/Chord.lean#L86	Standards.Weierstrass.neg_coords			lean/Standards/Curve/claims.lock#L117	lean/Standards/Sp800186/clauses.tsv#L88
+Sp800186	least163	out-theorem	theorems/Theorems/BinaryField/Selection.lean#L69	Standards.least163			lean/Standards/BinaryField/claims.lock#L64	lean/Standards/Sp800186/clauses.tsv#L27
+Sp800186	least233	out-theorem	theorems/Theorems/BinaryField/Selection.lean#L65	Standards.least233			lean/Standards/BinaryField/claims.lock#L65	lean/Standards/Sp800186/clauses.tsv#L27
+Sp800186	least283	out-theorem	theorems/Theorems/BinaryField/Selection.lean#L71	Standards.least283			lean/Standards/BinaryField/claims.lock#L67	lean/Standards/Sp800186/clauses.tsv#L27
+Sp800186	least409	out-theorem	theorems/Theorems/BinaryField/Selection.lean#L67	Standards.least409			lean/Standards/BinaryField/claims.lock#L68	lean/Standards/Sp800186/clauses.tsv#L27
+Sp800186	least571	out-theorem	theorems/Theorems/BinaryField/Selection.lean#L74	Standards.least571			lean/Standards/BinaryField/claims.lock#L69	lean/Standards/Sp800186/clauses.tsv#L27
+Sp800186	modulus163	out-theorem	theorems/Theorems/BinaryField/Polynomials.lean#L25	Standards.modulus163			lean/Standards/BinaryField/claims.lock#L70	lean/Standards/Sp800186/clauses.tsv#L61
+Sp800186	modulus233	out-theorem	theorems/Theorems/BinaryField/Polynomials.lean#L30	Standards.modulus233			lean/Standards/BinaryField/claims.lock#L71	lean/Standards/Sp800186/clauses.tsv#L61
+Sp800186	modulus283	out-theorem	theorems/Theorems/BinaryField/Polynomials.lean#L45	Standards.modulus283			lean/Standards/BinaryField/claims.lock#L74	lean/Standards/Sp800186/clauses.tsv#L61
+Sp800186	modulus409	out-theorem	theorems/Theorems/BinaryField/Polynomials.lean#L50	Standards.modulus409			lean/Standards/BinaryField/claims.lock#L75	lean/Standards/Sp800186/clauses.tsv#L61
+Sp800186	modulus571	out-theorem	theorems/Theorems/BinaryField/Polynomials.lean#L55	Standards.modulus571			lean/Standards/BinaryField/claims.lock#L76	lean/Standards/Sp800186/clauses.tsv#L61
+Sp80038d	binary_int	out-theorem	lean/Standards/Modes/Lemmas.lean#L19	Standards.binary_int	theorem	Standards.Modes.Lemmas		lean/Standards/Sp80038d/clauses.tsv#L23
+Sp80038d	int_binary	out-theorem	lean/Standards/Modes/Lemmas.lean#L16	Standards.int_binary	theorem	Standards.Modes.Lemmas		lean/Standards/Sp80038d/clauses.tsv#L23
+Sp80038d	int_lt	out-theorem	lean/Standards/Modes/Lemmas.lean#L14	Standards.int_lt	theorem	Standards.Modes.Lemmas		lean/Standards/Sp80038d/clauses.tsv#L23
+Sp80056c	Sp800108.HMAC_long	out-theorem	theorems/Theorems/Sp800108.lean#L74	Standards.Sp800108.HMAC_long			lean/Standards/Sp800108/claims.lock#L33	lean/Standards/Sp80056c/clauses.tsv#L15
+Sp80056c	Sp800108.HMAC_short	out-theorem	theorems/Theorems/Sp800108.lean#L85	Standards.Sp800108.HMAC_short			lean/Standards/Sp800108/claims.lock#L34	lean/Standards/Sp80056c/clauses.tsv#L15

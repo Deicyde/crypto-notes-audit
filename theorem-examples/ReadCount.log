@@ -1,0 +1,3 @@
+'ReadCount.trace' depends on axioms: [propext, Quot.sound]
+'ReadCount.noSpace' depends on axioms: [propext, Quot.sound]
+'ReadCount.untouched' depends on axioms: [propext, Quot.sound]

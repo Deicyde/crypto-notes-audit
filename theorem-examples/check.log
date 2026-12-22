@@ -1,0 +1,5 @@
+141: Taylor counts 1, 2, 27. M=36, height=44, listLength=157464.
+141: K=33554432, N=9. Paper level=33554756, Lean level=34971608, gap=1416852.
+141: A set of 33554757 variables is checked only at the higher level.
+141: Unsatisfiable singleton instance. d=1 accepts, d=2 rejects.
+154: K4, d=3, h=1, L=49*2^2119. Singleton slack=0, radius=1/8, perturbed entry=-1/8.

@@ -1,0 +1,3 @@
+Two overlapping pairs on a blue path are free under both rules.
+A blue pair joining two star leaves is excluded by the paper and free in Lean.
+Illustrative matched marginal 1/4: modulo-sum joint 1/16, all-pass joint 1/8.

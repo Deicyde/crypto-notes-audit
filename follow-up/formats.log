@@ -1,0 +1,8 @@
+some []
+some [some ()]
+[some ([0x0304#16], true, true), some ([0x0a0a#16, 0x0304#16], false, true)]
+'FormatChecks.unit_empty' does not depend on any axioms
+'FormatChecks.unit_list_collision' depends on axioms: [propext, Quot.sound]
+'FormatChecks.no_left_inverse' depends on axioms: [propext, Quot.sound]
+'FormatChecks.lifted_unit_control' depends on axioms: [propext, Quot.sound]
+'FormatChecks.permitted_parameter' depends on axioms: [propext]

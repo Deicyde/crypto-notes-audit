@@ -1,0 +1,6 @@
+'Tape.noSpace' depends on axioms: [propext, Quot.sound]
+n=1, w=1, tables=4, runs=8, reads=1, steps=14..18
+n=2, w=2, tables=16, runs=64, reads=2, steps=21..39
+n=3, w=2, tables=256, runs=2048, reads=3, steps=28..80
+n=4, w=3, tables=4, runs=64, reads=4, steps=35..161
+n=5, w=3, tables=3, runs=96, reads=5, steps=42..322

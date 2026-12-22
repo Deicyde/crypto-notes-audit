@@ -1,0 +1,5 @@
+Repetition code, constant function 1, d=2, values [3, 3, 3, 3]
+d=1 | total 67 | pass guard 6 | nonzero among those passing 0 | nonzero among those failing 41
+d=2 | total 67 | pass guard 1 | nonzero among those passing 0 | nonzero among those failing 61
+d=3 | total 67 | pass guard 1 | nonzero among those passing 0 | nonzero among those failing 65
+d=4 | total 67 | pass guard 1 | nonzero among those passing 0 | nonzero among those failing 66

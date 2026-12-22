@@ -2,6 +2,10 @@
 
 An independent, AI-assisted review of the Lean specifications in [anthropics/crypto-notes at `a9d52cd`](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9), dated December 22, 2026. The review asks whether the formal statements capture what the papers and standards say.
 
+**[Browse all 41 findings](FINDINGS.md)** · [New mathematical examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
+
+The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-clause-changes-size) accepts both one and 1,000 copies of a clause. The measured size rises from 3 to 3,000 literal occurrences. In [note 162](follow-up/Further-review.md#1-note-162-allows-a-program-to-lose-part-of-its-input), two different two-bit inputs are indistinguishable to every program at an allowed word width. The index separates these examples from disclosed modeling choices, wording issues and test reporting. No main theorem has been disproved.
+
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
 ## Note 15 · Processor test reporting

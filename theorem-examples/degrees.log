@@ -1,0 +1,4 @@
+32 edges sliced out of 32. Checked 6561 exponent vectors.
+All-positive probability 4228250625/4294967296 >= 63/64. Both admissibility tests pass.
+Expected exponent sum = ordinary degree expectation = 1793/64. Bound = 61/8.
+Fourier degree expectation = 85/64. Maximum Fourier degree = 4.

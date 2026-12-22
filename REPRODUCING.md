@@ -2,6 +2,14 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Additional mathematical examples
+
+The [instructions](theorem-examples/README.md#reproduce-the-checks) cover five Python checks and five Lean files. Three Lean files are standalone models. Two run with the upstream word RAM interpreter. [Download the complete example set](Theorem-examples.zip).
+
+## Follow-up review
+
+The [follow-up guide](follow-up/README.md) includes both the quick checks and the rebuild used for the standards recount. The [archive](Followup-evidence.zip) contains all scripts, reports and logs. The [72 omitted references](follow-up/omitted.tsv) are also available separately.
+
 ## Note 15 · Processor tests
 
 The [reproduction guide](note-015/README.md) lists the checks and prerequisites. With the pinned upstream repository in `source`, run the following commands from this repository’s root.
