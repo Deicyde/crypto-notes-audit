@@ -1,0 +1,10 @@
+662e0f1f840000000000 is in the decoder-only list and absent from the listed byte cases.
+  Closest same-length listed case differs in 16 bits.
+  66 needs 2e 0f; possible second bytes: 00 2e 7f 80 ff
+  662e needs 0f 1f; possible second bytes: 00 0f 7f 80 ff
+66662e0f1f840000000000 is in the decoder-only list and absent from the listed byte cases.
+  Closest same-length listed case differs in 26 bits.
+  66 needs 66 2e; possible second bytes: 00 26 66 7f 80 ff
+  6666 needs 2e 0f; possible second bytes: 00 2e 7f 80 ff
+The normal byte sweep cannot generate either sequence, independently of JOBS and seed.
+The separate decoder test includes both strings. The one-bit byte controls cannot reach them.

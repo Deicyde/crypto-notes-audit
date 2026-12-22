@@ -1,0 +1,46 @@
+The 32-form any-length list contains exactly one ldr: ldr x1, [x2, #0xfffffff8]
+
+Published results/processors.txt, lines 150-152
+SVE read for any length, at 256 bits: 32 forms, 24 run, 8 absent, 5 without a meaning, 2304 states (96 faults in both, 0 in the model only), 0 differ
+  absent: mul 4 sqrdmlah 1 sqrdmulh 3
+  no state compared: ldr 1
+Original Lean parser, without processor records:
+NOT MODELLED ptrue p1.d, vl3: no meaning
+NOT MODELLED ptrue p1.d, vl4: no meaning
+NOT MODELLED ptrue p1.d: no meaning
+NOT MODELLED add z1.d, z2.d, z3.d: no meaning
+NOT MODELLED ldr x1, [x2, #0xfffffff8]: offset too large
+
+Published results/processors.txt, lines 162-163
+SVE read for any length, at 128 bits: 32 forms, 32 run, 0 absent, 5 without a meaning, 3072 states (96 faults in both, 0 in the model only), 0 differ
+  no state compared: ldr 1
+Original Lean parser, without processor records:
+NOT MODELLED ptrue p1.d, vl3: no meaning
+NOT MODELLED ptrue p1.d, vl4: no meaning
+NOT MODELLED ptrue p1.d: no meaning
+NOT MODELLED add z1.d, z2.d, z3.d: no meaning
+NOT MODELLED ldr x1, [x2, #0xfffffff8]: offset too large
+
+Published results/emulators.txt, lines 19-20
+SVE read for any length, at 256 bits: 32 forms, 32 run, 0 absent, 5 without a meaning, 3072 states (96 faults in both, 0 in the model only), 0 differ
+  no state compared: ldr 1
+Original Lean parser, without processor records:
+NOT MODELLED ptrue p1.d, vl3: no meaning
+NOT MODELLED ptrue p1.d, vl4: no meaning
+NOT MODELLED ptrue p1.d: no meaning
+NOT MODELLED add z1.d, z2.d, z3.d: no meaning
+NOT MODELLED ldr x1, [x2, #0xfffffff8]: offset too large
+
+Synthetic processor faults, form = 'ldr x1, [x2, #0xfffffff8]'
+NOT MODELLED ldr x1, [x2, #0xfffffff8]: offset too large
+ONLY FAULTS ldr x1, [x2, #0xfffffff8]
+forms 1, run 1, absent 0, not modelled 1, states 96, of them faults 96, model stricter 0, forms with differences 0
+synthetic: 1 forms, 1 run, 0 absent, 1 without a meaning, 96 states (96 faults in both, 0 in the model only), 0 differ
+
+Synthetic processor faults, form = 'add x0, x1, x2'
+DIFF add x0, x1, x2: [the processor faults, the model doesn't]
+ONLY FAULTS add x0, x1, x2
+forms 1, run 1, absent 0, not modelled 0, states 96, of them faults 96, model stricter 0, forms with differences 1
+synthetic: 1 forms, 1 run, 0 absent, 0 without a meaning, 96 states (96 faults in both, 0 in the model only), 1 differ
+
+PASS. The processor-fault count is labeled as agreement even when the model is unavailable or explicitly disagrees.

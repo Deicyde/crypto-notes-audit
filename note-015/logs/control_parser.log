@@ -1,0 +1,6 @@
+Original x86 parser on the control list, with no processor records:
+forms 1907, run 0, absent 0, not modelled 76, states 0, of them faults 0, model stricter 0, forms with differences 0
+Unchanged: 110
+Rejected: 76
+Changed and modeled: 1721
+First rejection at used.txt line 8: addl $2145386752, %ecx -> shll $2145386752, %ecx

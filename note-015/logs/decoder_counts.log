@@ -1,0 +1,9 @@
+x86: 45787 lines - 23823 unread - 21864 compared = 100 unclassified in the summary
+AArch64: 5660 lines - 365 unread - 5290 compared = 5 unclassified in the summary
+Published number of comparisons is correct: 27154.
+Four-input demonstration, decoder-row inventory omitted:
+NOT PARSED 41044091	add x1, x2, #4096	12
+NOT PARSED 41fc7fd1	sub x1, x2, #16773120	12
+NOT PARSED 41084071	subs w1, w2, #8192	12
+lines 4, unread 0, compared 1, differ 0
+This demonstrates the category. The published totals alone do not identify every skipped line.

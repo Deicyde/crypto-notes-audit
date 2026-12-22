@@ -1,0 +1,14 @@
+Published row: x64 sweep, s2n-bignum: 7872 strings, 5237 run, 4971 compared, 4 with a difference, 739 kinds; 10000 cases, 5739 equal, 9 differ, model stops 368, target beyond the address space 5
+Published verdict: PASS
+Stored-record validator: results/bytes.txt holds (exit 0)
+x64 used, Ice Lake: 21057 base encodings compared, 17079 eligible controls, 16928 differ, 3978 fewer eligible controls.
+  Conditional percentage 99.12%, fraction of originals with a detected change 80.39%.
+a64 used, Neoverse V2: 3860 base encodings compared, 3583 eligible controls, 3525 differ, 277 fewer eligible controls.
+  Conditional percentage 98.38%, fraction of originals with a detected change 91.32%.
+Synthetic example A: one equal result, one incompatible result.
+  2 strings, 2 run, 2 compared, 1 with a difference, 1 kinds; 2 cases, 1 equal, 1 differ, model stops 0, target beyond the address space 0 (exit 1)
+Synthetic example B: a next address of 0x12000 equals the harness code address.
+  2 strings, 2 run, 1 compared, 0 with a difference, 1 kinds; 2 cases, 1 equal, 0 differ, model stops 0, target beyond the address space 1 (exit 0)
+Synthetic example C: two results for the same encoding, one present, one unavailable.
+  1 strings, 0 run, 1 compared, 0 with a difference, 1 kinds; 2 cases, 1 equal, 0 differ, model stops 0, target beyond the address space 0 (exit 0)
+Only the published row, its verdict, validator result and control totals above come from the checked-in records. The synthetic examples test reporting semantics.

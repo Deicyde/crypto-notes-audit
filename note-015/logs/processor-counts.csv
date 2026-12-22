@@ -1,0 +1,29 @@
+line,processor,suite,forms,run,absent,unmodeled,recorded states,processor faults,model stricter,forms marked different
+14,"Cascade Lake (AVX-512 without IFMA, VBMI, VAES)",forms that the notes use,1907,1881,26,0,90288,2132,44,0
+16,"Cascade Lake (AVX-512 without IFMA, VBMI, VAES)",listed and generated forms,43853,41977,1876,4001,1007448,27081,1867,0
+31,Ice Lake,forms that the notes use,1907,1907,0,0,91536,2239,44,0
+32,Ice Lake,listed and generated forms,43853,43853,0,4001,1052472,28668,2040,0
+64,Sapphire Rapids,forms that the notes use,1907,1907,0,0,91536,2239,44,0
+65,Sapphire Rapids,listed and generated forms,43853,43853,0,4001,1052472,28668,2040,0
+72,Emerald Rapids,forms that the notes use,1907,1907,0,0,91536,2239,44,0
+73,Emerald Rapids,listed and generated forms,43853,43853,0,4001,1052472,28668,2040,0
+80,Granite Rapids,forms that the notes use,1907,1907,0,0,91536,2239,44,0
+81,Granite Rapids,listed and generated forms,43853,43853,0,4001,1052472,28668,2040,0
+88,Zen 3 (no AVX-512),forms that the notes use,1907,1278,629,0,61344,863,0,0
+90,Zen 3 (no AVX-512),listed and generated forms,43853,18004,25849,4001,432096,6951,0,0
+98,Zen 4,forms that the notes use,1907,1907,0,0,91536,2239,44,0
+99,Zen 4,listed and generated forms,43853,43853,0,4001,1052472,28668,2040,0
+106,Zen 5,forms that the notes use,1907,1907,0,0,91536,2239,44,0
+107,Zen 5,listed and generated forms,43853,43853,0,4001,1052472,28668,2040,0
+114,"AArch64 without SVE, part 0xd41",forms that the notes use,1975,1975,0,0,94800,2385,0,0
+115,"AArch64 without SVE, part 0xd41",listed and generated forms,2859,2859,0,4,68616,1777,91,0
+132,Neoverse N1,forms that the notes use,1975,1937,38,0,92976,2368,0,0
+134,Neoverse N1,listed and generated forms,2859,2840,19,4,68160,1772,90,0
+143,"Neoverse V1 (SVE, 256 bits)",forms that the notes use,1975,1974,1,0,94752,2385,0,0
+145,"Neoverse V1 (SVE, 256 bits)",listed and generated forms,2859,2857,2,4,68568,1777,91,0
+148,"Neoverse V1 (SVE, 256 bits)",SVE at 256 bits,796,755,41,0,72480,1061,669,0
+150,"Neoverse V1 (SVE, 256 bits)","SVE read for any length, at 256 bits",32,24,8,5,2304,96,0,0
+158,"Neoverse V2 (SVE2, 128 bits)",forms that the notes use,1975,1975,0,0,94800,2385,0,0
+159,"Neoverse V2 (SVE2, 128 bits)",listed and generated forms,2859,2859,0,4,68616,1777,91,0
+161,"Neoverse V2 (SVE2, 128 bits)",SVE at 128 bits,796,796,0,0,76416,1032,597,0
+162,"Neoverse V2 (SVE2, 128 bits)","SVE read for any length, at 128 bits",32,32,0,5,3072,96,0,0

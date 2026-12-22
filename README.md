@@ -2,7 +2,15 @@
 
 An independent, AI-assisted review of the Lean specifications in [anthropics/crypto-notes at `a9d52cd`](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9), dated December 22, 2026. The review asks whether the formal statements capture what the papers and standards say.
 
-**[Note 172 review](note-172/Note-172-review.md)** · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
+**[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
+
+## Note 15 · Processor test reporting
+
+Two Arm hardware summaries counted **192 processor faults as shared faults** even though the Lean parser rejected the instruction and the model never executed it. A separate emulator run adds 96 cases. Of 1,907 x86 control inputs, 110 stayed unchanged and 76 changed inputs were rejected by the model.
+
+The [report](note-015/Processor-review.md) also traces a stored pass verdict with a disclosed failed comparison, identifies two supported encodings absent from the hardware sweep and distinguishes repeated mutation trials from distinct source edits. The evidence concerns test reporting and coverage. The skipped comparisons do not refute the instruction theorem.
+
+[Lean check](note-015/ParseCheck.lean) · [Reproduce the results](note-015/README.md) · [Check outputs](note-015/logs/) · [Download the evidence](Note-015-evidence.zip)
 
 ## Note 172 · Theorem 10.3 and the missing guarantee
 

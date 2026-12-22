@@ -1,0 +1,8 @@
+x86 control: 1907 input lines, 1797 changed, 110 identical
+Example unchanged rows in test/x86/used.txt: [(32, 'addl %ebx, %esi'), (147, 'callq *%rax')]
+Ice Lake: 1696 differing + 76 unmodeled + 25 listed misses + 110 unchanged = 1907
+Arm default mode: 4834 listed, 4541 distinct. 30 internal repeats in more, 263 shared with used.
+Arm all four lists: 5662 entries, 5369 distinct (mode, text) pairs, 4826 distinct text lines.
+Exact assembly text by multiplicity: [(1, 4038), (2, 741), (3, 46), (4, 1)]
+Four occurrences: addhn v1.4h, v2.4s, v3.4s
+These are list counts. Repeated tests may check different initial states or vector modes.

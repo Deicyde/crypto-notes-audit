@@ -2,6 +2,17 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Note 15 · Processor tests
+
+The [reproduction guide](note-015/README.md) lists the checks and prerequisites. With the pinned upstream repository in `source`, run the following commands from this repository’s root.
+
+```sh
+(cd note-015 && shasum -a 256 -c SHA256SUMS.txt)
+sh note-015/run.sh source
+```
+
+The [evidence archive](Note-015-evidence.zip) mirrors the [note-015 directory](note-015/). These checks compile the comparator’s dependencies and replay the reporting behavior. The hardware counts come from published records.
+
 ## Note 172, Theorem 10.3
 
 The [report](note-172/Note-172-review.md) separates the proof obligations checked in Lean from the mathematical argument connecting them to the original theorem. The [reproduction guide](note-172/README.md) covers the two Lean files, the independent Python tests and the optional extraction of definitions from upstream. The [archive](Note-172-evidence.zip) contains the same evidence as the [note-172 directory](note-172/). To verify and replay it from the repository root with Lean 4.34.1 and Python 3.11 or newer, run

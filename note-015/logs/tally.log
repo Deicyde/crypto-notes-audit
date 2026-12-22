@@ -1,0 +1,21 @@
+all baseline: 28 rows across 12 processors
+   states, processor faults, stricter, forms marked different: 9260784 241380 16044 0
+forms that the notes use: 12 rows across 12 processors
+   states, processor faults, stricter, forms marked different: 1078176 25952 308 0
+listed and generated: 12 rows across 12 processors
+   states, processor faults, stricter, forms marked different: 8028336 213143 14470 0
+SVE: 4 rows across 2 processors
+   states, processor faults, stricter, forms marked different: 154272 2285 1266 0
+By processor (states, stricter, forms marked different)
+Cascade Lake (AVX-512 without IFMA, VBMI, VAES) 1097736 1911 0
+Ice Lake 1144008 2084 0
+Sapphire Rapids 1144008 2084 0
+Emerald Rapids 1144008 2084 0
+Granite Rapids 1144008 2084 0
+Zen 3 (no AVX-512) 493440 0 0
+Zen 4 1144008 2084 0
+Zen 5 1144008 2084 0
+AArch64 without SVE, part 0xd41 163416 91 0
+Neoverse N1 161136 90 0
+Neoverse V1 (SVE, 256 bits) 238104 760 0
+Neoverse V2 (SVE2, 128 bits) 242904 688 0

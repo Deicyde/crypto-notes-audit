@@ -1,0 +1,13 @@
+Seeded tests: 360 rows seen, 359 distinct (file result, suite) pairs, 358 distinct changed files including their paths.
+  Same file result at seeds.txt rows (83, 'a64', 'bic with its sources exchanged') (115, 'a64', 'bic with its sources exchanged')
+  Same file result at seeds.txt rows (215, 'x86', 'lea vmovdqu') (243, 'a64', 'adr by offset')
+Sail: 380 rows {'refused': 364, 'limit': 16}, 379 distinct (edit, proof target) pairs, 371 distinct edit instructions {'refused': 355, 'limit': 16}.
+  Same edit instruction at (architecture, row, target, result row, status) ('x86', 5, 'SailX86.State', 3, 'refused') ('arm', 146, 'SailArm.Mem', 143, 'refused')
+  Same edit instruction at (architecture, row, target, result row, status) ('x86', 6, 'SailX86.State', 4, 'refused') ('arm', 147, 'SailArm.EnvMem', 144, 'refused')
+  Same edit instruction at (architecture, row, target, result row, status) ('x86', 7, 'SailX86.Eval', 5, 'refused') ('arm', 148, 'SailArm.Eval', 145, 'refused')
+  Same edit instruction at (architecture, row, target, result row, status) ('x86', 9, 'SailX86.Flags', 6, 'refused') ('arm', 140, 'SailArm.Alu', 138, 'refused')
+  Same edit instruction at (architecture, row, target, result row, status) ('x86', 10, 'SailX86.Eval', 7, 'refused') ('arm', 143, 'SailArm.Eval', 141, 'refused')
+  Same edit instruction at (architecture, row, target, result row, status) ('x86', 66, 'SailX86.BlocksVex', 61, 'refused') ('x86', 174, 'SailX86.BlocksVex', 155, 'refused')
+  Same edit instruction at (architecture, row, target, result row, status) ('x86', 68, 'SailX86.BTest', 63, 'refused') ('x86', 157, 'SailX86.LanesLogic', 142, 'refused')
+  Same edit instruction at (architecture, row, target, result row, status) ('x86', 84, 'SailX86.MvWide', 79, 'refused') ('x86', 238, 'SailX86.MixedEvex', 210, 'refused')
+  Same edit instruction at (architecture, row, target, result row, status) ('x86', 94, 'SailX86.PPerm', 89, 'refused') ('x86', 184, 'SailX86.ShufflesPerm2', 163, 'refused')
