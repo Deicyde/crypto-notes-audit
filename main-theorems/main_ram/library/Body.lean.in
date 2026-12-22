@@ -1,0 +1,7 @@
+
+-- Predicate version of the set of certificate strings in Definitions.lean:43.
+local instance : Membership (List ℕ) (List ℕ → Prop) := ⟨fun P y => P y⟩
+def strings (W m : ℕ) : List ℕ → Prop := fun y => y.length = m ∧ ∀ a ∈ y, a < W
+
+-- Lines 41–44 of Statements.lean, generalized to any positive m.
+def VerifierBody (M V : Machine) (K : ℕ) (x : Input) (t m : ℕ) : Prop :=

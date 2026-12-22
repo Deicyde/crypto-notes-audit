@@ -1,8 +1,24 @@
 # Reproducing the Lean specification review
 
-The audited revision is [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Start with **Specification-review.md**. The repository itself and compiled binaries are excluded.
+Both reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
-## Reading the evidence
+## Main theorem checks for notes 165 and 187
+
+Read the [main theorem review](main-theorems/Main-theorem-review.md) for the findings and [the evidence guide](main-theorems/README.md) for what each check covers. From this repository’s root, use Bash, Python 3 and Lean 4.34.1 via elan. If you already have the pinned source checkout, run only the last command with its path.
+
+```sh
+git clone --filter=blob:none --no-checkout https://github.com/anthropics/crypto-notes.git source
+git -C source checkout --detach a9d52cd52f439085d5bcb306a8c318cd258878e9
+bash main-theorems/replay.sh source
+```
+
+The script compares four Lean checks and one Python check with the recorded results. It uses temporary build directories. These checks cover selected definitions and logical consequences. They do not rebuild the full Mathlib projects. The [standalone archive](Main-theorem-checks.zip) includes the same files and its own replay instructions.
+
+## Original specification review
+
+Start with the [original report](Specification-review.md). The remaining sections reproduce its source scan and standards checks.
+
+### Reading the evidence
 
 - `results/coverage.tsv` has one row per note plus tools. File counts include tests and generated files. Blank counts are inapplicable. The last three columns are matching **line numbers** in each paper's Lean README. These are navigation aids. The 143 files containing “not formalized” can refer to anything from a side remark to an omitted theorem. Do not count them as errors.
 - `results/map-all.tsv` gives a repository-relative source path and line number for each of the 3,060 theorem entries and 7,808 steps. Only named paper theorems have a separate statement column. A generated step points to the generator site. The source match uses namespace and project information. Lean's elaborator has more information.
@@ -13,7 +29,7 @@ The audited revision is [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://githu
 - `rebuild/built.txt` enumerates the selected modules. `logs/selected.log`, `logs/checkdeps.log` and `logs/general-checks.log` record compilation, dependency inspection and the six regression proofs. Four compiled modules contributed no constants under their own module names.
 - Source scanning is heuristic. `results/focus.json` lists the narrow structural checks that fired on the mapped propositions. An empty list gives no guarantee against vacuous or mis-specified theorems. The scripts can regenerate the large raw inventory and the unfiltered keyword candidates, which include deliberate test fixtures.
 
-## Reproduce the static pass
+### Reproduce the static pass
 
 Use Python 3.11 or newer and Git. Start in a fresh copy of this audit repository. The first two commands put the pinned upstream project in `source`. Skip those two commands if that checkout is already present. Retain the included module list for the coverage table. The following commands read the checkout as data. They regenerate evidence files, so work in a copy if preserving the original records matters.
 
@@ -32,7 +48,7 @@ python3 claim-review-links.py
 python3 coverage.py
 ```
 
-## Reproduce the Lean pass
+### Reproduce the Lean pass
 
 Lean compilation can execute commands in imported modules. Use an isolated environment with read-only sources, no network, and a writable output directory. The review used a local sandbox with those restrictions. The portable build script does not configure a sandbox. It expects the real Lean 4.34.1 binary at the absolute path in `LEAN_BIN`. Start with a fresh copy of this package, without stale compiled artifacts.
 

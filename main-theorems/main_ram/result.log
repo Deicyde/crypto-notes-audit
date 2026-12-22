@@ -1,0 +1,5 @@
+'RamLinearTime.bad_witness' depends on axioms: [propext, Quot.sound]
+'RamLinearTime.deterministic' depends on axioms: [propext]
+'RamLinearTime.admissible' depends on axioms: [propext, Quot.sound]
+'RamLinearTime.parameters' depends on axioms: [propext, Quot.sound]
+'RamLinearTime.time_truncated' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,7 @@
+'Audit187.cutoff_after_spike' depends on axioms: [propext, Quot.sound]
+'Audit187.no_common_cutoff_for_these_answers' does not depend on any axioms
+'Audit187.constant_circuit' does not depend on any axioms
+'Audit187.zero_output' depends on axioms: [propext, Quot.sound]
+'Audit187.time_transfer' depends on axioms: [propext, Quot.sound]
+'Audit187.size_transfer' depends on axioms: [propext, Quot.sound]
+'Audit187.no_single_predictor' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,3 @@
+'Fit.library' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fit.inMemory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fit.time_wraps' depends on axioms: [propext, Quot.sound]

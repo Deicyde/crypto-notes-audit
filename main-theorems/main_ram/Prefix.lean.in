@@ -1,0 +1,16 @@
+import Std
+
+/- Standalone check. The extraction script inserts the pinned source below.
+The following notation, set membership function update and iteration are the only Mathlib
+dependencies of the extracted definitions. No arithmetic on reals is needed
+because we establish the property for every possible certificate length. -/
+notation "ℕ" => Nat
+def Iter {α : Type} (f : α → α) : Nat → α → α
+  | 0 => id
+  | n + 1 => (Iter f n) ∘ f
+notation:max f "^[" n "]" => Iter f n
+
+def Function.update {α β : Type} [DecidableEq α] (f : α → β) (a : α) (v : β) : α → β :=
+  fun x => if x = a then v else f x
+
+namespace RamLinearTime

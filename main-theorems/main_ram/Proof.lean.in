@@ -1,0 +1,22 @@
+
+end RamLinearTime.InMemory
+end
+
+namespace RamLinearTime
+open InMemory
+local instance : Membership (List ℕ) (List ℕ → Prop) := ⟨fun P y => P y⟩
+
+def rejector : Machine := ⟨[.reject], 0⟩
+
+theorem deterministic : ∀ r, .guess r ∉ rejector.program := by
+  intro r
+  simp [rejector]
+
+theorem always_reject {w : ℕ} (c : Config w) :
+    rejector.program.fetch c = .reject := by
+  rcases c with ⟨pc, reg, mem, guesses⟩
+  cases pc <;> rfl
+
+-- Keep the body of InMemorySpeedup from the paper's artifact verbatim.
+-- M = V = rejector and K = 1. The universal m includes every C, e.g. C = 1.
+def VerifierBody (M V : Machine) (K : ℕ) (x : Input) (t m : ℕ) : Prop :=

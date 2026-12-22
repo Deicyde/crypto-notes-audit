@@ -1,0 +1,47 @@
+
+theorem admissible (x : Input) (t m : ℕ) : VerifierBody rejector rejector 1 x t m := by
+  unfold VerifierBody
+  dsimp only
+  constructor
+  · intro y _ u _
+    rw [always_reject]
+    simp
+  · constructor
+    · intro h
+      unfold Machine.after at h
+      rw [always_reject] at h
+      cases h
+    · rintro ⟨y, _, pass⟩
+      have bad := pass 0 (Nat.two_pow_pos _)
+      rw [always_reject] at bad
+      cases bad
+
+def x4 : Input := ⟨[0,0,0,0], by decide, by simp⟩
+def width : ℕ := (rejector.factor + 1) * (x4.length.log2 + 1)
+
+theorem parameters :
+    16 = 2 ^ 4 ∧ x4.length ≤ 16 ∧ 16 ≤ x4.length ^ 2 ∧
+    width = 3 ∧ ¬ (16 < 2 ^ width) := by decide
+
+theorem time_truncated (y : List ℕ) (u : ℕ) :
+    ((rejector.program.runOn width x4 [16,u] y 0).reg 1).toNat = 0 := by
+  change (BitVec.ofNat width 16).toNat = 0
+  decide
+
+/-- Even with K = 1 and the prescribed length for any positive C, the two
+displayed conclusions for d = 2 do not imply that t fits in the register. -/
+theorem bad_witness (length : ℕ → ℕ) :
+    (∀ r, .guess r ∉ rejector.program) ∧
+    (∀ (x : Input) (t : ℕ), x.length ≤ t → t ≤ x.length ^ 2 →
+      VerifierBody rejector rejector 1 x t (length t)) ∧
+    (∃ (x : Input) (t : ℕ), x.length ≤ t ∧ t ≤ x.length ^ 2 ∧ t = 2 ^ 4 ∧
+      ¬t < 2 ^ ((rejector.factor + 1) * (x.length.log2 + 1))) := by
+  exact ⟨deterministic, fun x t _ _ => admissible x t (length t),
+    x4, 16, parameters.2.1, parameters.2.2.1, parameters.1, parameters.2.2.2.2⟩
+
+#print axioms bad_witness
+#print axioms deterministic
+#print axioms admissible
+#print axioms parameters
+#print axioms time_truncated
+end RamLinearTime

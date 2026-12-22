@@ -1,0 +1,8 @@
+import Std
+import Shared.Complexity.Definitions.WordRAM
+
+/- This file imports the unmodified shared core. The replay script extracts
+the deterministic Machine interface, the Input type and the verifier body
+from the sources at the audited commit. -/
+notation "ℕ" => Nat
+namespace Complexity.WordRAM

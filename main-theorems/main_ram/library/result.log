@@ -1,0 +1,8 @@
+'RamLinearTime.two_valid_tests' depends on axioms: [propext, Quot.sound]
+'RamLinearTime.prints_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.positive_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.length_at_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.bad_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.parameters' depends on axioms: [propext, Quot.sound]
+'RamLinearTime.time_read' depends on axioms: [propext, Quot.sound]
+'RamLinearTime.blind_to_test' depends on axioms: [propext, Quot.sound]

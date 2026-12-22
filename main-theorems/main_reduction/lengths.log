@@ -1,0 +1,7 @@
+q = 64, 4096 / 262144 successful triples = 1/64
+Exponent threshold = 9 < 10
+L = 2^16, length and wire budgets pass, p = 2^-48
+L = 2^25, length and wire budgets pass, p = 2^-75
+L = 2^64, length and wire budgets pass, p = 2^-192
+L = 2^256, length and wire budgets pass, p = 2^-768
+L = 2^1024, length and wire budgets pass, p = 2^-3072

@@ -2,9 +2,18 @@
 
 An independent, AI-assisted review of the Lean specifications in [anthropics/crypto-notes at `a9d52cd`](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9), dated December 22, 2026. The review asks whether the formal statements capture what the papers and standards say.
 
-**[Read the findings](Specification-review.md)** · [Inspect the six Lean proofs](SpecChecks.lean) · [Reproduce the checks](REPRODUCING.md) · [Download the evidence](Review-evidence.zip)
+**[Main theorem review](main-theorems/Main-theorem-review.md)** · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
-## Main findings
+## Main theorem findings
+
+| Paper | What the formal statement guarantees | Checks |
+|---|---|---|
+| [165 · Word RAMs, Theorem 1.3](main-theorems/Main-theorem-review.md#1-a-verifier-can-lose-its-time-bound-and-its-test-name) | **Confirmed omission.** The statement allows a verifier that reads a time bound of 16 as 0 and cannot address the test name. The proof constructs a verifier with enough space. | [Library machine](main-theorems/main_ram/library/LibraryCheck.lean) · [In-memory machine](main-theorems/main_ram/VerifierCheck.lean) · [Width bounds](main-theorems/main_ram/WidthBounds.lean) |
+| [187 · 3SUM, Theorems 5.3 and 7.2](main-theorems/Main-theorem-review.md#2-the-reduction-statement-permits-a-solvers-only-successful-size-to-be-skipped) | **Disclosed difference.** The correctness guarantee can start after a solver’s only successful input size. The paper describes a single procedure that works with every qualifying oracle. | [Quantifiers](main-theorems/main_reduction/ReductionCheck.lean) · [Finite checks](main-theorems/main_reduction/check_lengths.py) |
+
+Neither example refutes Theorem 1.1 of its paper. The [report](main-theorems/Main-theorem-review.md) traces both findings through the proofs and explains the limits of the four targeted Lean checks. [Browse the evidence](main-theorems/) or [download the full set of checks](Main-theorem-checks.zip).
+
+## Original specification findings
 
 | Area | What the review found | Evidence |
 |---|---|---|
@@ -24,4 +33,4 @@ The source scan covered 222 notes and traced 3,060 named theorem entries across 
 - [Standards declaration records](results/standards-locks.tsv) and [applied project records](claim-review.csv)
 - [Compilation and audit logs](logs/) and [Lean axiom checks](rebuild/CheckDeps.lean)
 
-The [evidence archive](Review-evidence.zip) contains the current review package and its own checksums. The same material is browsable here, with the package instructions under [REPRODUCING.md](REPRODUCING.md). The [repository checksums](SHA256SUMS.txt) cover this published layout.
+The [original evidence archive](Review-evidence.zip) includes the [six standards regression proofs](SpecChecks.lean) and its own checksums. The [repository checksums](SHA256SUMS.txt) cover both reviews, their source files and their downloadable archives.

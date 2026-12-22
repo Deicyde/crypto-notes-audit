@@ -1,0 +1,5 @@
+
+-- Implement membership for the predicate underlying the set of strings.
+local instance : Membership (List ℕ) (List ℕ → Prop) := ⟨fun P y => P y⟩
+def strings (W m : ℕ) : List ℕ → Prop := fun y => y.length = m ∧ ∀ a ∈ y, a < W
+end RamLinearTime
