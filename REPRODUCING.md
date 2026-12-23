@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Finding 57 and the main theorems of note 177
+
+The [follow-up instructions](finding-57/README.md#reproduction) cover three Python checks and three independent Lean files. The [archive](Finding-57.zip) includes the argument, the first-leaf example and the expected outputs.
+
 ## Walks, loop equations and input domains
 
 The [reproduction instructions](model-examples/README.md#reproduction) cover eight standalone Lean files and six Python checks across seven notes. The [archive](Model-examples.zip) includes the reports, sources, logs and checksums.

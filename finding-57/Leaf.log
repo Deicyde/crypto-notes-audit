@@ -1,0 +1,6 @@
+'Leaf.rootBit' depends on axioms: [propext, Quot.sound]
+'Leaf.rootRequired' depends on axioms: [propext, Quot.sound]
+'Leaf.unsafeRoot' depends on axioms: [propext, Quot.sound]
+'Leaf.rootShift' depends on axioms: [propext, Quot.sound]
+'Leaf.zeroBlocks' depends on axioms: [propext, Quot.sound]
+'Leaf.totalLoss' depends on axioms: [propext, Quot.sound]

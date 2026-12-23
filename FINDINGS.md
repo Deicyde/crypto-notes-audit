@@ -64,7 +64,7 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 54 | [192](additional-checks/Padding.md) | Efficiency | The padding recipe for x⁶⁴ enumerates at least 2⁶⁵−1 candidates under literal evaluation. Lean verifies a sparse alternative gives the same ordered list. |
 | 55 | [195](additional-checks/Graph-covers.md) | Scope | A connected 4,096-sheet cover fits the phrase “every further cover” but fails the formal requirement of regularity over the original grid. |
 | 56 | [211](statement-comparisons/Grid.md) | Disclosed scope | Lemma 5.2 allows B = Q = 4. The Lean theorem requires 2B ≤ Q. The excluded example meets both numerical bounds. |
-| 57 | [177](statement-comparisons/Weighted-rows.md) | Disclosed definition | With the same empty partial row, a weighted set passes the Lean test while every nonempty subset fails the paper's equal-weight test. |
+| 57 | [177](statement-comparisons/Weighted-rows.md) | Disclosed definition | A weighted set passes while every equal-weight subset fails for the same partial row. [Impact analysis](finding-57/README.md) shows different deletion decisions at a valid first leaf. Both main bounds survive. |
 | 58 | [216](statement-comparisons/Round-conditions.md) | Disclosed scope | Each version of the one-round test in Lemma 7.6 accepts a synthetic sequence of tables the other rejects. |
 | 59 | [209](statement-comparisons/Admissibility.md) | Disclosed definition | For the same polynomial, testing the degree of a support instead of each derivative changes the growth factor from 1 to 2. |
 | 60 | [209](statement-comparisons/Lifetimes.md) | Disclosed construction | Capping lifetimes preserves all 20 observed sets of variables in the example, yet flips the final round's classification. |

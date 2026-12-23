@@ -2,6 +2,8 @@
 
 **With no positions fixed, Lean accepts a set of rows for which the paper rejects every nonempty subset.** The [authors disclose the move to arbitrary probability distributions](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000177-cutting-planes-need-large-coefficients/lean/README.md#L46-L52). The question is whether one could always recover the paper's condition by keeping fewer rows. The answer is no, even when all weights are positive and the largest is just twice the smallest.
 
+**December 23 follow-up.** The [impact analysis](https://github.com/Deicyde/crypto-notes-audit/blob/main/finding-57/README.md) shows how the difference reaches the first deletion step and why both main results survive.
+
 ## What is being compared?
 
 Each [row](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000177-cutting-planes-need-large-coefficients/tex/game.tex#L19-L22) assigns a label to every vertex. Number the (copy, potential) labels from 0 to LM−1. In this report write 2r = LM for the alphabet size. Take the empty partial row, a constant score of zero and a target of zero. The test is that prescribing labels at any j positions has probability at most 1/rʲ.

@@ -1,0 +1,33 @@
+k=2: 4/8 column potentials in triangle, 2/3 positive root values can shift.
+k=3: 8/16 column potentials in triangle, 6/7 positive root values can shift.
+k=5: 32/64 column potentials in triangle, 30/31 positive root values can shift.
+k=8: 256/512 column potentials in triangle, 254/255 positive root values can shift.
+k=10: 1024/2048 column potentials in triangle, 1022/1023 positive root values can shift.
+w=4, k=64, N=326, L=665600, b=6. Game and two-score conditions pass.
+  All triangle rows have fraction < 2^-325 of the full space.
+  Filters differ on > 1 - 2^-63 of the triangle's rows.
+  Fraction in the triangle where filters differ: 18446744073709551614/18446744073709551615
+  All triangle rows together occupy between 2^-345 and 2^-344.
+  Per-node row allowance: 1/8
+  Floor of the row score limit: 1585210
+w=5, k=120, N=727, L=2904000, b=6. Game and two-score conditions pass.
+  All triangle rows have fraction < 2^-726 of the full space.
+  Filters differ on > 1 - 2^-119 of the triangle's rows.
+w=6, k=144, N=1016, L=5011200, b=7. Game and two-score conditions pass.
+  All triangle rows have fraction < 2^-1015 of the full space.
+  Filters differ on > 1 - 2^-143 of the triangle's rows.
+w=12, k=384, N=5006, L=70963200, b=13. Game and two-score conditions pass.
+  All triangle rows have fraction < 2^-5005 of the full space.
+  Filters differ on > 1 - 2^-383 of the triangle's rows.
+w=24, k=960, N=24026, L=885657600, b=25. Game and two-score conditions pass.
+  All triangle rows have fraction < 2^-24025 of the full space.
+  Filters differ on > 1 - 2^-959 of the triangle's rows.
+w=48, k=2304, N=112946, L=10196582400, b=49. Game and two-score conditions pass.
+  All triangle rows have fraction < 2^-112945 of the full space.
+  Filters differ on > 1 - 2^-2303 of the triangle's rows.
+w=160, k=10240, N=1648802, L=671154176000, b=161. Game and two-score conditions pass.
+  All triangle rows have fraction < 2^-1648801 of the full space.
+  Filters differ on > 1 - 2^-10239 of the triangle's rows.
+w=512, k=36864, N=18911746, L=27832143052800, b=513. Game and two-score conditions pass.
+  All triangle rows have fraction < 2^-18911745 of the full space.
+  Filters differ on > 1 - 2^-36863 of the triangle's rows.

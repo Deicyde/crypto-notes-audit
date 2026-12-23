@@ -8,6 +8,12 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## Does finding 57 change the main results?
+
+**Both lower bounds in note 177 survive.** The [December 23 follow-up](finding-57/README.md) traces the weighting difference through the proof. At a [valid first leaf](finding-57/First-leaf.md), the two tests disagree on almost every row the leaf covers. Together those rows occupy less than 2⁻³⁴⁴ of the full space in the worked example. The allowance is 1/8. The report also explains why the general proof works under either definition.
+
+[Reproduce the checks](finding-57/README.md#reproduction) · [Download the evidence](Finding-57.zip)
+
 ## What changes when you compare two walks?
 
 In [note 196](model-examples/Walk.md), applying the overview’s shuffle inequality directly to a walk on four labels gives **4/3 ≤ 8/9**, which is false. The paper and Lean proof compare two independent draws. The same example then gives **740/729 ≤ 104/81**, which holds. A [standalone Lean check](model-examples/196/FourPoints.lean) verifies both calculations.

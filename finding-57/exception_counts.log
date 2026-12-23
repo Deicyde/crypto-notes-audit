@@ -1,0 +1,21 @@
+Six positions, r=6. Distinct nonzero partial assignments checked: 71141
+Attainment with 1 to 5 positions allowed: 46654 pass, 4 fail
+Shiftability with 1 to 5 positions allowed: 0 pass, 46658 fail
+w=4, N=326, active positions=6: game and score assumptions pass.
+  Uniform failures inside X: attainment > 127/128, shifting = 1.
+  All of X has ambient measure < 2^-325. Both exception budgets hold.
+w=5, N=727, active positions=6: game and score assumptions pass.
+  Uniform failures inside X: attainment > 127/128, shifting = 1.
+  All of X has ambient measure < 2^-726. Both exception budgets hold.
+w=6, N=1016, active positions=7: game and score assumptions pass.
+  Uniform failures inside X: attainment > 127/128, shifting = 1.
+  All of X has ambient measure < 2^-1015. Both exception budgets hold.
+w=12, N=5006, active positions=13: game and score assumptions pass.
+  Uniform failures inside X: attainment > 127/128, shifting = 1.
+  All of X has ambient measure < 2^-5005. Both exception budgets hold.
+w=24, N=24026, active positions=25: game and score assumptions pass.
+  Uniform failures inside X: attainment > 127/128, shifting = 1.
+  All of X has ambient measure < 2^-24025. Both exception budgets hold.
+w=48, N=112946, active positions=49: game and score assumptions pass.
+  Uniform failures inside X: attainment > 127/128, shifting = 1.
+  All of X has ambient measure < 2^-112945. Both exception budgets hold.
