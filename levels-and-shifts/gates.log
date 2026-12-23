@@ -1,0 +1,3 @@
+Selectors checked for all 5 equality patterns. Addition and equality truth tables verified.
+p=3: checked 81 equations, 729 indicator assignments, all decoded equations in row spans.
+p=5: checked 625 equations, 15625 indicator assignments, all decoded equations in row spans.

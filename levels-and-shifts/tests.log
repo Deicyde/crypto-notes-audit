@@ -1,0 +1,19 @@
+binary Taylor algebras by size, (labelled, isomorphism classes): [(1, 1), (2, 1), (27, 7)]
+K, N: 33554432 9
+upstream: count=157464, level=34971608
+paper: count=36, level=33554756
+profiles: count=9, level=33554513
+Fano lines: ['123', '145', '167', '246', '257', '347', '356']
+Fano solutions among 128 full assignments: 0
+Fano k=3, primes=[2], counts=[344, 211, 211]
+Fano k=3, primes=[3], counts=[344, 0, 0]
+Fano k=3, primes=[2, 3], counts=[344, 0, 0]
+Fano k=4, primes=[2], counts=[624, 0, 0]
+empty unary, q=1, k=1, primes=[], counts=[1, 1]
+empty unary, q=1, k=1, primes=[2], counts=[1, 0, 0]
+empty unary, q=1, k=2, primes=[], counts=[1, 1]
+empty unary, q=1, k=2, primes=[2], counts=[1, 0, 0]
+empty unary, q=1, k=3, primes=[], counts=[1, 1]
+empty unary, q=1, k=3, primes=[2], counts=[1, 0, 0]
+2-SAT k=2, primes=[2,3,5], counts=[45, 45]
+2-SAT k=3, primes=[2,3,5], counts=[91, 0, 0]

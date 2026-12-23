@@ -1,0 +1,6 @@
+words: 253 presentations, 1518 periods tested, 7436 based closed walks
+signed: 4722 tuples, 4530 module-filtered, 192 not, 944 module-filtered rejected before delay
+signed: 0 disagreements after aligned delays
+connectors: C = RS, B = SR, all three fixed-point counts = 2 through power 24
+identity example: four nonzero coefficients, all lags from 1 to 24 checked
+essential (dimension, binary graphs, bounded identity representatives): [(1, 1, 1), (2, 7, 9), (3, 265, 475)]

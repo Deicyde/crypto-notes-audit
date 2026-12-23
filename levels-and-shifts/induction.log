@@ -1,0 +1,15 @@
+Note 141 at a9d52cd52f439085d5bcb306a8c318cd258878e9, 19 source modules plus the revised induction.
+TractableCSP.Audit.multisorted_theorem {ℓ d r : ℕ} {V : Type} [Fintype V] {A : V → Type}
+  [(v : V) → TractableCSP.Alg ℓ (A v)] {I : TractableCSP.Multisorted r A} [∀ (v : V), Finite (A v)] (arity : 2 ≤ r)
+  (taylor : ∀ (v : V), TractableCSP.TaylorAlg (A v)) (small : ∀ (v : V), Nat.card (A v) ≤ d) {Z : TractableCSP.Family A}
+  (family : TractableCSP.StableFor d (TractableCSP.Audit.levelFor ℓ d r) I Z) : I.Solvable
+'TractableCSP.Audit.multisorted_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+TractableCSP.Audit.paper_multisorted {ℓ d r : ℕ} {V : Type} [Fintype V] {A : V → Type}
+  [(v : V) → TractableCSP.Alg ℓ (A v)] [∀ (v : V), Finite (A v)] {I : TractableCSP.Multisorted r A} (hd : 2 ≤ d)
+  (hl : 2 ≤ ℓ) (arity : 2 ≤ r) (taylor : ∀ (v : V), TractableCSP.TaylorAlg (A v))
+  (small : ∀ (v : V), Nat.card (A v) ≤ d) {Z : TractableCSP.Family A}
+  (family :
+    TractableCSP.StableFor d (TractableCSP.groupLevel d r + TractableCSP.Audit.paperM d ℓ * TractableCSP.voteArity d ℓ)
+      I Z) :
+  I.Solvable
+'TractableCSP.Audit.paper_multisorted' depends on axioms: [propext, Classical.choice, Quot.sound]
