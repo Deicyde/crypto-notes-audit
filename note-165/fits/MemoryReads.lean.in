@@ -1,0 +1,35 @@
+/-- Initial register contents and the ability to fetch every argument word. -/
+def MemoryReads (p : InMemory.Program) (w : ℕ) (x : Input) (t u : ℕ) (y : List ℕ) : Prop :=
+  let c := p.runOn w x [t, u] y 0
+  (c.reg 0).toNat = x.length ∧ (c.reg 1).toNat = t ∧ (c.reg 2).toNat = u ∧
+  ∀ i, ∀ hi : i < (x.entries ++ y).length, ∃ a : BitVec w, a.toNat = i ∧
+    (c.mem a).toNat = (x.entries ++ y)[i]
+
+theorem memory_reads (p : InMemory.Program) {x : Input} {w t m : ℕ}
+    (room : x.length + m + 3 < 2 ^ w) (timeFits : t < 2 ^ w) :
+    ∀ y ∈ strings (2 ^ w) m, ∀ u < 2 ^ w, MemoryReads p w x t u y := by
+  intro y hy u hu
+  have n : x.length < 2 ^ w := by omega
+  have len : (x.entries ++ y).length < 2 ^ w := by
+    rw [List.length_append, hy.1]
+    change x.length + m < 2 ^ w
+    omega
+  have small : ∀ a ∈ x.entries ++ y, a < 2 ^ w := by
+    intro a ha
+    rcases List.mem_append.mp ha with h | h
+    · exact Nat.lt_trans (x.small a h) n
+    · exact hy.2 a h
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · change (BitVec.ofNat w x.length).toNat = x.length
+    exact Nat.mod_eq_of_lt n
+  · change (BitVec.ofNat w t).toNat = t
+    exact Nat.mod_eq_of_lt timeFits
+  · change (BitVec.ofNat w u).toNat = u
+    exact Nat.mod_eq_of_lt hu
+  · intro i hi
+    have addr : (BitVec.ofNat w i).toNat = i := Nat.mod_eq_of_lt (Nat.lt_trans hi len)
+    refine ⟨BitVec.ofNat w i, addr, ?_⟩
+    change (BitVec.ofNat w ((x.entries ++ y).getD (BitVec.ofNat w i).toNat 0)).toNat =
+      (x.entries ++ y)[i]
+    rw [addr, List.getD_eq_getElem?_getD, List.getElem?_eq_getElem hi]
+    exact Nat.mod_eq_of_lt (small _ (List.getElem_mem hi))

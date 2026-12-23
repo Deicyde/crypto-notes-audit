@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Note 165 · Stronger statements for findings 16 and 19
+
+The [reproduction guide](note-165/README.md#reproduction) uses the original Lean modules for both verifier models and the automaton lower bound. The [runner](note-165/replay.sh) checks the regenerated proofs and the [expected output](note-165/expected.log).
+
 ## Five branching edges and one variable matrix entry
 
 The [guide](decision-problems/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Decision-problems.zip) includes the reports, check script, expected logs and hashes.

@@ -1,0 +1,53 @@
+namespace RamLinearTime
+
+/-- A well-formed list of transitions may repeat the same triple.
+At any given (state, letter), two different targets are forbidden. -/
+structure Proper (I : IncompleteDFA) (k : Nat) : Prop where
+  targetStates : 0 < k ∧ k ≤ I.states
+  alphabet : 0 < I.letters
+  initial : I.start < I.states
+  finalStates : ∀ q ∈ I.accepting, q < I.states
+  finalUnique : I.accepting.Nodup
+  inRange : ∀ e ∈ I.transitions,
+    e.1 < I.states ∧ e.2.1 < I.letters ∧ e.2.2 < I.states
+  deterministic : ∀ q a u v, (q, a, u) ∈ I.transitions →
+    (q, a, v) ∈ I.transitions → u = v
+
+/-- Each entry in the reduction respects its declared dimensions. -/
+theorem entries_valid (E : Equations) (e : Nat × Nat × Nat)
+    (h : e ∈ E.automaton.transitions) :
+    e.1 < E.automaton.states ∧ e.2.1 < E.automaton.letters ∧ e.2.2 < E.automaton.states := by
+  obtain ⟨i, hi, hi'⟩ := List.mem_flatMap.mp h
+  have lt := List.mem_range.mp hi
+  have hm := Nat.mod_lt i E.constants_pos
+  have le := E.constants_le
+  have hn := E.names_lt i
+  simp only [Equations.transitionsAt, List.mem_cons, List.not_mem_nil, or_false] at hi'
+  rcases hi' with rfl | rfl | rfl | rfl | rfl <;> simp only <;> omega
+
+/-- This check includes the NO instances. Solvability is never assumed. -/
+theorem deterministic (E : Equations) (q a u v : Nat)
+    (hu : (q,a,u) ∈ E.automaton.transitions)
+    (hv : (q,a,v) ∈ E.automaton.transitions) : u = v := by
+  obtain ⟨i, mi, hi⟩ := List.mem_flatMap.mp hu
+  obtain ⟨j, mj, hj⟩ := List.mem_flatMap.mp hv
+  have li := List.mem_range.mp mi
+  have lj := List.mem_range.mp mj
+  have ai := Nat.mod_lt i E.constants_pos
+  have aj := Nat.mod_lt j E.constants_pos
+  have le := E.constants_le
+  simp only [Equations.transitionsAt, List.mem_cons, List.not_mem_nil, or_false, Prod.mk.injEq] at hi hj
+  rcases hi with h | h | h | h | h <;> rcases hj with g | g | g | g | g <;>
+    first | omega | (have ij : i = j := (by omega); subst j; omega)
+
+theorem proper_image (E : Equations) : Proper E.automaton (E.constants + 1) where
+  targetStates := by have := E.constants_le; simp only; omega
+  alphabet := by simp only; omega
+  initial := by have := E.constants_le; simp only; omega
+  finalStates := by simp
+  finalUnique := by simp
+  inRange := entries_valid E
+  deterministic := deterministic E
+
+#print axioms proper_image
+end RamLinearTime

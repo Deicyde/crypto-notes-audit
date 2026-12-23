@@ -1,0 +1,142 @@
+namespace RamLinearTime
+open Complexity.WordRAM
+
+namespace Equations
+variable (E : Equations)
+
+/-- Dropping the redundant rows preserves completion for every target size. -/
+theorem unique_reduces (k : ℕ) : E.uniqueDFA.ReducesTo k ↔ E.automaton.ReducesTo k := by
+  constructor
+  · rintro ⟨A,B,l,h,a,t⟩
+    exact ⟨A,B,l,h,a,fun e he => t e ((E.same_entries e).mpr he)⟩
+  · rintro ⟨A,B,l,h,a,t⟩
+    exact ⟨A,B,l,h,a,fun e he => t e ((E.same_entries e).mp he)⟩
+
+theorem unique_proper : Proper E.uniqueDFA (E.constants+1) := by
+  have h := proper_image E
+  exact ⟨h.targetStates, h.alphabet, h.initial, h.finalStates, h.finalUnique,
+    fun e he => h.inRange e ((E.same_entries e).mp he),
+    fun q a u v hu hv => h.deterministic q a u v ((E.same_entries _).mp hu) ((E.same_entries _).mp hv)⟩
+
+/-- The serialization uses exactly three words for each listed transition. -/
+theorem encoded_count (I : IncompleteDFA) :
+    I.code.length = 4 + I.accepting.length + 3 * I.transitions.length := by
+  have size (l : List Triple) :
+      (l.flatMap (fun e => [e.1,e.2.1,e.2.2])).length = 3 * l.length := by
+    induction l with
+    | nil => rfl
+    | cons e l h =>
+      rw [List.flatMap_cons, List.length_append, h]
+      change 3 + 3 * l.length = 3 * (l.length + 1)
+      omega
+  unfold IncompleteDFA.code
+  rw [List.length_append, List.length_append, size]
+  rfl
+
+theorem length_unique : E.uniqueDFA.code.length = 9*E.size + 6*E.constants + 5 := by
+  rw [encoded_count, (counts E).2]
+  change 4 + 1 + _ = _
+  omega
+
+theorem short_code : E.uniqueDFA.code.length ≤ E.automaton.code.length := by
+  rw [length_unique, length_code]
+  have := E.constants_le
+  omega
+
+def strictInput : Input where
+  entries := (E.constants+1) :: E.uniqueDFA.code
+  two_le := by rw [List.length_cons, length_unique]; omega
+  small := by
+    have le := E.constants_le
+    have ht := E.unique_proper.inRange
+    rw [List.length_cons, length_unique]
+    unfold IncompleteDFA.code
+    change ∀ a ∈ (E.constants+1) :: ([2*E.size+1,2*E.size+2,E.constants,1] ++ [0] ++
+       E.uniqueDFA.transitions.flatMap fun e => [e.1,e.2.1,e.2.2]), a < _
+    simp only [List.cons_append,List.nil_append,List.forall_mem_cons,List.forall_mem_flatMap,
+      List.not_mem_nil,false_imp_iff,implies_true,and_true]
+    refine ⟨by omega, by omega, by omega, by omega, by omega, by omega, fun e he => ?_⟩
+    have h : e.1 < 2*E.size+1 ∧ e.2.1 < 2*E.size+2 ∧ e.2.2 < 2*E.size+1 := ht _ he
+    omega
+
+theorem strict_mem : E.strictInput ∈ AutomatonReduction ↔ E.Solvable := by
+  constructor
+  · rintro ⟨I,k,eq,red⟩
+    obtain ⟨rfl,same⟩ := List.cons.inj eq
+    exact solvable_of_reducesTo ((E.unique_reduces _).mp (IncompleteDFA.code_injective same ▸ red))
+  · exact fun h => ⟨_,_,rfl,(E.unique_reduces _).mpr h.reducesTo⟩
+
+end Equations
+
+/-- The two constant-length blocks can be indexed separately. -/
+theorem ConstTime.list_strict {α : Type} {C : ConstTime α} {E : α → Equations}
+    (size : C.Num fun a => (E a).size) (constants : C.Num fun a => (E a).constants)
+    (function : C.Array fun a => (E a).function) (argument : C.Array fun a => (E a).argument)
+    (value : C.Array fun a => (E a).value) : C.List fun a => (E a).strictInput.entries := by
+  have fixed : C.List fun a => (List.range (E a).constants).flatMap fun c =>
+      (Equations.fixedRow c).flatMap fun e => [e.1,e.2.1,e.2.2] := by
+    refine .flatMap 6 constants (fun _ _ => rfl) fun i hi => ?_
+    simp only [Equations.fixedRow,List.flatMap_cons,List.flatMap_nil,List.cons_append,List.nil_append]
+    const_time
+  have spec : C.List fun a => (List.range (E a).size).flatMap fun i =>
+      ((E a).specific i).flatMap fun e => [e.1,e.2.1,e.2.2] := by
+    refine .flatMap 9 size (fun _ _ => rfl) fun i hi => ?_
+    simp only [Equations.specific,List.flatMap_cons,List.flatMap_nil,List.cons_append,List.nil_append]
+    const_time
+  simp only [Equations.strictInput,IncompleteDFA.code,Equations.uniqueDFA,Equations.automaton,
+    List.flatMap_append,List.flatMap_assoc]
+  const_time
+
+namespace Scheme
+variable {Λ A : Type} (S : Scheme Λ A) [DecidableEq Λ] [DecidableEq A]
+@@SCHEME@@
+end Scheme
+
+/-- Promise on the entire output domain, even on negative instances. -/
+def StrictInput (x : Input) : Prop :=
+  ∃ I : IncompleteDFA, ∃ k, x.entries = k :: I.code ∧ Proper I k ∧
+    I.transitions.Pairwise Equations.newKey
+
+def StrictReduction (L : Language) : Prop :=
+  ∃ f : Input → Input, (∀ x, StrictInput (f x)) ∧
+    (∀ x, x ∈ L ↔ f x ∈ AutomatonReduction) ∧ Affords Input.length (fun x => (f x).length) ∧
+    Listed Input.entries Input.length fun x => (f x).entries
+
+open Gadgets in
+theorem constructed_savings (e : OnAdditionRAM.Term) {D : ℕ} {data : ℕ → Gadgets.Atom → ℕ}
+    (pos : 0 < D) (small : ∀ i < D, ∀ u, data i u < D) :
+    let E := (scheme e).repeated pos small
+    38 * E.automaton.transitions.length ≤
+      100 * (E.automaton.transitions.length - E.uniqueDFA.transitions.length) := by
+  intro E
+  refine E.redundant_fraction (scheme e).equations.length ?_ rfl
+  simp only [scheme, List.length_cons, List.length_append, List.length_map]
+  have : allTables.length = 8 := rfl
+  omega
+
+#print axioms constructed_savings
+
+@@REDUCTION@@
+
+/-- Correctness and running time are both required only on strict inputs. -/
+def EasyOnStrict : Prop :=
+  ∃ (M : Machine) (T : ℕ → ℕ), (∀ x : Input, StrictInput x →
+    M.Outputs x.entries (verdict (x ∈ AutomatonReduction)) (T x.length)) ∧
+    (fun n => (T n : ℝ)) =o[Filter.atTop] fun n : ℕ => n * √(logStar n)
+
+variable {L : Language}
+@@TRANSFER@@
+
+theorem strict_lower_bound : ¬ EasyOnStrict :=
+  let ⟨_,mem,hard⟩ := exists_hard
+  fun easy => hard ((reduces_strict mem).eventuallyEasy easy)
+
+theorem strengthened_natural_problem :
+    AutomatonReduction ∈ (NTIME fun n => n) ∧ ¬ EasyOnStrict :=
+  ⟨automatonReduction_mem_NTIME,strict_lower_bound⟩
+
+#print axioms Equations.unique_reduces
+#print axioms Equations.strict_mem
+#print axioms reduces_strict
+#print axioms strengthened_natural_problem
+end RamLinearTime

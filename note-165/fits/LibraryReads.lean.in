@@ -1,0 +1,36 @@
+/-- Any cell may be read, and the length instruction returns the exact size.
+This is an interface guarantee. No requirement to inspect all these cells is imposed. -/
+def LibraryReads (w : ℕ) (z : List ℕ) : Prop :=
+  (∀ c : Config w, (((Instr.length 0).exec z c).reg 0).toNat = z.length) ∧
+  ∀ i, ∀ hi : i < z.length, ∃ a : BitVec w, a.toNat = i ∧
+    ∀ c : Config w, c.reg 1 = a → (((Instr.input 0 1).exec z c).reg 0).toNat = z[i]
+
+theorem library_reads {x : Input} {w t m : ℕ}
+    (room : x.length + m + 3 < 2 ^ w) (timeFits : t < 2 ^ w) :
+    ∀ y ∈ strings (2 ^ w) m, ∀ u < 2 ^ w, LibraryReads w ([x.length, t] ++ x.entries ++ y ++ [u]) := by
+  intro y hy u hu
+  let z := [x.length, t] ++ x.entries ++ y ++ [u]
+  have n : x.length < 2 ^ w := by omega
+  have len : z.length < 2 ^ w := by
+    rw [show z.length = x.length + m + 3 by simp [z, hy.1, Input.length]; omega]
+    exact room
+  have small : ∀ a ∈ z, a < 2 ^ w := by
+    intro a ha
+    simp only [z, List.mem_append, List.mem_cons, List.not_mem_nil, or_false] at ha
+    rcases ha with (((h | h) | h) | h) | h
+    · exact h.symm ▸ n
+    · exact h.symm ▸ timeFits
+    · exact Nat.lt_trans (x.small a h) n
+    · exact hy.2 a h
+    · exact h.symm ▸ hu
+  constructor
+  · intro c
+    change (BitVec.ofNat w z.length).toNat = z.length
+    exact Nat.mod_eq_of_lt len
+  · intro i hi
+    have addr : (BitVec.ofNat w i).toNat = i := Nat.mod_eq_of_lt (Nat.lt_trans hi len)
+    refine ⟨BitVec.ofNat w i, addr, ?_⟩
+    intro c hc
+    change (BitVec.ofNat w (z.getD (c.reg 1).toNat 0)).toNat = z[i]'hi
+    rw [hc, addr, List.getD_eq_getElem?_getD, List.getElem?_eq_getElem hi]
+    exact Nat.mod_eq_of_lt (small _ (List.getElem_mem hi))

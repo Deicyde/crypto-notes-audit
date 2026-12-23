@@ -8,6 +8,10 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## Does note 165 need the omitted input checks?
+
+[Seven Lean modules](note-165/README.md) show exactly how much the minimum verifier width can change. Both versions of Theorem 1.3 hold with full access restored. The automaton lower bound holds even if the solver only has to handle valid inputs with no repeated transition keys. These are follow-ups to findings 16 and 19.
+
 ## Five branching edges and one variable matrix entry
 
 For [triangulated spaces](decision-problems/Branching.md), contractibility is decidable with at most four edges that belong to three or more triangles. With exactly five it is undecidable, even on acyclic inputs. The [group argument](decision-problems/Presentations.md) explains how much of the construction can stay fixed.

@@ -1,0 +1,89 @@
+namespace RamLinearTime.Equations
+
+abbrev Triple := Nat × Nat × Nat
+
+def fixedRow (c : Nat) : List Triple := [(c + 1,0,c + 1), (c + 1,1,c)]
+
+def specific (E : Equations) (i : Nat) : List Triple :=
+  [(E.constants, i + E.size + 2, i + E.size + 1),
+   (i + E.size + 1, 0, E.argument i + 1),
+   (i + E.size + 1, E.function i + 2, E.value i + 1)]
+
+def uniqueDFA (E : Equations) : IncompleteDFA := { E.automaton with
+  transitions := (List.range E.constants).flatMap fixedRow ++ (List.range E.size).flatMap E.specific }
+
+theorem same_entries (E : Equations) (e : Triple) :
+    e ∈ E.uniqueDFA.transitions ↔ e ∈ E.automaton.transitions := by
+  change e ∈ (List.range E.constants).flatMap fixedRow ++ (List.range E.size).flatMap E.specific ↔
+    e ∈ (List.range E.size).flatMap E.transitionsAt
+  have split (i : Nat) : E.transitionsAt i = fixedRow (i % E.constants) ++ E.specific i := rfl
+  simp only [List.mem_append, List.mem_flatMap, List.mem_range, split]
+  constructor
+  · rintro (⟨c, hc, mem⟩ | ⟨i, hi, mem⟩)
+    · refine ⟨c, Nat.lt_of_lt_of_le hc E.constants_le, Or.inl ?_⟩
+      rwa [Nat.mod_eq_of_lt hc]
+    · exact ⟨i, hi, Or.inr mem⟩
+  · rintro ⟨i, hi, mem | mem⟩
+    · exact Or.inl ⟨_, Nat.mod_lt i E.constants_pos, mem⟩
+    · exact Or.inr ⟨i, hi, mem⟩
+
+def newKey (e f : Triple) : Prop := e.1 ≠ f.1 ∨ e.2.1 ≠ f.2.1
+
+theorem unique_keys (E : Equations) : E.uniqueDFA.transitions.Pairwise newKey := by
+  have le := E.constants_le
+  change ((List.range E.constants).flatMap fixedRow ++ (List.range E.size).flatMap E.specific).Pairwise newKey
+  rw [List.pairwise_append, List.pairwise_flatMap, List.pairwise_flatMap]
+  refine ⟨⟨?_, ?_⟩, ⟨?_, ?_⟩, ?_⟩
+  · intro c hc
+    simp [fixedRow, newKey]
+  · refine List.pairwise_lt_range.imp ?_
+    intro a b lt e he f hf
+    simp [fixedRow] at he hf
+    rcases he with rfl | rfl <;> rcases hf with rfl | rfl <;> simp only [newKey] <;> omega
+  · intro i hi
+    simp [specific, newKey] <;> omega
+  · refine List.pairwise_lt_range.imp ?_
+    intro i j lt e he f hf
+    simp [specific] at he hf
+    rcases he with rfl | rfl | rfl <;> rcases hf with rfl | rfl | rfl <;> simp only [newKey] <;> omega
+  · intro e he f hf
+    obtain ⟨c, hc, he⟩ := List.mem_flatMap.mp he
+    obtain ⟨i, hi, hf⟩ := List.mem_flatMap.mp hf
+    have := List.mem_range.mp hc
+    simp [fixedRow] at he
+    simp [specific] at hf
+    rcases he with rfl | rfl <;> rcases hf with rfl | rfl | rfl <;> simp only [newKey] <;> omega
+
+theorem flat_size (f : Nat → List Triple) (k : Nat) (h : ∀ i, (f i).length = k) (n : Nat) :
+    ((List.range n).flatMap f).length = k * n := by
+  induction n with
+  | zero => rfl
+  | succ n ih => rw [List.range_succ, List.flatMap_append, List.length_append, ih, Nat.mul_succ]; simp [h]
+
+theorem counts (E : Equations) :
+    E.automaton.transitions.length = 5 * E.size ∧
+    E.uniqueDFA.transitions.length = 2 * E.constants + 3 * E.size := by
+  refine ⟨flat_size E.transitionsAt 5 (fun _ => rfl) _, ?_⟩
+  change ((List.range E.constants).flatMap fixedRow ++ (List.range E.size).flatMap E.specific).length = _
+  rw [List.length_append, flat_size fixedRow 2 (fun _ => rfl), flat_size E.specific 3 (fun _ => rfl)]
+
+/-- The reduction repeats the template containing a memory equation and
+eight table equations, hence at least nine equations before padding. -/
+theorem redundant_fraction (E : Equations) (l : Nat) (minimum : 9 ≤ l)
+    (shape : E.size = E.constants * (2 * l + 2)) :
+    38 * E.automaton.transitions.length ≤
+      100 * (E.automaton.transitions.length - E.uniqueDFA.transitions.length) := by
+  have room : E.constants * 20 ≤ E.size :=
+    shape ▸ Nat.mul_le_mul_left _ (show 20 ≤ 2 * l + 2 by omega)
+  rw [(counts E).1, (counts E).2]
+  omega
+
+theorem same_requirements (E : Equations) (P : Triple → Prop) :
+    (∀ e ∈ E.uniqueDFA.transitions, P e) ↔ (∀ e ∈ E.automaton.transitions, P e) := by
+  simp only [same_entries]
+
+#print axioms same_entries
+#print axioms unique_keys
+#print axioms redundant_fraction
+#print axioms same_requirements
+end RamLinearTime.Equations
