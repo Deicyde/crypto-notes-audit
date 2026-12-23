@@ -1,0 +1,11 @@
+1 fixed labels: peak integer mass 1384448, cap 1384448
+2 fixed labels: peak integer mass 173056, cap 173056
+3 fixed labels: peak integer mass 21632, cap 21632
+4 fixed labels: peak integer mass 2704, cap 2704
+5 fixed labels: peak integer mass 338, cap 338
+Adaptive two-symbol suffix: 46756 rows, 176197 positive nonempty prescriptions.
+Uniform slots for all-marker rows: 64, required 128.
+Core-column conditional zero-bit bounds: 50623 tests.
+w=160: t=9909, L/2=335577088000. Each checked asymptotic error below 10^(-6).
+w=256: t=16722, L/2=1374473420800. Each checked asymptotic error below 10^(-6).
+w=1024: t=78119, L/2=137440631193600. Each checked asymptotic error below 10^(-6).

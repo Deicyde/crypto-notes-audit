@@ -1,0 +1,16 @@
+Six positions: r=8, s=10, H=65540, support=262146
+  0 positions: maximum doubled mass 524288, cap 524288
+  1 positions: maximum doubled mass 65536, cap 65536
+  2 positions: maximum doubled mass 8192, cap 8192
+  3 positions: maximum doubled mass 1024, cap 1024
+  4 positions: maximum doubled mass 128, cap 128
+  5 positions: maximum doubled mass 16, cap 16
+  6 positions: maximum doubled mass 2, cap 2
+  All 16 choices of special words exceed their deletion budgets.
+Two-path cube: 32768 inputs, 7132 winners, all substitutions exact.
+Weighted unary carry tests: 1488
+Row half guards and column override verified for M=L=4.
+Local residue and shift tests: 56688
+w=160, k=10240, n=10241, N=1648802, log2 A=263, log2 U=9975
+w=256, k=16384, n=16385, N=4210946, log2 A=277, log2 U=16105
+w=1024, k=81920, n=81921, N=83969026, log2 A=321, log2 U=81597

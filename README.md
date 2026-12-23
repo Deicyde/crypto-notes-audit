@@ -8,6 +8,12 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## Finding 57 reaches an essential circuit wire
+
+[The printed rule deletes every positive row at this wire](circuit-rows/Generated.md), while the formal rule keeps nearly all of them. The [absolute effect](circuit-rows/Mass.md) stays below the proof’s budget. [A sharper bound](circuit-rows/Copies.md) works under both conventions and separates the original game from a modified one.
+
+[Reproduce the checks](circuit-rows/README.md#reproduction) · [Download the evidence](Circuit-rows.zip)
+
 ## Findings 55 and 62 on the original grid matrix
 
 [The 4,096-sheet cover](grid-covers/Covers.md) has exactly 577 independent solutions. The estimate survives the broader scope. A [separate interval theorem](grid-covers/Towers.md) shows why regularity over the original base still matters. [Exact identities](grid-covers/Exact.md) also strengthen the limits on the actual normal chains at the main parameters.
