@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Five branching edges and one variable matrix entry
+
+The [guide](decision-problems/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Decision-problems.zip) includes the reports, check script, expected logs and hashes.
+
 ## Why skipping the scan is insufficient
 
 The [guide](note-192/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Note-192.zip) includes the reports, check script, expected logs and hashes.

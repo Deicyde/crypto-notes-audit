@@ -8,6 +8,14 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## Five branching edges and one variable matrix entry
+
+For [triangulated spaces](decision-problems/Branching.md), contractibility is decidable with at most four edges that belong to three or more triangles. With exactly five it is undecidable, even on acyclic inputs. The [group argument](decision-problems/Presentations.md) explains how much of the construction can stay fixed.
+
+For [matrix mortality](decision-problems/OneEntry.md), varying one positive odd integer in a single matrix suffices. These extensions leave both original lower bounds intact.
+
+[Reproduce the checks](decision-problems/README.md#reproduction) · [Download the evidence](Decision-problems.zip)
+
 ## Why skipping the scan is insufficient
 
 [Finding 54 revisited](note-192/Names.md) traces one variable number to a final constraint in Lean. For x⁶⁴, writing that number in binary would take about 678 petabytes. Assigning dense numbers before computing the original names avoids this cost. The theorem requires computability.

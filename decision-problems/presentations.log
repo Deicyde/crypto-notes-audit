@@ -1,0 +1,6 @@
+127 binary strings of length <= 6, including the empty string
+16129 ordered commutation tests on 381 points, failures exactly on the diagonal
+1048576 pairs (n,r) with 1 <= n <= 256 and 1 <= r <= 4096
+339773 equal-order cases, both powers generate the full cyclic subgroup
+All 14400 pairs in S5 for n=182, first relation holds for 360
+Pairs satisfying both relations once the commutators vanish = 1

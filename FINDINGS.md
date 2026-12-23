@@ -4,6 +4,8 @@
 
 The count includes disclosed choices, differences in wording, out-of-domain examples and test reporting. A single cause gets one row even when several records or papers illustrate it. The deeper checks for notes 159, 172 and 178 and the clause-table theorem recount update existing entries. Rows 32, 33, 45, 46 and 70 demonstrate reporting behavior on synthetic data. The [degree check in note 217](theorem-examples/README.md#note-217--a-distinction-about-degree) confirms a distinction the specification already makes and is excluded.
 
+The [decision-problem checks](decision-problems/README.md) for Notes 189 and 191 strengthen the conclusions and have no separate issue numbers.
+
 **No main theorem has been disproved.** A witness can satisfy the written conditions even when the upstream construction avoids that behavior. Read each linked report for the exact scope of its tests.
 
 | ID | Note or area | Type | Observation and evidence |
