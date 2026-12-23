@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## What can a proof assume about the path to an optimum?
+
+The [guide](proof-scope/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Proof-scope.zip) includes the reports, check script, expected logs and hashes.
+
 ## Findings 47 and 73 on RAMs and quantified formulas
 
 [Reproduce the uniform processor, the separation and the prefix length bound](note-160/README.md#reproduction) from the pinned note 160 sources.

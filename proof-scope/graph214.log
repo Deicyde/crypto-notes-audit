@@ -1,0 +1,8 @@
+0..6 vertices: 209 graph representatives, 33868 labelled graphs, 145253 representative row sets
+Raw deficiency formula and graph demand bounds passed.
+Connected eligible graphs: 141, distinguished edge choices: 1111
+Two-value test failures: 1 (middle of the three-edge path)
+Fixed-value test successes: 203, inconclusive without a forced conflict: 888
+Exact polynomial products for 123 connected graphs with at most ten edges.
+Additional fixed-edge certificates from direct multiplication: 888
+Four-leaf star coefficient = 4. Three-edge path obstruction checked.

@@ -1,0 +1,12 @@
+4-polytope, 14 vertices, 30 edges, 8 distinct facets.
+Tight rows at zero: [1, 2, 5, 6, 7, 8]
+Tight rows at unique maximizer: [2, 3, 6, 8]
+Their sum equals the objective. Maximum = 1/18. Distance from zero = 1.
+Diameter 3. All 14 distance layer systems and 182 strictly improving common-face steps verified.
+Basis (5, 6, 7, 8) enter 1 leave 5 gain 5/9 step 0
+Basis (1, 6, 7, 8) enter 2 leave 6 gain 53/18 step 0
+Basis (1, 2, 7, 8) enter 3 leave 1 gain 29/36 step 0
+Basis (3, 2, 7, 8) enter 4 leave 2 gain 1 step 0
+Basis (3, 4, 7, 8) enter 5 leave 3 gain 7/12 step 0
+Basis (5, 4, 7, 8) enter 6 leave 4 gain 4/3 step 0
+Returned to initial basis after 6 pivots, never leaving zero.

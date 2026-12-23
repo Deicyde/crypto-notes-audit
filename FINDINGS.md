@@ -1,6 +1,6 @@
 # Findings index
 
-**73 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
+**76 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
 
 The count includes disclosed choices, differences in wording, out-of-domain examples and test reporting. A single cause gets one row even when several records or papers illustrate it. The deeper checks for notes 159, 172 and 178 and the clause-table theorem recount update existing entries. Rows 32, 33, 45, 46 and 70 demonstrate reporting behavior on synthetic data. The [degree check in note 217](theorem-examples/README.md#note-217--a-distinction-about-degree) confirms a distinction the specification already makes and is excluded.
 
@@ -13,7 +13,7 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 3 | [205](Specification-review.md#3-an-empty-set-qualifies-as-a-locally-correctable-code) | Definition | An empty code satisfies both correction predicates. |
 | 4 | [201](Specification-review.md#4-a-finite-linear-program-depends-on-values-outside-its-input) | Definition | Changing an entry outside the finite linear program can change feasibility. |
 | 5 | [Standards](Specification-review.md#5-the-standards-index-counts-some-definitions-as-theorems) | Reporting | The index counts definitions as theorems and misses [72 theorem references](follow-up/Further-review.md#3-the-standards-index-drops-72-theorem-references-across-15-documents). |
-| 6 | [142](Specification-review.md#other-places-where-the-exact-wording-matters) | Boundary | At dimension zero a point passes the sphere homology check and a two-point sphere fails. |
+| 6 | [142](Specification-review.md#other-places-where-the-exact-wording-matters) | Boundary | At dimension zero a point passes the sphere homology check and a two-point sphere fails. [The four-dimensional reduction survives even with trivial finite quotients.](proof-scope/Promises.md) |
 | 7 | [154](Specification-review.md#other-places-where-the-exact-wording-matters) | Wording | The summary drops the evenness condition retained by the theorem. |
 | 8 | [171](Specification-review.md#other-places-where-the-exact-wording-matters) | Convention | Degree and overlap count distinct ordered clauses. Reordering one copy can change both tests. |
 | 9 | [184](Specification-review.md#other-places-where-the-exact-wording-matters) | Wording | Interpolation can query the target location. The [verifier example](theorem-examples/README.md#note-184--eight-zero-weight-slots-use-a-different-address) also repeats addresses. |
@@ -32,7 +32,7 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 22 | [204](follow-up/Further-review.md#5-note-204-can-assign-influence-3-to-a-constant-function) | Boundary | A constant function can receive influence 3 outside the required distance condition. |
 | 23 | [199](follow-up/Further-review.md#6-three-further-domain-checks) | Boundary | Counting measure on two points can make the raw probability helper return −1. |
 | 24 | [208](follow-up/Further-review.md#6-three-further-domain-checks) | Boundary | At degree zero no largest finite radius exists. |
-| 25 | [215](follow-up/Further-review.md#6-three-further-domain-checks) | Boundary | An empty flow satisfies the integer predicate below the minimum parameter of the circular definition. |
+| 25 | [215](follow-up/Further-review.md#6-three-further-domain-checks) | Boundary | An empty flow satisfies the integer predicate below the minimum parameter of the circular definition. [The applications exclude both bad bounds.](proof-scope/Flows215.md) |
 | 26 | [15](note-015/Processor-review.md#1-the-shared-fault-counter-only-reads-the-processors-outcome) | Reporting | 192 hardware trials labeled as shared faults skipped model execution. An emulator adds 96. |
 | 27 | [15](note-015/Processor-review.md#2-only-1721-of-1907-x86-controls-were-changed-and-modeled) | Control coverage | Only 1,721 of 1,907 x86 control cases were both changed and modeled. |
 | 28 | [15](note-015/Processor-review.md#3-a-stored-pass-includes-a-failed-comparison) | Disclosed | A stored PASS includes a comparison with nine differences and a documented driver problem. |
@@ -81,3 +81,6 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 71 | [174](note-174/README.md) | Disclosed scope | With unrestricted variable names, no time bound in the literal count alone suffices for the output-length requirement of Theorem 11.7. Lean charges for every input bit. |
 | 72 | [220](note-220/README.md) | Wording | With two spares, the hidden coins disagree with probability 1/(2ᵐ+1). The difference remains measurable after discarding the labels. The proof only needs entropy estimates. |
 | 73 | [160](note-160/README.md) | Theorem scope | The introduction omits a condition on input bits per cell. Without it the general simulation fails even at constant time. Both numbered theorems require it. |
+| 74 | [219](proof-scope/Geometry.md) | Wording | A unique optimum can be one edge away while a standard simplex pivot rule cycles forever. The geometric proof requires only an improving path. |
+| 75 | [217](proof-scope/Influence.md) | Documentation | Lean allows constant forms. Then the sum of exponents can grow while the ordinary product degree is zero. The upper bound used in the proof survives. |
+| 76 | [218](proof-scope/FullRows.md#5-checks-and-the-one-small-wording-discrepancy) | Boundary | With one variable the proposed third equation duplicates the first. The formal claim of nonessentiality starts at two variables. |

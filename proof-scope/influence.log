@@ -1,0 +1,14 @@
+r=1, L=3: all 32 sign vectors matched, 2 shared cut patterns, 2 private cuts, minimum 1
+r=2, L=3: all 512 sign vectors matched, 4 shared cut patterns, 4 private cuts, minimum 2
+r=3, L=3: all 8192 sign vectors matched, 8 shared cut patterns, 6 private cuts, minimum 3
+r=1, L=7: all 512 sign vectors matched, 2 shared cut patterns, 2 private cuts, minimum 1
+L=3: mean tail influence per group, high >=4708233330816/10^12 and low <318266830449/10^12
+L=5: mean tail influence per group, high >=6118323171381/10^12 and low <39120250310/10^12
+L=7: mean tail influence per group, high >=7201449932440/10^12 and low <10161475345/10^12
+L=9: mean tail influence per group, high >=8190516803144/10^12 and low <3842724235/10^12
+L=15: mean tail influence per group, high >=11016845763877/10^12 and low <583350255/10^12
+L=31: mean tail influence per group, high >=18419397516593/10^12 and low <47888179/10^12
+L=63: mean tail influence per group, high >=33211558143195/10^12 and low <4799332/10^12
+L=127: mean tail influence per group, high >=62815663855122/10^12 and low <535520/10^12
+L=255: mean tail influence per group, high >=122040485900770/10^12 and low <63257/10^12
+All direct cube checks and per-coordinate bounds passed.

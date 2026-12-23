@@ -1,0 +1,8 @@
+n=5, multiplicities 0..1: 1024 graphs, no circular flow / optimum 2 / above 2 = [710, 64, 250]
+n=4, multiplicities 0..2: 729 graphs, no circular flow / optimum 2 / above 2 = [259, 108, 362]
+Complete graph currents verified for q=2..64, including K8 at 8/3.
+First arithmetic misses (h,d,c), without claiming graph counterexamples:
+  five-flow: (20, 10, 16)
+  modulo three: (14, 7, 19)
+  modulo m: (2m+8, m+4, m(m+4)-2) for odd m=3..127
+Planar obstruction lower orders, k=2,3,4: [65, 123, 197]

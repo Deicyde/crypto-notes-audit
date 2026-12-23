@@ -1,0 +1,7 @@
+'PolyhedronAudit.drop' depends on axioms: [propext, Quot.sound]
+'PolyhedronAudit.unit_le' depends on axioms: [propext, Quot.sound]
+'PolyhedronAudit.each' depends on axioms: [propext, Quot.sound]
+'PolyhedronAudit.both' depends on axioms: [propext, Quot.sound]
+'PolyhedronAudit.choose' depends on axioms: [propext, Quot.sound]
+'PolyhedronAudit.repeated' depends on axioms: [propext, Quot.sound]
+'PolyhedronAudit.numeric' does not depend on any axioms

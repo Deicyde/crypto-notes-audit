@@ -1,0 +1,27 @@
+n=1  individual profiles=2  optimal profile sets=1  max full rows=2  all-full sets=1  min(nonempty proper width - 2k)=-1
+n=2  individual profiles=10  optimal profile sets=1  max full rows=2  all-full sets=1  min(nonempty proper width - 2k)=0
+n=3  individual profiles=56  optimal profile sets=182  max full rows=3  all-full sets=4  min(nonempty proper width - 2k)=-1
+n=4  individual profiles=536  optimal profile sets=160  max full rows=2  all-full sets=0  min(nonempty proper width - 2k)=0
+n=2  sorted positive normals=10  sections=36  forced zero entries=32
+n=4  sorted positive normals=35  sections=293  forced zero entries=512
+n=6  sorted positive normals=84  sections=1159  forced zero entries=5120
+n= 2  two full rows attained  private vertices=[2, 2]
+n= 4  two full rows attained  private vertices=[4, 4, 4]
+n= 6  two full rows attained  private vertices=[8, 8, 8, 8]
+n= 8  two full rows attained  private vertices=[16, 16, 16, 16, 16]
+n=10  two full rows attained  private vertices=[32, 32, 32, 32, 32, 32]
+n=12  two full rows attained  private vertices=[64, 64, 64, 64, 64, 64, 64]
+Four full rows cover the 4-cube.
+n= 2  m= 3  private vertices=[1, 1, 2]  first two factors give 3x
+n= 3  m= 4  private vertices=[1, 1, 2, 2]  first two factors give 3x
+n= 4  m= 4  private vertices=[2, 2, 4, 4]  first two factors give 3x
+n= 5  m= 5  private vertices=[3, 3, 4, 4, 4]  first two factors give 3x
+n= 6  m= 5  private vertices=[7, 7, 8, 8, 8]  first two factors give 3x
+n= 7  m= 6  private vertices=[8, 8, 8, 8, 8, 8]  first two factors give 3x
+n= 8  m= 6  private vertices=[21, 21, 16, 16, 16, 16]  first two factors give 3x
+n= 9  m= 7  private vertices=[24, 24, 16, 16, 16, 16, 16]  first two factors give 3x
+n=10  m= 7  private vertices=[65, 65, 32, 32, 32, 32, 32]  first two factors give 3x
+n=11  m= 8  private vertices=[71, 71, 32, 32, 32, 32, 32, 32]  first two factors give 3x
+n=12  m= 8  private vertices=[198, 198, 64, 64, 64, 64, 64, 64]  first two factors give 3x
+n=13  m= 9  private vertices=[213, 213, 64, 64, 64, 64, 64, 64, 64]  first two factors give 3x
+n=14  m= 9  private vertices=[603, 603, 128, 128, 128, 128, 128, 128, 128]  first two factors give 3x

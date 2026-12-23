@@ -1,0 +1,11 @@
+m=1 cutoff=6 atoms=7 positive expected sum=88/21
+m=2 cutoff=6 atoms=48 positive expected sum=214/21
+m=3 cutoff=7 atoms=490 positive expected sum=361/21
+m=4 cutoff=7 atoms=3773 positive expected sum=508/21
+All marginal envelopes through m=1024 and all 96 adjacent ties verified.
+log2(m)=128: J=134, cost per coordinate in [131944,131945)/1000, below paper law=True
+log2(m)=256: J=263, cost per coordinate in [258913,258914)/1000, below paper law=True
+log2(m)=512: J=520, cost per coordinate in [511888,511889)/1000, below paper law=True
+log2(m)=1024: J=1033, cost per coordinate in [1016867,1016868)/1000, below paper law=True
+log2(m)=2048: J=2058, cost per coordinate in [2025848,2025849)/1000, below paper law=True
+log2(m)=4096: J=4107, cost per coordinate in [4042830,4042831)/1000, below paper law=True

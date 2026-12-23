@@ -1,0 +1,4 @@
+'Odd215.cutBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Odd215.oddTargetGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Odd215.fiveLast' depends on axioms: [propext, Quot.sound]
+'Odd215.planarOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
