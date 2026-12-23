@@ -1,0 +1,4 @@
+'CountBits.constantCounts' does not depend on any axioms
+'CountBits.noDecoder' depends on axioms: [propext, Quot.sound]
+'CountBits.twoBits' does not depend on any axioms
+"4.34.1"

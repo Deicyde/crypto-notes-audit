@@ -1,0 +1,5 @@
+'LoopPorts.same_addresses' does not depend on any axioms
+'LoopPorts.cut_unsolvable' depends on axioms: [propext]
+'LoopPorts.ports_solvable' does not depend on any axioms
+'LoopPorts.ports_same_address_unsolvable' depends on axioms: [propext]
+'LoopPorts.changes_when_only_loop_changes' does not depend on any axioms

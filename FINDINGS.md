@@ -1,6 +1,6 @@
 # Findings index
 
-**63 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
+**68 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
 
 The count includes disclosed choices, differences in wording, out-of-domain examples and test reporting. A single cause gets one row even when several records or papers illustrate it. The deeper checks for notes 159, 172 and 178 and the clause-table theorem recount update existing entries. Rows 32, 33, 45 and 46 demonstrate reporting behavior on synthetic data. The [degree check in note 217](theorem-examples/README.md#note-217--a-distinction-about-degree) confirms a distinction the specification already makes and is excluded.
 
@@ -71,3 +71,8 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 61 | [211](statement-comparisons/Conditioning.md) | Disclosed scope | Two procedures induce the same recorded distribution. Their conditional entropies given the evaluation point are 2 and 258/257. |
 | 62 | [195](statement-comparisons/Shift.md) | Documentation | The shift identity holds for a polynomial agreeing with the finite product modulo xᴾ. Applied to the product itself, it fails even at the constant term. |
 | 63 | [196](statement-comparisons/Levels.md) | Documentation | A quotient in a comment needs k ≤ t. For four rotations of a square, the checked product bound is valid with zero factor and b₂ = 2. |
+| 64 | [196](model-examples/Walk.md) | Wording | The shuffle inequality fails for a four-point walk read directly from the overview. It holds for the paper’s comparison of independent draws. |
+| 65 | [176](model-examples/Loops.md) | Disclosed construction | Changing one loop lookup flips the answer in the explicit family. Both inputs give identical contradictory equations when loop entries are removed. |
+| 66 | [148](model-examples/Domains.md#note-148) | Scope | The overview says any length. The formal lists have length 2ᵏ. Two extensions of the same length-seven lists give opposite promised answers. |
+| 67 | [155](model-examples/Domains.md#note-155) | Documentation | Five minimum-size definitions can return zero for an impossible task on infinite inputs. The attainment theorem assumes a finite input index. |
+| 68 | [207](model-examples/Domains.md#note-207) | Wording | One binary polynomial cannot encode all four remainders modulo four. The paper’s per-digit statement works on all eight three-bit inputs. |

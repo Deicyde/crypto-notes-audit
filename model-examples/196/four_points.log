@@ -1,0 +1,5 @@
+Ordinary walk eigenvalue -1/9
+One draw, uniform on the 18 allowed moves
+draws 18 fixed 4/3 swapped 0 two-step trace 4/3 mean square 8/9 bound holds False
+Two independent draws combined as in the paper
+draws 324 fixed 4/3 swapped 8/9 two-step trace 740/729 mean square 104/81 bound holds True

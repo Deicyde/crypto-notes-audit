@@ -1,0 +1,6 @@
+side 2: on 128 assignments to the 7 relevant cells, cut solutions 0, same-address port solutions 0, changed-address port solutions 32
+side 2, t=1: 384 of 512 origin equations depend on loops.
+side 3: on 128 assignments to the 7 relevant cells, cut solutions 0, same-address port solutions 0, changed-address port solutions 32
+side 3, t=1: 384 of 512 origin equations depend on loops.
+side 17: on 128 assignments to the 7 relevant cells, cut solutions 0, same-address port solutions 0, changed-address port solutions 32
+side 17, t=1: 384 of 512 origin equations depend on loops.

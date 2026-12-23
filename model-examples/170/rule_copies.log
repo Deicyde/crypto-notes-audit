@@ -1,0 +1,5 @@
+paper, 1 copies, C=31, c=1, first s=54, t=4909, n=7^6 * 2^648
+Lean, 1 copies, C=156, c=2, first s=58, t=5513, n=7^6 * 2^696
+paper, 1024 copies, C=31, c=1, first s=54, t=4909, n=7^6 * 2^648
+Lean, 1024 copies, C=12432, c=2, first s=65, t=6206, n=7^6 * 2^780
+The least n in this comparison changes by a factor of 2^84.

@@ -1,0 +1,4 @@
+(0, 16)
+'PaddedSigns.outputs' depends on axioms: [propext]
+'PaddedSigns.opposite' depends on axioms: [propext]
+'PaddedSigns.no_orthogonality' depends on axioms: [propext, Quot.sound]

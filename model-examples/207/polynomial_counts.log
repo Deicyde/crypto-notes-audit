@@ -1,0 +1,7 @@
+Residue mod 4 on three bits: no one-bit recovery in 256 map/decoder pairs.
+Two polynomials recover the residue on every one of the eight inputs.
+n  d  linear_columns  higher_rows  representatives  all_functions
+6 1 64 1 64 128
+6 2 64 32768 2097152 4194304
+5 3 32 1048576 33554432 67108864
+The omitted constant term preserves the absolute correlation, so the maximum is unchanged.

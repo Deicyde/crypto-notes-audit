@@ -1,0 +1,3 @@
+'WitnessWidth.clipped' depends on axioms: [propext, Quot.sound]
+'WitnessWidth.oversized' depends on axioms: [propext, Quot.sound]
+'WitnessWidth.one_qubit' depends on axioms: [propext, Quot.sound]

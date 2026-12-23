@@ -1,0 +1,3 @@
+'InfiniteLabels.misses_bit' depends on axioms: [propext, Quot.sound]
+'InfiniteLabels.impossible' depends on axioms: [propext, Quot.sound]
+"4.34.1"

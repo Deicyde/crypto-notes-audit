@@ -1,0 +1,2 @@
+'RuleCopies.sameStep' depends on axioms: [propext, Quot.sound]
+'RuleCopies.largerConstant' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,6 @@
+'FixedPoints.same_diagonal' depends on axioms: [propext]
+'FixedPoints.scores' depends on axioms: [propext]
+'FixedPoints.different_verdicts' depends on axioms: [propext]
+'FixedPoints.cross_check' depends on axioms: [propext]
+'FixedPoints.negative_forms' depends on axioms: [propext]
+"4.34.1"
