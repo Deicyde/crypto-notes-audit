@@ -1,0 +1,5 @@
+'LifetimeCap.clipped_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LifetimeCap.no_bad_to_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LifetimeCap.flip_requires' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LifetimeCap.flip_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LifetimeCap.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]

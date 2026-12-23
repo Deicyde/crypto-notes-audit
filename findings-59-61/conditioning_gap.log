@@ -1,0 +1,6 @@
+d = 3, Q = 4294967311 prime, minimum Q = 4294967296, B2 = 4608
+alpha = (0, 0, 0): rank 24, given later jets 1 and 8, given later polynomials 0 and 0
+alpha = (1, 2, 3): rank 24, given later jets 1 and 8, given later polynomials 0 and 0
+alpha = (4294967310, 4294967309, 4294967308): rank 24, given later jets 1 and 8, given later polynomials 0 and 0
+alpha = (1729, 91, 37): rank 24, given later jets 1 and 8, given later polynomials 0 and 0
+Binary algebra check: 524288 pairs at 8 evaluation points, all outputs distinct at each point.

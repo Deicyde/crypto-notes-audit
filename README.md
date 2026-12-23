@@ -8,6 +8,14 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## Do findings 59–61 change the main theorems?
+
+**The OR and rank bounds survive.** In [finding 59](findings-59-61/Support.md), the guarantee for a good round falls by 37.5% in a ten-variable example. In [finding 60](findings-59-61/Lifetimes.md), the cap can change at most 2/31 of the rounds. A [shorter proof](findings-59-61/Prefix.md) keeps the OR bound using the stricter degree test and at most the first half of the scales, rounded up, in the many-scale case.
+
+In [finding 61](findings-59-61/Conditioning.md), two sampling procedures agree on every recorded distribution even at a fixed evaluation point. In one of them a later polynomial determines the first d−2 choices. The authors’ actual sampling rule excludes that example.
+
+[Reproduce the checks](findings-59-61/README.md#reproduction) · [Download the reports and evidence](Findings-59-61.zip)
+
 ## How far did the Goldreich verification get?
 
 I checked [the last step of Theorem 10.2](goldreich-verification/README.md) in Lean, taking the preceding results as hypotheses. The [22 named theorem headers](goldreich-verification/trace/Registry.md) match distinct statement definitions. The source checks passed on 1,408 files. A full independent replay of Note 18 remains open.

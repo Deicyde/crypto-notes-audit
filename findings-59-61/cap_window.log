@@ -1,0 +1,11 @@
+Sharp constructions checked: 630
+Sharp fraction: 2/31
+Round 30: (score, good) (42, True) -> (42, False)
+Round 31: (score, good) (42, True) -> (21, False)
+n=2^508, error=2^-2, kappa=1: paper m=21, Lean m=21
+n=2^508, error=2^-5, kappa=3: paper m=21, Lean m=20
+n=2^508, error=2^-10, kappa=6: paper m=20, Lean m=20
+Forced coefficients by degree: [1, -1, 1, -1, 1, -1, 1]
+All 28 final-round survivor cases checked.
+Final-round flip probability > 99.99998% (rational bound).
+Support probability > 0.999999. The rare-support upper bound is < 0.002.

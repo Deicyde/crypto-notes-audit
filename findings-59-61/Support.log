@@ -1,0 +1,5 @@
+'SupportCheck.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCheck.winner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCheck.in_window' depends on axioms: [propext, Quot.sound]
+'SupportCheck.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCheck.gap' depends on axioms: [propext, Quot.sound]

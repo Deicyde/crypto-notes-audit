@@ -1,0 +1,5 @@
+k=1, s=3, 1119744 assignments, 789748 good. All prefix and terminal checks passed.
+k=2, s=2, 472392 assignments, 448092 good. All prefix and terminal checks passed.
+k=3, s=1, 139968 assignments, 138510 good. All prefix and terminal checks passed.
+Loss coefficient 21956/65025 < 17/50. ln(3/2) >= 77/192 > 17/45.
+One-scale bound and all arithmetic checks passed.

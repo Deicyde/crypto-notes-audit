@@ -1,0 +1,12 @@
+k=2, cube=1024, support=451, union=640, winning score=7
+  Q: paper X1=1, Lean X1=8/5, both X2=640/451
+  Paper/Lean guarantees: 451/1280, 451/2048. Actual: 451/1024
+  Q + xH: same support, both X1=8/5
+k=3, cube=16384, support=3847, union=5632, winning score=10
+  Q: paper X1=1, Lean X1=32/11, both X2=5632/3847
+  Paper/Lean guarantees: 3847/22528, 3847/65536. Actual: 3847/16384
+  Q + xH: same support, both X1=32/11
+k=4, cube=262144, support=31759, union=47104, winning score=13
+  Q: paper X1=1, Lean X1=128/23, both X2=47104/31759
+  Paper/Lean guarantees: 31759/376832, 31759/2097152. Actual: 31759/262144
+  Q + xH: same support, both X1=128/23

@@ -2,6 +2,8 @@
 
 **For the same polynomial and the same lifetimes, the paper gives X₁ = 1 and the Lean definition gives X₁ = 2.** The authors [describe the change in Definition 5.5](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000209-or-probabilistic-degree-real/lean/README.md#L41-L42). The example isolates its effect without changing any lifetime.
 
+**Impact on the main theorem.** The [follow-up](https://github.com/Deicyde/crypto-notes-audit/blob/main/findings-59-61/Support.md) finds a difference in a good round even for a minimum-degree polynomial. The resulting loss is already covered by the average used in the main proof.
+
 ## Two degree tests
 
 A polynomial's support on a Boolean cube is the set of inputs where it is nonzero. The [paper](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000209-or-probabilistic-degree-real/tex/rounds.tex#L65-L79) limits the degree of every derivative contributing to a union. The [Lean predicate](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000209-or-probabilistic-degree-real/lean/OrDegree/Rounds/Unions.lean#L67-L77) asks whether the union itself can be the [support of any polynomial of low enough degree](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000209-or-probabilistic-degree-real/lean/OrDegree/Facts.lean#L142). Different polynomials can be nonzero on exactly the same inputs.

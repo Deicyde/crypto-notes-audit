@@ -1,0 +1,5 @@
+'PrefixAudit.later_automatic' depends on axioms: [propext, Quot.sound]
+'PrefixAudit.ceiling_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixAudit.first_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixAudit.one_scale' depends on axioms: [propext, Quot.sound]
+'PrefixAudit.last_cost' depends on axioms: [propext, Quot.sound]

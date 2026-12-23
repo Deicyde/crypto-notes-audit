@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Findings 59–61 on OR and partition rank
+
+The [reproduction guide](findings-59-61/README.md#reproduction) covers four standalone Lean checks and four Python checks, including the shorter argument for the OR bound. The [archive](Findings-59-61.zip) includes all reports, sources and expected outputs.
+
 ## Goldreich verification and finding 70
 
 [Reproduce the source checks, standalone Lean proof and three checker runs](goldreich-verification/README.md#reproduction) using the [evidence archive](Goldreich-verification.zip). The expected failure in the second run belongs to an arithmetic test project. These commands do not rebuild Note 18.
