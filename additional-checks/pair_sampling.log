@@ -1,0 +1,9 @@
+Equation first: all 16 ordered label pairs have mass 1/16.
+Mean separated pairs for 0011 vs 0101: 1/2 vs 7/4.
+Change in the cost per equation: 5/8, with both violation rates 1/2.
+PairsMix error 0 for all four assignments on two variables.
+Balanced separation: equation first 2/9, pair first 1/2.
+Lengths 5610 and 5608: uniform equation-first pairs, cost change 3739/41940364.
+Equal length weights: formal error 0, equation-first separation exceeds 1/2 by 3739/329811357894480.
+Paper length weights, p=121/509: every ordered label pair has mass 1/16. Cost gap 944008725/521216 per equation.
+Paper length weights, p=11/5609: formal error 0 for all 16 assignments. Equation-first separation for 0011 exceeds 1/2 by 336545/1461750272.

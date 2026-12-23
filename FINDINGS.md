@@ -1,6 +1,6 @@
 # Findings index
 
-**52 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
+**55 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
 
 The count includes disclosed choices, differences in wording, out-of-domain examples and test reporting. A single cause gets one row even when several records or papers illustrate it. The deeper checks for notes 159, 172 and 178 and the clause-table theorem recount update existing entries. Rows 32, 33, 45 and 46 demonstrate reporting behavior on synthetic data. The [degree check in note 217](theorem-examples/README.md#note-217--a-distinction-about-degree) confirms a distinction the specification already makes and is excluded.
 
@@ -56,7 +56,10 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 46 | [14](note-014/verdicts/README.md#a-proof-failure-can-replace-a-timeout) | Synthetic example | The runner classifies a simulated proof failure as `theorem` after ten timeouts, without reaching a later failing input. |
 | 47 | [160](scope-checks/README.md#note-160) | Omission | Lemma 9.2 omits the minimum output length. A five-state machine can satisfy the formal conclusion with only three or five output bits for arbitrarily long inputs. |
 | 48 | [185](scope-checks/README.md#note-185) | Construction | The 255 replacement terms can all read the original bit. Repeated names also let a 510-position equation reduce to two effective bits. |
-| 49 | [195](scope-checks/README.md#note-195) | Representation | The bound on weights includes pairs with no edge, even though the rank and local graph comparisons ignore them. |
+| 49 | [195](scope-checks/README.md#note-195) | Representation | The bound on weights includes pairs with no edge, even though rank and local comparisons ignore them. See the [three-vertex check](additional-checks/Graph-covers.md#a-label-on-a-missing-edge-changes-boundedness). |
 | 50 | [14](note-014/metrics/README.md#a-percentage-rounds-up) | Counting error | Rounding 124 of 634 matching lines to 20% raises the number of qualifying second texts from 14 to 15. |
 | 51 | [14](note-014/metrics/README.md#the-definition-files-contain-proofs) | Reporting | The 42,204 definition lines include 150 theorem declarations spanning 601 lines in 50 files. |
 | 52 | [14](note-014/metrics/README.md#two-totals-have-different-scopes) | Reporting | The 1,462 comparison records shown alongside 34 rank A documents include 29 for two documents in ranks B and C. |
+| 53 | [185](additional-checks/Pair-sampling.md) | Wording | Picking an equation before picking a pair can give uniform samples while the cut cost varies. Proposition 7.2 uses the correct aggregate. |
+| 54 | [192](additional-checks/Padding.md) | Efficiency | The padding recipe for x⁶⁴ enumerates at least 2⁶⁵−1 candidates under literal evaluation. Lean verifies a sparse alternative gives the same ordered list. |
+| 55 | [195](additional-checks/Graph-covers.md) | Scope | A connected 4,096-sheet cover fits the phrase “every further cover” but fails the formal requirement of regularity over the original grid. |

@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Notes 185, 192 and 195
+
+The [reproduction guide](additional-checks/README.md#reproduction) and [archive](Additional-checks.zip) include two standalone Lean files, two Python scripts and all four logs. These examples need only Lean 4.34.1 and Python 3.11 or later.
+
 ## Additional mathematical examples
 
 The [instructions](theorem-examples/README.md#reproduce-the-checks) cover five Python checks and five Lean files. Three Lean files are standalone models. Two run with the upstream word RAM interpreter. [Download the complete example set](Theorem-examples.zip).

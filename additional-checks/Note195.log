@@ -1,0 +1,5 @@
+'Note195.same_edges' depends on axioms: [propext]
+'Note195.same_matrix' depends on axioms: [propext]
+'Note195.bounded_extension' depends on axioms: [propext]
+'Note195.true_edge_bound' depends on axioms: [propext]
+'Note195.unbounded_extension' depends on axioms: [propext, Quot.sound]

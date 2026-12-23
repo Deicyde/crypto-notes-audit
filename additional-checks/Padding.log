@@ -1,0 +1,5 @@
+'Padding.exact_padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+[9, 36893488147419103230]
+'Padding.degree64' depends on axioms: [propext, Quot.sound]
+'Padding.same_members' depends on axioms: [propext, Quot.sound]
+36893488147419103231

@@ -1,0 +1,3 @@
+n=2: connected 4-sheet cover, two sheets over each ring sheet, nonnormal stabilizer. Stated bound per sheet: 512.
+n=3: connected 6-sheet cover, two sheets over each ring sheet, nonnormal stabilizer. Stated bound per sheet: 1024/3.
+n=2048: connected 4096-sheet cover, two sheets over each ring sheet, nonnormal stabilizer. Stated bound per sheet: 1/2.
