@@ -8,6 +8,12 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## Findings 55 and 62 at every trace level
+
+[Every solution pulls back from the original cover](trace-81/README.md) at the degree in Note 195, including the remaining 81-element field. [The first degree that changes the answer](trace-81/Sharp.md) is 21 there at levels four and higher. The paper uses 18. The [dimension calculation](trace-81/Duality.md) distinguishes extra solutions at finite levels from a positive limit after normalization.
+
+[Reproduce the checks](trace-81/README.md#reproduction) · [Download the evidence](Trace-81.zip)
+
 ## Can a correct QBF solver give the wrong answer on every reduced input?
 
 [Yes, if correctness is required only on the restricted formulas in note 160’s remark.](note-160-strict/README.md) The original Lean construction misses that entire family. Preserving its table condition on every assignment can require a clause with at least 15,552 distinct variables. A [new Lean reduction](note-160-strict/StrictBound.lean) proves the restricted lower bound with fresh variables and clauses of at most three literals.

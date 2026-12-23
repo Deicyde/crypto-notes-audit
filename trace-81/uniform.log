@@ -1,0 +1,14 @@
+p=2 h=8 d=16 first degrees=[32, 28, 24] surviving pair=(0, 32)
+p=3 h=9 d=18 first degrees=[27, 24, 21] surviving pair=(0, 27)
+p=2 h=16 d=32 first degrees=[128, 120, 112] surviving pair=(0, 128)
+p=5 h=25 d=50 first degrees=[125, 120, 115] surviving pair=(0, 125)
+p=3 h=27 d=54 first degrees=[243, 234, 225] surviving pair=(0, 243)
+p=7 h=49 d=98 first degrees=[343, 336, 329] surviving pair=(0, 343)
+p=2 h=32 d=64 first degrees=[512, 496, 480] surviving pair=(0, 512)
+p=11 h=121 d=242 first degrees=[1331, 1320, 1309] surviving pair=(0, 1331)
+F_64 trace(1)=0, m=j=3, all 128 pairs of origin heights attained
+F_64 m=3, points=262144, lines=8192, zero moments=229376, pairing=1
+F_64 exact test degree=35 attained on 63 rows and 63 columns
+F_81 trace(1)=1, m=j=3, all 243 pairs of origin heights attained
+F_81 m=3, points=531441, lines=13122, zero moments=314928, pairing=1
+F_81 exact test degree=56 attained on 80 rows and 80 columns

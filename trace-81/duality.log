@@ -1,0 +1,21 @@
+q=64 m=2 j=3 points=8192 degree=0 dimension=1 extra=0
+q=64 m=2 j=3 points=8192 degree=16 dimension=289 extra=0
+q=64 m=2 j=3 points=8192 degree=30 dimension=961 extra=0
+q=64 m=2 j=3 points=8192 degree=31 dimension=1024 extra=0
+q=64 m=2 j=3 points=8192 degree=32 dimension=1217 extra=128
+q=64 m=2 j=3 points=8192 degree=33 dimension=1412 extra=256
+q=64 m=2 j=3 points=8192 degree=62 dimension=7937 extra=3968
+q=64 m=2 j=3 points=8192 degree=63 dimension=8192 extra=4096
+Elimination and duality checked for all 64 degree caps.
+q=81 m=2 j=3 points=19683 degree=0 dimension=1 extra=0
+q=81 m=2 j=3 points=19683 degree=18 dimension=361 extra=0
+q=81 m=2 j=3 points=19683 degree=26 dimension=729 extra=0
+q=81 m=2 j=3 points=19683 degree=27 dimension=842 extra=58
+q=81 m=2 j=3 points=19683 degree=28 dimension=965 extra=124
+q=81 m=2 j=3 points=19683 degree=39 dimension=2978 extra=1378
+q=81 m=2 j=3 points=19683 degree=52 dimension=6917 extra=4108
+q=81 m=2 j=3 points=19683 degree=53 dimension=7290 extra=4374
+q=81 m=2 j=3 points=19683 degree=54 dimension=7723 extra=4698
+q=81 m=2 j=3 points=19683 degree=79 dimension=19198 extra=12798
+q=81 m=2 j=3 points=19683 degree=80 dimension=19683 extra=13122
+Elimination and duality checked for all 81 degree caps.

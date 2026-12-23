@@ -1,0 +1,5 @@
+p=2: all 4 pairs checked, diagonal dimensions [1, 8]
+p=3: all 9 pairs checked, diagonal dimensions [1, 10, 27]
+p=5: all 25 pairs checked, diagonal dimensions [1, 8, 33, 76, 125]
+p=7: all 49 pairs checked, diagonal dimensions [1, 8, 27, 76, 155, 246, 343]
+87 independent point-value systems matched.

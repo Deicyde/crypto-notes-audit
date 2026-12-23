@@ -1,0 +1,11 @@
+q=64: (rank, augmented rank) at m=2 then m=3, below/at: [(0, 1), (1, 1), (47, 48), (48, 48)]
+q=81: (rank, augmented rank) at m=2 then m=3, below/at: [(0, 1), (1, 1), (44, 45), (45, 45)]
+q=256: (rank, augmented rank) at m=2 then m=3, below/at: [(0, 1), (1, 1), (191, 192), (192, 192)]
+q=625: (rank, augmented rank) at m=2 then m=3, below/at: [(0, 1), (1, 1), (224, 225), (225, 225)]
+q=729: (rank, augmented rank) at m=2 then m=3, below/at: [(0, 1), (1, 1), (404, 405), (405, 405)]
+q=64: 32 word pairs, 64 complete lines, m=2,3,4.
+  Maximum (row,column) degrees: [(0, 32), (16, 28), (16, 24)].
+  Both commutator differences +1 at all 4096 tested parameters.
+q=81: 32 word pairs, 64 complete lines, m=2,3,4.
+  Maximum (row,column) degrees: [(0, 27), (9, 24), (9, 21)].
+  Both commutator differences +1 at all 5184 tested parameters.

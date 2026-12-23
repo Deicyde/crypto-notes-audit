@@ -1,0 +1,5 @@
+F_81: 80 units, trace fibers of size 27, transformed degrees [53, 0, 27, 54, 1, 28, 55, 2, 29, 56, 3, 30, 57, 4, 31, 58, 5, 32, 59]
+Trace moment survivors (exponent, trace term): [(0, 27)]
+m=j=3: all 9 commutators and all 243 pairs of sheet coordinates checked.
+m=3, P=6561, deg(phi)=240: ordinary root and all three boundary extractions checked.
+m=3: 531441 points, 13122 lines, 275562 zero moments, trace-product pairing=1.
