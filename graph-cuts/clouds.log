@@ -1,0 +1,14 @@
+Strict rounding inequality: 1439164 nonwhole triples for even D=4,...,256
+Gap margin at q*old-p*b=1 and M=(p+1)v is exactly 2*p*v after scaling by q
+twisted=False: all 65536 subsets, 64 tight exceptional configurations
+  old edges=0, 601080390 bisections, OPT=0, optimal sets=2, cheapest split=6
+  old edges=1, 601080390 bisections, OPT=2, optimal sets=2, cheapest split=4
+twisted=True: all 65536 subsets, 68 tight exceptional configurations
+  old edges=0, 601080390 bisections, OPT=0, optimal sets=2, cheapest split=6
+  old edges=1, 601080390 bisections, OPT=2, optimal sets=2, cheapest split=4
+Upstream inverse example v=2,b=2,D=24, graph order=1152, old costs={0}, new cost=6
+Modified v=2, E=[], M=1, D=6, order=72, 2629 deletion sets, cubic, bipartite and 3-connected
+Modified v=2, E=[(0, 1)], M=2, D=10, order=200, 20101 deletion sets, cubic, bipartite and 3-connected
+Modified v=4, E=[], M=1, D=14, order=784, 307721 deletion sets, cubic, bipartite and 3-connected
+Modified v=4, E=[(1, 2), (2, 3)], M=2, D=14, order=784, 307721 deletion sets, cubic, bipartite and 3-connected
+Total deletion sets checked: 638172

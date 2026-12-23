@@ -1,0 +1,12 @@
+n=510, a=0, auxiliaries 255 -> 255, cost at zero 65025 -> 32512, centered cost 259843/4
+n=510, a=1, auxiliaries 256 -> 254, cost at zero 65280 -> 32258, centered cost 258825/4
+n=1020, a=0, auxiliaries 510 -> 510, cost at zero 260100 -> 130050, centered cost 519945/2
+n=1020, a=1, auxiliaries 511 -> 509, cost at zero 260610 -> 129540, centered cost 259462
+n=5610, a=0, auxiliaries 2805 -> 2805, cost at zero 7868025 -> 3934012, centered cost 31469293/4
+n=5610, a=1, auxiliaries 2806 -> 2804, cost at zero 7870830 -> 3931208, centered cost 31458075/4
+All weights, even arities 4..80 plus 510, 1020 and 5610, both right sides.
+2048 exact correlation identities over 256 sign tables.
+8192 repeated-point evaluations including independently chosen dummy values.
+Soundness coefficients (1, beta0, beta1, gamma) = (22, 0, 0, 1) before division by 123.
+Mean pair coefficient = 15723895/164 < 96000. Honest threshold < 192000.
+Minimum Bisection: gap above 2^-78. Uniform Sparsest Cut: gap above 2^-80.

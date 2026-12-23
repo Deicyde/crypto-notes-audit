@@ -1,0 +1,12 @@
+4 slots, 5 incidence sets: 15504 multisets, 1296 nested, 14208 strict
+Adjacent/disjoint edge probabilities verified for all balanced sets, n=4,6,...,16
+Encodes(True): left label loads (3, 3) -> (5, 1), sum degree^2 change +16, unsplit spectrum [(6, 40), (8, 180), (10, 432), (12, 544), (14, 432), (16, 180), (18, 40)]
+Encodes(False): left label loads (4, 4) -> (6, 2), sum degree^2 change +16, unsplit spectrum [(8, 504), (10, 1680), (12, 3336), (14, 4656), (16, 5388), (18, 4656), (20, 3336), (22, 1680), (24, 504)]
+Complement orbit: 512 rows, no repeats or original labels, energy change +8710395002880
+Paired marginals: all 512 combinations of shift and two offsets over F2^3 agree
+Scaled core m=2, D=2: connectivity 2 vs 1, 20 smaller deletion sets, all 16 whole-clique cuts agree
+Scaled core m=2, D=3: connectivity 3 vs 1, 302 smaller deletion sets, all 16 whole-clique cuts agree
+Scaled core m=4, D=3: connectivity 3 vs 1, 1178 smaller deletion sets, all 64 whole-clique cuts agree
+Scaled core m=2, D=4: connectivity 4 vs 1, 4527 smaller deletion sets, all 16 whole-clique cuts agree
+k=5610, per-row upper bound 15741660, k^2=31472100, minimum 2c - n(n/2+1)=128775/2
+Printed core connectivity >= 62944200, formal core connectivity = 1

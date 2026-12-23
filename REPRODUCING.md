@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Different graphs, identical optima, and a stronger bisection argument
+
+The [guide](graph-cuts/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Graph-cuts.zip) includes the reports, check script, expected logs and hashes.
+
 ## A fixed program with one read per bit, and two checks on clique counting
 
 The [guide](resource-counts/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Resource-counts.zip) includes the reports, check script, expected logs and hashes.

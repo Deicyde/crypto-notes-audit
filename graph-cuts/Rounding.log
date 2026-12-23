@@ -1,0 +1,3 @@
+'Note185.strictCloud' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note185.improve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note185.gap' depends on axioms: [propext, Quot.sound]
