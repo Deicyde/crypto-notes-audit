@@ -8,6 +8,14 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## Why skipping the scan is insufficient
+
+[Finding 54 revisited](note-192/Names.md) traces one variable number to a final constraint in Lean. For x⁶⁴, writing that number in binary would take about 678 petabytes. Assigning dense numbers before computing the original names avoids this cost. The theorem requires computability.
+
+The [two-run argument](note-192/TwoRuns.md) also proves that the undecidable family can use a fixed equation template with just two changing literal blocks. Both contain the same number of copies of the same letter. One changing block cannot suffice in this model.
+
+[Reproduce the checks](note-192/README.md#reproduction) · [Download the evidence](Note-192.zip)
+
 ## Which changes to a clause affect proof length?
 
 [Finding 8](note-171/Order.md) changes a sparsity test. Reordering the literals preserves every individual refutation. [Finding 83](note-171/Repetitions.md) changes which lines may be copied from an input clause. A checked five-line proof separates two conventions, and the distinction persists at growing clause widths. Both eventual lower bounds survive.

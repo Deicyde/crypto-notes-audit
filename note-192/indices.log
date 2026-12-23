@@ -1,0 +1,9 @@
+Direct integer checks passed through exponent 20
+exponent  4: 6 bits, 1 bytes per binary name
+exponent  8: 77 bits, 10 bytes per binary name
+exponent 16: 19,259 bits, 2,408 bytes per binary name
+exponent 32: 1,262,051,123 bits, 157,756,391 bytes per binary name
+exponent 40: 323,085,087,080 bits, 40,385,635,885 bytes per binary name
+exponent 48: 82,709,782,292,162 bits, 10,338,722,786,521 bytes per binary name
+exponent 56: 21,173,704,266,793,023 bits, 2,646,713,033,349,128 bytes per binary name
+exponent 64: 5,420,468,292,299,013,564 bits, 677,558,536,537,376,696 bytes per binary name

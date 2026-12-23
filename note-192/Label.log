@@ -1,0 +1,4 @@
+Checked declarations are from Note 192 plus the audit file Label.lean.
+'LabelAudit.large_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelAudit.constraint_occurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelAudit.label_occurs' depends on axioms: [propext, Classical.choice, Quot.sound]
