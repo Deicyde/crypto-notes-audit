@@ -8,6 +8,12 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## Five instructions at one width, no polynomial time at the other
+
+[Two computable word widths](note-160-layout/README.md) differ by at most one bit and only at some powers of two. One lets a fixed program solve a constructed problem in five steps. The work lies in choosing the width. The ordinary width admits no polynomial-time solution.
+
+This follow-up to [finding 73](note-160/README.md) also resolves the QBF question. [The lower bound survives](note-160-layout/QBF.md) even with uncomputable width and packing rules, on a family of closed formulas where the fraction of bits that can vary tends to zero.
+
 ## A sharp degree change in the pigeonhole proof
 
 [Finding 91](pigeonhole/Locality.md) recovers the printed degree with a checked Lean lemma. [An ordinary grid and its split version](pigeonhole/Planar.md) have the same required minor but need different degrees. A [separate extension](pigeonhole/Gates.md) counts just the distinct binary AND and OR gates and tests how much rule size matters.
