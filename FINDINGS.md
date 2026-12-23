@@ -1,6 +1,6 @@
 # Findings index
 
-**76 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
+**78 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
 
 The count includes disclosed choices, differences in wording, out-of-domain examples and test reporting. A single cause gets one row even when several records or papers illustrate it. The deeper checks for notes 159, 172 and 178 and the clause-table theorem recount update existing entries. Rows 32, 33, 45, 46 and 70 demonstrate reporting behavior on synthetic data. The [degree check in note 217](theorem-examples/README.md#note-217--a-distinction-about-degree) confirms a distinction the specification already makes and is excluded.
 
@@ -84,3 +84,5 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 74 | [219](proof-scope/Geometry.md) | Wording | A unique optimum can be one edge away while a standard simplex pivot rule cycles forever. The geometric proof requires only an improving path. |
 | 75 | [217](proof-scope/Influence.md) | Documentation | Lean allows constant forms. Then the sum of exponents can grow while the ordinary product degree is zero. The upper bound used in the proof survives. |
 | 76 | [218](proof-scope/FullRows.md#5-checks-and-the-one-small-wording-discrepancy) | Boundary | With one variable the proposed third equation duplicates the first. The formal claim of nonessentiality starts at two variables. |
+| 77 | [145](circuit-inputs/Headers.md) | Scope | The same block length admits unbounded word-length ratios across headers. Two control bits can flip every output bit. The lower bound fixes one length factor. |
+| 78 | [145](circuit-inputs/TensorOrder.md) | Notation | Grouping tensor factors without restoring coordinate order violates the displayed error bound. In the three-coordinate example the error rises from 1/4096 to 1/8. The construction retains the indices. |

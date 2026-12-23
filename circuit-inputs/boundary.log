@@ -1,0 +1,8 @@
+Three bits, two gates, outputs in lexical order: [0, 1, 1, 0, 1, 0, 0, 1]
+First unrestricted depth cap violating the exact-depth formula: 200002
+All Hamming weights checked for 1134 pairs (n,d) with 3<=n<=128 and 2<=d<=10.
+999 bits at depth 4: base 10, 28 gates, all 1000 possible counts checked.
+n=2^100, d=3: lower endpoint = 17592186044416/78125
+Both subcube inequalities tight at m=1, k=25, n=2500000
+Both subcube inequalities tight at m=32, k=100, n=320000000
+Both subcube inequalities tight at m=1048576, k=625, n=65536000000000

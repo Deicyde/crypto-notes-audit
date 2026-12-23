@@ -1,0 +1,11 @@
+N=3 h=2 lambda=1/16 upper bound=1/32
+mode indexed grouped
+000 0 0
+001 0 1/16
+010 0 -1/8
+011 0 -1/128
+100 0 1/16
+101 0 1/256
+110 0 1/256
+111 1/4096 1/4096
+indexed error norm=1/4096 grouped error norm=1/8

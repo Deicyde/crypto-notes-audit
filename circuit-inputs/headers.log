@@ -1,0 +1,11 @@
+H=16: 1 valid headers (checked at the first admissible bit length for H)
+H=32: 18 valid headers (checked at the first admissible bit length for H)
+H=48: 43 valid headers (checked at the first admissible bit length for H)
+H=64: 73 valid headers (checked at the first admissible bit length for H)
+H=128: 226 valid headers (checked at the first admissible bit length for H)
+H=256: 621 valid headers (checked at the first admissible bit length for H)
+H=1024: 3869 valid headers (checked at the first admissible bit length for H)
+Two-bit header pairs p=1..16: same block size, word ratio 2^(2^p), full blocks fit
+48 reduced layouts: every sorted output bit flips
+28 permutations: all-zero and inner-product counts verified
+Hamming ball bounds checked through 1024 bits

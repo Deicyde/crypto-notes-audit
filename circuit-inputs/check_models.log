@@ -1,0 +1,13 @@
+One bit per party, zero-width levels 0..7 alternate between 10 co-rectangles and 10 rectangles.
+x OR y fails at level 1 with zero witness bits, and all 16 tables pass with one witness bit.
+n=0: exact at depth one = True, distinct rectangle/complement tables = 2
+n=1: exact at depth one = True, distinct rectangle/complement tables = 14
+n=2: exact at depth one = False, distinct rectangle/complement tables = 422
+n=3: exact at depth one = False, distinct rectangle/complement tables = 129542
+n=1: best one-party score = 3/4, exact depth-two witness = 2 gates, tree (gates,depth) = (1, 1)
+n=2: best one-party score = 5/8, exact depth-two witness = 4 gates, tree (gates,depth) = (5, 3)
+n=3: best one-party score = 9/16, exact depth-two witness = 8 gates, tree (gates,depth) = (9, 5)
+n=4: best one-party score = 17/32, exact depth-two witness = 16 gates, tree (gates,depth) = (13, 5)
+n=5: best one-party score = 33/64, exact depth-two witness = 32 gates, tree (gates,depth) = (17, 7)
+n=6: best one-party score = 65/128, exact depth-two witness = 64 gates, tree (gates,depth) = (21, 7)
+n=7: best one-party score = 129/256, exact depth-two witness = 128 gates, tree (gates,depth) = (25, 7)

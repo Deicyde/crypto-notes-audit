@@ -1,0 +1,9 @@
+'HeaderCheck.sharedExponent' depends on axioms: [propext, Quot.sound]
+'HeaderCheck.widths' depends on axioms: [propext, Quot.sound]
+'HeaderCheck.sharpExponent' depends on axioms: [propext]
+'HeaderCheck.evenRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeaderCheck.swapChanges' depends on axioms: [propext, Quot.sound]
+'HeaderCheck.longStart' depends on axioms: [propext, Quot.sound]
+'HeaderCheck.atMostDouble' depends on axioms: [propext, Quot.sound]
+'HeaderCheck.plateau' depends on axioms: [propext, Quot.sound]
+'HeaderCheck.firstValid' does not depend on any axioms
