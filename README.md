@@ -4,7 +4,7 @@ An independent, AI-assisted review of the Lean specifications in [anthropics/cry
 
 **[Browse all 70 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
 
-The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-clause-changes-size) accepts both one and 1,000 copies of a clause. The measured size rises from 3 to 3,000 literal occurrences. In [note 162](follow-up/Further-review.md#1-note-162-allows-a-program-to-lose-part-of-its-input), two different two-bit inputs are indistinguishable to every program at an allowed word width. The index separates these examples from disclosed modeling choices, wording issues and test reporting. No main theorem has been disproved.
+The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-clause-changes-size) accepts both one and 1,000 copies of a clause. The measured size rises from 3 to 3,000 literal occurrences. [Lean checks for finding 34](finding-34/README.md) show why this leaves the exponential proof lower bound intact. In [note 162](follow-up/Further-review.md#1-note-162-allows-a-program-to-lose-part-of-its-input), two different two-bit inputs are indistinguishable to every program at an allowed word width. The index separates these examples from disclosed modeling choices, wording issues and test reporting. No main theorem has been disproved.
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 

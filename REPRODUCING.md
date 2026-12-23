@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Finding 34 and Theorem 1.2 of note 173
+
+[Replay the four Lean checks](finding-34/README.md#reproduction) on clause multiplicity, variable names and both proof-size bounds. The script reads pinned source files from a local Git checkout.
+
 ## Findings 59–61 on OR and partition rank
 
 The [reproduction guide](findings-59-61/README.md#reproduction) covers four standalone Lean checks and four Python checks, including the shorter argument for the OR bound. The [archive](Findings-59-61.zip) includes all reports, sources and expected outputs.

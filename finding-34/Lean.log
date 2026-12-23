@@ -1,0 +1,4 @@
+'Note173.same_refutations' depends on axioms: [propext, Quot.sound]
+'Note173.main_lower_bounds' depends on axioms: [propext, Quot.sound]
+'Note173Names.attainable_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note173Names.fan_in_separation' depends on axioms: [propext, Classical.choice, Quot.sound]

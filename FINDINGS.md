@@ -41,7 +41,7 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 31 | [15](note-015/Processor-review.md#6-additional-counter-behavior) | Reporting | The decoder rows leave 100 x86 and five Arm inputs outside both headline categories. |
 | 32 | [15](note-015/Processor-review.md#6-additional-counter-behavior) | Synthetic example | A next address equal to the starting address gets the out-of-range label. |
 | 33 | [15](note-015/Processor-review.md#6-additional-counter-behavior) | Synthetic example | Mixed availability can report zero run and one compared for a single encoding. |
-| 34 | [173](theorem-examples/README.md#note-173--repeating-a-clause-changes-size) | Representation | The named-family check allows arbitrarily many copies of one clause or the collapse of duplicates. |
+| 34 | [173](theorem-examples/README.md#note-173--repeating-a-clause-changes-size) | Representation | The named-family check allows repetition or collapse of duplicate clauses. [Lean verifies](finding-34/README.md) that all attainable proof sizes stay the same and Theorem 1.2’s separation survives within its size bounds. |
 | 35 | [143](theorem-examples/README.md#note-143--an-even-cover-need-not-be-a-partition) | Disclosed | An evenly weighted cover can meet a target no disjoint partition achieves, across every split of four bits. |
 | 36 | [184](theorem-examples/README.md#note-184--eight-zero-weight-slots-use-a-different-address) | Construction | Eight inactive slots in the additivity test repeat a different address. Their weights are zero. |
 | 37 | [141](theorem-examples/README.md#note-141-has-two-different-thresholds-for-theorem-52) | Disclosed | At d = 3 and r = ℓ = 2 the checked threshold in Theorem 5.2 is 1,416,852 levels higher. |
