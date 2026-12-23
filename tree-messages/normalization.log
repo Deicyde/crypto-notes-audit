@@ -1,0 +1,5 @@
+For exact input masses the printed next-tail upper limit is < (1 - 1.1e-10) of the true tail.
+Uniform omitted pin fraction > 5.5e-15 by the two tails of the difference coordinate.
+At (0,128) the normalized denominator exceeds 770, omitted weight < 2.9e-11.
+Omitted pin fraction there < 3.8e-14.
+Sharp relative deficit threshold is between 1.0000025e-9 and 1.00002e-9.

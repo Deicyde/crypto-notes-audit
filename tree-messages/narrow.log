@@ -1,0 +1,5 @@
+All four exact interpolation equations hold. Uniform rounding error below 1e-6.
+Derivative margin [9999/1000000000, 10000/1000000000) and sum of absolute coefficients below 0.301.
+Both quadratic lower bounds have positive minima.
+38001 fixed-point samples pass with 0.005 margin before the error budget.
+Field radius 858. Rule radius 1099. Sufficient N >= 2^1130.

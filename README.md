@@ -8,6 +8,12 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## Finding 58 on actual tree messages
+
+[The round tests](tree-messages/Normalization.md) can disagree on lower-bound certificates even with the exact first input. The theorem survives. A [new written construction](tree-messages/README.md) gives the same 0.1202 cut coefficient at graph order $2^{1130}$ instead of $2^{525000}$. Its input radius is 858. [Matching all the prescribed covariances requires at least 819.](tree-messages/Radius.md)
+
+[Reproduce the checks](tree-messages/README.md#reproduction) · [Download the evidence](Tree-messages.zip)
+
 ## Different graphs, identical optima, and a stronger bisection argument
 
 [Finding 89](graph-cuts/Attachments.md) distinguishes the printed and formal graphs on every exact listing of the stated generator. Every optimum survives. [A six-edge change](graph-cuts/Clouds.md) separates cheap cubic bisections from exact lifts.

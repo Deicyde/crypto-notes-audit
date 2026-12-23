@@ -1,0 +1,3 @@
+Ideal weighted mean in (0.999995637, 0.999995639).
+Ideal weighted mean exceeds cos(pi/1063) by more than 4e-9.
+The 1060-node quadrature rules out a covariance cutoff at distance 1636.

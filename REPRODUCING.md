@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Finding 58 on actual tree messages
+
+The [guide](tree-messages/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Tree-messages.zip) includes the reports, check script, expected logs and hashes.
+
 ## Different graphs, identical optima, and a stronger bisection argument
 
 The [guide](graph-cuts/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Graph-cuts.zip) includes the reports, check script, expected logs and hashes.

@@ -1,0 +1,17 @@
+All four interpolation equations hold over the rationals.
+a1 in [9682085/100000000, 9682086/100000000)
+a2 in [-23561370/100000000, -23561369/100000000)
+a3 in [0/100000000, 1/100000000)
+a4 in [18000000/100000000, 18000001/100000000)
+a5 in [-8000000/100000000, -7999999/100000000)
+a6 in [29433689/100000000, 29433690/100000000)
+a7 in [-14514362/100000000, -14514361/100000000)
+Rounded degree-seven Chebyshev polynomial, largest Bernstein coefficient: 956909734457/1174405120000
+Correction to its upper bound below 4/1000.
+Real-line quadratic minimum exceeds 0, in [463464/10000000000, 463465/10000000000)
+Third derivative sign margin in [2215099/100000000, 2215100/100000000)
+First positive frequency 486 exceeds maximum test frequency 485
+Tree overlap and spherical averages checked through distance 483.
+Degree 3388, radius 1935, sufficient N >= 2^1966.
+Per-vertex cost below 0.120181 + 0.0000187 + 2/N < 0.1202.
+Lowering the exponent by one fails this variance budget.
