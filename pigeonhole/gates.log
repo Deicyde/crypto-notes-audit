@@ -1,0 +1,15 @@
+p=2, 4 atoms: 32 lines, 5 retained, last line dependent, 60 prefix products covered
+p=3, 4 atoms: 234 lines, 11 retained, last line dependent, 650 prefix products covered
+p=5, 4 atoms: 2866 lines, 16 retained, last line dependent, 7704 prefix products covered
+p=2: three schematic constraints accept [(0, 0, 0)]
+p=3: three schematic constraints accept [(0, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 1)]
+p=5: three schematic constraints accept [(0, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 1)]
+p=7: three schematic constraints accept [(0, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 1)]
+n=2: depth 2, h=9, final schema 0 ordinary gates, 36 premises, 298 symbols
+  p=3: final schema sound on all 32768 assignments including independent node bits
+n=2: depth 2, h=9, final schema 0 ordinary gates, 36 premises, 298 symbols
+  p=5: final schema sound on all 32768 assignments including independent node bits
+n=3: depth 2, h=26, final schema 0 ordinary gates, 100 premises, 903 symbols
+n=4: depth 2, h=55, final schema 0 ordinary gates, 210 premises, 1996 symbols
+n=8: depth 2, h=351, final schema 0 ordinary gates, 1350 premises, 14068 symbols
+n=16: depth 2, h=2431, final schema 0 ordinary gates, 9486 premises, 104500 symbols

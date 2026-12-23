@@ -1,0 +1,2 @@
+'FregeModP.Audit.Span.value_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FregeModP.Audit.Span.retained' depends on axioms: [propext, Classical.choice, Quot.sound]

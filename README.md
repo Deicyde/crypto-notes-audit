@@ -2,11 +2,17 @@
 
 An independent, AI-assisted review of the Lean specifications in [anthropics/crypto-notes at `a9d52cd`](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9), dated December 22, 2026. The review asks whether the formal statements capture what the papers and standards say.
 
-**[Browse all 90 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
+**[Browse all 91 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
 
 The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-clause-changes-size) accepts both one and 1,000 copies of a clause. The measured size rises from 3 to 3,000 literal occurrences. [Lean checks for finding 34](finding-34/README.md) show why this leaves the exponential proof lower bound intact. In [note 162](theorem-impact/162/README.md), the same length test takes one instruction in one model and is impossible at the same width in two other layouts. In [note 185](theorem-impact/185/README.md), a bound on repeated names shows how much of the graph can be removed while preserving the bisection gap. The index separates these examples from disclosed modeling choices, wording issues and test reporting. No main theorem has been disproved.
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
+
+## A sharp degree change in the pigeonhole proof
+
+[Finding 91](pigeonhole/Locality.md) recovers the printed degree with a checked Lean lemma. [An ordinary grid and its split version](pigeonhole/Planar.md) have the same required minor but need different degrees. A [separate extension](pigeonhole/Gates.md) counts just the distinct binary AND and OR gates and tests how much rule size matters.
+
+[Reproduce the checks](pigeonhole/README.md#reproduction) · [Download the evidence](Pigeonhole.zip)
 
 ## Extra vertices cannot reduce the optimal parity gadget cost
 

@@ -1,0 +1,9 @@
+4x4, F_3: all 65536 supports, 105 Boolean with zero constant, exactly the star subsets
+4x4, F_5: all 65536 supports, 105 Boolean with zero constant, exactly the star subsets
+5x5, F_3: 386 center sets of size 0..4, 23476 covered views, 1426 distinct signed extensions, parity nullspaces exact
+708561 normalized triples, 3011 locally feasible, every feasible union lies in one star
+8x5, F_3: 1093 center sets of size 0..4, 206761 covered views, 12361 distinct signed extensions, parity nullspaces exact
+ordinary 8x8 grid: 64 vertices, 112 edges, 392 clauses, 19081 partial matchings, 0 edge bits with two disjoint routes
+split 8x8 grid: 128 vertices, 176 edges, 450 clauses, 19081 partial matchings, 28 edge bits with two disjoint routes
+K3,3: all 720 convex orders have odd independent crossings; each complementary edge set is a 4-cycle
+Parameters meeting the board cutoff: p=3, q=2, s=1, n=117649000000, m=117649000003, N=235298000000, degree 1 requires at least 256320133351851851852 degree-four vertices

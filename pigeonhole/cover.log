@@ -1,0 +1,6 @@
+5x5: 150 labels, 21650 admissible quadruples, all disjoint witnesses charge a fixed pair, counts by centers {2: 10525, 3: 4200, 4: 700}
+6x5: 295 labels, 110885 admissible quadruples, all disjoint witnesses charge a fixed pair, counts by centers {2: 55500, 3: 12150, 4: 1050}
+n=3: 16 labeled graphs, minimum 1 pairs, 15 optimal covers
+n=4: 407 labeled graphs, minimum 2 pairs, 6 optimal covers
+n=5: 164221 labeled graphs, minimum 4 pairs, 20 optimal covers
+n=3..20: all 498889 unordered pairs of class-size partitions pass

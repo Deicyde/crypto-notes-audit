@@ -1,0 +1,9 @@
+5x5: 10250 support quadruples, 54375 orders up to rotation and reflection, 826 signatures, all factored, maximum weight 21/100
+6x5: 72000 support quadruples, 542865 orders up to rotation and reflection, 2826 signatures, all factored, maximum weight 36/200
+8x5 grid routes: 18 contributing disks, parity odd on all 560 triple pairs
+9x6 grid routes: 28 contributing disks, parity odd on all 1680 triple pairs
+8x5: rank lower bound 6, triple count lower bound 6
+9x6: rank lower bound 8, triple count lower bound 10
+103x100: rank lower bound 2499, triple count lower bound 4274
+1000003x1000000: rank lower bound 249999999999, triple count lower bound 444442666675
+10003x100: rank lower bound 245049, triple count lower bound 4399
