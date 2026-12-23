@@ -1,0 +1,7 @@
+n=0: all 2 Boolean functions and all 1 inputs passed
+n=1: all 4 Boolean functions and all 2 inputs passed
+n=2: all 16 Boolean functions and all 4 inputs passed
+n=3: all 256 Boolean functions and all 8 inputs passed
+Product n=5: all 32 inputs, reads=5, max steps=280, max draws=63
+Product n=10: all 1024 inputs, reads=10, max steps=8241, max draws=2047
+Non-enumerated n=5*2^1024: m=86, a=258, w=1027, S=266001, 2^1008 < n/S < 2^1009

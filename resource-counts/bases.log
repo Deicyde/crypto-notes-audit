@@ -1,0 +1,9 @@
+N=2: 1 polynomials, 1 distinct answer lists
+N=3: 2 polynomials, 2 distinct answer lists, all translated pairs disagree on the fixed input
+N=4: 3 polynomials, 3 distinct answer lists
+N=5: 6 polynomials, 6 distinct answer lists, all translated pairs disagree on the fixed input
+N=6: 9 polynomials, 9 distinct answer lists
+N=7: 18 polynomials, 18 distinct answer lists, all translated pairs disagree on the fixed input
+N=8: 30 polynomials, 30 distinct answer lists
+N=9: 56 polynomials, 56 distinct answer lists, all translated pairs disagree on the fixed input
+N=10: 99 polynomials, 99 distinct answer lists

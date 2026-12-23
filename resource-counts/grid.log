@@ -1,0 +1,8 @@
+delta=1/2, m=1, q=256, mean=21845/2, kept=65536/65536, batches=0
+delta=5/7, m=1, q=49, kept=2343/2401, 29 nonempty batches, 58 ordered cross terms
+Polynomial identity k=6, n=6, target/main/ordered-cross monomials=[46656, 20736, 10368], all coefficient residuals zero
+Polynomial identity k=9, n=3, target/main/ordered-cross monomials=[19683, 17496, 8748], all coefficient residuals zero
+Polynomial identity k=12, n=2, target/main/ordered-cross monomials=[4096, 4096, 2048], all coefficient residuals zero
+All 32768 Boolean values of the two distinct 15-variable monomials agree
+Bottleneck example q=65537, ratio of kept-row saving to batch saving is > 24911213
+Split-graph negative instances and all one-edge changes checked for 2 <= k <= n <= 10

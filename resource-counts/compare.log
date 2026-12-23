@@ -1,0 +1,5 @@
+3 valid 2x2 integer certificates, 64 tensor coordinates each, 6 corrupt cases rejected
+18 recursive modular products agree with direct products, dimensions 1 through 9
+K6, K=2, N=36, scale=6, leaf products=117649, ordered=720, cliques=1, residue mod 2=0
+Diagonal schedule, 1024 dyadic sizes, 12 cutoffs, 7 first timely bits, 4 exceptional ones
+Square application of generic Lean padding, 8 block slots of order N+1

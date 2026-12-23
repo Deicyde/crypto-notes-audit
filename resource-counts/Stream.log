@@ -1,0 +1,9 @@
+Interpreter pin a9d52cd52f439085d5bcb306a8c318cd258878e9
+StreamAudit.lookup_reads (n w : Nat) (f : List Nat → Nat) (hf : IsBit f) (room : n + 1 < 2 ^ w) :
+  ∃ r,
+    r.length + 1 = 2 ^ (n + 1) ∧
+      ∀ (x : List Nat),
+        x.length = n →
+          (∀ (v : Nat), v ∈ x → v = 0 ∨ v = 1) →
+            lookup.UsesSpace w x r 0 ∧ ∃ T, lookup.Outputs w x r [f x] T ∧ reads w x r T = n
+'StreamAudit.lookup_reads' depends on axioms: [propext, Classical.choice, Quot.sound]

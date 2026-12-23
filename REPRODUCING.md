@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## A fixed program with one read per bit, and two checks on clique counting
+
+The [guide](resource-counts/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Resource-counts.zip) includes the reports, check script, expected logs and hashes.
+
 ## Note 156 · Minimum oracle circuit costs
 
 The [reproduction guide](note-156/README.md#reproduction) covers seven modules. The [script](note-156/replay.sh) builds them against the pinned circuit and oracle definitions and compares [74 axiom reports](note-156/expected.log).
