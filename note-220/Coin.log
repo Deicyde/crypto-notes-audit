@@ -1,0 +1,7 @@
+'HiddenCoin.normalize' depends on axioms: [propext, Quot.sound]
+'HiddenCoin.complement' depends on axioms: [propext, Quot.sound]
+'HiddenCoin.quarter' depends on axioms: [propext, Quot.sound]
+'HiddenCoin.detector' does not depend on any axioms
+'HiddenCoin.hundred' does not depend on any axioms
+'HiddenCoin.losses' depends on axioms: [propext, Quot.sound]
+'HiddenCoin.penalty' does not depend on any axioms

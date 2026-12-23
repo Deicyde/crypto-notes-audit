@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## What do two spare systems guarantee?
+
+The [guide](note-220/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Note-220.zip) includes the reports, check script, expected logs and hashes.
+
 ## Finding 71 and proof search in note 174
 
 [Replay the three Lean checks](note-174/README.md#reproduction) on the input tape, the size of the selected reduction and the minimum cost of writing a proof.

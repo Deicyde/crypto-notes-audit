@@ -1,6 +1,6 @@
 # Findings index
 
-**71 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
+**72 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
 
 The count includes disclosed choices, differences in wording, out-of-domain examples and test reporting. A single cause gets one row even when several records or papers illustrate it. The deeper checks for notes 159, 172 and 178 and the clause-table theorem recount update existing entries. Rows 32, 33, 45, 46 and 70 demonstrate reporting behavior on synthetic data. The [degree check in note 217](theorem-examples/README.md#note-217--a-distinction-about-degree) confirms a distinction the specification already makes and is excluded.
 
@@ -79,3 +79,4 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 69 | [18 · Goldreich](proof-followups/goldreich/README.md) | Disclosed scope | Theorem 29.11(a) allows β ≤ 2ᵐ. Lean requires β + 2 ≤ 2ᵐ. [Both applications fit the tighter range.](proof-followups/goldreich/Endpoint.md) [Proved thresholds and paper clarification.](goldreich-repairs/README.md#finding-69--which-values-does-the-proof-need) |
 | 70 | [17–18 · Checker](goldreich-verification/README.md#finding-70--what-does-a-pass-line-establish) | Synthetic example | In a one-group arithmetic project, the checker printed four `PASS` lines and `DONE bad=0` before rejecting an unused statement. Checking the named group alone skipped that final coverage check. [Scoped verdict and repaired example.](goldreich-repairs/README.md#repairing-the-test-case) |
 | 71 | [174](note-174/README.md) | Disclosed scope | With unrestricted variable names, no time bound in the literal count alone suffices for the output-length requirement of Theorem 11.7. Lean charges for every input bit. |
+| 72 | [220](note-220/README.md) | Wording | With two spares, the hidden coins disagree with probability 1/(2ᵐ+1). The difference remains measurable after discarding the labels. The proof only needs entropy estimates. |

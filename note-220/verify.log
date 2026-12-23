@@ -1,0 +1,13 @@
+Vamos: all 4,096 label triples pass, ZY = -1, penalty = 0 over 172 directed terms
+Zhang-Yeung expression verified on all 16 entropy coordinates
+4 systems: all 256 disjoint triples pass both basic inequalities
+8 systems: all 65,536 disjoint triples pass both basic inequalities
+Eight-system relaxation: error = 4, ZY = -208, exact ratio = 52
+Label a: 20 downsets, score range -2..5, replacement cost 5/6
+Label b: 20 downsets, score range -1..2, replacement cost 1/3
+Label c: 20 downsets, score range -2..5, replacement cost 5/8
+Label d: 20 downsets, score range -2..5, replacement cost 5/8
+Universal coefficient = 20201/30 < 674
+Family examples n=3..8: Bell penalty 2(n-3), isolated fair bit penalty n-1, max term 1
+Averaging example: ZY = 1 or 6. Mean increase 25/6 at family penalty 5
+Hidden coin: scaled Gram identity checked for m=1..4, k=1..8
