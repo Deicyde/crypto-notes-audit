@@ -1,0 +1,6 @@
+All interior layers for n=2..6: 1831 nested pairs of closed patterns.
+All 70 pairs with b nonempty and d not full are variable projections.
+Four-terminal search: 62353 choices before solving terminal biases.
+Exact profiles found: 6 even, 441 odd. Of these, 55 attain the unrestricted lower bound.
+Including a subdivided sharp example: 21588 walk steps, 3570 targets, 2 final cuts strictly between the extremal optima.
+1820 symmetric profiles, undirected and directed stars, even arities 4..14, weights 0,1,2.

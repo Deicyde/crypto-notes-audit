@@ -8,6 +8,12 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## Extra vertices cannot reduce the optimal parity gadget cost
+
+[The unrestricted proof](cut-projections/Projection.md) removes the minimum-vertex assumption from the earlier bound in Note 185. For 5,610 variables and right side one, 3,931,208 is the smallest possible all-zero cost in any finite undirected network with the same exact cost differences. The proof also covers a broader family of symmetric costs.
+
+[Reproduce the checks](cut-projections/README.md#reproduction) · [Download the evidence](Cut-projections.zip)
+
 ## Finding 58 on actual tree messages
 
 [The round tests](tree-messages/Normalization.md) can disagree on lower-bound certificates even with the exact first input. The theorem survives. A [new written construction](tree-messages/README.md) gives the same 0.1202 cut coefficient at graph order $2^{1130}$ instead of $2^{525000}$. Its input radius is 858. [Matching all the prescribed covariances requires at least 819.](tree-messages/Radius.md)
