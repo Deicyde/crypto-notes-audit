@@ -1,0 +1,4 @@
+'FaceCut.cut' depends on axioms: [propext]
+'FaceCut.no_three' depends on axioms: [propext]
+'FaceCut.two' depends on axioms: [propext]
+'FaceCut.obstruction' depends on axioms: [propext]

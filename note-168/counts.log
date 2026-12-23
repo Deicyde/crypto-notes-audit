@@ -1,0 +1,4 @@
+Disjoint trial names verified for s=1..14. Special-block tail exponent >= 7/3456 > 1/512.
+One-trial failure < 6219/102400 < 1/16. Trials=128, combined failure < 2^-512.
+At n=4194304: disjoint faces per success >= 2^2999136, root success >= 2^3366880.
+Schedule identities checked at 32 levels.

@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## How far are the hard cubes from linear programming?
+
+The [guide](note-168/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Note-168.zip) includes the reports, check script, expected logs and hashes.
+
 ## How often is the sorting problem hard?
 
 The [guide](circuit-inputs/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Circuit-inputs.zip) includes the reports, check script, expected logs and hashes.

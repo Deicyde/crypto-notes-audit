@@ -1,0 +1,20 @@
+n=2^22=4194304, Q=2^484, first eligible power of two
+L=1, P=16, h=2873, k=64, b=45968, m=2941952, seed=1
+Free coordinates (zero-based): (51, 528, 22296) B-relative offsets: (1, 1, 0)
+B blocks (one-based): (1, 2, 64) bits: (1, 1, 0)
+C blocks (one-based): (None, 62, 63) bits: (None, 1, 1)
+D blocks (one-based): (None, None, 37) bits: (None, None, 1)
+Control mismatch ranges: [(2872, 2873), (2872, 2873), (2872, 2873), (358, 359), (755, 756), (1047, 1047)]
+Other blocks: min mismatch 22742 over 1464 face/block pairs
+Baseline SHA-256: ec3e341e6a678d74314eabd5710be5c49c9d1f3ecdec3af215fab60604cd369e
+(0, 0, 0) -> (0, 0, 0) first light: (1, 62)
+(0, 0, 1) -> (0, 0, 0) first light: (1, 62)
+(0, 1, 0) -> (0, 0, 1) first light: (1, 63)
+(0, 1, 1) -> (0, 0, 1) first light: (1, 63)
+(1, 0, 0) -> (0, 0, 1) first light: (2, 62)
+(1, 0, 1) -> (0, 0, 1) first light: (2, 62)
+(1, 1, 0) -> (0, 0, 0) first light: (64,)
+(1, 1, 1) -> (0, 0, 0) first light: (64,)
+12 consistent edges, 27 faces with unique sinks, acyclic.
+Source 111, sink 000, 6 directed paths, cut {001,110}, maximum disjoint = 2.
+Upstream check.violates_holt_klee on projected cube: True

@@ -1,0 +1,20 @@
+Diagnostic only: h=64
+L=1, P=16, h=64, k=64, b=1024, m=65536, seed=1
+Free coordinates (zero-based): (5, 4409, 9184) B-relative offsets: (1, 1, 0)
+B blocks (one-based): (1, 2, 64) bits: (1, 1, 0)
+C blocks (one-based): (None, 62, 63) bits: (None, 1, 1)
+D blocks (one-based): (None, None, 46) bits: (None, None, 1)
+Control mismatch ranges: [(63, 64), (63, 64), (63, 64), (9, 10), (18, 19), (21, 21)]
+Other blocks: min mismatch 468 over 1464 face/block pairs
+Baseline SHA-256: 585c81f327fa7de71111cf1db8dcda2b0ba8c0231caa3ae4c5a72fab402aeff6
+(0, 0, 0) -> (0, 0, 0) first light: (1, 62)
+(0, 0, 1) -> (0, 0, 0) first light: (1, 62)
+(0, 1, 0) -> (0, 0, 1) first light: (1, 63)
+(0, 1, 1) -> (0, 0, 1) first light: (1, 63)
+(1, 0, 0) -> (0, 0, 1) first light: (2, 62)
+(1, 0, 1) -> (0, 0, 1) first light: (2, 62)
+(1, 1, 0) -> (0, 0, 0) first light: (64,)
+(1, 1, 1) -> (0, 0, 0) first light: (64,)
+12 consistent edges, 27 faces with unique sinks, acyclic.
+Source 111, sink 000, 6 directed paths, cut {001,110}, maximum disjoint = 2.
+Upstream check.violates_holt_klee on projected cube: True
