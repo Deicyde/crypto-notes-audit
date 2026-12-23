@@ -1,0 +1,11 @@
+a=8, d=2..5, largest ratio 3375/8192 at d=5
+  c=48, D=236, orbits=30, tower terms=1080, total=32400
+a=16, d=6..36, largest ratio 496125/524288 at d=6
+  c=67, D=397, orbits=25, tower terms=19845, total=496125
+a=32, d=37..63, largest ratio 6014170545185518013671875/324518553658426726783156020576256 at d=37
+  c=1781, D=65861, orbits=2059, tower terms=7578598536915187500000, total=15604334387508371062500000
+All 62 cases passed. Maximum ratio to 16^k: 496125/524288
+The infinite sum of tower slopes is < 1.659946.
+Certified millionth ceiling: 1659946
+Dyadic induction starts at 75 < 256/3
+Checked all 4096 six-factor products in F4 with three two-factor packets.

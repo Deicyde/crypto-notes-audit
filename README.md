@@ -8,6 +8,12 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## Findings 56 and 61 under the original sampler
+
+[The exact grid coefficient](tensor-rank/Grid.md) explains why the intermediate size condition matters. [The entropy discrepancy](tensor-rank/Sharp.md) persists after averaging over genuine samples. A separate [written argument](tensor-rank/Exponent.md) improves the all-fields rank factor to $16^k$.
+
+[Reproduce the checks](tensor-rank/README.md#reproduction) · [Download the evidence](Tensor-rank.zip)
+
 ## Finding 57 reaches an essential circuit wire
 
 [The printed rule deletes every positive row at this wire](circuit-rows/Generated.md), while the formal rule keeps nearly all of them. The [absolute effect](circuit-rows/Mass.md) stays below the proof’s budget. [A sharper bound](circuit-rows/Copies.md) works under both conventions and separates the original game from a modified one.

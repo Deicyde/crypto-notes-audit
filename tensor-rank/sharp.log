@@ -1,0 +1,23 @@
+delta=1: all 67 binary bivariate subspaces passed, 2 equalities.
+delta=2: all 67 binary bivariate subspaces passed, 2 equalities.
+delta=3: all 67 binary bivariate subspaces passed, 2 equalities.
+Array slot: all 64 columns, 16 recorded-jet fibers, uniform on all four hidden outputs.
+Posterior: 512 polynomial matrices x 512 candidates.
+Kernel size -> matrix count: [(16, 336), (32, 126), (64, 49), (512, 1)]
+Largest joint mass of a prescribed jet and spanning: 1/32 cap 1/16
+Box (3, 2) in 2 variables: all 12 nonsquare-free monomials generated.
+Box (3, 2) in 3 variables: all 56 nonsquare-free monomials generated.
+Box (4, 2, 3) in 2 variables: all 45 nonsquare-free monomials generated.
+Box (4, 2, 3) in 3 variables: all 335 nonsquare-free monomials generated.
+Box (5, 3, 2) in 2 variables: all 60 nonsquare-free monomials generated.
+Box (5, 3, 2) in 3 variables: all 504 nonsquare-free monomials generated.
+Intervening stage: 1920 fibers, all four hidden pairs equiprobable in each.
+Intervening kernel size -> array count: [(8, 448), (64, 64)]
+Section 6 exact inequalities. The displayed endpoints are rounded out in units of 1e-9.
+d= 3: [10421188, 10427975]
+d= 4: [15628815, 15632632]
+d= 5: [18751953, 18753785]
+d= 6: [20834251, 20835100]
+d= 8: [23437693, 23437873]
+d=12: [26041675, 26041684]
+d=16: [27343750, 27343751]

@@ -1,0 +1,3 @@
+'RankConstants.allSmall' does not depend on any axioms
+'RankConstants.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankConstants.square' depends on axioms: [propext, Quot.sound]

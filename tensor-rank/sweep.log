@@ -1,0 +1,7 @@
+Prime above threshold 4294967296. B1=10616832, B2=4608, minor degree <= 41463.
+Q=4294967311, d=3: four alternatives per table row, same later jets, 24 mismatched pairs rejected.
+Both cofactor constructions passed over the admissible field.
+All 4096 binary pure-square assignments yield 8 equally frequent recovered triples.
+Q=2: 16 assignments, 3 good lines, 4 assignments per line.
+Q=3: 81 assignments, 4 good lines, 18 assignments per line.
+Q=5: 625 assignments, 6 good lines, 100 assignments per line.

@@ -1,0 +1,12 @@
+matrix Q=3 B=2 degree=1 d=2 columns=9 image=36/36 rho=4 optimal=9/4
+scalar Q=3 B=2 degree=1 d=2 columns=1 image=4/4 rho=4/9 optimal=9/4
+matrix Q=5 B=2 degree=2 d=2 columns=16 image=64/64 rho=4 optimal=4
+matrix Q=5 B=4 degree=1 d=2 columns=25 image=400/400 rho=16 optimal=25/16
+scalar Q=5 B=4 degree=1 d=2 columns=1 image=16/16 rho=16/25 optimal=25/16
+matrix Q=7 B=4 degree=1 d=2 columns=25 image=400/400 rho=16 optimal=25/16
+scalar Q=7 B=6 degree=2 d=2 columns=1 image=36/36 rho=25/49 optimal=49/25
+scalar Q=5 B=4 degree=2 d=3 columns=1 image=64/64 rho=27/125 optimal=125/27
+matrix Q=17 B=8 degree=1 d=1 columns=9 image=72/72 rho=8 optimal=9/8
+matrix Q=3 B=2 degree=1 d=3 columns=27 image=216/216 rho=8 optimal=27/8
+scalar Q=3 B=2 degree=1 d=3 columns=1 image=8/8 rho=8/27 optimal=27/8
+All 256 binary bivariate two-entry rows passed at cutoffs 1 through 5.
