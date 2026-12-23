@@ -1,0 +1,7 @@
+Degree of Q: 4
+Degree of same-support witness: 1
+Degree limit: 3
+Unshifted D values: [0, 1]
+Support size before and after freeing x1: 8 16
+X_1 under the paper's condition: 1
+X_1 under the Lean condition: 2

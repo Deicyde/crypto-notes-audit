@@ -1,0 +1,8 @@
+k=1, P=64, exponents=[8, 512]
+  W and V agree modulo x^P. Translation error modulo x^P is E1 for W and zero for V.
+k=2, P=4096, exponents=[8, 32768]
+  W and V agree modulo x^P. Translation error modulo x^P is E1 for W and zero for V.
+k=3, P=262144, exponents=[8, 2097152]
+  W and V agree modulo x^P. Translation error modulo x^P is E1 for W and zero for V.
+k=4, P=16777216, exponents=[8, 134217728]
+  W and V agree modulo x^P. Translation error modulo x^P is E1 for W and zero for V.

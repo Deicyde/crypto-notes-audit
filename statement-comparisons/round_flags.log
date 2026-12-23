@@ -1,0 +1,6 @@
+Round 20 (best score, good) for 1+x
+Lifetime 21: (2, True)
+Lifetime 20: (1, False)
+Two-variable round comparisons: 9680
+One-variable probability of different final flags: 2^-504
+At 2^508 variables the probability exceeds 99.99998%.

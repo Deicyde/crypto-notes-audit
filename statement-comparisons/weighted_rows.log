@@ -1,0 +1,16 @@
+Distinct rows: 46658 ordinary: 46654 special: 4
+Total doubled weight: 93312
+Specified positions 0: maximum doubled weight 93312, limit 93312
+Specified positions 1: maximum doubled weight 15552, limit 15552
+Specified positions 2: maximum doubled weight 2592, limit 2592
+Specified positions 3: maximum doubled weight 432, limit 432
+Specified positions 4: maximum doubled weight 72, limit 72
+Specified positions 5: maximum doubled weight 12, limit 12
+Specified positions 6: maximum doubled weight 2, limit 2
+Positive-mass patterns: 172188
+Retained special rows 0: deletion budget -2, needed 0
+Retained special rows 1: deletion budget -1, needed 0
+Retained special rows 2: deletion budget 0, needed 1
+Retained special rows 3: deletion budget 1, needed 3
+Retained special rows 4: deletion budget 2, needed 6
+No nonempty uniform subset passes.

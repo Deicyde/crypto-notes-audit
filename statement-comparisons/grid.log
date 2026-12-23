@@ -1,0 +1,9 @@
+B, field size, 2B, B+delta: 4 4 8 5
+Nonzero product coefficients: (0, 1, 0, 0, 1)
+Product values: [0, 0, 0, 0]
+Polynomial solutions: 16384
+Field element 0: 16 values, 256 jets
+Field element 1: 16 values, 256 jets
+Field element 2: 16 values, 256 jets
+Field element 3: 16 values, 256 jets
+Dimensions 2 and 4. Required lower bounds: 1 2

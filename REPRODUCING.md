@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Statement comparisons for notes 177, 195, 196, 209, 211 and 216
+
+The [instructions](statement-comparisons/README.md#reproduction) cover eight Python checks and a standalone Lean proof of the counting step for note 177. The [archive](Statement-comparisons.zip) includes the reports, sources, expected logs and checksums.
+
 ## Notes 185, 192 and 195
 
 The [reproduction guide](additional-checks/README.md#reproduction) and [archive](Additional-checks.zip) include two standalone Lean files, two Python scripts and all four logs. These examples need only Lean 4.34.1 and Python 3.11 or later.
