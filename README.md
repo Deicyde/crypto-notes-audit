@@ -8,6 +8,12 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## Finding 34 and the dependence of proof depth on the rules
+
+[The Lean certificate](frege-depth/Frege.md) rules out one common depth allowance across all complete systems on a fixed family of inputs, even with eight rules, independent variable renamings and repeated clauses. It also locates a sharp one-layer transition for an explicit family of systems. The published theorem allows the required dependence.
+
+[Reproduce the checks](frege-depth/README.md#reproduction) · [Download the evidence](Frege-depth.zip)
+
 ## Findings 16 and 19 after repairing the statements
 
 [Five Lean checks](verifier-width/README.md) cover argument fit, timing and automata with invalid IDs. [Either verifier can require the wider word](verifier-width/PowerOnly.md) if fit is dropped. A [sharp example](verifier-width/Endpoints.md) recognizes the final deadline using the array length after the time word wraps.

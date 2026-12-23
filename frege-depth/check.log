@@ -1,0 +1,5 @@
+All 14 simulation rules, both bridge rules and six Shoenfield rules passed all 16 Boolean assignments.
+Largest companion schema has 10 distinct subformulas and at most two premises.
+Eight-rule systems at h=0..16 have maximum schema size 10 at h=0 and 30h+24 otherwise.
+16875 wrapper checks passed on all formulas of size 1..7 over p, q and 0, with h=0..8.
+Truth, both depth conventions, exact sizes, nested projection and rejection of a malformed wrapper all checked.
