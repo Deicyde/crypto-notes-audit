@@ -8,6 +8,10 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## How much of the proof-search bound survives a change of encoding?
+
+[Five Lean modules](note-174-bits/README.md) check the reduction in note 174, including the 93-bit example from finding 71. Renaming variables before running the reduction repairs its cost on binary input. Counting output bits reverses one inequality at exponent 1/100. A different table size restores the exponent, and the full calculation includes the cost of printing the proof threshold.
+
 ## Findings 56 and 61 under the original sampler
 
 [The exact grid coefficient](tensor-rank/Grid.md) explains why the intermediate size condition matters. [The entropy discrepancy](tensor-rank/Sharp.md) persists after averaging over genuine samples. A separate [written argument](tensor-rank/Exponent.md) improves the all-fields rank factor to $16^k$.

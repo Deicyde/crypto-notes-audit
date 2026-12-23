@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Note 174 · Formula bits, proof bits and the threshold
+
+The [guide](note-174-bits/README.md#reproduction) covers the original reduction, the normalization, and the bounds on both output representations. The [script](note-174-bits/replay.sh) rebuilds five modules and checks [79 axiom reports](note-174-bits/expected.log).
+
 ## Findings 56 and 61 under the original sampler
 
 The [guide](tensor-rank/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Tensor-rank.zip) includes the reports, check script, expected logs and hashes.
