@@ -1,0 +1,58 @@
+namespace AlternatingNumbering
+open Numbering
+def kind : StateKind → Nat
+  | .existential => 0
+  | .universal => 1
+  | .accepting => 2
+  | .rejecting => 3
+
+theorem kind_inj : Function.Injective kind := by
+  intro x y
+  cases x <;> cases y <;> simp [kind]
+
+variable {A : Type}
+def both (e : A → Nat) (f : Bool → A) := pair (e (f false)) (e (f true))
+theorem both_inj (e : A → Nat) (he : Function.Injective e) : Function.Injective (both e) := by
+  intro f g h
+  obtain ⟨a,b⟩ := pair_eq h
+  funext x
+  cases x
+  · exact he a
+  · exact he b
+
+def action {s t : Nat} (a : AlternatingMachine.Action s t) :=
+  pair a.next.val (pair (move a.inputMove) (pair (vector cell t a.write) (vector move t a.move)))
+
+theorem action_inj {s t : Nat} : Function.Injective (@action s t) := by
+  rintro ⟨q,x,a,b⟩ ⟨q',x',a',b'⟩ h
+  obtain ⟨u,v⟩ := pair_eq h
+  obtain ⟨w,v⟩ := pair_eq v
+  obtain ⟨y,z⟩ := pair_eq v
+  have hq : q = q' := Fin.ext u
+  have hx : x = x' := move_inj w
+  have ha : a = a' := vector_inj _ cell_inj t y
+  have hb : b = b' := vector_inj _ move_inj t z
+  rw [hq,hx,ha,hb]
+
+def number (Z : AlternatingMachine) := pair Z.states (pair Z.tapes (pair Z.start.val
+  (pair (vector kind Z.states Z.kind)
+    (vector (three (table (both (@action Z.states Z.tapes)) Z.tapes)) Z.states Z.action))))
+
+theorem number_inj : Function.Injective number := by
+  rintro ⟨s,t,q,k,f⟩ ⟨s',t',q',k',f'⟩ h
+  obtain ⟨hs, ht⟩ := pair_eq h
+  change s = s' at hs
+  subst s'
+  obtain ⟨ht, h⟩ := pair_eq ht
+  change t = t' at ht
+  subst t'
+  obtain ⟨hq, hf⟩ := pair_eq h
+  obtain ⟨hk,hf⟩ := pair_eq hf
+  have hq : q = q' := Fin.ext hq
+  have hk : k = k' := vector_inj _ kind_inj s hk
+  have hf : f = f' := vector_inj _ (three_inj _ (table_inj _ (both_inj _ action_inj) t)) s hf
+  rw [hq,hk,hf]
+
+#print axioms number_inj
+end AlternatingNumbering
+open AlternatingNumbering

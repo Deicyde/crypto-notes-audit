@@ -1,0 +1,27 @@
+notation "ℕ" => Nat
+
+-- Bridge from the standard library to the exact list encoding declaration.
+theorem List.map_injective_iff {α β : Type} {f : α → β} :
+    Function.Injective (List.map f) ↔ Function.Injective f := by
+  constructor
+  · intro h x y e
+    have eq : [x] = [y] := h (by simp [e])
+    exact (List.cons.inj eq).1
+  · intro h x
+    induction x with
+    | nil => intro y eq; cases y <;> simp_all
+    | cons a xs ih =>
+      intro y eq
+      cases y with
+      | nil => simp at eq
+      | cons b ys =>
+        obtain ⟨e, es⟩ := List.cons.inj eq
+        rw [h e, ih es]
+
+namespace Complexity
+@@TREE@@
+end Tree
+@@CODE@@
+@@INST@@
+@@BINARY@@
+end Complexity

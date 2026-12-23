@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Findings 47 and 73 on RAMs and quantified formulas
+
+[Reproduce the uniform processor, the separation and the prefix length bound](note-160/README.md#reproduction) from the pinned note 160 sources.
+
 ## What do two spare systems guarantee?
 
 The [guide](note-220/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Note-220.zip) includes the reports, check script, expected logs and hashes.

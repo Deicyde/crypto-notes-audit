@@ -1,0 +1,40 @@
+namespace SizeDepth.Independent
+open Complexity
+
+def printTwo : TuringMachine where
+  states := 8
+  tapes := 0
+  start := 0
+  action j _ _ :=
+    ⟨if h : j.val + 1 < 8 then some ⟨j.val+1,h⟩ else none,
+      .stay, Fin.elim0, Fin.elim0, (encode (Binary.mk (2 : Nat)))[j.val]?⟩
+
+theorem time_two (T : Nat → Nat) : ConstructibleIn (fun _ => 2) T := by
+  refine ⟨printTwo,8,fun n => Numbering.persists (t := 8) ?_ (Nat.le_add_left ..)⟩
+  refine ⟨rfl, ?_⟩
+  change (printTwo.run [] 8).output = encode (Binary.mk (2 : Nat))
+  decide +kernel
+
+theorem altered_fails (hw : ConstructibleIn width (fun n => n))
+    (extra : (Nat → Nat) → Nat → Nat)
+    (target : Nat → (Nat → Nat) → (Nat → Nat) → Nat → Nat) :
+    ¬ (∀ R : RAM, R.IsUniform → ∃ a : Nat, ∀ (w k t : Nat → Nat) (L : Lang),
+      RAM.InputFits w k → (∀ n, 2 ≤ t n) →
+      (∀ g ∈ [w,t], ConstructibleIn g fun n => n + extra t n) →
+      R.Decides w k L t → L ∈ ATIME (target a w t)) := by
+  intro h
+  obtain ⟨a,inc⟩ := h latch Maps.uniform
+  apply no_alternating (target a width (fun _ => 2))
+  refine inc width (packing diagonal) (fun _ => 2) (byLength diagonal) (fits diagonal)
+     (fun _ => Nat.le_refl _) ?_ (arbitrary_length diagonal _)
+  intro g hg
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at hg
+  rcases hg with rfl|rfl
+  · obtain ⟨M,c,out⟩ := hw
+    refine ⟨M,c,fun n => Numbering.persists (out n) ?_⟩
+    exact Nat.add_le_add_right (Nat.mul_le_mul_left c (Nat.le_add_right ..)) c
+  · exact time_two _
+
+#print axioms time_two
+#print axioms altered_fails
+end SizeDepth.Independent

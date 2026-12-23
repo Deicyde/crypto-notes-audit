@@ -1,0 +1,89 @@
+namespace SizeDepth.Reduction
+open Complexity
+variable {V I W : Type}
+@@SPELL@@
+@@KIND@@
+
+-- No order or spelling of the alphabet is needed. These two operations
+-- abstract just the finite enumeration and the names in the imported code.
+class Alphabet (J : Type) where
+  bits : List J
+  complete : ∀ b : J, b ∈ bits
+  name : Nat → Fin 4 × J → Binary Nat
+def allOf (J : Type) [Alphabet J] : List J := Alphabet.bits
+def variableOf [Alphabet I] (j : Nat) (b : Fin 4 × I) : Binary Nat := Alphabet.name j b
+variable (I) [Alphabet I]
+@@COLUMNS@@
+
+omit [Alphabet I] in
+theorem spelled_length (name : V → I → W) (bits : List I) (qs : List (Bool × V)) :
+    (spellOut name bits qs).length = qs.length * bits.length := by
+  induction qs with
+  | nil => simp [spellOut]
+  | cons a l ih =>
+    simp only [spellOut, List.flatMap_cons, List.length_append, List.length_map,
+      List.length_cons, Nat.add_mul, Nat.one_mul] at *
+    omega
+
+theorem prefix_length (N : Nat) : (quantifiers I N).length = 4 * (N * (allOf I).length) := by
+  simp only [quantifiers, List.flatMap_cons, List.flatMap_nil, List.length_append,
+    List.length_nil, column, spelled_length, List.length_map, List.length_range]
+  omega
+
+theorem nonempty_bits {R : Type} [Nonempty R] (letter : (I → Bool) → Bool × R)
+    (onto : ∀ r, ∃ u, letter u = r) : 1 ≤ (allOf I).length := by
+  obtain ⟨r⟩ := (inferInstance : Nonempty R)
+  obtain ⟨u, hu⟩ := onto (false, r)
+  obtain ⟨v, hv⟩ := onto (true, r)
+  apply Nat.zero_lt_of_ne_zero
+  intro zero
+  have eq : u = v := by
+    funext i
+    have hm : i ∈ allOf I := Alphabet.complete i
+    rw [List.length_eq_zero_iff.mp zero] at hm
+    contradiction
+  rw [eq, hv] at hu
+  cases hu
+
+theorem tree_positive (t : Tree) : 0 < t.word.length := by
+  cases t <;> simp [Tree.word]
+
+theorem list_min {α : Type} [Coded α] (l : List α) :
+    2 * l.length + 1 ≤ (encode l).length := by
+  induction l with
+  | nil => exact Nat.le_refl 1
+  | cons a as ih =>
+    change 2 * (as.length + 1) + 1 ≤ (true :: (encode a ++ encode as)).length
+    have ha : 0 < (encode a).length := tree_positive _
+    rw [List.length_cons, List.length_append]
+    omega
+
+-- The alphabet actually supplied has a Boolean first component, so even
+-- if the existential chooses an arbitrary encoding, the list is nonempty.
+-- Any matrix and any encoding of binary names give the same lower bound.
+variable [Coded (Binary Nat)]
+theorem construction_floor {R : Type} [Nonempty R] (letter : (I → Bool) → Bool × R)
+    (onto : ∀ r, ∃ u, letter u = r)
+    (n t c log : Nat) (long : n ≤ t) {M : Type} [Coded M] (matrix : M) :
+    let r := (c + 1) * (t + 1)
+    let N := (r + 1) * (log + 1 + 1) + 2 * (r + 1)
+    32 * (n + 2) + 3 ≤ (encode (quantifiers I N, matrix)).length := by
+  intro r N
+  have hr : n + 1 ≤ r := Nat.le_trans (Nat.succ_le_succ long)
+    (Nat.le_mul_of_pos_left _ (Nat.succ_pos _))
+  have rows : 4 * (n + 2) ≤ N := by
+    have h : (r + 1) * 2 ≤ (r + 1) * (log + 1 + 1) := Nat.mul_le_mul_left _ (by omega)
+    unfold N
+    omega
+  have bits := Nat.le_mul_of_pos_right N (nonempty_bits I letter onto)
+  have bound := list_min (quantifiers I N)
+  rw [prefix_length] at bound
+  have hm : 0 < (encode matrix).length := tree_positive _
+  change _ ≤ (true :: (encode (quantifiers I N) ++ encode matrix)).length
+  rw [List.length_cons, List.length_append]
+  omega
+
+#print axioms prefix_length
+#print axioms nonempty_bits
+#print axioms construction_floor
+end SizeDepth.Reduction

@@ -1,0 +1,190 @@
+notation "ℤ" => Int
+def Function.update {α β : Type} [DecidableEq α] (f : α → β) (x : α) (v : β) : α → β :=
+  fun y => if y = x then v else f y
+-- Finset.range and the Nat sum in initialMemory, without Mathlib.
+abbrev Finset.range := List.range
+macro "∑ " i:ident " ∈ " r:term ", " p:term : term => `(List.sum (List.map (fun $i => $p) $r))
+
+namespace Complexity
+abbrev Set (α : Type) := α → Prop
+instance {α : Type} : Membership α (Set α) := ⟨fun S x => S x⟩
+macro "{" a:ident " | " p:term "}" : term => `(fun $a => $p)
+@@LANG@@
+@@DTIME@@
+@@COMPUTES@@
+end Complexity
+
+namespace SizeDepth
+open Complexity Numbering
+@@ALTERNATING@@
+@@NUMBERING@@
+@@FORMULAS@@
+@@CONSTRUCT@@
+@@RAM@@
+@@RUN@@
+end RAM
+
+def width (n : Nat) := 2 * n.log2 + 2
+
+-- Check the exact width used in both upstream guard theorems.
+theorem textbook_width : width = (let b : Nat := 2; @@WIDTH@@) := rfl
+#print axioms textbook_width
+
+open Classical in
+noncomputable def packing (A : Nat → Prop) (n : Nat) := if A n then 1 else 2
+
+theorem fits (A : Nat → Prop) : RAM.InputFits width (packing A) := by
+  intro n
+  have w : n.log2 + 1 ≤ width n := by unfold width; omega
+  have enough : n < 2 ^ width n := Nat.lt_of_lt_of_le Nat.lt_log2_self (Nat.pow_le_pow_right Nat.two_pos w)
+  have hk : 1 ≤ packing A n ∧ packing A n ≤ 2 := by unfold packing; split <;> omega
+  have two : 2 ≤ width n := by unfold width; omega
+  exact ⟨hk.1, Nat.le_trans hk.2 two, Nat.le_trans (by omega : n ≤ 2 ^ width n - 1)
+    (Nat.le_mul_of_pos_left _ hk.1)⟩
+
+-- The sole use of k is the least significant bit of the start state.
+def bitWord (w : Nat) (b : Bool) : Word w := ⟨Fin.ofNat _ b.toNat⟩
+
+theorem bit_value (w : Nat) (b : Bool) :
+    (bitWord w b).val.val = (decide (0 < w) && b).toNat := by
+  cases w with
+  | zero => cases b <;> rfl
+  | succ w =>
+    have pos := Nat.one_lt_two_pow (Nat.succ_ne_zero w)
+    change b.toNat % 2 ^ (w+1) = _
+    rw [Nat.mod_eq_of_lt (by cases b <;> simp <;> omega)]
+    simp
+
+def latch : RAM where
+  start w _ k := bitWord w (k.testBit 0)
+  readAddress _ := bitWord _ false
+  writeAddress _ := bitWord _ false
+  writeData _ := bitWord _ false
+  next s _ := bitWord _ (s.val.val.testBit 0)
+
+theorem stable (w k : Nat) (x : List Bool) (t : Nat) :
+    (latch.run w k x t).1.val.val = (decide (0 < w) && k.testBit 0).toNat := by
+  induction t with
+  | zero => exact bit_value w _
+  | succ t ih =>
+    change (bitWord w ((latch.run w k x t).1.val.val.testBit 0)).val.val = _
+    rw [ih,bit_value]
+    cases decide (0 < w) <;> cases k.testBit 0 <;> rfl
+
+def byLength (A : Nat → Prop) : Lang := fun x => A x.length
+
+theorem arbitrary_length (A : Nat → Prop) (T : Nat → Nat) :
+    latch.Decides width (packing A) (byLength A) T := by
+  refine ⟨0, fun x t _ => ?_⟩
+  have hw : 0 < width x.length := by unfold width; omega
+  rw [stable, decide_eq_true hw, Bool.true_and]
+  change (Nat.testBit (packing A x.length) 0).toNat % 2 = 1 ↔ A x.length
+  unfold packing
+  split <;> simp_all [Nat.testBit_zero]
+
+-- Use three disjoint classes of lengths to diagonalize against packing
+-- constructors, deterministic deciders and alternating deciders.
+def constructors (n : Nat) : Prop :=
+  ∃ M : TuringMachine, 3 * index M = n ∧ ∃ t, M.Outputs (encode (testSize n)) (encode (Binary.mk (1 : Nat))) t
+
+def deterministic (n : Nat) : Prop :=
+  ∃ M : TuringMachine, 3 * index M + 1 = n ∧ ∃ t, M.Outputs (test n) [true] t
+
+def alternating (n : Nat) : Prop :=
+  ∃ Z : AlternatingMachine, 3 * number Z + 2 = n ∧ Z.Accepts (test n) Z.initial
+
+def selected (i : Nat) : Prop := ¬ (constructors i ∨ deterministic i ∨ alternating i)
+def diagonal (n : Nat) : Prop := ∃ i, testSize i = n ∧ selected i
+
+theorem at_size (i : Nat) : diagonal (testSize i) ↔ selected i := by
+  constructor
+  · rintro ⟨j,h,sel⟩
+    obtain rfl := testSize_inj h
+    exact sel
+  · exact fun sel => ⟨i, rfl, sel⟩
+
+theorem test_iff (i : Nat) : test i ∈ byLength diagonal ↔ selected i := at_size i
+
+theorem no_constructor (T : Nat → Nat) : ¬ ConstructibleIn (packing diagonal) T := by
+  rintro ⟨M,c,computes⟩
+  let n := 3 * index M
+  have out := computes (testSize n)
+  dsimp only at out
+  by_cases h : selected n
+  · have hk : packing diagonal (testSize n) = 1 := by simp [packing,at_size,h]
+    rw [hk] at out
+    exact h (.inl ⟨M, rfl, _, out⟩)
+  · have hk : packing diagonal (testSize n) = 2 := by simp [packing,at_size,h]
+    rw [hk] at out
+    unfold selected at h
+    rcases Classical.byContradiction h with ⟨N,same,t,yes⟩|⟨_,wrong,_⟩|⟨_,wrong,_⟩
+    · have : N = M := index_inj (by unfold n at same; omega)
+      subst N
+      have bad : Binary.mk (1 : Nat) = Binary.mk 2 := enc_injective (Tree.word_injective (unique yes out))
+      cases bad
+    · unfold n at wrong; omega
+    · unfold n at wrong; omega
+
+theorem no_decider (T : Nat → Nat) : byLength diagonal ∉ DTIME T := by
+  classical
+  rintro ⟨M,c,computes⟩
+  let n := 3 * index M + 1
+  let x := test n
+  have hx : x ∈ byLength diagonal ↔ selected n := test_iff n
+  have out := computes x
+  by_cases h : selected n
+  · rw [decide_eq_true (hx.mpr h)] at out
+    exact h (.inr <| .inl ⟨M, rfl, _, out⟩)
+  · have hn : x ∉ byLength diagonal := fun yes => h (hx.mp yes)
+    rw [decide_eq_false hn] at out
+    unfold selected at h
+    rcases Classical.byContradiction h with ⟨_,wrong,_⟩|⟨N,same,t,yes⟩|⟨_,wrong,_⟩
+    · unfold n at wrong; omega
+    · have : N = M := index_inj (by unfold n at same; omega)
+      subst N
+      have bad : [true] = [false] := unique yes out
+      cases bad
+    · unfold n at wrong; omega
+
+theorem no_alternating (T : Nat → Nat) : byLength diagonal ∉ ATIME T := by
+  rintro ⟨Z,c,computes⟩
+  let n := 3 * number Z + 2
+  let x := test n
+  have hx : x ∈ byLength diagonal ↔ selected n := test_iff n
+  have agree := (computes x).2.trans hx
+  by_cases h : selected n
+  · exact h (.inr <| .inr ⟨Z, rfl, agree.mpr h⟩)
+  · unfold selected at h
+    rcases Classical.byContradiction h with ⟨_,wrong,_⟩|⟨_,wrong,_⟩|⟨Y,same,yes⟩
+    · unfold n at wrong; omega
+    · unfold n at wrong; omega
+    · have : Y = Z := number_inj (by unfold n at same; omega)
+      subst Y
+      exact (agree.mp yes) (.inr <| .inr ⟨Z, rfl, yes⟩)
+
+theorem misses_QBF_at_every_sample (i : Nat) :
+    ∃ φ : QuantifiedFormula, φ.IsClosed ∧ (encode φ).length = testSize i ∧
+      ¬ (encode φ ∈ byLength diagonal ↔ encode φ ∈ QBF) := by
+  obtain ⟨cy,cn,yes,no,len⟩ := sample_shape i
+  by_cases h : diagonal (testSize i)
+  · refine ⟨sample true i,cn,len,fun eq => no (eq.mp ?_)⟩
+    show diagonal (encode (sample true i)).length
+    rw [len]
+    exact h
+  · exact ⟨sample false i,cy,rfl,fun eq => h (eq.mpr yes)⟩
+
+theorem separation :
+    ∃ (k : Nat → Nat) (L : Lang), RAM.InputFits width k ∧
+      (∀ T, latch.Decides width k L T) ∧
+      (∀ T, ¬ ConstructibleIn k T) ∧ (∀ T, L ∉ DTIME T) ∧ (∀ T, L ∉ ATIME T) :=
+  ⟨packing diagonal, byLength diagonal, fits diagonal, arbitrary_length diagonal,
+    no_constructor, no_decider, no_alternating⟩
+
+#print axioms fits
+#print axioms arbitrary_length
+#print axioms no_constructor
+#print axioms no_decider
+#print axioms no_alternating
+#print axioms misses_QBF_at_every_sample
+#print axioms separation
+end SizeDepth

@@ -1,6 +1,6 @@
 # Findings index
 
-**72 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
+**73 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
 
 The count includes disclosed choices, differences in wording, out-of-domain examples and test reporting. A single cause gets one row even when several records or papers illustrate it. The deeper checks for notes 159, 172 and 178 and the clause-table theorem recount update existing entries. Rows 32, 33, 45, 46 and 70 demonstrate reporting behavior on synthetic data. The [degree check in note 217](theorem-examples/README.md#note-217--a-distinction-about-degree) confirms a distinction the specification already makes and is excluded.
 
@@ -54,7 +54,7 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 44 | [14](note-014/readings/README.md#the-random-sample-used-earlier-tables) | Reproducibility | After the disclosed corrections, 19 of 400 sampled entries no longer match a document, clause and kind in the published tables. |
 | 45 | [14](note-014/verdicts/README.md#logging-changes-the-final-count) | Synthetic example | Turning on detailed logging moves a simulated compilation failure into the explained count because two edits share one reporting key. |
 | 46 | [14](note-014/verdicts/README.md#a-proof-failure-can-replace-a-timeout) | Synthetic example | The runner classifies a simulated proof failure as `theorem` after ten timeouts, without reaching a later failing input. |
-| 47 | [160](scope-checks/README.md#note-160) | Omission | Lemma 9.2 omits the minimum output length. A five-state machine can satisfy the formal conclusion with only three or five output bits for arbitrarily long inputs. |
+| 47 | [160](scope-checks/README.md#note-160) | Omission | Lemma 9.2 omits the minimum output length. A five-state machine can satisfy the formal conclusion with only three or five output bits for arbitrarily long inputs. [The actual construction meets the length floor.](note-160/README.md#follow-up-on-finding-47) |
 | 48 | [185](scope-checks/README.md#note-185) | Construction | The 255 replacement terms can all read the original bit. Repeated names also let a 510-position equation reduce to two effective bits. |
 | 49 | [195](scope-checks/README.md#note-195) | Representation | The bound on weights includes pairs with no edge, even though rank and local comparisons ignore them. See the [three-vertex check](additional-checks/Graph-covers.md#a-label-on-a-missing-edge-changes-boundedness). |
 | 50 | [14](note-014/metrics/README.md#a-percentage-rounds-up) | Counting error | Rounding 124 of 634 matching lines to 20% raises the number of qualifying second texts from 14 to 15. |
@@ -80,3 +80,4 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 70 | [17–18 · Checker](goldreich-verification/README.md#finding-70--what-does-a-pass-line-establish) | Synthetic example | In a one-group arithmetic project, the checker printed four `PASS` lines and `DONE bad=0` before rejecting an unused statement. Checking the named group alone skipped that final coverage check. [Scoped verdict and repaired example.](goldreich-repairs/README.md#repairing-the-test-case) |
 | 71 | [174](note-174/README.md) | Disclosed scope | With unrestricted variable names, no time bound in the literal count alone suffices for the output-length requirement of Theorem 11.7. Lean charges for every input bit. |
 | 72 | [220](note-220/README.md) | Wording | With two spares, the hidden coins disagree with probability 1/(2ᵐ+1). The difference remains measurable after discarding the labels. The proof only needs entropy estimates. |
+| 73 | [160](note-160/README.md) | Theorem scope | The introduction omits a condition on input bits per cell. Without it the general simulation fails even at constant time. Both numbered theorems require it. |

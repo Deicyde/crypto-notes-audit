@@ -1,0 +1,74 @@
+open ProofSystems
+
+def Set.image {α β : Type} (f : α → β) (S : Set α) : Set β := fun y => ∃ x, S x ∧ f x = y
+infixl:80 " '' " => Set.image
+macro "{" a:ident " : " t:term " | " p:term "}" : term => `(fun $a : $t => $p)
+
+section
+@@QBF@@
+
+-- The two prefixes exchange ∃ and ∀. Each matrix has at least one copy of
+-- the positive unit clause on variable 0. Variable 1 is unused.
+def qs (b : Bool) : List (Bool × Binary Nat) := [(b,⟨0⟩),(!b,⟨1⟩)]
+def unitClause : Clause (Binary Nat) := [(⟨0⟩,true)]
+def sample (b : Bool) (i : Nat) : QuantifiedFormula :=
+  (qs b, List.replicate (i + 1) unitClause)
+
+theorem closed (b : Bool) (i : Nat) : (sample b i).IsClosed := by
+  simp [QuantifiedFormula.IsClosed, sample, qs, unitClause, List.mem_replicate]
+
+theorem truth (b : Bool) (i : Nat) :
+    QuantifiedFormula.Holds (sample b i).2 (sample b i).1 (fun _ => false) ↔ b = false := by
+  cases b <;> simp [sample, qs, QuantifiedFormula.Holds, CNF.Holds, Clause.Holds, List.mem_replicate,
+    Function.update, unitClause]
+
+theorem answers (b : Bool) (i : Nat) : encode (sample b i) ∈ QBF ↔ b = false := by
+  constructor
+  · rintro ⟨φ, h, e⟩
+    obtain rfl : φ = sample b i := enc_injective (Tree.word_injective e)
+    exact (truth b i).mp h.2
+  · intro hb
+    exact ⟨_, ⟨closed b i, (truth b i).mpr hb⟩, rfl⟩
+
+def test (i : Nat) := encode (sample false i)
+def testSize (i : Nat) := (test i).length
+
+theorem cons_length {A : Type} [Coded A] (a : A) (l : List A) :
+    (encode (a :: l)).length = (encode a).length + (encode l).length + 1 := by
+  change (true :: (encode a ++ encode l)).length = _
+  rw [List.length_cons, List.length_append]
+
+theorem pair_length {A B : Type} [Coded A] [Coded B] (a : A) (b : B) :
+    (encode (a,b)).length = (encode a).length + (encode b).length + 1 := by
+  change (true :: (encode a ++ encode b)).length = _
+  rw [List.length_cons, List.length_append]
+
+theorem equal_sizes (i : Nat) : (encode (sample true i)).length = testSize i := by
+  simp only [testSize, test, sample, qs, pair_length, cons_length, Bool.not_true, Bool.not_false]
+  omega
+
+theorem sample_shape (i : Nat) :
+    (sample false i).IsClosed ∧ (sample true i).IsClosed ∧
+    encode (sample false i) ∈ QBF ∧ encode (sample true i) ∉ QBF ∧
+    (encode (sample true i)).length = testSize i :=
+  ⟨closed _ _, closed _ _, (answers _ _).mpr rfl, (fun h => nomatch (answers true i).mp h), equal_sizes i⟩
+
+theorem grows (i : Nat) : testSize i < testSize (i+1) := by
+  simp only [testSize, test, sample, pair_length]
+  have e : List.replicate (i+1+1) unitClause = unitClause :: List.replicate (i+1) unitClause := List.replicate_succ
+  rw [e, cons_length]
+  omega
+
+theorem testSize_inj : Function.Injective testSize := by
+  have strict {i j : Nat} (h : i < j) : testSize i < testSize j := by
+    induction h with
+    | refl => exact grows _
+    | step _ ih => exact Nat.lt_trans ih (grows _)
+  intro i j h
+  cases Nat.lt_trichotomy i j with
+  | inl a => exact False.elim (Nat.ne_of_lt (strict a) h)
+  | inr b => exact b.resolve_right (fun a => Nat.ne_of_lt (strict a) h.symm)
+
+#print axioms sample_shape
+#print axioms testSize_inj
+end

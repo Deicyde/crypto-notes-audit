@@ -1,0 +1,147 @@
+namespace Numbering
+open Complexity
+
+def pair (x y : Nat) := (x+y) * (x+y) + x
+
+theorem pair_lt {a b c d : Nat} (h : a+b < c+d) : pair a b < pair c d := by
+  have h' := Nat.mul_self_le_mul_self (show a+b+1 ≤ c+d from h)
+  rw [Nat.add_mul (a+b) 1, Nat.mul_add (a+b) (a+b) 1, Nat.one_mul, Nat.mul_one] at h'
+  unfold pair
+  omega
+
+theorem pair_eq {a b c d : Nat} (h : pair a b = pair c d) : a = c ∧ b = d := by
+  have h₁ : ¬ a+b < c+d := fun lt => (Nat.ne_of_lt (pair_lt lt)) h
+  have h₂ : ¬ c+d < a+b := fun lt => (Nat.ne_of_lt (pair_lt lt)) h.symm
+  have s : a+b = c+d := by omega
+  unfold pair at h
+  rw [s] at h
+  omega
+
+variable {A : Type} (e : A → Nat)
+
+def vector : (n : Nat) → (Fin n → A) → Nat
+  | 0, _ => 0
+  | n+1, f => pair (e (f 0)) (vector n fun i => f i.succ)
+
+theorem vector_inj (he : Function.Injective e) (n : Nat) : Function.Injective (vector e n) := by
+  induction n with
+  | zero => intro f g _; funext i; exact Fin.elim0 i
+  | succ n ih =>
+    intro f g h
+    rw [vector,vector] at h
+    obtain ⟨a,b⟩ := pair_eq h
+    funext i
+    exact Fin.cases (he a) (fun j => congrFun (ih b) j) i
+
+def three (f : Option Bool → A) : Nat :=
+  pair (e (f none)) (pair (e (f (some false))) (e (f (some true))))
+
+theorem three_inj (he : Function.Injective e) : Function.Injective (three e) := by
+  intro f g h
+  obtain ⟨a,b⟩ := pair_eq h
+  obtain ⟨b,c⟩ := pair_eq b
+  funext x
+  rcases x with _|(_|_)
+  · exact he a
+  · exact he b
+  · exact he c
+
+def table : (n : Nat) → ((Fin n → Option Bool) → A) → Nat
+  | 0, f => e (f Fin.elim0)
+  | n+1, f => three (table n) (fun a rest => f (Fin.cases a rest))
+
+theorem table_inj (he : Function.Injective e) (n : Nat) : Function.Injective (table e n) := by
+  induction n with
+  | zero =>
+    intro f g h
+    rw [table,table] at h
+    funext v
+    have hv : v = Fin.elim0 := by funext j; exact Fin.elim0 j
+    rw [hv]
+    exact he h
+  | succ n ih =>
+    intro f g h
+    rw [table,table] at h
+    have eq := three_inj _ ih h
+    funext v
+    have hv : Fin.cases (motive := fun _ => Option Bool) (v 0) (fun i => v i.succ) = v := by
+      funext j
+      exact Fin.cases (Fin.cases_zero) (fun i => Fin.cases_succ i) j
+    have := congrFun (congrFun eq (v 0)) (fun i => v i.succ)
+    rw [hv] at this
+    exact this
+
+def cell : Option Bool → Nat
+  | none => 0
+  | some false => 1
+  | some true => 2
+
+def move : Move → Nat
+  | .left => 0
+  | .stay => 1
+  | .right => 2
+
+theorem cell_inj : Function.Injective cell := by
+  rintro (_|(_|_)) (_|(_|_)) h <;> simp_all [cell]
+
+theorem move_inj : Function.Injective move := by
+  intro x y
+  cases x <;> cases y <;> simp [move]
+
+def state {s : Nat} : Option (Fin s) → Nat
+  | none => 0
+  | some q => q.val + 1
+
+theorem state_inj {s : Nat} : Function.Injective (@state s) := by
+  rintro (_|a) (_|b) h <;> simp_all [state]
+  exact Fin.ext h
+
+def action {s t : Nat} (a : TuringMachine.Action s t) := pair (state a.next) (pair (move a.inputMove)
+  (pair (vector cell t a.write) (pair (vector move t a.move) (cell a.print))))
+
+theorem action_inj {s t : Nat} : Function.Injective (@action s t) := by
+  rintro ⟨q,x,a,b,c⟩ ⟨q',x',a',b',c'⟩ h
+  obtain ⟨u,v⟩ := pair_eq h
+  obtain ⟨w,v⟩ := pair_eq v
+  obtain ⟨y,v⟩ := pair_eq v
+  obtain ⟨z,v⟩ := pair_eq v
+  have hq : q = q' := state_inj u
+  have hx : x = x' := move_inj w
+  have ha : a = a' := vector_inj _ cell_inj t y
+  have hb : b = b' := vector_inj _ move_inj t z
+  have hc : c = c' := cell_inj v
+  rw [hq,hx,ha,hb,hc]
+
+def index (M : TuringMachine) := pair M.states (pair M.tapes (pair M.start.val
+  (vector (three (table (@action M.states M.tapes) M.tapes)) M.states M.action)))
+
+theorem index_inj : Function.Injective index := by
+  rintro ⟨s,t,q,f⟩ ⟨s',t',q',f'⟩ h
+  obtain ⟨hs, ht⟩ := pair_eq h
+  change s = s' at hs
+  subst s'
+  obtain ⟨ht, h⟩ := pair_eq ht
+  change t = t' at ht
+  subst t'
+  obtain ⟨hq, hf⟩ := pair_eq h
+  have hq : q = q' := Fin.ext hq
+  have hf : f = f' := vector_inj _ (three_inj _ (table_inj _ action_inj t)) s hf
+  rw [hq,hf]
+
+theorem persists {M : TuringMachine} {x y : List Bool} {t u : Nat}
+    (h : M.Outputs x y t) (late : t ≤ u) : M.Outputs x y u := by
+  induction late with
+  | refl => exact h
+  | @step u _ ih =>
+    have same : M.run x (u+1) = M.run x u := by
+      rw [TuringMachine.run, TuringMachine.step, ih.1]
+    exact ⟨by rw [same]; exact ih.1, by rw [same]; exact ih.2⟩
+
+theorem unique {M : TuringMachine} {x y z : List Bool} {t u : Nat}
+    (hy : M.Outputs x y t) (hz : M.Outputs x z u) : y = z := by
+  cases Nat.le_total t u with
+  | inl h => exact (persists hy h).2.symm.trans hz.2
+  | inr h => exact hy.2.symm.trans (persists hz h).2
+
+#print axioms index_inj
+end Numbering

@@ -1,0 +1,3 @@
+'SizeDepth.Reduction.prefix_length' depends on axioms: [propext, Quot.sound]
+'SizeDepth.Reduction.nonempty_bits' depends on axioms: [Quot.sound]
+'SizeDepth.Reduction.construction_floor' depends on axioms: [propext, Quot.sound]
