@@ -1,0 +1,11 @@
+n=4 k=2 m=16 q=c=1. Profiles checked: 15625
+Unsatisfiable profiles by distinct support count: {6: 48}
+P(unsatisfiable and sparse), canonical: 2279105465/292162779488452608
+P(unsatisfiable and sparse), ordered:   2279105465/299174686196175470592
+Ratio: 1024
+n=256 k=2 m=4097 q=c=1. (variables, raw maximum, distinct rows, degree, overlap)
+Before: (256, 33, 4096, 32, 1)
+After:  (256, 33, 4097, 33, 2)
+Core clauses: [(-1, 33), (-33, 2), (-2, 34), (-34, -1), (1, 35), (-35, 3), (-3, 36), (-36, 1)]
+Shared depth-one refutation. Lines, symbols, distinct subformulas: 17 58 29
+Quadratic design counts checked for k=32,64,128,256,512 and c=1,3,4.

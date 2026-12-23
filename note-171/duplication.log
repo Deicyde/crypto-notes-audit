@@ -1,0 +1,9 @@
+n=k=2, m=8: total draws 16777216 unsatisfiable 10450944
+Unsatisfiable and no short refutation: formal 0, distinct hypotheses 5103/8192
+k=2, n=4, m=16, elimination proof lines=7, symbols=30
+k=3, n=8, m=64, elimination proof lines=15, symbols=122
+k=4, n=16, m=256, elimination proof lines=31, symbols=386
+k=6, n=64, m=4096, elimination proof lines=127, symbols=2770
+k=8, n=256, m=65536, elimination proof lines=511, symbols=16146
+k=10, n=1024, m=1048576, elimination proof lines=2047, symbols=85010
+k=12, n=4096, m=16777216, elimination proof lines=8191, symbols=421906

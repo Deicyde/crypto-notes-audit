@@ -1,6 +1,6 @@
 # Findings index
 
-**82 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
+**83 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
 
 The count includes disclosed choices, differences in wording, out-of-domain examples and test reporting. A single cause gets one row even when several records or papers illustrate it. The deeper checks for notes 159, 172 and 178 and the clause-table theorem recount update existing entries. Rows 32, 33, 45, 46 and 70 demonstrate reporting behavior on synthetic data. The [degree check in note 217](theorem-examples/README.md#note-217--a-distinction-about-degree) confirms a distinction the specification already makes and is excluded.
 
@@ -15,7 +15,7 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 5 | [Standards](Specification-review.md#5-the-standards-index-counts-some-definitions-as-theorems) | Reporting | The index counts definitions as theorems and misses [72 theorem references](follow-up/Further-review.md#3-the-standards-index-drops-72-theorem-references-across-15-documents). |
 | 6 | [142](Specification-review.md#other-places-where-the-exact-wording-matters) | Boundary | At dimension zero a point passes the sphere homology check and a two-point sphere fails. [The four-dimensional reduction survives even with trivial finite quotients.](proof-scope/Promises.md) |
 | 7 | [154](Specification-review.md#other-places-where-the-exact-wording-matters) | Wording | The summary drops the evenness condition retained by the theorem. [The odd-order exception has a one-dimensional infeasible formulation.](formula-matching/Witness.md) |
-| 8 | [171](Specification-review.md#other-places-where-the-exact-wording-matters) | Convention | Degree and overlap count distinct ordered clauses. Reordering one copy can change both tests. |
+| 8 | [171](Specification-review.md#other-places-where-the-exact-wording-matters) | Convention | Degree and overlap count distinct ordered clauses. Reordering one copy can change both tests. [The intermediate probability can change by a factor of 1,024 while every refutation stays identical.](note-171/Order.md) |
 | 9 | [184](Specification-review.md#other-places-where-the-exact-wording-matters) | Wording | Interpolation can query the target location. The [verifier example](theorem-examples/README.md#note-184--eight-zero-weight-slots-use-a-different-address) also repeats addresses. |
 | 10 | [203](Specification-review.md#other-places-where-the-exact-wording-matters) | Boundary | Regularity alone does not ensure that the designated vertices capture every incidence. |
 | 11 | [211](Specification-review.md#other-places-where-the-exact-wording-matters) | Boundary | The rank functions can both return zero for a nonzero unary identity. The theorem guards arity. |
@@ -90,3 +90,4 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 80 | [166](model-quantifiers/Starts.md) | Scope | The specified alphabet needs its branching letter. Replacing it with a different branching matrix preserves the same lower bound. With a single start the exact one-way minimum rises from h to h + 1. |
 | 81 | [167](model-quantifiers/Sizes.md) | Size convention | The overview counts equations, the paper counts equations plus unknowns and the Lean bound allows at most N atoms. Passive rows bridge the exact sizes. The exponent becomes a ninth root for the table encoding. |
 | 82 | [153](formula-matching/Active.md) | Wording | A negative graph can reveal the active block even when half the blocks are marked. A monotone circuit can certify the location. The formal approximation allows rare exceptions. |
+| 83 | [171](note-171/Repetitions.md) | Proof convention | Lean permits repeating a literal in a hypothesis. Forbidding repetitions changes a finite probability from 0 to 5,103/8,192 for one fixed system. Both eventual lower bounds survive. |

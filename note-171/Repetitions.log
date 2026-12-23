@@ -1,0 +1,3 @@
+'RepeatAudit.refutation' depends on axioms: [propext]
+'RepeatAudit.size_and_depth' depends on axioms: [propext]
+'RepeatAudit.no_strict_refutation' depends on axioms: [propext, Quot.sound]

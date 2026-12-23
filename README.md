@@ -2,11 +2,17 @@
 
 An independent, AI-assisted review of the Lean specifications in [anthropics/crypto-notes at `a9d52cd`](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9), dated December 22, 2026. The review asks whether the formal statements capture what the papers and standards say.
 
-**[Browse all 82 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
+**[Browse all 83 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
 
 The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-clause-changes-size) accepts both one and 1,000 copies of a clause. The measured size rises from 3 to 3,000 literal occurrences. [Lean checks for finding 34](finding-34/README.md) show why this leaves the exponential proof lower bound intact. In [note 162](theorem-impact/162/README.md), the same length test takes one instruction in one model and is impossible at the same width in two other layouts. In [note 185](theorem-impact/185/README.md), a bound on repeated names shows how much of the graph can be removed while preserving the bisection gap. The index separates these examples from disclosed modeling choices, wording issues and test reporting. No main theorem has been disproved.
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
+
+## Which changes to a clause affect proof length?
+
+[Finding 8](note-171/Order.md) changes a sparsity test. Reordering the literals preserves every individual refutation. [Finding 83](note-171/Repetitions.md) changes which lines may be copied from an input clause. A checked five-line proof separates two conventions, and the distinction persists at growing clause widths. Both eventual lower bounds survive.
+
+[Reproduce the checks](note-171/README.md#reproduction) · [Download the evidence](Note-171.zip)
 
 ## How much do the majority and matching proofs establish?
 
