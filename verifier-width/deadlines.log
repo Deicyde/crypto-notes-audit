@@ -1,0 +1,8 @@
+Clock pairs checked: 139
+n=16, t=128, d=2, c=1, C=1, log*=4, m=32, W=32, signatures=((0, 16), (0, 19, 14, False))
+n=16, t=256, d=2, c=1, C=1, log*=4, m=64, W=32, signatures=((0, 16), (0, 19, 14, False))
+Memory first acceptance 197
+Memory (charged) first acceptance 198
+Library first acceptance 199
+Exceptional triples (n,d,c) in this sample: 8
+Finite endpoint checks including certificate constants 0, 1, 2, 7, 251: 119890

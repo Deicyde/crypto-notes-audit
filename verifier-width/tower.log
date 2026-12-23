@@ -1,0 +1,7 @@
+All n from 2 to 4096 rejected by the selector in both programs.
+j=32768, L=5, c=1, d=2. Source steps before the delay loop: 393410
+Source first acceptance = 2^65536 + 1 (only the delay loop was accelerated).
+Early deadline, t mod W = 1 floor(12 * (m mod W)/W) = 4 answer = 0 cost = 131143
+Late deadline, t mod W = 1 floor(12 * (m mod W)/W) = 4 answer = 1 cost = 131143
+Exact verifier runs including both endpoints: 13
+The residue bounds hold for all W+1 late deadlines at this size.

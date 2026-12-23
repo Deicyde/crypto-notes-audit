@@ -1,0 +1,3 @@
+'RamLinearTime.wideSpeedup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.wideInMemorySpeedup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.InMemory.Charged.speedupCounted' depends on axioms: [propext, Classical.choice, Quot.sound]

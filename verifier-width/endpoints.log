@@ -1,0 +1,8 @@
+Both selectors reject all lengths 2 through 4096.
+L=5, h=1, selected=True, exact source time n^2=True, deadlines=6
+L=5, h=2, selected=True, exact source time n^2=True, deadlines=8
+L=5, h=3, selected=True, exact source time n^2=True, deadlines=9
+L=5, h=4, selected=True, exact source time n^2=True, deadlines=10
+L=5, h=5, selected=True, exact source time n^2=True, deadlines=11
+L=5, h=6, selected=False, exact source time n^2=False, deadlines=12
+All three delay-loop exits take 6, 7 and 8 instructions respectively.

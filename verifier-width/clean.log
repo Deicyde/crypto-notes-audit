@@ -1,0 +1,4 @@
+all raw inputs of lengths 2..6: 50068, yes=2900, no=47168
+structured cases with repetitions: 36010, yes=31746, no=4264
+finding 19: original answer True ; image (1, 2, 7, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1, 2, 1, 0, 3, 0, 0, 4, 0, 0, 5, 0, 0, 6, 0)
+all images meet the clean promise; all answers match

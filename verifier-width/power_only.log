@@ -1,0 +1,9 @@
+Clock selectors reject all lengths from 2 through 4096 in all 7 variants.
+j=32768, lambda=32769, L=5, W=2^32769. All three source thresholds equal 2^65536+1.
+Every legal power-of-two deadline checked by exact residues, 32768 early and 1 late.
+Memory collision at T and 2T, both interfaces collide at a,b for C=0,1,2,3,7,101.
+Narrow library, t/T=1, t mod W=0, answer=0, cost=131145
+Narrow library, t/T=2, t mod W=0, answer=1, cost=131145
+Wide verifiers agree at seven integer deadlines for each of the three conventions.
+Last-word witnesses, 20790 verifier checks over all lengths 2..64 and all last entries.
+n=31, t=32, W=32. The differing last word is at index 32 and both library views agree.

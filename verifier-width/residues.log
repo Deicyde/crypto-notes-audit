@@ -1,0 +1,4 @@
+Synthetic log-star changes, L=5..60, all phases.
+75600 endpoints, 1232 earlier collisions, never more than one per phase.
+Actual tower residues, L=5..256, by modular exponentiation.
+Admissible endpoints 32713, excluded 173. First excluded (L,h): [(9, 2), (10, 4), (11, 4), (12, 2), (14, 7), (16, 8), (18, 5), (19, 12)]

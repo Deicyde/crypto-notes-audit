@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Findings 16 and 19 after repairing the statements
+
+The [guide](verifier-width/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Verifier-width.zip) includes the reports, check script, expected logs and hashes.
+
 ## Note 160 · General simulation and the QBF lower bound
 
 The [reproduction guide](note-160-layout/README.md#reproduction) covers the two executable packing rules, the five-instruction program and both stronger QBF results. The [runner](note-160-layout/replay.sh) checks all 16 modules against the [saved transcript](note-160-layout/expected.log).

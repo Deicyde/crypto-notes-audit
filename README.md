@@ -8,6 +8,12 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## Findings 16 and 19 after repairing the statements
+
+[Five Lean checks](verifier-width/README.md) cover argument fit, timing and automata with invalid IDs. [Either verifier can require the wider word](verifier-width/PowerOnly.md) if fit is dropped. A [sharp example](verifier-width/Endpoints.md) recognizes the final deadline using the array length after the time word wraps.
+
+[Reproduce the checks](verifier-width/README.md#reproduction) · [Download the evidence](Verifier-width.zip)
+
 ## Five instructions at one width, no polynomial time at the other
 
 [Two computable word widths](note-160-layout/README.md) differ by at most one bit and only at some powers of two. One lets a fixed program solve a constructed problem in five steps. The work lies in choosing the width. The ordinary width admits no polynomial-time solution.
