@@ -1,6 +1,6 @@
 # Findings index
 
-**85 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
+**86 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
 
 The count includes disclosed choices, differences in wording, out-of-domain examples and test reporting. A single cause gets one row even when several records or papers illustrate it. The deeper checks for notes 159, 172 and 178 and the clause-table theorem recount update existing entries. Rows 32, 33, 45, 46 and 70 demonstrate reporting behavior on synthetic data. The [degree check in note 217](theorem-examples/README.md#note-217--a-distinction-about-degree) confirms a distinction the specification already makes and is excluded.
 
@@ -95,3 +95,4 @@ The [decision-problem checks](decision-problems/README.md) for Notes 189 and 191
 | 83 | [171](note-171/Repetitions.md) | Proof convention | Lean permits repeating a literal in a hypothesis. Forbidding repetitions changes a finite probability from 0 to 5,103/8,192 for one fixed system. Both eventual lower bounds survive. |
 | 84 | [181](levels-and-shifts/Decision.md) | Representation | The identity conjugacy has a signed representative rejected at every lag on a four-vertex graph. A different representative passes. The existence theorem survives. |
 | 85 | [213](note-213/Climb.md) | Wording | Four identical bases modulo three show why a periodic product must be nonzero for the coverage argument. The paper and formal proof impose this condition. |
+| 86 | [156](note-156/README.md) | Disclosed strengthening | For one oracle the fixed-exponent circuit classes differ for every real k > 1. The maximum possible cost gap is attained. Both parts of Proposition 11.1 transfer. |
