@@ -1,0 +1,21 @@
+Checking all quotient bounds and strict flags J < H < G
+C2 x C2 x C2 x C2: 67 subgroups, 380 strict flags (0 shortest-order increases), 765 moved-element tests
+C2 x C4: 8 subgroups, 11 strict flags (2 shortest-order increases), 37 moved-element tests
+C4 x C4: 15 subgroups, 40 strict flags (13 shortest-order increases), 165 moved-element tests
+C2 x C4 x C8: 81 subgroups, 689 strict flags (92 shortest-order increases), 4285 moved-element tests
+C4 x C8: 22 subgroups, 86 strict flags (30 shortest-order increases), 533 moved-element tests
+C8 x C8: 37 subgroups, 213 strict flags (87 shortest-order increases), 1941 moved-element tests
+C3 x C3 x C3: 28 subgroups, 78 strict flags (0 shortest-order increases), 572 moved-element tests
+C3 x C9: 10 subgroups, 15 strict flags (3 shortest-order increases), 194 moved-element tests
+C9 x C9: 23 subgroups, 69 strict flags (21 shortest-order increases), 1544 moved-element tests
+C3 x C27: 14 subgroups, 33 strict flags (9 shortest-order increases), 896 moved-element tests
+C5 x C5: 8 subgroups, 6 strict flags (0 shortest-order increases), 144 moved-element tests
+C25: 3 subgroups, 1 strict flags (1 shortest-order increases), 44 moved-element tests
+Exhaustive minimal generating pools and all maximum-size deletions
+C2 x C2 x C2: 28 generating tuples up to order/sign, 266 original pools, 245 after deleting 1, all cover
+C4: 1 generating tuples up to order/sign, 1 original pools, 1 after deleting 3, all cover
+C8: 2 generating tuples up to order/sign, 15 original pools, 8 after deleting 7, all cover
+C9: 3 generating tuples up to order/sign, 153 original pools, 45 after deleting 8, all cover
+C3 x C3: 6 generating tuples up to order/sign, 85 original pools, 68 after deleting 2, all cover
+C2 x C4: 5 generating tuples up to order/sign, 140 original pools, 148 after deleting 3, all cover
+C4 x C4: 12 generating tuples up to order/sign, 2786 original pools, 1624 after deleting 3, all cover

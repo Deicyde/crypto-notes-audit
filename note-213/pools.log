@@ -1,0 +1,19 @@
+F3, coefficients of (X-1)^k at 0,1,2 for k=0,...,4: [(1, 0, 0), (2, 1, 0), (1, 1, 1), (0, 0, 0), (0, 0, 0)]
+Six copies of 1 give all of Z/4 and only {0,1} in F4
+Four copies with allowed coefficients {0,1,alpha} give all of F4
+Six copies of diag(2,1) modulo 4 cannot give (1,0)
+Odd-modulus lower-bound example misses (0,-1) for q=3,5,...,41
+Z/2 plane, 2 bases: 6 ordered invertible matrices, 3 up to column signs and order, 6 distinct pooled multisets
+  7 distinct one-deletion multisets all cover, 3/6 full-length candidates have nonzero coefficient
+  Every pool contains a nonzero full product. All its coefficients agree with the linear-form calculation.
+  All 45 reachable states checked, no gap, maximum 4 moves
+Z/3 plane, 4 bases: 48 ordered invertible matrices, 6 up to column signs and order, 85 distinct pooled multisets
+  80 distinct one-deletion multisets all cover, 18/35 full-length candidates have nonzero coefficient
+  Every pool contains a nonzero full product. All its coefficients agree with the linear-form calculation.
+  All 2431 reachable states checked, no gap, maximum 8 moves
+Z/4 plane, 6 bases: 96 ordered invertible matrices, 12 up to column signs and order, 2786 distinct pooled multisets
+  2520 distinct one-deletion multisets all cover, 192/462 full-length candidates have nonzero coefficient
+  Every pool contains a nonzero full product. All its coefficients agree with the linear-form calculation.
+  All 375043 reachable states checked, no gap, maximum 12 moves
+F2 line: reachable=[(0, 0), (0, 1)], feasible under ceiling 2=[(0, 0), (0, 1), (1, 2)], maximizing=(1, 2)
+After deleting one occurrence, singleton levels 0 through 100 all satisfy the climb rule

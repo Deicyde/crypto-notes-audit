@@ -1,0 +1,12 @@
+n=1 size=1 extras=0 total=1 point_limit=0 permanent_found=0 other_limit=0 eligible_missing=1
+n=1 size=2 extras=1 total=1 point_limit=0 permanent_found=1 other_limit=0 eligible_missing=0
+n=1 size=3 extras=2 total=1 point_limit=0 permanent_found=1 other_limit=0 eligible_missing=0
+n=2 size=4 extras=2 total=10 point_limit=2 permanent_found=7 other_limit=0 eligible_missing=1
+n=2 size=5 extras=3 total=20 point_limit=2 permanent_found=18 other_limit=0 eligible_missing=0
+n=2 size=6 extras=4 total=35 point_limit=2 permanent_found=33 other_limit=0 eligible_missing=0
+n=3 size=7 extras=4 total=1820 point_limit=344 permanent_found=1443 other_limit=24 eligible_missing=9
+n=3 size=8 extras=5 total=6188 point_limit=347 permanent_found=5757 other_limit=84 eligible_missing=0
+n=3 size=9 extras=6 total=18564 point_limit=347 permanent_found=18049 other_limit=168 eligible_missing=0
+n=4 size=10 extras=6 total=8145060 point_limit=723593 permanent_found=7378137 other_limit=42798 eligible_missing=532
+n=4 size=11 extras=7 total=53524680 point_limit=732215 permanent_found=52608813 other_limit=183652 eligible_missing=0
+n=4 size=12 extras=8 total=314457495 point_limit=732593 permanent_found=313215810 other_limit=509092 eligible_missing=0

@@ -1,0 +1,16 @@
+p=2 n=3 length=4 total=210 lower-codimension tests passed=119 missing top=0
+p=2 n=3 length=3 total=84 lower-codimension tests passed=28 missing top=0
+p=3 n=2 length=5 total=56 lower-codimension tests passed=40 missing top=0
+p=3 n=2 length=4 total=35 lower-codimension tests passed=19 missing top=1
+  one below the boundary: ((0, 1), (1, 0), (1, 1), (1, 2))
+p=3 n=3 length=9 total=293930 lower-codimension tests passed=259285 missing top=0
+p=3 n=3 length=8 total=125970 lower-codimension tests passed=97305 missing top=0
+p=3 n=3 length=7 total=50388 lower-codimension tests passed=26520 missing top=78
+  one below the boundary: ((0, 0, 1), (0, 1, 0), (0, 1, 1), (0, 1, 2), (1, 0, 0), (1, 0, 1), (1, 0, 2))
+F3 rank 4: 63180 projective unordered bases, all 3x3 permanents zero only for
+  ((0, 0, 1, 1), (0, 0, 1, 2), (1, 1, 0, 0), (1, 2, 0, 0))
+  ((0, 1, 0, 1), (0, 1, 0, 2), (1, 0, 1, 0), (1, 0, 2, 0))
+  ((0, 1, 1, 0), (0, 1, 2, 0), (1, 0, 0, 1), (1, 0, 0, 2))
+F3 rank 4: all nine ordered exceptional pairs pass
+F4 gap: nine lowest-source moves; direct extension zero; two expansion coefficients [1, 0]
+C4 x C2: 1624 nine-occurrence pools tested, all contain a full product of length four
