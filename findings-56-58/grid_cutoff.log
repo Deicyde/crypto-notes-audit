@@ -1,0 +1,14 @@
+Cutoff 2: 64 products give 64 evaluation tables.
+  Solutions: 64
+  Point 0: 16 values, 64 first-order values.
+  Point 1: 16 values, 64 first-order values.
+  Point 2: 16 values, 64 first-order values.
+  Point 3: 16 values, 64 first-order values.
+Cutoff 4: 1024 products give 256 evaluation tables.
+  Solutions: 16384
+  Point 0: 16 values, 256 first-order values.
+  Point 1: 16 values, 256 first-order values.
+  Point 2: 16 values, 256 first-order values.
+  Point 3: 16 values, 256 first-order values.
+At all four points, the smaller space alone meets both bounds.
+Every first-order value it gives also occurs in the larger space.

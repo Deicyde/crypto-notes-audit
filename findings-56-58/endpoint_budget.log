@@ -1,0 +1,13 @@
+Paper ideal cut and bias: 0.0801184 0.0000018
+Four lower bounds after kappa^2: 0.5000007979999968020000032 0.4999976980000092019999908 0.4599418981602324018397676 0.4599386981602452018397548
+Lean cut and bias after truncation: 0.080119600002 0.000002400001
+Proposition 7.1 margins: 0.000000399998 0.000007599999
+Lean route using Proposition 7.1: 0.12019762939453125
+Final margin on that route: 0.00000237060546875
+Direct pre-transfer coefficient: 0.120181800004
+Pair-only pre-transfer coefficient: 0.120181000003
+Theorem 6.4 finite-size term per vertex at 2^525000: < 10^-34
+Pair-only route succeeds at 0.120182 for N >= 2^525000.
+Pair-only route succeeds at 0.1202 for N >= 2^524802.
+Decrease each pair bound by 0.000006: cut bound 0.080131600002 and pair-only coefficient 0.120199000003
+Decrease each by 0.0000064: pair-only numerical test no longer suffices.

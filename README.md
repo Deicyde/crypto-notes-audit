@@ -8,6 +8,14 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## Do findings 56 and 58 change the main theorems?
+
+**Both results survive.** For [finding 56](findings-56-58/Rank.md), counting a smaller set of solutions recovers both conclusions of the paper's wider lemma. In the four-element example, 64 of 16,384 solutions already suffice.
+
+For [finding 58](findings-56-58/Transport58.md), the tests disagree on the actual first round for both colors. The [numerical replay](findings-56-58/numerical.log) checked the saved states and all four final rounded outputs. The [graph calculation](findings-56-58/Endpoints.md) shows that the two same-color estimates alone suffice for the 0.1202 N bound.
+
+[Reproduce the checks](findings-56-58/README.md#reproduction) · [Download the evidence](Findings-56-58.zip)
+
 ## What does the Goldreich proof establish?
 
 [Note 18](proof-followups/goldreich/README.md) proves that public-key encryption exists **if** a specific version of Goldreich’s function is hard to reverse. The printed Lean statement matches the source. [Finding 69](proof-followups/goldreich/Endpoint.md) explains why two parameter values omitted from an intermediate theorem do not change the headline result.

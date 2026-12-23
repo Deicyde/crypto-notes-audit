@@ -1,0 +1,45 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Bisection/Rule/Messages OK
+Bisection/Certificate/Kernel OK
+Bisection/Certificate/Packed OK
+Bisection/Certificate/Weights OK
+Bisection/Certificate/WeightTables OK
+Bisection/Certificate/Tables OK
+Bisection/Certificate/Program OK
+Bisection/Certificate/Loops OK
+Bisection/Certificate/LastStep OK
+Bisection/Run/Schedule OK
+Bisection/Run/RedStates OK
+Bisection/Run/BlueStates OK
+Bisection/Run/Final OK
+Bisection/Run/Checks OK
+Bisection/Run/Segments OK
+Bisection/Run/Numbers OK
+Bisection/Run/RedRounds OK
+Bisection/Run/BlueRounds OK
+Bisection/Run/RedSegments OK
+Bisection/Run/BlueSegments OK
+'Bisection.Certificate.zero_start' depends on axioms: [propext]
+'Bisection.Certificate.red_one' depends on axioms: [propext]
+'Bisection.Certificate.pinned_origin' depends on axioms: [propext]
+'Bisection.Certificate.schedule_ok' does not depend on any axioms
+'Bisection.Certificate.round_count' does not depend on any axioms
+'Bisection.Certificate.red_rounds' depends on axioms: [propext, Quot.sound]
+'Bisection.Certificate.blue_rounds' depends on axioms: [propext, Quot.sound]
+'Bisection.Certificate.red_corners' depends on axioms: [propext, Quot.sound]
+'Bisection.Certificate.red_middles' depends on axioms: [propext, Quot.sound]
+'Bisection.Certificate.blue_corners' depends on axioms: [propext, Quot.sound]
+'Bisection.Certificate.blue_middles' depends on axioms: [propext, Quot.sound]
+'Bisection.Certificate.redLast_eq' depends on axioms: [propext]
+'Bisection.Certificate.one_red' depends on axioms: [propext]
+'Bisection.Certificate.both_red' depends on axioms: [propext]
+'Bisection.Certificate.blueLast_eq' depends on axioms: [propext]
+'Bisection.Certificate.one_blue' depends on axioms: [propext]
+'Bisection.Certificate.both_blue' depends on axioms: [propext]
+'Bisection.Certificate.blue_start' depends on axioms: [propext]
+'Bisection.Certificate.blue_one' depends on axioms: [propext]
+'Bisection.Certificate.blue_pin' depends on axioms: [propext]
+'Bisection.Certificate.redVertexFloor' depends on axioms: [propext]
+'Bisection.Certificate.blueVertexFloor' depends on axioms: [propext]
+'Bisection.Certificate.redEdgeFloor' depends on axioms: [propext]
+'Bisection.Certificate.blueEdgeFloor' depends on axioms: [propext]

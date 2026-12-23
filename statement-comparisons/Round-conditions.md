@@ -4,6 +4,8 @@ The paper and Lean both check lower bounds on the probabilities of messages pass
 
 The examples use synthetic inputs to [Lemma 7.6, equation (7.7)](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000216-cubic-bisection-tree-bound/tex/rule.tex#L104-L119) and to [`LeadsTo` with both inputs set to the previous table](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000216-cubic-bisection-tree-bound/lean/Bisection/Rule/Rounds.lean#L148-L172). The programs generate their own tables. Neither example challenges the main bisection bound.
 
+**Impact on Theorem 1.1.** The [follow-up](https://github.com/Deicyde/crypto-notes-audit/blob/main/findings-56-58/Transport58.md) reproduces a mismatch on the actual first round for both colors. It explains how replacement tables preserve the needed lower bounds. The [two same-color estimates](https://github.com/Deicyde/crypto-notes-audit/blob/main/findings-56-58/Endpoints.md) alone suffice for the theorem.
+
 ## How to read the examples
 
 Use the red case, with η = 1. A table entry pₖ(x,z;m) is indexed by a round k from 0 to 240, two grid points x and z, and a message m from −5 to 5. Every unlisted entry is zero. In the paper the grid spacing is δ = 1/32. [Lean stores integer grid indices and multiplies entries by δ](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000216-cubic-bisection-tree-bound/lean/Bisection/Rule/Rounds.lean#L17-L25). Thus p₁(0,8.5;5) = 10⁻⁶ becomes a mass of 10⁻⁶/32 at indices 0 and 272.

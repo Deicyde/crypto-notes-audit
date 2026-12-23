@@ -1,0 +1,3 @@
+'EndpointBudget.pair_identity' depends on axioms: [propext, Quot.sound]
+'EndpointBudget.pair_budget' depends on axioms: [propext, Quot.sound]
+'EndpointBudget.weakened_budget' depends on axioms: [propext, Quot.sound]

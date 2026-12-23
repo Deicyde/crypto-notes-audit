@@ -1,0 +1,4 @@
+'Cutoff.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cutoff.sharp' does not depend on any axioms
+'Cutoff.room' depends on axioms: [propext, Quot.sound]
+'Cutoff.growth' depends on axioms: [propext, Classical.choice, Quot.sound]

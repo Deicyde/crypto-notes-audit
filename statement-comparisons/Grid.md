@@ -2,6 +2,8 @@
 
 **The paper's Lemma 5.2 covers an example that the corresponding Lean theorem cannot take as input.** The [paper](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000211-partition-rank-vs-analytic-rank/tex/solutions.tex#L24-L29) permits an even degree cutoff B up to the field size Q. The [Lean theorem](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000211-partition-rank-vs-analytic-rank/lean/PartitionRank/Solutions/BoundedDegree.lean#L107-L115) requires 2B ≤ Q. The authors [disclose the change](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000211-partition-rank-vs-analytic-rank/lean/README.md#L61-L62) and [supply the extra assumption where they use the lemma](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000211-partition-rank-vs-analytic-rank/lean/PartitionRank/Halving/Construction.lean#L86-L96).
 
+**Impact on Theorem 1.1.** The [follow-up](https://github.com/Deicyde/crypto-notes-audit/blob/main/findings-56-58/Rank.md) checks every use of the lemma in the main proof and shows how a smaller grid recovers the full printed range. For this example, 64 solutions already meet both lower bounds.
+
 ## An excluded case
 
 Work over the field with four elements. Take one variable t, three columns, η = 1, B = Q = 4 and the one-row matrix L = [t, 1, 1]. The maximum entry degree is 1, exactly the paper's limit ηB/(4d) for d = 1.
