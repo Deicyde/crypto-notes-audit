@@ -1,6 +1,6 @@
 # Findings index
 
-**91 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
+**92 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
 
 The count includes disclosed choices, differences in wording, out-of-domain examples and test reporting. A single cause gets one row even when several records or papers illustrate it. The deeper checks for notes 159, 172 and 178 and the clause-table theorem recount update existing entries. Rows 32, 33, 45, 46 and 70 demonstrate reporting behavior on synthetic data. The [degree check in note 217](theorem-examples/README.md#note-217--a-distinction-about-degree) confirms a distinction the specification already makes and is excluded.
 
@@ -101,3 +101,4 @@ The [decision-problem checks](decision-problems/README.md) for Notes 189 and 191
 | 89 | [185](graph-cuts/Attachments.md) | Disclosed construction | Every exact listing gives non-isomorphic graphs. Bisection cost distributions differ. Removing low-degree vertices gives Sparsest Cut cores of connectivity at least 62,944,200 versus 1. All relevant low-cost cuts agree. |
 | 90 | [185](graph-cuts/Clouds.md) | Scope | Cheap cubic bisections need not double any original bisection cost, even on every exact listing of the generator. The actual inverse bound holds, and every optimum does double. |
 | 91 | [170](pigeonhole/Locality.md) | Proof parameter | Lean uses degree two where the paper gives degree one. A revised lemma recovers one and improves the graph case from four to two. [Splitting the grid crossings can make two necessary.](pigeonhole/Planar.md) |
+| 92 | [160](note-160-strict/README.md) | Restricted theorem | The original Lean construction misses every strictly alternating input. A rule correct on the restricted formulas reverses every answer on that construction. A new reduction proves the lower bound with both strict alternation and at most three literals per clause. |
