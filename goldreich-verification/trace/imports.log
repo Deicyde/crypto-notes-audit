@@ -1,0 +1,25 @@
+Revision a9d52cd52f439085d5bcb306a8c318cd258878e9
+Visible project roots in search order: ThreeXors, Foundations, Shared, Bridges, BeyondAlekhnovich, PlainMinRank
+Direct needs: common, shared, bridges, pke-from-lpn-beyond-alekhnovich
+Counts include input modules. External Lean and Mathlib modules are excluded.
+Starting scope                    ThreeXors        Foundations             Shared            Bridges  BeyondAlekhnovich       PlainMinRank    Total
+Headline statement                        2                  0                 14                  0                  0                  0       16
+Headline proof file                     665                223                 80                  9                  0                  0      977
+main group                              688                223                158                  9                  0                  0     1078
+general group                           807                224                 83                  9                  0                  0     1123
+quantum group                           764                223                182                  9                  0                  0     1178
+kinder group                            683                223                174                  9                 65                  0     1154
+Whole project check                     893                224                217                  9                 65                  0     1408
+main statements                           3                  0                 14                  0                  0                  0       17
+All statement groups                     10                  0                 26                  0                  1                  0       37
+Note 18 files following only ThreeXors and Shared: 664
+Note 18 files following all project imports: 665
+Additional file via ThreeXors.Paper.Main -> ThreeXors.Paper.Translation.Conclusions -> Bridges.ThreeXors.Conclusions -> ThreeXors.Definitions.QuasiPolynomial
+Extra Note 18 modules checked by the default run beyond the four group closures: 0
+Headline proof file includes the statement, with no Paper.General or KinderWorld modules.
+Imports from Note 18 into Note 53:
+  ThreeXors.KinderWorld -> BeyondAlekhnovich.Scheme.Secure
+  ThreeXors.KinderWorld -> BeyondAlekhnovich.Scheme.Efficient
+  ThreeXors.KinderWorld.Consistent -> BeyondAlekhnovich.UniformNoise.Hides
+  ThreeXors.KinderWorld.Definitions -> BeyondAlekhnovich.Definitions
+Module imports only. A file may contain many declarations that the headline proof never uses.

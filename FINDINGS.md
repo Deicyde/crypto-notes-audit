@@ -1,8 +1,8 @@
 # Findings index
 
-**69 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
+**70 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
 
-The count includes disclosed choices, differences in wording, out-of-domain examples and test reporting. A single cause gets one row even when several records or papers illustrate it. The deeper checks for notes 159, 172 and 178 and the clause-table theorem recount update existing entries. Rows 32, 33, 45 and 46 demonstrate reporting behavior on synthetic data. The [degree check in note 217](theorem-examples/README.md#note-217--a-distinction-about-degree) confirms a distinction the specification already makes and is excluded.
+The count includes disclosed choices, differences in wording, out-of-domain examples and test reporting. A single cause gets one row even when several records or papers illustrate it. The deeper checks for notes 159, 172 and 178 and the clause-table theorem recount update existing entries. Rows 32, 33, 45, 46 and 70 demonstrate reporting behavior on synthetic data. The [degree check in note 217](theorem-examples/README.md#note-217--a-distinction-about-degree) confirms a distinction the specification already makes and is excluded.
 
 **No main theorem has been disproved.** A witness can satisfy the written conditions even when the upstream construction avoids that behavior. Read each linked report for the exact scope of its tests.
 
@@ -77,3 +77,4 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 67 | [155](model-examples/Domains.md#note-155) | Documentation | Five minimum-size definitions can return zero for an impossible task on infinite inputs. The attainment theorem assumes a finite input index. |
 | 68 | [207](model-examples/Domains.md#note-207) | Wording | One binary polynomial cannot encode all four remainders modulo four. The paper’s per-digit statement works on all eight three-bit inputs. |
 | 69 | [18 · Goldreich](proof-followups/goldreich/README.md) | Disclosed scope | Theorem 29.11(a) allows β ≤ 2ᵐ. Lean requires β + 2 ≤ 2ᵐ. [Both applications fit the tighter range.](proof-followups/goldreich/Endpoint.md) |
+| 70 | [17–18 · Checker](goldreich-verification/README.md#finding-70--what-does-a-pass-line-establish) | Synthetic example | In a one-group arithmetic project, the checker printed four `PASS` lines and `DONE bad=0` before rejecting an unused statement. Checking the named group alone skipped that final coverage check. |

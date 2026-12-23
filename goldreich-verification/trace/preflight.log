@@ -1,0 +1,29 @@
+Revision a9d52cd52f439085d5bcb306a8c318cd258878e9
+build.py ae70e35f9f2594340e3d67082bec4d0194b53b1caede837eff8fe80541646c6a
+check.py 5af57ac71ba2fd331868041f532c352fdb72a8c3239615927534ffac6d9b81c0
+Project modules passing source filters and import cross-check: 1408
+RUNS matches, all listed under programs and passing REACHES: 15
+  Foundations.Extra.AnyInstance
+  Foundations.Machines.Poly
+  Foundations.PolyTime.Calculus.Pull
+  Foundations.PolyTime.Calculus.Tactic
+  Foundations.PolyTime.Calculus.Tagged
+  Shared.Complexity.PolyTime.Attr
+  Shared.Complexity.PolyTime.Calculus.Attr
+  Shared.Complexity.PolyTime.Calculus.Pull
+  Shared.Complexity.PolyTime.Calculus.Tactic
+  Shared.Complexity.PolyTime.Calculus.Tagged
+  Shared.Complexity.PolyTime.Machine.Poly
+  Shared.Complexity.PolyTime.Tactic
+  Shared.LinearAlgebra.GrowthTactic
+  Shared.LinearAlgebra.Positivity
+  ThreeXors.Quantum.ExtraGates.Lift
+Statement modules passing prefix, flag, tactic and notation checks: 37
+Library modules: 26 | Modules under trusted prefixes: 11
+Statement modules matching PROGRAMS, all permitted tactics: 0
+Statement notation matches, all listed under read: 4
+  notation Shared.Complexity.Definitions.PolyTime ≤ₚ
+  notation Shared.Complexity.Definitions.PolyTime ≤ₘ
+  notation Shared.Cryptography.Definitions.Attackers ≈[
+  notation Shared.Quantum.Definitions.States ‖
+Source-only checks. No Lean compilation, kernel replay, axiom audit or negative controls.

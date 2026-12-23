@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Goldreich verification and finding 70
+
+[Reproduce the source checks, standalone Lean proof and three checker runs](goldreich-verification/README.md#reproduction) using the [evidence archive](Goldreich-verification.zip). The expected failure in the second run belongs to an arithmetic test project. These commands do not rebuild Note 18.
+
 ## Findings 56 and 58 on the actual constructions
 
 The [reproduction guide](findings-56-58/README.md#reproduction) separates the standalone checks, the paper's C and Python program and the longer Lean numerical replay. The [archive](Findings-56-58.zip) includes the written arguments, runners, source files for the audit checks and their expected output.

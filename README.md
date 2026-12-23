@@ -2,11 +2,19 @@
 
 An independent, AI-assisted review of the Lean specifications in [anthropics/crypto-notes at `a9d52cd`](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9), dated December 22, 2026. The review asks whether the formal statements capture what the papers and standards say.
 
-**[Browse all 69 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
+**[Browse all 70 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
 
 The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-clause-changes-size) accepts both one and 1,000 copies of a clause. The measured size rises from 3 to 3,000 literal occurrences. In [note 162](follow-up/Further-review.md#1-note-162-allows-a-program-to-lose-part-of-its-input), two different two-bit inputs are indistinguishable to every program at an allowed word width. The index separates these examples from disclosed modeling choices, wording issues and test reporting. No main theorem has been disproved.
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
+
+## How far did the Goldreich verification get?
+
+I checked [the last step of Theorem 10.2](goldreich-verification/README.md) in Lean, taking the preceding results as hypotheses. The [22 named theorem headers](goldreich-verification/trace/Registry.md) match distinct statement definitions. The source checks passed on 1,408 files. A full independent replay of Note 18 remains open.
+
+[Finding 70](goldreich-verification/README.md#finding-70--what-does-a-pass-line-establish) shows why the final exit status matters. In a separate arithmetic test, four proofs passed and all three controls worked. The full checker still rejected the project because an extra statement went unused.
+
+[Reproduce the checks](goldreich-verification/README.md#reproduction) · [Download the evidence](Goldreich-verification.zip)
 
 ## Do findings 56 and 58 change the main theorems?
 

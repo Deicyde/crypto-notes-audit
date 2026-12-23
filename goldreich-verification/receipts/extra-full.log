@@ -1,0 +1,19 @@
+OK BoundsReview.Statements 0s
+OK BoundsReview.Main 0s
+built 3 of 3 modules
+OK BoundsReview.Statements 0s
+built 1 of 1 modules
+TRUSTED 1 files, 21 lines
+LIBRARY 0 files, 0 lines
+CONTROL the wrong proof was rejected
+PASS BoundsReview.exact_endpoints : BoundsReview.ExactEndpoints (4 declarations replayed)
+PASS BoundsReview.linear_bound : BoundsReview.LinearBound (7 declarations replayed)
+PASS BoundsReview.paper_bound : BoundsReview.PaperBound (11 declarations replayed)
+PASS BoundsReview.general_bound : BoundsReview.GeneralBound (4 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main e05dda3bdbd6054b passed
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+FAIL nothing proves or uses BoundsReview.Unused
+PROCESS EXIT 1

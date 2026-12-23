@@ -1,0 +1,8 @@
+Upstream a9d52cd52f439085d5bcb306a8c318cd258878e9 Lean 4.34.1
+Audit arithmetic SHA256 7fe07082ef92ca1149f50cf309bfb034c275a9e8a7d8a8d969e3ef899ecf30be
+baseline: four named proofs, three controls rejected, standard axioms, DONE bad=0, group passed, exit 0
+extra-full: four named proofs, three controls rejected, standard axioms, DONE bad=0, group passed, exit 1
+FAIL nothing proves or uses BoundsReview.Unused
+extra-group: four named proofs, three controls rejected, standard axioms, DONE bad=0, group passed, exit 0
+Both runs with the unused statement reported the same group identifier.
+Fixture only. No Note 18 proof was replayed.
