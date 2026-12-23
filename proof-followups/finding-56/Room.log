@@ -1,0 +1,3 @@
+'CutoffAudit.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutoffAudit.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutoffAudit.sharp' does not depend on any axioms

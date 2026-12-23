@@ -1,0 +1,7 @@
+PASS 484 sends: range, sign reversal, monotonicity, pinned constancy
+PASS 10648 color decisions: sign reversal including ties, monotonicity, pinned constancy
+PASS segment end rounds: 61 68 73 81 91 100 119 148 238  | unused rounds: 2
+PASS four probability lower bounds after kappa^2
+PASS cut <= 0.080119600002  | bias <= 0.000002400001
+PASS transfer <= 0.12019762939453125  | slack = 0.00000237060546875
+PASS required exponent 524808 <= 525000

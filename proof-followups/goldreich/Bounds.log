@@ -1,0 +1,4 @@
+'BoundCheck.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundCheck.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundCheck.paperPower' depends on axioms: [propext, Quot.sound]
+'BoundCheck.formalPower' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,16 @@
+Upstream a9d52cd52f439085d5bcb306a8c318cd258878e9
+match  AtSize                             Levels.lean:25-25
+match  Polynomially                       Levels.lean:28-28
+match  localFunction                      LocalFunctions.lean:25-25
+match  CCAEncryptionExists                Encryption.lean:90-92
+match  triSumAnd                          Definitions.lean:32-32
+match  outputs                            Definitions.lean:38-38
+match  AtPowersOfTwo                      Definitions.lean:26-27
+match  HardToInvert                       Definitions.lean:47-48
+match  AlmostPerfectObfuscationExists     Definitions.lean:54-58
+match  Exponentially                      Definitions.lean:23-23
+match  GivesPublicKeys                    Definitions.lean:62-64
+match  MainTheorem                        Statements.lean:12-12
+match  main_theorem                       Main.lean:53-53
+12 definitions or abbreviations and 1 theorem header matched.
+Text comparison only. No elaboration or proof replay.

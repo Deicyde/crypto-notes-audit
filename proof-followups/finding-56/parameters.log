@@ -1,0 +1,7 @@
+k=2, largest 2B=4, threshold=256
+k=3, largest 2B=2048, threshold=262144
+k=4, largest 2B=21233664, threshold=4294967296
+k=5, largest 2B=2199023255552, threshold=1125899906842624
+Checked 8128 steps for k=2 through 128.
+Equality at k=2 over an extension of the two-element field: 64 * 4 = 256.
+For k=2 over a four-element base field: 2B=4, extension size = 65536

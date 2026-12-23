@@ -1,0 +1,21 @@
+Upstream a9d52cd52f439085d5bcb306a8c318cd258878e9
+Lean 4.34.1, Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+main: 3 named theorems, 74 listed steps
+general: 12 named theorems, 35 listed steps
+quantum: 2 named theorems, 13 listed steps
+kinder: 5 named theorems, 12 listed steps
+ThreeXors/Paper/Main.lean:53 ThreeXors.Paper.main_theorem -> MainTheorem (named)
+ThreeXors/Paper/Main.lean:45 ThreeXors.Paper.for_any_predicate -> ForAnyPredicate (named)
+ThreeXors/Paper/Main.lean:15 ThreeXors.Paper.theorems_in_full -> TheoremsInFull (named)
+ThreeXors/Paper/QuantumMain.lean:37 ThreeXors.Paper.quantum_theorem -> QuantumTheorem (named)
+ThreeXors/Paper/QuantumMain.lean:12 ThreeXors.Paper.quantum_theorems_in_full -> QuantumTheoremsInFull (named)
+ThreeXors/MainTheorem.lean:53 ThreeXors.main_theorem -> MainTheorem (listed step)
+headline: 2 local files, 14 shared files, external imports ['Mathlib']
+Headline statement files in Note 18: 84 source lines
+main statement group: 3 local files, 14 shared files, external imports ['Mathlib']
+quantum statement group: 3 local files, 23 shared files, external imports ['Mathlib']
+ThreeXors.Paper.Main local ThreeXors imports including self: 664 of which Paper.General: 0
+Unexpanded module roots: Bridges, Foundations, Lean, Mathlib
+ThreeXors.Paper.General.Main local ThreeXors imports including self: 720 of which Paper.General: 21
+Unexpanded module roots: Bridges, Foundations, Lean, Mathlib
+Source metadata only. No kernel replay or dependency audit was performed.

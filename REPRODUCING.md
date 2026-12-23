@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Goldreich and findings 56, 58 and 69
+
+[Run the six checks](proof-followups/README.md#reproduction) with a clean checkout of the pinned upstream source. The [archive](Proof-followups.zip) includes the reports, source comparisons, standalone Lean proofs, expected output and a replay script. The script leaves the upstream checkout unchanged.
+
 ## Finding 57 and the main theorems of note 177
 
 The [follow-up instructions](finding-57/README.md#reproduction) cover three Python checks and three independent Lean files. The [archive](Finding-57.zip) includes the argument, the first-leaf example and the expected outputs.

@@ -1,6 +1,6 @@
 # Findings index
 
-**68 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
+**69 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
 
 The count includes disclosed choices, differences in wording, out-of-domain examples and test reporting. A single cause gets one row even when several records or papers illustrate it. The deeper checks for notes 159, 172 and 178 and the clause-table theorem recount update existing entries. Rows 32, 33, 45 and 46 demonstrate reporting behavior on synthetic data. The [degree check in note 217](theorem-examples/README.md#note-217--a-distinction-about-degree) confirms a distinction the specification already makes and is excluded.
 
@@ -63,9 +63,9 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 53 | [185](additional-checks/Pair-sampling.md) | Wording | Picking an equation before picking a pair can give uniform samples while the cut cost varies. Proposition 7.2 uses the correct aggregate. |
 | 54 | [192](additional-checks/Padding.md) | Efficiency | The padding recipe for x⁶⁴ enumerates at least 2⁶⁵−1 candidates under literal evaluation. Lean verifies a sparse alternative gives the same ordered list. |
 | 55 | [195](additional-checks/Graph-covers.md) | Scope | A connected 4,096-sheet cover fits the phrase “every further cover” but fails the formal requirement of regularity over the original grid. |
-| 56 | [211](statement-comparisons/Grid.md) | Disclosed scope | Lemma 5.2 allows B = Q = 4. The Lean theorem requires 2B ≤ Q. The excluded example meets both numerical bounds. |
+| 56 | [211](statement-comparisons/Grid.md) | Disclosed scope | Lemma 5.2 allows B = Q = 4. The Lean theorem requires 2B ≤ Q. The excluded example meets both numerical bounds. [Every main-proof use has at least 64 times the required field size.](proof-followups/finding-56/README.md) |
 | 57 | [177](statement-comparisons/Weighted-rows.md) | Disclosed definition | A weighted set passes while every equal-weight subset fails for the same partial row. [Impact analysis](finding-57/README.md) shows different deletion decisions at a valid first leaf. Both main bounds survive. |
-| 58 | [216](statement-comparisons/Round-conditions.md) | Disclosed scope | Each version of the one-round test in Lemma 7.6 accepts a synthetic sequence of tables the other rejects. |
+| 58 | [216](statement-comparisons/Round-conditions.md) | Disclosed scope | Each version of the one-round test in Lemma 7.6 accepts a synthetic sequence of tables the other rejects. [A replacement sequence preserves the main bound.](proof-followups/finding-58/README.md) |
 | 59 | [209](statement-comparisons/Admissibility.md) | Disclosed definition | For the same polynomial, testing the degree of a support instead of each derivative changes the growth factor from 1 to 2. |
 | 60 | [209](statement-comparisons/Lifetimes.md) | Disclosed construction | Capping lifetimes preserves all 20 observed sets of variables in the example, yet flips the final round's classification. |
 | 61 | [211](statement-comparisons/Conditioning.md) | Disclosed scope | Two procedures induce the same recorded distribution. Their conditional entropies given the evaluation point are 2 and 258/257. |
@@ -76,3 +76,4 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 66 | [148](model-examples/Domains.md#note-148) | Scope | The overview says any length. The formal lists have length 2ᵏ. Two extensions of the same length-seven lists give opposite promised answers. |
 | 67 | [155](model-examples/Domains.md#note-155) | Documentation | Five minimum-size definitions can return zero for an impossible task on infinite inputs. The attainment theorem assumes a finite input index. |
 | 68 | [207](model-examples/Domains.md#note-207) | Wording | One binary polynomial cannot encode all four remainders modulo four. The paper’s per-digit statement works on all eight three-bit inputs. |
+| 69 | [18 · Goldreich](proof-followups/goldreich/README.md) | Disclosed scope | Theorem 29.11(a) allows β ≤ 2ᵐ. Lean requires β + 2 ≤ 2ᵐ. [Both applications fit the tighter range.](proof-followups/goldreich/Endpoint.md) |
