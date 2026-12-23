@@ -1,0 +1,3 @@
+No check.py in the supplied checker directory
+
+CHECK_RESULT {"exit_code": 127, "groups": [], "project": "fixture", "project_coverage": "not_confirmed", "scope": "project", "status": "launch_error"}

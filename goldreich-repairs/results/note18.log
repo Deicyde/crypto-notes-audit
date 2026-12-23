@@ -1,0 +1,3 @@
+lean: there is no module Mathlib
+
+CHECK_RESULT {"exit_code": 1, "groups": [], "project": "pke-from-three-xors", "project_coverage": "not_confirmed", "scope": "project", "status": "failed"}

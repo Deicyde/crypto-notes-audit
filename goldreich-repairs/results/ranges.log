@@ -1,0 +1,20 @@
+OK Applications.Statements 2s
+OK Bounds 3s
+OK Range 0s
+OK Applications.Main 0s
+built 4 of 4 modules
+OK Applications.Statements 0s
+built 1 of 1 modules
+TRUSTED 1 files, 26 lines
+LIBRARY 0 files, 0 lines
+CONTROL the wrong proof was rejected
+PASS Applications.linear : Applications.Linear (11 declarations replayed)
+PASS Applications.power : Applications.Power (14 declarations replayed)
+PASS Applications.transfer : Applications.Transfer (8 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 550aea51cbd0f405 passed
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+
+CHECK_RESULT {"exit_code": 0, "groups": [], "project": "ranges", "project_coverage": "confirmed", "scope": "project", "status": "passed"}

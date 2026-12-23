@@ -1,0 +1,22 @@
+--- a/notes/000018-pke-from-three-xors/tex/proof/uniform.tex
++++ b/notes/000018-pke-from-three-xors/tex/proof/uniform.tex
+@@ -258,6 +258,19 @@
+ \emph{Running time.} Each map first recomputes the noise system, the generator and the circuits of the compression scheme from $\uny$ (Proposition~\ref{pke-from-three-xors:uniform:prop:scale}, Theorem~\ref{pke-from-three-xors:block:thm:texts}(c)) and then constructs and evaluates its circuit by part (d) of Theorem~\ref{pke-from-three-xors:obf:thm:cca} or~\ref{pke-from-three-xors:obf:thm:io}. All running times are polynomial in $2^n$.
+ \end{proof}
+
++\paragraph{Scope of the formal statement.}
++For part~(a), the Lean theorem requires $\beta+2\le 2^m$.
++At a fixed $m\ge1$ this leaves the two integer levels $2^m-1$ and $2^m$
++outside that formal guarantee. Neither level is needed in
++Proposition~\ref{pke-from-three-xors:uniform:prop:levels}.
++In part~(a) of the proposition, if $m=\lg\lambda+1\ge4$ and $m>q'$,
++then $q'm+2\le m^2\le 2^m$. The last inequality follows by induction from
++$m=4$. This works for both $q'=q$ and $q'=A+q$ once
++$\lambda\ge 2^{\max\{3,A+q\}}$.
++In part~(b), write $t=\lg\lambda$. For $t\ge1$ and $r\ge1$,
++$2^{4t}+2\le 2^{4t+1}\le 2^{8rt}$.
++These bounds concern only the restriction on $\beta$.
++
+ In a fixed setting, we take $m$ proportional to $\log\lambda$. Then everything is polynomial in the security parameter $\lambda$.
+
+ \begin{proposition}\label{pke-from-three-xors:uniform:prop:levels}

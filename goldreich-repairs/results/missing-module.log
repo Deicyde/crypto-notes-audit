@@ -1,0 +1,3 @@
+paper: there is no module MissingFixtureModule
+
+CHECK_RESULT {"exit_code": 1, "groups": [], "project": "fixture", "project_coverage": "not_confirmed", "scope": "project", "status": "failed"}

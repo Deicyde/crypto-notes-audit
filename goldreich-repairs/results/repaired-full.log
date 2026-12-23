@@ -1,0 +1,19 @@
+OK BoundsReview.Main 0s
+built 3 of 3 modules
+OK BoundsReview.Statements 0s
+built 1 of 1 modules
+TRUSTED 1 files, 21 lines
+LIBRARY 0 files, 0 lines
+CONTROL the wrong proof was rejected
+PASS BoundsReview.exact_endpoints : BoundsReview.ExactEndpoints (4 declarations replayed)
+PASS BoundsReview.linear_bound : BoundsReview.LinearBound (7 declarations replayed)
+PASS BoundsReview.paper_bound : BoundsReview.PaperBound (11 declarations replayed)
+PASS BoundsReview.general_bound : BoundsReview.GeneralBound (4 declarations replayed)
+PASS BoundsReview.two_plus_two : BoundsReview.Unused (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main b7993a3b1968fbdf passed
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+
+CHECK_RESULT {"exit_code": 0, "groups": [], "project": "fixture", "project_coverage": "confirmed", "scope": "project", "status": "passed"}

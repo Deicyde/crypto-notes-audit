@@ -1,0 +1,11 @@
+{
+  "needs": [],
+  "trusted": ["Applications.Statements"],
+  "checks": {
+    "main": {
+      "modules": ["Applications.Main"],
+      "statements": ["Applications.Statements"],
+      "theorems": ["Applications.linear", "Applications.power", "Applications.transfer"]
+    }
+  }
+}

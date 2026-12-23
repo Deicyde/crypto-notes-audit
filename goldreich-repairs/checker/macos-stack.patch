@@ -1,0 +1,14 @@
+--- a/notes/000017-index-of-encryption-and-complexity-notes/lean/build.py
++++ b/notes/000017-index-of-encryption-and-complexity-notes/lean/build.py
+@@ -31,8 +31,11 @@
+ TOKEN = re.compile(r'''--[^\n]*|/-|(?<![\w'])'(?:\\.|[^\\'])'|«[^»]*»|(?<![\w'])r(#*)".*?"\1|"(?:\\.|[^\\"])*"''', re.S)
+ NESTING = re.compile(r'/-|-/')
+ sys.setrecursionlimit(100000)
+ for limit in (resource.RLIMIT_STACK, resource.RLIMIT_DATA):
++    # Darwin can reject raising RLIMIT_STACK even to its advertised hard limit.
++    if sys.platform == 'darwin' and limit == resource.RLIMIT_STACK:
++        continue
+     resource.setrlimit(limit, (resource.getrlimit(limit)[1],) * 2)
+
+
+ def read(path):

@@ -1,0 +1,16 @@
+{
+  "needs": [],
+  "trusted": ["BoundsReview.Statements"],
+  "checks": {
+    "main": {
+      "modules": ["BoundsReview.Main"],
+      "statements": ["BoundsReview.Statements"],
+      "theorems": [
+        "BoundsReview.exact_endpoints",
+        "BoundsReview.linear_bound",
+        "BoundsReview.paper_bound",
+        "BoundsReview.general_bound"
+      ]
+    }
+  }
+}

@@ -8,6 +8,14 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## Goldreich follow-up · What needed fixing?
+
+[The new Lean proofs](goldreich-repairs/README.md#finding-69--which-values-does-the-proof-need) give exact conditions under which both applications fit the tighter bound. The [paper patch](goldreich-repairs/paper/scope.patch) explains the difference where it arises. The [verdict tool](goldreich-repairs/checker/verdict.py) now distinguishes a passing group from a passing project. Proving and registering the unused statement fixed the separate test case from finding 70.
+
+The [three new arithmetic proofs passed the authors’ checker](goldreich-repairs/results/ranges.log). The [full Note 18 run](goldreich-repairs/results/note18.log) stopped before proof checking because the required Mathlib build was unavailable.
+
+[Reproduce the repairs](goldreich-repairs/README.md#reproduction) · [Download the patch, proofs and logs](Goldreich-repairs.zip)
+
 ## Do findings 59–61 change the main theorems?
 
 **The OR and rank bounds survive.** In [finding 59](findings-59-61/Support.md), the guarantee for a good round falls by 37.5% in a ten-variable example. In [finding 60](findings-59-61/Lifetimes.md), the cap can change at most 2/31 of the rounds. A [shorter proof](findings-59-61/Prefix.md) keeps the OR bound using the stricter degree test and at most the first half of the scales, rounded up, in the many-scale case.

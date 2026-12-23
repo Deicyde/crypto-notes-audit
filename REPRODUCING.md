@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Repairs for Goldreich findings 69 and 70
+
+[Run the checker tests and paper build](goldreich-repairs/README.md#reproduction) using the [standalone archive](Goldreich-repairs.zip). The [full upstream procedure](goldreich-repairs/README.md#running-the-full-upstream-check) additionally requires compiled Mathlib at the pinned revision.
+
 ## Finding 34 and Theorem 1.2 of note 173
 
 [Replay the four Lean checks](finding-34/README.md#reproduction) on clause multiplicity, variable names and both proof-size bounds. The script reads pinned source files from a local Git checkout.

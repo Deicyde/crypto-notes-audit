@@ -1,0 +1,10 @@
+ranges: project, passed, coverage=confirmed, exit=0
+baseline: project, passed, coverage=confirmed, exit=0
+unused-full: project, failed, coverage=not_confirmed, exit=1
+unused-selected: selected, passed, coverage=not_requested, exit=0
+repaired-full: project, passed, coverage=confirmed, exit=0
+missing-module: project, failed, coverage=not_confirmed, exit=1
+missing-driver: project, launch_error, coverage=not_confirmed, exit=127
+wrong-driver: project, wrong_driver, coverage=not_confirmed, exit=126
+Five real checker runs replayed proofs and rejected all three controls each time.
+All eight verdicts matched their process exit codes. No Note 18 replay.
