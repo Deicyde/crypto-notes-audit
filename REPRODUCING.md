@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Findings 55 and 62 on the original grid matrix
+
+The [guide](grid-covers/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Grid-covers.zip) includes the reports, check script, expected logs and hashes.
+
 ## Finding 34 and the dependence of proof depth on the rules
 
 The [guide](frege-depth/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Frege-depth.zip) includes the reports, check script, expected logs and hashes.

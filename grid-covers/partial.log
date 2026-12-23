@@ -1,0 +1,5 @@
+row parameters=69632, erased crossing equations=65536
+full column rank=57143, partial column rank=57143, nullity=12489
+rank of joint crossing system, full or partial=126775
+m=2, base=289, 2048-ring=289/2048, switched=577/4096=577/4096
+m=3, base=12489/64, 2048-ring=12489/131072, switched=24914/262144=12457/131072

@@ -1,0 +1,9 @@
+K(3,3), k=2, r=3, 1296 lifts, counts by (components, dimension):
+[((1, 10), 1250), ((2, 11), 45), ((3, 12), 1)]
+K(4,4), k=2, r=2, 512 lifts, counts by (components, dimension):
+[((1, 4), 158), ((1, 5), 240), ((1, 6), 97), ((1, 7), 16), ((2, 8), 1)]
+Vertex step: 16973 balanced patterns up to r=4, k=3.
+n=2048, r=2: nonnormal stabilizer, transitive on 4096 sheets.
+Bivariate family dimension 577, normalized 577/4096. Equality with the written upper bound.
+n=16, r=7: nonnormal stabilizer, transitive on 112 sheets.
+Bivariate family dimension 2017, normalized 2017/112. Equality with the written upper bound.

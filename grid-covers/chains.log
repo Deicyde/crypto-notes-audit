@@ -1,0 +1,4 @@
+p=2, j=2..12, (group order, sheets): [(4, 1), (8, 2), (8, 2), (16, 4), (16, 4), (16, 4), (16, 4), (32, 8), (32, 8), (32, 8), (32, 8)]
+p=3, j=2..6, (group order, sheets): [(9, 1), (27, 3), (243, 27), (729, 81), (6561, 729)]
+p=5, j=2..4, (group order, sheets): [(25, 1), (125, 5), (3125, 125)]
+Binary ring orders checked for 2 <= j <= 8192. The 2048-sheet levels are exactly 2049..4096.

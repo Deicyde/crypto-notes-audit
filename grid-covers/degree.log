@@ -1,0 +1,7 @@
+p=2, h=8, nonzero 5-factor choices by direction=[6007, 6007], d=16, trace mask fits=True
+p=3, h=9, nonzero 5-factor choices by direction=[6007, 6007], d=18, trace mask fits=False
+p=2, h=16, nonzero 5-factor choices by direction=[6007, 6007], d=32, trace mask fits=True
+p=5, h=25, nonzero 5-factor choices by direction=[6007, 6007], d=50, trace mask fits=True
+p=3, h=27, nonzero 5-factor choices by direction=[6007, 6007], d=54, trace mask fits=True
+p=7, h=49, nonzero 5-factor choices by direction=[6007, 6007], d=98, trace mask fits=True
+All deficit, product, digit, and mask checks passed.

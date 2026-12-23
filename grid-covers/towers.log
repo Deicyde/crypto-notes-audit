@@ -1,0 +1,10 @@
+p=2, sparse-step nullities: 1153/4, 2305/8, 288, 2303/8
+  15 product comparisons with cyclic quotients, bound 1/4, sum-character cover verified.
+p=2, retained orders [1, 4, 16], all three maps irregular.
+p=3, sparse-step nullities: 27217/9, 81649/27, 81647/27, 27215/9
+  15 product comparisons with cyclic quotients, bound 1/9, sum-character cover verified.
+p=3, retained orders [1, 9, 81], all three maps irregular.
+p=5, sparse-step nullities: 1575001/25, 7875001/125, 7874997/125, 7874993/125
+  15 product comparisons with cyclic quotients, bound 1/25, sum-character cover verified.
+p=5, retained orders [1, 25, 625], all three maps irregular.
+Four-sheet boundary example: group order 24, kernel dimensions 0 -> 2 over F_2.
