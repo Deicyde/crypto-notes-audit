@@ -1,0 +1,7 @@
+n=16, theta=2^-3, k=7, degree(q)=44, grid max error <= 2^-129
+n=32, theta=2^-5, k=10, degree(q)=72, grid max error <= 2^-167
+n=64, theta=2^-10, k=16, degree(q)=126, grid max error <= 2^-256
+n=100, theta=2^-17, k=24, degree(q)=241, grid max error <= 2^-428
+n=128, theta=2^-2, k=9, degree(q)=183, grid max error <= 2^-160
+n=192, theta=2^-23, k=31, degree(q)=374, grid max error <= 2^-537
+n=131072, theta=2^-8, D=24509, feature dimension < 2^91104

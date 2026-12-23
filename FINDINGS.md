@@ -1,6 +1,6 @@
 # Findings index
 
-**81 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
+**82 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
 
 The count includes disclosed choices, differences in wording, out-of-domain examples and test reporting. A single cause gets one row even when several records or papers illustrate it. The deeper checks for notes 159, 172 and 178 and the clause-table theorem recount update existing entries. Rows 32, 33, 45, 46 and 70 demonstrate reporting behavior on synthetic data. The [degree check in note 217](theorem-examples/README.md#note-217--a-distinction-about-degree) confirms a distinction the specification already makes and is excluded.
 
@@ -14,7 +14,7 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 4 | [201](Specification-review.md#4-a-finite-linear-program-depends-on-values-outside-its-input) | Definition | Changing an entry outside the finite linear program can change feasibility. |
 | 5 | [Standards](Specification-review.md#5-the-standards-index-counts-some-definitions-as-theorems) | Reporting | The index counts definitions as theorems and misses [72 theorem references](follow-up/Further-review.md#3-the-standards-index-drops-72-theorem-references-across-15-documents). |
 | 6 | [142](Specification-review.md#other-places-where-the-exact-wording-matters) | Boundary | At dimension zero a point passes the sphere homology check and a two-point sphere fails. [The four-dimensional reduction survives even with trivial finite quotients.](proof-scope/Promises.md) |
-| 7 | [154](Specification-review.md#other-places-where-the-exact-wording-matters) | Wording | The summary drops the evenness condition retained by the theorem. |
+| 7 | [154](Specification-review.md#other-places-where-the-exact-wording-matters) | Wording | The summary drops the evenness condition retained by the theorem. [The odd-order exception has a one-dimensional infeasible formulation.](formula-matching/Witness.md) |
 | 8 | [171](Specification-review.md#other-places-where-the-exact-wording-matters) | Convention | Degree and overlap count distinct ordered clauses. Reordering one copy can change both tests. |
 | 9 | [184](Specification-review.md#other-places-where-the-exact-wording-matters) | Wording | Interpolation can query the target location. The [verifier example](theorem-examples/README.md#note-184--eight-zero-weight-slots-use-a-different-address) also repeats addresses. |
 | 10 | [203](Specification-review.md#other-places-where-the-exact-wording-matters) | Boundary | Regularity alone does not ensure that the designated vertices capture every incidence. |
@@ -46,7 +46,7 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 36 | [184](theorem-examples/README.md#note-184--eight-zero-weight-slots-use-a-different-address) | Construction | Eight inactive slots in the additivity test repeat a different address. Their weights are zero. |
 | 37 | [141](theorem-examples/README.md#note-141-has-two-different-thresholds-for-theorem-52) | Disclosed | At d = 3 and r = ℓ = 2 the checked threshold in Theorem 5.2 is 1,416,852 levels higher. |
 | 38 | [141](theorem-examples/README.md#note-141-permits-an-out-of-range-prime-limit) | Boundary | Using the singleton domain size as the prime limit can accept an impossible instance. The theorem requires at least two. |
-| 39 | [154](theorem-examples/README.md#note-154-permits-perturbations-outside-the-papers-rank-domain) | Boundary | The perturbation condition permits a negative entry, making every lower bound automatic off the paper’s domain. |
+| 39 | [154](theorem-examples/README.md#note-154-permits-perturbations-outside-the-papers-rank-domain) | Boundary | The perturbation condition permits a negative entry, making every lower bound automatic off the paper’s domain. [The signed case never reaches the theorem. Affine and unrestricted errors have different thresholds.](formula-matching/README.md) |
 | 40 | [164](theorem-examples/README.md#note-164--one-input-bit-can-cost-a-quadratic-number-of-steps) | Disclosed | The RAM theorem counts steps. One input read can cost 3n² + 6 steps, and a direct substitution of units would fail. |
 | 41 | [216](theorem-examples/README.md#note-216--equal-individual-probabilities-can-hide-different-joint-behavior) | Disclosed | Two overlapping eligible pairs can have different joint selection probabilities under the two constructions. |
 | 42 | [14](note-014/readings/README.md#clause-counts) | Reporting | Nine of 88 reported overlaps exceed the first list’s size. Reconstructing the lower estimate of 80 remaining omissions requires the matching rule. |
@@ -89,3 +89,4 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 79 | [168](note-168/README.md) | Geometric scope | A three-face obstruction occurs with probability exceeding 1 − 2⁻⁵¹² at n = 2²² in the query construction. The asymptotic lower bounds persist when every sampled cube violates Holt–Klee. |
 | 80 | [166](model-quantifiers/Starts.md) | Scope | The specified alphabet needs its branching letter. Replacing it with a different branching matrix preserves the same lower bound. With a single start the exact one-way minimum rises from h to h + 1. |
 | 81 | [167](model-quantifiers/Sizes.md) | Size convention | The overview counts equations, the paper counts equations plus unknowns and the Lean bound allows at most N atoms. Passive rows bridge the exact sizes. The exponent becomes a ninth root for the table encoding. |
+| 82 | [153](formula-matching/Active.md) | Wording | A negative graph can reveal the active block even when half the blocks are marked. A monotone circuit can certify the location. The formal approximation allows rare exceptions. |

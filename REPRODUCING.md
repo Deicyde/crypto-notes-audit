@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## How much do the majority and matching proofs establish?
+
+The [guide](formula-matching/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Formula-matching.zip) includes the reports, check script, expected logs and hashes.
+
 ## Which choices are fixed in the lower bounds?
 
 The [guide](model-quantifiers/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Model-quantifiers.zip) includes the reports, check script, expected logs and hashes.

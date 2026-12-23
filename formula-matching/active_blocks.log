@@ -1,0 +1,9 @@
+L=4, h0 index=None, observations=15520, forced=9/16, optimal guess=37/48
+L=4, h0 index=0, observations=10160, forced=49/64, optimal guess=169/192
+L=4, h0 index=1, observations=10160, forced=49/64, optimal guess=169/192
+Coupled pair L=3, observations=360000, both forced=9/16
+Eligible fraction=1/2, forced for every x=25/64, forced for some x=49/64
+Eligible fraction=1/4, forced for every x=169/256, forced for some x=225/256
+OR input projections: fixed=1/4, free=9/64, empty=39/64, conditional density=64, K=256
+OR gate v=5: full-width probability=1/1024
+All exact checks passed.

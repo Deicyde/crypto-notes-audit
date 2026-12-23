@@ -1,0 +1,5 @@
+n=6, ell=3, orbit counts=[(1, 180), (3, 120)], affine means=[(1, Fraction(134, 15)), (3, Fraction(169, 20))]
+n=8, ell=3, orbit counts=[(1, 2520), (3, 3360)], affine means=[(1, Fraction(839, 70)), (3, Fraction(376, 35))]
+n=10, ell=5, orbit counts=[(1, 56700), (3, 151200), (5, 30240)], affine means=[(1, Fraction(32909, 3150)), (3, Fraction(43811, 4200)), (5, Fraction(13123, 1260))]
+139 padding sizes passed
+1651 exact endpoint and sharp intercept cases passed

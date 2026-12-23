@@ -1,0 +1,9 @@
+v=3..17: all odd syndrome weights, exact norm, sign and slack identities passed
+K4, 64 assignments: radius=1/8, extremal value=-3/4
+K4, 64 assignments: radius=1/4, extremal value=-1/2
+K4, 64 assignments: radius=1/2, extremal value=0
+m=1..7: direct matching switches, crossing counts and Walsh orthogonality passed
+q=128 v=32768 d=8 h=7/20 L=144*2^38047 k=712 t=4096
+floor(log2 n)=38070 floor(log2(4^v/(2n)))=27464
+half-margin dyadic radii: printed=2^-16385 exact_original=2^-16378 truncated_Cauchy=2^-8904
+truncated-vs-printed certified radius gain=2^7481; 5m >= n passed

@@ -1,0 +1,9 @@
+delta=0.5 theta=0.9835 root lower endpoint 0.86896648655 (width 1e-11) K > C denominator 343
+delta=0.53 theta=0.9973 root lower endpoint 0.86482490274 (width 1e-11) K > C denominator 2140
+delta=0.53579 theta=0.999999 root lower endpoint 0.86407809849 (width 1e-11) K > C denominator 5800000
+delta=0.535791 theta=1 root lower endpoint 0.86407797100 (width 1e-11) K > C
+delta=0.53579272 theta=1 root lower endpoint 0.86407775173 (width 1e-11) K > C
+delta=0.53579273 theta=1 root lower endpoint 0.86407775045 (width 1e-11) K < C
+105 bits, q=2.5358, 361 faces per tight top, deficit remaining in (0.03991570, 0.03991572)
+Checked 10,816 symmetry classes covering exactly 40564819207303340847894502572032 inputs.
+Global mean slack times 10^8 is strictly between 284918037 and 284918038
