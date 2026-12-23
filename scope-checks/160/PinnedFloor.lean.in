@@ -1,0 +1,184 @@
+import Std
+@@MACHINE@@
+@@CNF@@
+
+/- Lean core compatibility for the source fragments. Only base 2 occurs,
+   and the exponent used by the witness is 0. -/
+notation "ℕ" => Nat
+notation "ℤ" => Int
+def Nat.log (base n : Nat) : Nat := if base = 2 then n.log2 else 0
+def Function.update {α β : Type} [DecidableEq α] (f : α → β) (x : α) (v : β) : α → β :=
+  fun y => if y = x then v else f y
+abbrev Set (α : Type) := α → Prop
+instance {α : Type} : Membership α (Set α) := ⟨fun s x => s x⟩
+def Set.image {α β : Type} (f : α → β) (S : Set α) : Set β := fun y => ∃ x, S x ∧ f x = y
+infixl:80 " '' " => Set.image
+macro "{" n:ident " | " b:term "}" : term => `(fun $n => $b)
+macro "{" n:ident " : " t:term " | " b:term "}" : term => `(fun $n : $t => $b)
+theorem List.map_injective_iff {α β : Type} {f : α → β} :
+    Function.Injective (List.map f) ↔ Function.Injective f := by
+  constructor
+  · intro h x y e
+    have eq : [x] = [y] := h (by simp [e])
+    exact (List.cons.inj eq).1
+  · intro h x
+    induction x with
+    | nil => intro y eq; cases y <;> simp_all
+    | cons a xs ih =>
+      intro y eq
+      cases y with
+      | nil => simp at eq
+      | cons b ys =>
+        obtain ⟨e, es⟩ := List.cons.inj eq
+        rw [h e, ih es]
+
+namespace Complexity
+@@LANG@@
+@@TREE@@
+end Tree
+@@CODED@@
+@@INSTANCES@@
+@@BINARY@@
+variable {α : Type}
+@@TIME@@
+end Complexity
+
+namespace SizeDepth
+open Complexity ProofSystems
+@@ALTERNATING@@
+
+-- Universal in the encoding of binary names, as these two formulas have no names.
+variable [Coded (Binary Nat)]
+@@QBF@@
+
+def conclusion (L : Lang) (T : Nat → Nat) : Prop :=
+@@CONCLUSION@@
+
+def first (x : List Bool) : Bool := x.headD false
+def lang : Lang := fun x => first x = true
+def instanceFor (x : List Bool) : QuantifiedFormula := ([], if first x then [] else [[]])
+
+omit [Coded (Binary Nat)] in
+theorem closed (x : List Bool) : (instanceFor x).IsClosed := by
+  cases h : first x <;> simp [instanceFor, h, QuantifiedFormula.IsClosed]
+
+theorem correct (x : List Bool) : (encode (instanceFor x) ∈ QBF ↔ x ∈ lang) := by
+  have inj : Function.Injective (encode : QuantifiedFormula → List Bool) :=
+    Tree.word_injective.comp enc_injective
+  have holds : QuantifiedFormula.Holds (instanceFor x).2 (instanceFor x).1 (fun _ => false) ↔ first x = true := by
+    cases h : first x <;> simp [instanceFor, h, QuantifiedFormula.Holds, CNF.Holds, Clause.Holds]
+  constructor
+  · rintro ⟨φ, h, eq⟩
+    obtain rfl := inj eq
+    exact holds.mp h.2
+  · intro h
+    exact ⟨_, ⟨closed x, holds.mpr h⟩, rfl⟩
+
+theorem codes (x : List Bool) :
+    encode (instanceFor x) = if first x then [true, false, false] else [true, false, true, false, false] := by
+  unfold instanceFor
+  cases first x <;> rfl
+
+-- The first transition sees the first input bit. All other transitions
+-- ignore the input, emit one bit, and either advance or halt.
+def printer : TuringMachine where
+  states := 5
+  tapes := 0
+  start := 0
+  action q bit _ :=
+    { next := match q.val with
+        | 0 => if bit.getD false then some 1 else some 2
+        | 1 => some 4
+        | 2 => some 3
+        | 3 => some 1
+        | _ => none
+      inputMove := .stay
+      write := fun _ => none
+      move := fun _ => .stay
+      print := some (q.val == 0 || q.val == 3) }
+
+theorem prints (x : List Bool) : printer.Outputs x (encode (instanceFor x)) 5 := by
+  rw [codes]
+  rcases x with _ | ⟨b, rest⟩
+  · exact ⟨rfl, rfl⟩
+  · cases b <;> exact ⟨rfl, rfl⟩
+
+omit [Coded (Binary Nat)] in
+theorem stays {x y : List Bool} {t m : Nat} (out : printer.Outputs x y t)
+    (h : t ≤ m) : printer.Outputs x y m := by
+  induction h with
+  | refl => exact out
+  | @step m _ ih =>
+    have same : printer.run x (m + 1) = printer.run x m := by
+      rw [TuringMachine.run, TuringMachine.step, ih.1]
+    exact ⟨by rw [same]; exact ih.1, by rw [same]; exact ih.2⟩
+
+theorem timed (T : Nat → Nat) :
+    InTime (fun x => x) (fun x => encode (instanceFor x)) fun x => T x.length :=
+  ⟨printer, 5, fun x => stays (prints x) (Nat.le_add_left ..)⟩
+
+theorem tooShort (x : List Bool) (long : 6 ≤ x.length) : (encode (instanceFor x)).length < x.length := by
+  rw [codes]
+  split <;> simp <;> omega
+
+theorem valid (T : Nat → Nat) : conclusion lang T := by
+  refine ⟨instanceFor, 0, fun x => ⟨closed x, correct x⟩, ?_⟩
+  simpa only [Nat.pow_zero, Nat.mul_one] using timed T
+
+-- Both properties hold for one and the same map, on all input lengths.
+theorem short_witness (T : Nat → Nat) :
+    ∃ (Φ : List Bool → QuantifiedFormula) (k : ℕ),
+      (∀ x, (Φ x).IsClosed ∧ (encode (Φ x) ∈ QBF ↔ x ∈ lang)) ∧
+      (InTime (fun x => x) (fun x => encode (Φ x))
+        fun x => T x.length * Nat.log 2 (T x.length) ^ k) ∧
+      ∀ x, 6 ≤ x.length → (encode (Φ x)).length < x.length := by
+  refine ⟨instanceFor, 0, fun x => ⟨closed x, correct x⟩, ?_, tooShort⟩
+  simpa only [Nat.pow_zero, Nat.mul_one] using timed T
+
+def reader : AlternatingMachine where
+  states := 3
+  tapes := 0
+  start := 0
+  kind q := match q.val with
+    | 0 => .existential
+    | 1 => .accepting
+    | _ => .rejecting
+  action _ bit _ _ := {
+    next := if bit.getD false then 1 else 2
+    inputMove := .stay
+    write := fun _ => none
+    move := fun _ => .stay }
+
+omit [Coded (Binary Nat)] in
+theorem first_in_ATIME (T : Nat → Nat) : lang ∈ ATIME T := by
+  refine ⟨reader, 1, fun x => ⟨.step (fun b => .halted ?_), ?_⟩⟩
+  · rcases x with _ | ⟨_ | _, _⟩
+    · exact Or.inr rfl
+    · exact Or.inr rfl
+    · exact Or.inl rfl
+  · constructor
+    · intro h
+      cases h with
+      | accepting h => contradiction
+      | universal h _ => contradiction
+      | existential b _ hb =>
+        rcases x with _ | ⟨_ | _, _⟩
+        · cases hb <;> contradiction
+        · cases hb <;> contradiction
+        · rfl
+    · intro h
+      apply AlternatingMachine.Accepts.existential false rfl
+      apply AlternatingMachine.Accepts.accepting
+      rcases x with _ | ⟨_ | _, _⟩
+      · contradiction
+      · contradiction
+      · rfl
+
+#print axioms first_in_ATIME
+#print axioms codes
+#print axioms prints
+#print axioms valid
+#print axioms short_witness
+#print axioms tooShort
+#eval Lean.versionString
+end SizeDepth

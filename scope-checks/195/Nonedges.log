@@ -1,0 +1,5 @@
+'Nonedges.same_entries' does not depend on any axioms
+'Nonedges.same_edge_weights' depends on axioms: [propext]
+'Nonedges.growing_edges_bounded' depends on axioms: [propext]
+'Nonedges.zero_bounded' depends on axioms: [propext]
+'Nonedges.growing_unbounded' depends on axioms: [propext, Quot.sound]

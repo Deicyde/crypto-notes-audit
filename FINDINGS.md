@@ -1,8 +1,8 @@
 # Findings index
 
-**46 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
+**52 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
 
-The count includes disclosed choices, differences in wording, out-of-domain examples and test reporting. A single cause gets one row even when several records or papers illustrate it. The deeper checks for notes 159, 172 and 178 and the additional standards recount update existing entries. Rows 32, 33, 45 and 46 demonstrate reporting behavior on synthetic data. The [degree check in note 217](theorem-examples/README.md#note-217--a-distinction-about-degree) confirms a distinction the specification already makes and is excluded.
+The count includes disclosed choices, differences in wording, out-of-domain examples and test reporting. A single cause gets one row even when several records or papers illustrate it. The deeper checks for notes 159, 172 and 178 and the clause-table theorem recount update existing entries. Rows 32, 33, 45 and 46 demonstrate reporting behavior on synthetic data. The [degree check in note 217](theorem-examples/README.md#note-217--a-distinction-about-degree) confirms a distinction the specification already makes and is excluded.
 
 **No main theorem has been disproved.** A witness can satisfy the written conditions even when the upstream construction avoids that behavior. Read each linked report for the exact scope of its tests.
 
@@ -54,3 +54,9 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 44 | [14](note-014/readings/README.md#the-random-sample-used-earlier-tables) | Reproducibility | After the disclosed corrections, 19 of 400 sampled entries no longer match a document, clause and kind in the published tables. |
 | 45 | [14](note-014/verdicts/README.md#logging-changes-the-final-count) | Synthetic example | Turning on detailed logging moves a simulated compilation failure into the explained count because two edits share one reporting key. |
 | 46 | [14](note-014/verdicts/README.md#a-proof-failure-can-replace-a-timeout) | Synthetic example | The runner classifies a simulated proof failure as `theorem` after ten timeouts, without reaching a later failing input. |
+| 47 | [160](scope-checks/README.md#note-160) | Omission | Lemma 9.2 omits the minimum output length. A five-state machine can satisfy the formal conclusion with only three or five output bits for arbitrarily long inputs. |
+| 48 | [185](scope-checks/README.md#note-185) | Construction | The 255 replacement terms can all read the original bit. Repeated names also let a 510-position equation reduce to two effective bits. |
+| 49 | [195](scope-checks/README.md#note-195) | Representation | The bound on weights includes pairs with no edge, even though the rank and local graph comparisons ignore them. |
+| 50 | [14](note-014/metrics/README.md#a-percentage-rounds-up) | Counting error | Rounding 124 of 634 matching lines to 20% raises the number of qualifying second texts from 14 to 15. |
+| 51 | [14](note-014/metrics/README.md#the-definition-files-contain-proofs) | Reporting | The 42,204 definition lines include 150 theorem declarations spanning 601 lines in 50 files. |
+| 52 | [14](note-014/metrics/README.md#two-totals-have-different-scopes) | Reporting | The 1,462 comparison records shown alongside 34 rank A documents include 29 for two documents in ranks B and C. |

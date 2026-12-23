@@ -1,0 +1,7 @@
+'SizeDepth.first_in_ATIME' depends on axioms: [propext]
+'SizeDepth.codes' depends on axioms: [propext]
+'SizeDepth.prints' depends on axioms: [propext]
+'SizeDepth.valid' depends on axioms: [propext, Quot.sound]
+'SizeDepth.short_witness' depends on axioms: [propext, Quot.sound]
+'SizeDepth.tooShort' depends on axioms: [propext, Quot.sound]
+"4.34.1"

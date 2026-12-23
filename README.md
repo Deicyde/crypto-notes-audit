@@ -2,17 +2,27 @@
 
 An independent, AI-assisted review of the Lean specifications in [anthropics/crypto-notes at `a9d52cd`](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9), dated December 22, 2026. The review asks whether the formal statements capture what the papers and standards say.
 
-**[Browse all 46 findings](FINDINGS.md)** · [New mathematical examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
+**[Browse all 52 findings](FINDINGS.md)** · [New mathematical examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
 
 The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-clause-changes-size) accepts both one and 1,000 copies of a clause. The measured size rises from 3 to 3,000 literal occurrences. In [note 162](follow-up/Further-review.md#1-note-162-allows-a-program-to-lose-part-of-its-input), two different two-bit inputs are indistinguishable to every program at an allowed word width. The index separates these examples from disclosed modeling choices, wording issues and test reporting. No main theorem has been disproved.
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## Three more checks on the mathematical statements
+
+[Note 160](scope-checks/README.md#note-160) asks for at least as many output bits as input bits. A five-state machine satisfies the formal conclusion of Lemma 9.2 while printing just `100` or `10100` for arbitrarily long inputs. The main lower bound uses only an upper bound on length.
+
+[Note 185](scope-checks/README.md#note-185) allows 255 replacement terms to read the original bit 255 times. In [note 195](scope-checks/README.md#note-195), changing a value on a pair with no edge can change a boundedness test without changing the graph’s weighted edges.
+
+[Lean and Python checks](scope-checks/README.md#reproduction) · [Download the examples](Scope-checks.zip)
+
 ## Note 14 · Standards review and test reporting
+
+The [evidence table recount](note-014/metrics/README.md) finds that **14 of 71** second texts meet the stated one-fifth threshold. Rounding brings the published count to 15. A clean Lean build also located 150 theorem declarations in the reported definition lines.
 
 Nine of 88 documents report more items in both readings than the first reading listed. The totals balance, but the records lack a matching rule that would let a reader reconstruct the lower end of the estimated 80–170 remaining omissions. [Read the analysis](note-014/readings/README.md) · [Check all 88 rows](note-014/readings/reading_counts.py) · [View results](note-014/readings/reading_counts.log)
 
-In a separate [test of the reporting tools](note-014/verdicts/README.md), turning on detailed logging changed the final counts for the same two simulated outcomes. A second example shows that a proof failure can hide a timeout. Neither example establishes how often this occurred in the published runs. [Reproduce all five checks](note-014/README.md)
+In a separate [test of the reporting tools](note-014/verdicts/README.md), turning on detailed logging changed the final counts for the same two simulated outcomes. A second example shows that a proof failure can hide a timeout. Neither example establishes how often this occurred in the published runs. [Reproduce the standards checks](note-014/README.md)
 
 ## Note 15 · Processor test reporting
 

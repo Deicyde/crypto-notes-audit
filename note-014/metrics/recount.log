@@ -1,0 +1,10 @@
+Sp800186: 124/634 = 19.558360%, rounded 20%, need 127 lines
+Second texts: 71. Rounded threshold: 15. Exact threshold: 14.
+symcrypt: 150 claim records
+verified-garbage: 952 claim records
+wychelean: 360 claim records
+All 34 A documents have entries. By namespace: A 1383, B 2, C 27, other 50.
+Rfc8645: rank C, 27 records.
+Sp80038aAdd: rank B, 2 records.
+No imports of either excluded comparison module in the verified-garbage agreement files.
+Raw line count: 42,204 over 88 main files and 28 requirements files.

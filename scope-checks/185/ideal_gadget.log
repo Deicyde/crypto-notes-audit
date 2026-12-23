@@ -1,0 +1,4 @@
+Positions 510 multiplicities in order 0, q, 1, 1+q [127, 128, 127, 128]
+All 16 assignments: one edge costs exactly the violation bit.
+Actual reduction costs with violation bit 0 [65025, 89473, 97537]
+Actual reduction costs with violation bit 1 [89346, 97538]
