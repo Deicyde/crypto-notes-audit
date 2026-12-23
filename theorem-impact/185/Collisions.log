@@ -1,0 +1,10 @@
+'Collisions.different_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collisions.one_possible_form' depends on axioms: [Quot.sound]
+'Collisions.against_original' depends on axioms: [propext, Quot.sound]
+'Collisions.recover_original' depends on axioms: [Quot.sound]
+'Collisions.comparison_count' does not depend on any axioms
+'Collisions.repeated_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collisions.field_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collisions.lost_cost' depends on axioms: [propext]
+'Collisions.incident_edges' depends on axioms: [propext, Quot.sound]
+'Collisions.deletion_preserves_gap' depends on axioms: [propext, Quot.sound]

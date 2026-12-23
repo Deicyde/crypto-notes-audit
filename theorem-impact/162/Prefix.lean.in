@@ -1,0 +1,19 @@
+import Std
+import Shared.Complexity.Definitions.TuringMachine
+import Shared.Complexity.Definitions.WordRAM
+import RamChecks
+
+/- Standalone check. The imported machines are unmodified. The two
+   statements that define decision, the introduction's computer and its
+   interpreter, and both formats are extracted from note 162 by replay.sh.
+   The declarations below replace Mathlib notation and utilities. Only
+   packed inputs of width one are evaluated in the separation theorem.
+   The positive one-instruction program never reads memory. -/
+notation "ℕ" => Nat
+def Function.update {α β : Type} [DecidableEq α] (f : α → β) (a : α) (v : β) : α → β :=
+  fun x => if x = a then v else f x
+abbrev Complexity.Lang := List Bool → Prop
+instance : Membership (List Bool) Complexity.Lang := ⟨fun P x => P x⟩
+def Nat.ofBits {w : Nat} (f : Fin w → Bool) : Nat := (BitVec.ofBoolListLE (List.ofFn f)).toNat
+def ceilDiv (n w : Nat) : Nat := (n + w - 1) / w
+infixl:70 " ⌈/⌉ " => ceilDiv

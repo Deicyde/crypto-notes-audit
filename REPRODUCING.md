@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Theorem checks for findings 18 and 48
+
+[Replay the RAM and bisection checks](theorem-impact/README.md#reproduction) and compare their expected output.
+
 ## What can a proof assume about the path to an optimum?
 
 The [guide](proof-scope/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Proof-scope.zip) includes the reports, check script, expected logs and hashes.
