@@ -1,0 +1,7 @@
+n=1000000, precision=22240 bits, missing probability mass=3079/2^22240
+Unresolved off-diagonal determinants: [(0, 16)]
+Candidate sign tables covering all optimizers: 66
+Pairwise squared-correlation error < 2^-22226
+Certified fourth-to-fifth squared-correlation gap among candidates > 2^-20178
+Four tied winning shifts: [2, 13, 18, 29]
+Every winning Boolean function has degree 16.

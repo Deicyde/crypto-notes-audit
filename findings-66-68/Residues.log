@@ -1,0 +1,6 @@
+'Residues.three_bits' does not depend on any axioms
+'Residues.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residues.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residues.strict_gap' depends on axioms: [propext, Quot.sound]
+'Residues.modes' does not depend on any axioms
+'Residues.best_shifts' does not depend on any axioms

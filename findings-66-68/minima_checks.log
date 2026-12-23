@@ -1,0 +1,12 @@
+twoEqualWords b=0: 0 bits, 0 accepting inputs, 0 forced literal labels.
+twoEqualWords b=1: 4 bits, 4 accepting inputs, 8 forced literal labels.
+twoEqualWords b=2: 16 bits, 21856 accepting inputs, 32 forced literal labels.
+storageAccess b=0: 0 bits, 1 accepting inputs, 0 forced literal labels.
+storageAccess b=1: 7 bits, 64 accepting inputs, 14 forced literal labels.
+Equality on 1 pairs: 2 bits, 4 polarities. Left block with a spare pair: 3 rows, 2 diagonal ones.
+Equality on 2 pairs: 4 bits, 8 polarities. Left block with a spare pair: 5 rows, 4 diagonal ones.
+Equality on 7 pairs: 14 bits, 28 polarities. Left block with a spare pair: 129 rows, 128 diagonal ones.
+b=6: signed comparisons for twoEqualWords -36628, storageAccess -8053132864.
+b=7: signed comparisons for twoEqualWords 2286567, storageAccess -4780923408.
+b=8: signed comparisons for twoEqualWords 9007280, storageAccess 372133149696.
+Both crossover tests passed for b=1..512. Positive means the printed bound beats the number of bits.

@@ -1,0 +1,10 @@
+N=1 pairs=4 yes=2 no=0 other=2
+N=2 pairs=16 yes=8 no=0 other=8
+N=4 pairs=256 yes=8 no=48 other=200
+N=8 pairs=65536 yes=2816 no=16128 other=46592
+N=8 direct distribution [(-20, 128), (-16, 2688), (-12, 2688), (-8, 13824), (-4, 5376), (0, 16128), (4, 5376), (8, 13824), (12, 2688), (16, 2688), (20, 128)]
+All moments agree for all 256 N=4 pairs and five N=8 pairs including non-sign inputs.
+Endpoint witnesses agree for k=2..256 by counts, k=2..17 by actual transforms.
+Two-trial minimum yes and maximum no bounds: 539/800 415829/1280000
+Copy completion reconstructs every tensor for M=1,2,4 at every intervening length.
+Constant completion: checked ceiling < 3/5 and zero witnesses for M=2^11 through 2^17.

@@ -1,0 +1,8 @@
+'Minima.must_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Minima.both_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Minima.no_prefix' depends on axioms: [propext]
+'Minima.tail_unchanged' depends on axioms: [propext, Quot.sound]
+'Minima.tail_no_prefix' depends on axioms: [propext, Quot.sound]
+'Minima.no_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Minima.no_row_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Minima.three_patterns' does not depend on any axioms

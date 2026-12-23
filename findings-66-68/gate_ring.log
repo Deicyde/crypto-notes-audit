@@ -1,0 +1,10 @@
+Both embeddings preserve unitarity of H and all 8 phases.
+NOT, CNOT, Toffoli and 278 bit-answer tables (address lengths 0..3) are permutations.
+k=2: e* = 1/3, not dyadic.
+k=3: transformed probability at S=-Y is 5/7 + 3/7 sqrt(2) > 1.
+k=4: e* = 8/21, not dyadic.
+k=6: e* = 129/334, not dyadic.
+k=8: e* = 94/243, not dyadic.
+k=10: e* = 8273/21381, not dyadic.
+k=2..512: all parity obstructions and strict gaps > 1/(512 D^2) verified.
+k=2..512: exact coin rounding with 3k+9 bits yields worst error strictly between e* and 101/261.

@@ -1,0 +1,6 @@
+'ForrelationAudit.walshBit' does not depend on any axioms
+'ForrelationAudit.twoTrials' does not depend on any axioms
+'ForrelationAudit.eightEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForrelationAudit.riskBound' depends on axioms: [propext, Quot.sound]
+'ForrelationAudit.paddingGap' does not depend on any axioms
+'ForrelationAudit.copyTensor' does not depend on any axioms

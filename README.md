@@ -8,6 +8,14 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## Where do the hypotheses change the answer?
+
+In [finding 66](findings-66-68/Gates.md), one query reaches exactly one-third error at four entries with arbitrary starting states. The paper’s numbered gates require two queries. The lower bound applies to a solver for every promised table.
+
+[Finding 67](findings-66-68/Minima.md) gives an infinite equality test whose five reported sizes all rise when variables are fixed. [Finding 68](findings-66-68/Residues.md) gives infinitely many counterexamples to a conditional reading of a joint probability bound. Two calculations agree on the [four symmetric optimizers](findings-66-68/Winners.md) at one million bits. These distinctions leave the formal main theorems intact.
+
+[Reproduce the checks](findings-66-68/README.md#reproduction) · [Download the evidence](Findings-66-68.zip)
+
 ## What do the intermediate checks miss?
 
 For [finding 64](findings-62-65/Walk.md), two walks agree on every one-step shuffle count. After two steps one has a collision score close to 1 and the other exceeds 2^780,260,371. [Finding 63](findings-62-65/Levels.md) puts a nearly sharp bound on this score when both walks meet the theorem’s mixing requirement.
