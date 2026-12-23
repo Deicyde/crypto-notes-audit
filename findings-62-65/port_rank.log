@@ -1,0 +1,10 @@
+Loop counts agree for every side from 2 to 64.
+side=2, addresses=2, rows=1024, full rank=19, erased rank=11, difference=8
+side=3, addresses=2, rows=2304, full rank=44, erased rank=32, difference=12
+  20 selected rows, feasible targets 1048576 vs 256 disagreements 1048320 out of 1048576
+side=4, addresses=2, rows=4096, full rank=79, erased rank=63, difference=16
+side=5, addresses=2, rows=6400, full rank=124, erased rank=104, difference=20
+side=7, addresses=2, rows=12544, full rank=244, erased rank=216, difference=28
+side=3, addresses=3, rows=59049, full rank=80, erased rank=56, difference=24
+side=4, addresses=3, rows=104976, full rank=143, erased rank=111, difference=32
+side=3, addresses=4, rows=589824, full rank=116, erased rank=80, difference=36

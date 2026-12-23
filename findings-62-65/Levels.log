@@ -1,0 +1,5 @@
+'Levels63.ranges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levels63.visible_share' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levels63.low_ratio' depends on axioms: [propext, Quot.sound]
+'Levels63.paired_ratio' depends on axioms: [propext, Quot.sound]
+'Levels63.exponential_costs' depends on axioms: [propext, Classical.choice, Quot.sound]

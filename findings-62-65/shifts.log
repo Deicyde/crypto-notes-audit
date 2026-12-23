@@ -1,0 +1,6 @@
+P=64: finite product invariant, separate exact shifts, merged transverse shifts OK
+P=4096: finite product invariant, separate exact shifts, merged transverse shifts OK
+P=262144: finite product invariant, separate exact shifts, merged transverse shifts OK
+At (1,1), (a,b,c,d) for finite, x first, y first: (0, 0, 0, 0) (1, 1, 1, 0) (1, 1, 0, 1)
+e=8: correct nonzero count=0, swapped nonzero count=63, swapped reduced degree=63
+e=1: correct nonzero count=0, swapped nonzero count=63, swapped reduced degree=63

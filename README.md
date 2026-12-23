@@ -8,6 +8,14 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## What do the intermediate checks miss?
+
+For [finding 64](findings-62-65/Walk.md), two walks agree on every one-step shuffle count. After two steps one has a collision score close to 1 and the other exceeds 2^780,260,371. [Finding 63](findings-62-65/Levels.md) puts a nearly sharp bound on this score when both walks meet the theorem’s mixing requirement.
+
+For [finding 62](findings-62-65/Shift.md), three exact rank calculations tighten the upper bound on one limit from 289 to 195.140625. In [finding 65](findings-62-65/Ports.md), deleting loops changes almost every answer in one selected family, while the corresponding CNF keeps the exact number of violated clauses.
+
+[Reproduce the checks](findings-62-65/README.md#reproduction) · [Download the evidence](Findings-62-65.zip)
+
 ## Goldreich follow-up · What needed fixing?
 
 [The new Lean proofs](goldreich-repairs/README.md#finding-69--which-values-does-the-proof-need) give exact conditions under which both applications fit the tighter bound. The [paper patch](goldreich-repairs/paper/scope.patch) explains the difference where it arises. The [verdict tool](goldreich-repairs/checker/verdict.py) now distinguishes a passing group from a passing project. Proving and registering the unused statement fixed the separate test case from finding 70.

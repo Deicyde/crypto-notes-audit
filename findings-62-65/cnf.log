@@ -1,0 +1,4 @@
+0 loops: 32768 realizable violations among 32768 printed clauses per charge
+1 loops: 8192 realizable violations among 32768 printed clauses per charge
+2 loops: 2048 realizable violations among 32768 printed clauses per charge
+False clauses on all 65536 assignments of hidden bits: [(1, 32768), (3, 32768)]

@@ -1,0 +1,6 @@
+'FalseCount.decompose' depends on axioms: [propext, Quot.sound]
+'FalseCount.odd_form' depends on axioms: [propext, Quot.sound]
+'FalseCount.incompatible' does not depend on any axioms
+'FalseCount.charge_unchanged' depends on axioms: [propext, Quot.sound]
+'FalseCount.differences' depends on axioms: [propext]
+'FalseCount.census' does not depend on any axioms

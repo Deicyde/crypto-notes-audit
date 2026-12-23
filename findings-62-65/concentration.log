@@ -1,0 +1,8 @@
+n = 268435456 t = 67108864 target = 68666748
+Probability of choosing two representatives = 72057593501057025/72057594037927936
+Squared probability > 1/2
+Ordered product count <= 2^1073741824
+Number of starting tuples >= 2^1854002196
+Two-step collision score > 2^780260371 > 2^738197500
+Uniform mass of representative products <= 2^(-2550136832) < 1/n^2
+Two-step total variation distance from uniform > 1 - 2/n

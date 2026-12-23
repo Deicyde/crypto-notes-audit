@@ -1,0 +1,6 @@
+'TraceGap.disjoint_pairs' depends on axioms: [propext, Quot.sound]
+'TraceGap.pair_mass' depends on axioms: [propext, Quot.sound]
+'TraceGap.dense_bound' depends on axioms: [propext, Quot.sound]
+'TraceGap.variation' depends on axioms: [propext, Quot.sound]
+'TraceGap.parameters' does not depend on any axioms
+'TraceGap.six_labels' does not depend on any axioms

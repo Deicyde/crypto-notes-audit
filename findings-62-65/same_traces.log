@@ -1,0 +1,14 @@
+n=4, support=18, same fixed sets and cycle types in distribution
+n=5, support=90, same fixed sets and cycle types in distribution
+n=6, support=530, same fixed sets and cycle types in distribution
+  full tuple scores before doubling: A=72/53, B=77186/2809
+  full tuple scores after doubling: A=197729352/197262025, B=6516324668/1775358225
+  4-tuple raw twisted traces: 36/53, 0
+  A, raw test: 3492/2809 > 648/2809, comparison test: 197631972/197262025 <= 270022248/197262025
+  B, raw test: 138061/8427 > 648/2809, comparison test: 28988105123/10652149350 <= 247714034017/1775358225
+n=7, support=3710, same fixed sets and cycle types in distribution
+n=8, support=29666, same fixed sets and cycle types in distribution
+n=268435456, t=67108864, j=3894710, long=71003574, shuffle=35501787, target=68666748
+  uniform variation bounds: A < 1/33554432!, B >= 1-2/268435456
+  A after doubling <= 1+1/268435456 < 1+3/67108864
+  B after doubling >= 89478485/20736 > 4300

@@ -1,0 +1,4 @@
+'ShiftCheck.corners' does not depend on any axioms
+'ShiftCheck.obstruction' does not depend on any axioms
+'ShiftCheck.row_fits' depends on axioms: [propext, Quot.sound]
+'ShiftCheck.sizes' does not depend on any axioms

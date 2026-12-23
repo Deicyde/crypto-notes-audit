@@ -1,0 +1,8 @@
+d=6: (dimension, multiplicity) = [(0, 3185), (1, 784)]
+  total=784, origin rank=49
+d=7: (dimension, multiplicity) = [(0, 2675), (1, 1291), (2, 3)]
+  total=1297, origin rank=64
+d=16: (dimension, multiplicity) = [(1, 257), (2, 899), (3, 1145), (4, 1380), (5, 252), (6, 33), (7, 3)]
+  total=12489, origin rank=64
+Original congruence chain over F_64: 1 <= limit <= 12489/64
+Prime-field coordinates then extension: 6 <= limit <= 37467/32

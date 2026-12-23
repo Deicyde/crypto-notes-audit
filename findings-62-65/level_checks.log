@@ -1,0 +1,7 @@
+Young diagram counts agree with tuple identities and dimensions for n=1..22.
+Direct enumeration of every permutation for n=2..8 confirms both mixtures.
+Low-level ratios for t=1..512 and 7471 nonempty shortening ranges passed.
+n = 300000000 t = 100000000 meets the threshold. At least 2000000 extra levels.
+b_(t+1) > 99999999 for the identity mixture. No large matrix is constructed.
+For c = 4/17 the guaranteed exponent is at least 350117/153 > 2000
+For c = 3 the guaranteed exponent is at least 16212194/153 > 100000
