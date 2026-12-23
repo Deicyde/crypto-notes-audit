@@ -1,0 +1,10 @@
+q=2 face images=[(1, 0), (0, 1)] order=64 subgroups=389 strict=268 unequal nontrivial orders=0 central intersections with exact minima=5
+q=2 face images=[(1,), (1,), (1,)] order=128 subgroups=3556 strict=3315 unequal nontrivial orders=0 central intersections with exact minima=2
+q=3 face images=[(1,), (1,)] order=243 subgroups=693 strict=332 unequal nontrivial orders=0 central intersections with exact minima=2
+q=4 face images=[(1,)] order=64 subgroups=77 strict=44 unequal nontrivial orders=0 central intersections with exact minima=3
+q=6 face images=[(1,)] order=216 subgroups=190 strict=125 unequal nontrivial orders=0 central intersections with exact minima=4
+edge line m=1 q=2 prime=2 moved faces=2 tuples per object=4 orbit=8
+edge line m=2 q=2 prime=2 moved faces=4 tuples per object=32 orbit=32
+edge line m=1 q=3 prime=3 moved faces=2 tuples per object=9 orbit=27
+edge line m=1 q=4 prime=2 moved faces=2 tuples per object=32 orbit=8
+edge line m=1 q=6 prime=2 moved faces=2 tuples per object=108 orbit=8

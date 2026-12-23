@@ -1,0 +1,4 @@
+'SelectorAudit.Tests.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectorAudit.Tests.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectorAudit.Tests.single_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectorAudit.of_liveness' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+'Note169.one_line' depends on axioms: [propext]
+'Note169.keep_completeness' depends on axioms: [propext]
+'Note169.moving_system' depends on axioms: [propext]
+'Note169.conversion_arithmetic' does not depend on any axioms

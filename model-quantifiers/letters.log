@@ -1,0 +1,6 @@
+h=2..12: the replacement alphabet omits every strict superset of I.
+P T restores U, and every nonempty selector product is E_ii.
+h=2: 18 tests on 1,048,576 machines with arbitrary silent moves.
+8 pass: two renamings, each with four choices of silent self-loops.
+Every survivor has both states initial and final. No single-start survivor.
+The 25-term sum at 41/50 exceeds 10 by 41838038163561/1953125000000000.

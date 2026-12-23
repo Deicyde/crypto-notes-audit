@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Which choices are fixed in the lower bounds?
+
+The [guide](model-quantifiers/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Model-quantifiers.zip) includes the reports, check script, expected logs and hashes.
+
 ## How far are the hard cubes from linear programming?
 
 The [guide](note-168/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Note-168.zip) includes the reports, check script, expected logs and hashes.

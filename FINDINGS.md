@@ -1,6 +1,6 @@
 # Findings index
 
-**79 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
+**81 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
 
 The count includes disclosed choices, differences in wording, out-of-domain examples and test reporting. A single cause gets one row even when several records or papers illustrate it. The deeper checks for notes 159, 172 and 178 and the clause-table theorem recount update existing entries. Rows 32, 33, 45, 46 and 70 demonstrate reporting behavior on synthetic data. The [degree check in note 217](theorem-examples/README.md#note-217--a-distinction-about-degree) confirms a distinction the specification already makes and is excluded.
 
@@ -87,3 +87,5 @@ The count includes disclosed choices, differences in wording, out-of-domain exam
 | 77 | [145](circuit-inputs/Headers.md) | Scope | The same block length admits unbounded word-length ratios across headers. Two control bits can flip every output bit. The lower bound fixes one length factor. |
 | 78 | [145](circuit-inputs/TensorOrder.md) | Notation | Grouping tensor factors without restoring coordinate order violates the displayed error bound. In the three-coordinate example the error rises from 1/4096 to 1/8. The construction retains the indices. |
 | 79 | [168](note-168/README.md) | Geometric scope | A three-face obstruction occurs with probability exceeding 1 − 2⁻⁵¹² at n = 2²² in the query construction. The asymptotic lower bounds persist when every sampled cube violates Holt–Klee. |
+| 80 | [166](model-quantifiers/Starts.md) | Scope | The specified alphabet needs its branching letter. Replacing it with a different branching matrix preserves the same lower bound. With a single start the exact one-way minimum rises from h to h + 1. |
+| 81 | [167](model-quantifiers/Sizes.md) | Size convention | The overview counts equations, the paper counts equations plus unknowns and the Lean bound allows at most N atoms. Passive rows bridge the exact sizes. The exponent becomes a ninth root for the table encoding. |
