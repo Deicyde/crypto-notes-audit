@@ -1,0 +1,7 @@
+'ProofOutput174.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProofOutput174.unsat' depends on axioms: [propext, Quot.sound]
+'ProofOutput174.fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProofOutput174.uses_name' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProofOutput174.output_carries_name' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProofOutput174.output_floor' depends on axioms: [propext, Quot.sound]
+'ProofOutput174.no_raw_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

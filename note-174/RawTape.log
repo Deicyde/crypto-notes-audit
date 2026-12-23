@@ -1,0 +1,4 @@
+'RawTape.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RawTape.many_spec' depends on axioms: [propext, Quot.sound]
+'RawTape.both_encodings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RawTape.reduction_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

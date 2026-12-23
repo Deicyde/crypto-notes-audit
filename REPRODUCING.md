@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Finding 71 and proof search in note 174
+
+[Replay the three Lean checks](note-174/README.md#reproduction) on the input tape, the size of the selected reduction and the minimum cost of writing a proof.
+
 ## Findings 66–68
 
 The [reproduction guide](findings-66-68/README.md#reproduction) lists the standalone checks and the scope of the mathematical arguments. The [archive](Findings-66-68.zip) includes reports, checks, expected logs and checksums.
