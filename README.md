@@ -22,7 +22,7 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 ## Can a correct QBF solver give the wrong answer on every reduced input?
 
-[Yes, if correctness is required only on the restricted formulas in note 160’s remark.](note-160-strict/README.md) The original Lean construction misses that entire family. Preserving its table condition on every assignment can require a clause with at least 15,552 distinct variables. A [new Lean reduction](note-160-strict/StrictBound.lean) proves the restricted lower bound with fresh variables and clauses of at most three literals.
+[Yes, if correctness is required only on the restricted formulas in note 160’s remark.](note-160-strict/README.md) The original Lean construction misses that entire family. Preserving its table condition on every assignment can require a clause with at least 15,552 distinct variables. A [new Lean reduction](note-160-strict/StrictBound.lean) proves the restricted lower bound with fresh variables and clauses of at most three literals. [It remains hard](note-160-strict/README.md#a-solver-can-ignore-almost-all-lengths) even if a multitape machine only has to print the right first bit on promised inputs of lengths $2^j+11$ and never has to halt.
 
 ## How much of the proof-search bound survives a change of encoding?
 

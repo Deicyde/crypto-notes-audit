@@ -4,23 +4,32 @@ import StrictBound
 /-!
 # An explicit separation of the promised input classes
 
-One total answer rule is correct on the restricted inputs and wrong on
-every encoding with the unmodified referee prefix. This statement has
-no hypothesis about the running time of the answer rule.
+One total answer rule agrees with QBF on every strictly alternating
+prefix, including those beginning universally, at any clause width.
+It disagrees on every encoding with the unmodified referee prefix.
+This statement has no hypothesis about the rule's running time.
 -/
 noncomputable section
 namespace SizeDepth.Strict
 open Complexity ProofSystems Reduction Original
 
-def flipped : Lang := {x | x ∈ QBF ↔ Restricted x}
+def AlternatingInput (x : List Bool) : Prop :=
+  ∃ Φ : QuantifiedFormula, Φ.1.IsChain (fun p r => p.1 ≠ r.1) ∧ encode Φ = x
 
-theorem correct_on_promise (x : List Bool) (hx : Restricted x) :
+def flipped : Lang := {x | x ∈ QBF ↔ AlternatingInput x}
+
+theorem correct_on_alternating (x : List Bool) (hx : AlternatingInput x) :
     x ∈ flipped ↔ x ∈ QBF :=
   ⟨fun h => h.mpr hx, fun yes => iff_of_true yes hx⟩
 
+theorem correct_on_promise (x : List Bool) (hx : Restricted x) :
+    x ∈ flipped ↔ x ∈ QBF := by
+  obtain ⟨Φ, _, _, _, h, eq⟩ := hx
+  exact correct_on_alternating x ⟨Φ, h, eq⟩
+
 theorem off_prefix (q : List (Bool × Binary ℕ)) (m : CNF (Binary ℕ))
-    (bad : ¬ q.IsChain (fun p r => p.1 ≠ r.1)) : ¬ Restricted (encode (q,m)) := by
-  rintro ⟨Φ,_,_,_,h,eq⟩
+    (bad : ¬ q.IsChain (fun p r => p.1 ≠ r.1)) : ¬ AlternatingInput (encode (q,m)) := by
+  rintro ⟨Φ,h,eq⟩
   obtain rfl := encode_injective eq
   exact bad h
 
@@ -87,6 +96,7 @@ theorem actual_piece (Z : AlternatingMachine) (r : ℕ) :
   obtain ⟨_,_,emitted⟩ := namePiece_raw (Letters Z) (oneHot Z.plain) r C hC
   exact actual_clause Z emitted
 
+#print axioms correct_on_alternating
 #print axioms correct_on_promise
 #print axioms off_prefix
 #print axioms opposite

@@ -9,7 +9,7 @@ git -C "$repo" diff --quiet HEAD -- notes/000160-circuit-size-to-depth/lean note
 out=$(mktemp -d)
 trap 'rm -rf "$out"' EXIT
 export LEAN_PATH="$out:$LEAN_PATH"
-for name in SlotsMachine FreshPadding PairEnd TimedPad PaddedFormat DomainTrial DomainStage DomainBridge Thin OriginalShape Piece Combine Alternation PrintStrict StrictReduction StrictBound Scope; do
+for name in SlotsMachine FreshPadding PairEnd TimedPad PaddedFormat DomainTrial DomainStage DomainBridge Thin OriginalShape Piece Combine Alternation PrintStrict StrictReduction StrictBound Scope UniversalFirst First Partial Sparse; do
     echo "Checking $name" >> "$out/run.log"
     if [ -f "$root/$name.lean" ]; then
         cp "$root/$name.lean" "$out/"

@@ -130,6 +130,7 @@ Checking StrictBound
 'SizeDepth.Strict.textbook_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SizeDepth.Strict.multitape' depends on axioms: [propext, Classical.choice, Quot.sound]
 Checking Scope
+'SizeDepth.Strict.correct_on_alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SizeDepth.Strict.correct_on_promise' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SizeDepth.Strict.off_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SizeDepth.Strict.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -138,3 +139,17 @@ Checking Scope
 'SizeDepth.Strict.at_least' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SizeDepth.Strict.actual_clause' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SizeDepth.Strict.actual_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking UniversalFirst
+'SizeDepth.Strict.universal_first_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking First
+'SizeDepth.Strict.first_bit' depends on axioms: [propext, Quot.sound]
+Checking Partial
+'SizeDepth.Strict.after_image' depends on axioms: [propext, choice, Quot.sound]
+'SizeDepth.Strict.partial_errors' depends on axioms: [propext, choice, Quot.sound]
+Checking Sparse
+'SizeDepth.Strict.rounded_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.Strict.rounded_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.Strict.fixed_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.Strict.sparse_ram_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.Strict.sparse_textbook_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.Strict.sparse_first_bit_errors' depends on axioms: [propext, choice, Quot.sound]

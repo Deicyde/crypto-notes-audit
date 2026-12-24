@@ -12,7 +12,7 @@ The [guide](trace-81/README.md#reproduction) covers the written proofs, standalo
 
 ## Note 160 · Strictly alternating QBF with short clauses
 
-The [reproduction guide](note-160-strict/README.md#reproduction) covers the original construction, the pointwise width lower bound and the restricted theorem for three machine models. The [runner](note-160-strict/replay.sh) checks [119 axiom reports](note-160-strict/expected.log) across 17 modules, including nine from the earlier layout study.
+The [reproduction guide](note-160-strict/README.md#reproduction) covers the original construction, the pointwise width lower bound and the restricted theorem for three machine models. The [runner](note-160-strict/replay.sh) checks [130 axiom reports](note-160-strict/expected.log) across 21 modules, including nine from the earlier layout study.
 
 ## Note 174 · Formula bits, proof bits and the threshold
 

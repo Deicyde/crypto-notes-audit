@@ -1,6 +1,6 @@
 # Note 160 · The three-literal restriction needs its own proof
 
-**A solver can be correct on every input described in the paper’s restricted QBF remark and wrong on every output of the original Lean construction.** The new [scope check](Scope.lean#L15-L46) proves this for a single answer rule. It also proves that rule cannot run in the proposed fast time. This is a gap in what the original formal proof covers. We supplied a [separate Lean proof of the restricted lower bound](StrictBound.lean#L90-L151).
+**One answer rule gets every strictly alternating formula right and every output of the original Lean construction wrong.** This holds whether the first quantifier is ∃ or ∀, at every clause width. The [scope check](Scope.lean#L16-L55) also proves that the rule cannot run in the proposed fast time. The paper’s restricted lower bound needs another argument. We [proved it in Lean](StrictBound.lean#L90-L151) and [strengthened it further](#a-solver-can-ignore-almost-all-lengths).
 
 The distinction concerns which inputs must get a correct answer. Quantified Boolean formulas (QBF) ask whether a statement is true after variables are chosen by existential and universal quantifiers. A clause is an OR of literals, and the matrix requires all its clauses to hold.
 
@@ -12,7 +12,9 @@ The [Lean statement of Theorem 1.3(b)][spec] is about QBF in general. The [more 
 
 The original Lean proof uses a [table game][instance]. Its last column is a whole block of existential choices. Even one row of that column gives consecutive existential choices for the concrete alphabet. This excludes **every** output with that prefix from the strict promise, independently of the matrix.
 
-Take the answer rule that returns the truth of QBF on the restricted inputs and the opposite everywhere else. [`opposite` and `reverses`](Scope.lean#L20-L44) show that using the old prefix as a direct reduction to this rule reverses the answer on every input. The example distinguishes the correctness guarantees. It supplies no fast algorithm, and the restricted lower bound is true.
+Take the answer rule that returns the truth of QBF whenever the prefix strictly alternates and the opposite everywhere else. [`opposite` and `reverses`](Scope.lean#L30-L51) show that using the old prefix as a direct reduction to this rule reverses the answer on every input. The example distinguishes the correctness guarantees. It supplies no fast algorithm, and the restricted lower bound is true.
+
+**Correction to the earlier audit.** Our [first version of the rule](https://github.com/Deicyde/crypto-notes-audit/blob/a2efb6398c48ef23614f23a67f30aabd018f58db/note-160-strict/Scope.lean#L15-L19) used `Restricted`, which requires an initial ∃. It would reverse the answer on the true sentence ∀x ∃y. (x ∨ y), even though that sentence meets both restrictions in the paper. The corrected rule tests alternation alone. The lower bound still follows from proving hardness for the smaller, existential-first family. [The regression check](UniversalFirst.lean) verifies the example, including closure, width, truth and both membership tests.
 
 ## How wide is the original construction?
 
@@ -25,7 +27,7 @@ The raw clause sizes are much larger than three. We checked two different questi
 
 **Where the first number comes from.** For q states and t tapes, [the table alphabet](OriginalShape.lean#L147-L174) has size A = $8q \cdot 3^t \cdot 36^{t+1}$. The [translation of an alternating machine][plain] includes a direction bit in the state and an input tape, so q ≥ 2 and t ≥ 1. Thus A ≥ 62,208. The proof takes one coordinate for every alphabet symbol. It uses four columns per row and [concatenates three row patterns][forbid] per clause. This gives 12A literal occurrences and at least 4A distinct names, even if rows repeat.
 
-For just the [name check at index zero][name], the concrete recipe emits at least $2^{248832}$ clauses. At least $2^{124416}$ **distinct non-tautological Boolean functions** occur as individual clauses. [The count](Scope.lean#L47-L95) is proved symbolically. It does not require generating these lists. The constants depend on the construction and are compatible with its asymptotic running-time claim.
+For just the [name check at index zero][name], the concrete recipe emits at least $2^{248832}$ clauses. At least $2^{124416}$ **distinct non-tautological Boolean functions** occur as individual clauses. [The count](Scope.lean#L57-L97) is proved symbolically. It does not require generating these lists. The constants depend on the construction and are compatible with its asymptotic running-time claim.
 
 **Where the second number comes from.** The [sensitivity argument](OriginalShape.lean#L409-L432) starts from an assignment that fails the condition. If changing any one of K different bits separately can make it pass, a clause false at that assignment must mention every one of those bits. Otherwise at least one change would leave it false.
 
@@ -53,6 +55,19 @@ For each fixed 0 < ε < 1/3 the exponent is 4/3 − ε. The [promise](StrictBoun
 
 No main theorem is contradicted. The new proof establishes the restricted case directly and strengthens it in the stated directions.
 
+## A solver can ignore almost all lengths
+
+For integers j ≥ 0, keep only lengths $2^j+11$. Among the first million possible bit lengths, at most 20 survive. Keep the same closed formulas, at most three literals per clause, strict alternation starting with ∃ and long common prefix as above. The [new promise](Sparse.lean#L14-L17) requires all these conditions together.
+
+**The multitape machine never has to halt.** Its first output bit is the answer, and later output cannot change it. Fix the machine, the exponent above, a time constant C and any minimum length M. [Lean proves](Sparse.lean#L143-L162) there is a promised formula of length n ≥ M for which, at every step through $C\lceil n^{4/3-ε}\rceil+C$, the output is empty or its first bit is wrong. The machine can run forever without printing anything on every other kind of input. This gives failures at unbounded lengths. It says nothing about which j will fail or how often.
+
+Two changes to the proof matter here.
+
+* [Partial.lean](Partial.lean) composes the reduction with the solver only on strings the reduction actually prints. This avoids assuming that the solver meets any time bound on other inputs. [First.lean](First.lean) changes the transition that prints the first bit so it also halts. It costs zero extra steps, even if the original machine would have continued printing.
+* [Sparse.lean](Sparse.lean#L19-L95) rounds the previous positive padding budget up to the next strictly larger power of two. The new budget is at most twice the old one and still leaves enough room for the required common prefix. The final encoding has length four times the new budget plus eleven. The eleven bits come from the [padding format](../note-160-layout/QBF.md#how-much-of-the-formula-can-vary).
+
+[Both RAM conclusions](Sparse.lean#L97-L133) also hold on these lengths, with their original output conventions. The uniform RAM result still allows the erroneous step to come after the deadline. The textbook program still owes a halted singleton output. Only the multitape result uses the first bit alone.
+
 ## Reproduction
 
 Start at the root of a clean upstream checkout at [a9d52cd52f439085d5bcb306a8c318cd258878e9][pin]. Use Lean 4.34.1 and set AUDIT to the absolute path of this audit repository.
@@ -65,7 +80,7 @@ lake build SizeDepth.LowerBound SizeDepth.RAM.Textbook
 lake env sh "$AUDIT/note-160-strict/replay.sh" "$SOURCE"
 ```
 
-The [runner](replay.sh) builds nine prerequisite modules from [note-160-layout](../note-160-layout/) and eight new ones here. It checks [119 axiom reports](expected.log), including 76 from these eight modules. With the pinned dependencies compiled, LEAN_PATH can also be set directly. The printer and time estimates adapt the upstream proof of Lemma 9.2.
+The [runner](replay.sh) builds nine prerequisite modules from [note-160-layout](../note-160-layout/) and 12 modules here. It checks [130 axiom reports](expected.log), including 87 from this directory. With the pinned dependencies compiled, LEAN_PATH can also be set directly. The printer and time estimates adapt the upstream proof of Lemma 9.2.
 
 [pin]: https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9
 [remark]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000160-circuit-size-to-depth/tex/qbf.tex#L35-L37
