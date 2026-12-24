@@ -1,0 +1,9 @@
+p=2, cyclic shift length=16, subgroup order=8, subgroup transitions=16
+Nested subgroup images 2, 4, 8. Both commutators at the intended coordinate only.
+Nullity on 1, 2, 3 left cosets: 9, 18, 27. Normalized = 9/8.
+p=3, cyclic shift length=9, subgroup order=27, subgroup transitions=54
+Nested subgroup images 3, 9, 27. Both commutators at the intended coordinate only.
+Nullity on 1, 2, 3 left cosets: 28, 56, 84. Normalized = 28/27.
+p=5, cyclic shift length=25, subgroup order=125, subgroup transitions=250
+Nested subgroup images 5, 25, 125. Both commutators at the intended coordinate only.
+Nullity on 1, 2, 3 left cosets: 126, 252, 378. Normalized = 126/125.

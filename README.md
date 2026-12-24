@@ -8,6 +8,12 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## Finding 55 under the original normality requirement
+
+[A regular 4,096-sheet cover](normal-chains/Normal.md) matches the irregular example at every congruence level. Its construction gives new limits for normal chains. [A separate substitution](normal-chains/Two.md) preserves every normalized nullity while reducing the free group in the main example to two generators, the smallest possible rank.
+
+[Reproduce the checks](normal-chains/README.md#reproduction) · [Download the evidence](Normal-chains.zip)
+
 ## Two graphs that agree through five steps and have different ranks
 
 [Both graphs](cubic-ranks/README.md) have 1,176 vertices and stay connected after any two vertex deletions. Their ranks differ by two over every field. [The general argument](cubic-ranks/AllPrimes.md) gives equal local counts through growing radii with different limiting normalized ranks in every positive characteristic at once.

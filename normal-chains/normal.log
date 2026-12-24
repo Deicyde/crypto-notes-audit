@@ -1,0 +1,13 @@
+q=64: 5 label sets, 5120 Lagrange entries, weights rank 32, disjoint through 15 selected weights
+q=81: 5 label sets, 8100 Lagrange entries, weights rank 36, disjoint through 17 selected weights
+n=2, r=2: paired dimension 577, core sheets 8, core dimension 1153
+n=2, r=3: paired dimension 865, core sheets 18, core dimension 2593
+n=3, r=2: paired dimension 577, core sheets 24, core dimension 2305
+n=3, r=3: paired dimension 865, core sheets 81, core dimension 7777
+n=4, r=2: paired dimension 577, core sheets 64, core dimension 4609
+n=4, r=3: paired dimension 865, core sheets 324, core dimension 23329
+n=2048, r=2: both dimensions 577 on 4096 sheets, core size from order formula 2^2059
+n=1, r=(1, 1, 1, 2): sheets=2, dimension=577
+n=2, r=(2, 2, 4, 8): sheets=256, dimension=36656
+n=3, r=(1, 3, 3, 9): sheets=243, dimension=23229
+n=2, r=(2, 3, 4, 5): sheets=240, dimension=34354

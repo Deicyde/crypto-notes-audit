@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Finding 55 under the original normality requirement
+
+The [guide](normal-chains/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Normal-chains.zip) includes the reports, check script, expected logs and hashes.
+
 ## Two graphs that agree through five steps and have different ranks
 
 The [guide](cubic-ranks/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Cubic-ranks.zip) includes the reports, check script, expected logs and hashes.
