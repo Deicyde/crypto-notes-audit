@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Finding 62 and the exact four-fiber cutoff
+
+The [guide](fiber-sums/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Fiber-sums.zip) includes the reports, check script, expected logs and hashes.
+
 ## Finding 55 under the original normality requirement
 
 The [guide](normal-chains/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Normal-chains.zip) includes the reports, check script, expected logs and hashes.

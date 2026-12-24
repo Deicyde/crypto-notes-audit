@@ -8,6 +8,12 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## Finding 62 and the exact four-fiber cutoff
+
+In the 64-element example, arbitrary values on [four whole fibers](fiber-sums/Sum.md) extend at degree 16 from level four onward. [A fifth fiber can force a contradiction](fiber-sums/README.md). The paper requires one. The [new bound on the limit](fiber-sums/Limit.md) uses a separate calculation at level four.
+
+[Reproduce the checks](fiber-sums/README.md#reproduction) · [Download the evidence](Fiber-sums.zip)
+
 ## Finding 55 under the original normality requirement
 
 [A regular 4,096-sheet cover](normal-chains/Normal.md) matches the irregular example at every congruence level. Its construction gives new limits for normal chains. [A separate substitution](normal-chains/Two.md) preserves every normalized nullity while reducing the free group in the main example to two generators, the smallest possible rank.

@@ -1,0 +1,9 @@
+alpha=2: 23 column terms, constant 1 and 21 other row terms.
+  Column weights [17,60], shifted row weights [17,59].
+alpha=4: 11 column terms, constant 1 and 17 other row terms.
+  Column weights [17,52], shifted row weights [17,61].
+alpha=8: 3 column terms, constant 1 and 3 other row terms.
+  Column weights [17,48], shifted row weights [17,25].
+alpha=16: 1 column terms, constant 1 and 3 other row terms.
+  Column weights [18,18], shifted row weights [17,25].
+Every exponent from 2 through 16 is detected by a translated coefficient.

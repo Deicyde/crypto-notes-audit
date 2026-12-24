@@ -1,0 +1,4 @@
+All partial transfer certificates checked.
+Initial, full transfers cumulatively, all four moments zero: [12489, 12382, 12271, 12161, 12041, 12010]
+Partial transfers cumulatively: [12483, 12472, 12455, 12431]
+Defect at least 4102, upper bound 25575421/131072 = 195.1249771118164

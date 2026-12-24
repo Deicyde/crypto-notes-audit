@@ -1,0 +1,6 @@
+h=8, cap=15, tests: 4
+h=8, cap=17, tests: 4
+h=16, caps 31 through 35, tests: 74
+h=32, caps 63 through 71, tests: 260
+h=64, caps 127 through 143, tests: 968
+h=128, caps 255 through 287, tests: 3728
