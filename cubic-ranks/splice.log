@@ -1,0 +1,21 @@
+order=1176, all 1176 vertex deletions leave connected graphs without articulations
+order=1176, all 1176 vertex deletions leave connected graphs without articulations
+order=2350, all 2350 vertex deletions leave connected graphs without articulations
+order=2350, all 2350 vertex deletions leave connected graphs without articulations
+joined=False, all 1176 rooted colored 0-balls matched with multiplicities
+joined=False, all 1176 rooted colored 1-balls matched with multiplicities
+joined=False, all 1176 rooted colored 2-balls matched with multiplicities
+joined=False, all 1176 rooted colored 3-balls matched with multiplicities
+joined=False, all 1176 rooted colored 4-balls matched with multiplicities
+joined=False, all 1176 rooted colored 5-balls matched with multiplicities
+joined=True, all 2350 rooted colored 0-balls matched with multiplicities
+joined=True, all 2350 rooted colored 1-balls matched with multiplicities
+joined=True, all 2350 rooted colored 2-balls matched with multiplicities
+joined=True, all 2350 rooted colored 3-balls matched with multiplicities
+joined=True, all 2350 rooted colored 4-balls matched with multiplicities
+joined=True, all 2350 rooted colored 5-balls matched with multiplicities
+p=2, unspliced ranks=(838, 836), spliced ranks=(1676, 1674)
+p=3, unspliced ranks=(836, 834), spliced ranks=(1672, 1670)
+p=5, unspliced ranks=(838, 836), spliced ranks=(1676, 1674)
+p=7, unspliced ranks=(838, 836), spliced ranks=(1676, 1674)
+p=11, unspliced ranks=(838, 836), spliced ranks=(1676, 1674)

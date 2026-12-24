@@ -8,6 +8,12 @@ The [note 173 renaming check](theorem-examples/README.md#note-173--repeating-a-c
 
 **[Processor test audit](note-015/Processor-review.md)** · [Note 172 review](note-172/Note-172-review.md) · [Main theorem review](main-theorems/Main-theorem-review.md) · [Original specification review](Specification-review.md) · [Reproduce the checks](REPRODUCING.md)
 
+## Two graphs that agree through five steps and have different ranks
+
+[Both graphs](cubic-ranks/README.md) have 1,176 vertices and stay connected after any two vertex deletions. Their ranks differ by two over every field. [The general argument](cubic-ranks/AllPrimes.md) gives equal local counts through growing radii with different limiting normalized ranks in every positive characteristic at once.
+
+[Reproduce the checks](cubic-ranks/README.md#reproduction) · [Download the evidence](Cubic-ranks.zip)
+
 ## Findings 55 and 62 at every trace level
 
 [Every solution pulls back from the original cover](trace-81/README.md) at the degree in Note 195, including the remaining 81-element field. [The first degree that changes the answer](trace-81/Sharp.md) is 21 there at levels four and higher. The paper uses 18. The [dimension calculation](trace-81/Duality.md) distinguishes extra solutions at finite levels from a positive limit after normalization.

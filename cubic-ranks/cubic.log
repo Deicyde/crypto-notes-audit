@@ -1,0 +1,14 @@
+All single and double edge cuts tested for the nine smallest occurrence multigraphs.
+sheets=4, moves=[1, 1], E=7, order=1176, (p, kernel, rank)=[(2, 1, 838), (3, 1, 836), (5, 1, 838), (7, 1, 838), (11, 1, 838)]
+sheets=4, moves=[1, 2], E=7, order=1176, (p, kernel, rank)=[(2, 2, 836), (3, 2, 834), (5, 2, 836), (7, 2, 836), (11, 2, 836)]
+sheets=1, moves=[0], E=4, order=168, (p, kernel, rank)=[(2, 0, 120), (3, 0, 118), (5, 0, 120)]
+sheets=2, moves=[1], E=17, order=1428, (p, kernel, rank)=[(2, 3, 1014), (3, 4, 1010), (5, 3, 1014), (7, 3, 1014)]
+Additional 2-fold constraint
+sheets=4, moves=[1, 1], E=10, order=1680, (p, kernel, rank)=[(2, 1, 1198), (3, 0, 1198), (5, 0, 1200), (7, 0, 1200), (11, 0, 1200)]
+sheets=4, moves=[1, 2], E=10, order=1680, (p, kernel, rank)=[(2, 2, 1196), (3, 0, 1198), (5, 0, 1200), (7, 0, 1200), (11, 0, 1200)]
+Additional 3-fold constraint
+sheets=4, moves=[1, 1], E=12, order=2016, (p, kernel, rank)=[(2, 0, 1440), (3, 1, 1436), (5, 0, 1440), (7, 0, 1440), (11, 0, 1440)]
+sheets=4, moves=[1, 2], E=12, order=2016, (p, kernel, rank)=[(2, 0, 1440), (3, 2, 1434), (5, 0, 1440), (7, 0, 1440), (11, 0, 1440)]
+Additional 5-fold constraint
+sheets=4, moves=[1, 1], E=16, order=2688, (p, kernel, rank)=[(2, 0, 1920), (3, 0, 1918), (5, 1, 1918), (7, 0, 1920), (11, 0, 1920)]
+sheets=4, moves=[1, 2], E=16, order=2688, (p, kernel, rank)=[(2, 0, 1920), (3, 0, 1918), (5, 2, 1916), (7, 0, 1920), (11, 0, 1920)]

@@ -2,6 +2,10 @@
 
 The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The upstream checkout and compiled binaries are excluded.
 
+## Two graphs that agree through five steps and have different ranks
+
+The [guide](cubic-ranks/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Cubic-ranks.zip) includes the reports, check script, expected logs and hashes.
+
 ## Findings 55 and 62 at every trace level
 
 The [guide](trace-81/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Trace-81.zip) includes the reports, check script, expected logs and hashes.
