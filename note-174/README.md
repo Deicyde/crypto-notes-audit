@@ -24,6 +24,10 @@ A single clause on variables 0, 1 and 2³¹ takes 93 bits in the shared binary f
 
 [The separate proof-output check](Counterarguments.md) fixes both the number of literals at 24 and an upper bound of 15 on the shortest proof's line count. Every valid proof still has to print an arbitrarily long name. This tests the budget used by the separate automation statements. A proof format with references to axioms by number would need its own analysis.
 
+## 4. What a proof writer must read
+
+[Four unit clauses](../note-174-automation/README.md) can force a machine to read almost the entire tape even though a shortest proof takes just 21 bits. The follow-up gives exact minima, separates input cost from proof cost and verifies the result for normalized formulas.
+
 ## What follows
 
 The interpretation with an unrestricted tape and a time budget depending only on literal count is false. Dense numbering before input, or charging for reading and normalizing the input, avoids the obstruction. The authors choose the latter cost convention. The downstream reduction starts from an encoding of polynomial bit length. The paper's hardness result and its main theorem on random formulas are unaffected.

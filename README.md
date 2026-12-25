@@ -36,6 +36,10 @@ In the 64-element example, arbitrary values on [four whole fibers](fiber-sums/Su
 
 [Yes, if correctness is required only on the restricted formulas in note 160’s remark.](note-160-strict/README.md) The original Lean construction misses that entire family. Preserving its table condition on every assignment can require a clause with at least 15,552 distinct variables. A [new Lean reduction](note-160-strict/StrictBound.lean) proves the restricted lower bound with fresh variables and clauses of at most three literals. [It remains hard](note-160-strict/README.md#a-solver-can-ignore-almost-all-lengths) even if a multitape machine only has to print the right first bit on promised inputs of lengths $2^j+11$ and never has to halt.
 
+## How far must a machine read to find a 21-bit proof?
+
+[Four unit clauses](note-174-automation/README.md) force a correct proof writer to reach the fourth bit from the end of an arbitrarily long tape. Counting proof lines in place of proof bits preserves note 174’s automation result. Counting only input literals loses the cost of reading variable names. [Normalization restores the equivalence with P = NP](note-174-automation/Equivalence.lean).
+
 ## How much of the proof-search bound survives a change of encoding?
 
 [Five Lean modules](note-174-bits/README.md) check the reduction in note 174, including the 93-bit example from finding 71. Renaming variables before running the reduction repairs its cost on binary input. Counting output bits reverses one inequality at exponent 1/100. A different table size restores the exponent, and the full calculation includes the cost of printing the proof threshold.

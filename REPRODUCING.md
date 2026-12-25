@@ -22,6 +22,10 @@ The [guide](trace-81/README.md#reproduction) covers the written proofs, standalo
 
 The [reproduction guide](note-160-strict/README.md#reproduction) covers the original construction, the pointwise width lower bound and the restricted theorem for three machine models. The [runner](note-160-strict/replay.sh) checks [130 axiom reports](note-160-strict/expected.log) across 21 modules, including nine from the earlier layout study.
 
+## Note 174 · Reading the input and writing a proof
+
+The [guide](note-174-automation/README.md#reproduction) covers the exact head-position and proof-size checks and the automation equivalences. The [runner](note-174-automation/replay.sh) compares [53 axiom reports](note-174-automation/expected.log) across six modules, including one from the earlier encoding checks.
+
 ## Note 174 · Formula bits, proof bits and the threshold
 
 The [guide](note-174-bits/README.md#reproduction) covers the original reduction, the normalization, and the bounds on both output representations. The [script](note-174-bits/replay.sh) rebuilds five modules and checks [79 axiom reports](note-174-bits/expected.log).
