@@ -1,0 +1,6 @@
+trivial: chain orders=[1], factor degrees=[], d*=2
+C2 x C2 x C2: chain orders=[8, 4, 2, 1], factor degrees=[2, 2, 2], d*=2
+S4: chain orders=[24, 12, 4, 2, 1], factor degrees=[2, 3, 2, 2], d*=3
+C7: chain orders=[7, 1], factor degrees=[7], d*=7
+A5: chain orders=[60, 1], factor degrees=[5], d*=5
+A5 x C7: chain orders=[420, 60, 1], factor degrees=[7, 5], d*=7

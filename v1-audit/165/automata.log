@@ -1,0 +1,9 @@
+m=2: 2/4 completions admit one state, strict validity rejects
+m=3: 4/8 completions admit one state, strict validity rejects
+m=4: 4/16 completions admit one state, strict validity rejects
+m=5: 8/32 completions admit one state, strict validity rejects
+m=6: 8/64 completions admit one state, strict validity rejects
+m=7: 16/128 completions admit one state, strict validity rejects
+m=8: 16/256 completions admit one state, strict validity rejects
+m=9: 32/512 completions admit one state, strict validity rejects
+m=10: 32/1024 completions admit one state, strict validity rejects
