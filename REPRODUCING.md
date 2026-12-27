@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [per-input cost check for finding 103](audit-dec27/unit163/README.md#reproduction) extracts the machine definitions and compares 28 Lean reports for the simulation criterion and four examples.
+
 The [orbit and computability check for finding 100](audit-dec27/guard190/README.md#reproduction-and-scope) combines the group test, orbit split and computability arguments in one Lean input with 26 axiom reports.
 
 The [bit-probe check for finding 99](audit-dec27/probes187/README.md#reproduction-and-limits) compares ten Lean reports and the exact adaptive test results for four finite groups.
