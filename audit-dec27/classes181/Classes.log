@@ -1,0 +1,12 @@
+'Classes181.mixed_column' does not depend on any axioms
+'Classes181.same_class' does not depend on any axioms
+'Classes181.connected' depends on axioms: [propext]
+'Classes181.period_two' depends on axioms: [propext]
+'Classes181.identity_after_one' depends on axioms: [propext, Quot.sound]
+'Classes181.power_formula' depends on axioms: [propext, Quot.sound]
+'Classes181.power_support' depends on axioms: [propext, Quot.sound]
+'Classes181.row_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Classes181.rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Classes181.signed' depends on axioms: [propext, Quot.sound]
+'Classes181.replacement' depends on axioms: [propext, Quot.sound]
+'Classes181.accepted_even' depends on axioms: [propext, Quot.sound]

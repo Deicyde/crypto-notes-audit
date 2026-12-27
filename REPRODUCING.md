@@ -4,7 +4,7 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
-The [model and size rechecks for findings 80 and 81](audit-dec27/sizes167/README.md#reproduction) compare three Lean reports and both finite enumerations.
+The [model and size rechecks for findings 80 and 81](audit-dec27/sizes167/README.md#reproduction) compare three Lean reports and both finite enumerations. The [strongly connected example for finding 84](audit-dec27/classes181/README.md#reproduction) checks all positive lags and all complements in Std.
 
 The [conditioning check for finding 79](audit-dec27/sink168/README.md#reproduction) uses the original law and parameter definitions in four Lean reports. The [common multiplication rule for finding 88](audit-dec27/fixed183/README.md#reproduction) uses five standalone Lean checks.
 
