@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [row-size check for note 167](audit-dec27/choice167/README.md#reproduction-and-scope) checks eight Lean reports and compares the pair algorithm with exhaustive solutions of 16,007 systems. The program implementation and application of the grid theorem are written proofs.
+
+The [edge-input check for note 153](audit-dec27/matching153/README.md#verification-boundary) contains 18 Lean reports and 36,864 finite projection tests. The global assembly, connectivity, space and lower bound arguments are written out.
+
 The [hypergraph comparison for note 188](audit-dec27/bias188/README.md#reproduction-and-scope) checks the original formal extension in Lean and compares finite graph restrictions and held-out scores. The spectral analysis is a written proof.
 
 The [parameter comparison in note 144](audit-dec27/length144/README.md#reproduction-and-limits) checks 18 reports on the integer conditions for both schedules and one exact finite example.

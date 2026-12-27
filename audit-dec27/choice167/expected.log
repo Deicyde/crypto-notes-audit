@@ -1,0 +1,8 @@
+'Choice167.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Choice167.prune_preserves' does not depend on any axioms
+'Choice167.prune_symm' does not depend on any axioms
+'Choice167.stable_of_fixed' does not depend on any axioms
+'Choice167.extend_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Choice167.extend_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Choice167.chain_iff' depends on axioms: [propext, Quot.sound]
+'Choice167.size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

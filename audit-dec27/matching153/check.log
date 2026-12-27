@@ -1,0 +1,3 @@
+split hosts=5, path replacements=10, projected subgraphs=36864
+All hosts are subcubic. Every edge can be used and avoided in a perfect matching.
+Every projection preserves matching and the multiset of component imbalances.

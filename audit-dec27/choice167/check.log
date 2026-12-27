@@ -1,0 +1,4 @@
+binary systems checked against exhaustive solutions and pair projections 16007
+modulo 6 triangle retains all six individual values per row and has no solution
+digit majority checked for all divisors through modulus 24, triples 89999
+local grid actions, right-hand sides and split rows checked 3168
