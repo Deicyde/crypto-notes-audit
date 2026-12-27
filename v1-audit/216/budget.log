@@ -1,0 +1,6 @@
+The exact branch deviation gives single-label loss below 12 times 2^-414.
+Label radius 242 passes with branch standard deviation at most 2^-415.
+Label radius 247 passes with branch standard deviation at most 2^-415.
+Largest radius certified by the exact 36-times-standard-deviation test is 249.
+Allowed loss per event 1/5000000, 200000 times the Lean allowance.
+Margin below 0.1202 at the stated size threshold: 971/409600000
