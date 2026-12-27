@@ -25,3 +25,14 @@ The repair can therefore use a finite vector or specify zero extension. There is
 ## Reproduction
 
 Run **python3 -B vertices.py** and compare [vertices.log](vertices.log). [The checker](vertices.py) enumerates the vertices of 44 finite programs with $0\le N\le7$ and integral thresholds from zero through $N+1$. It checks 551 feasible vertices counted by program, tests three tails on each and expands the transform independently. The finite calculation includes the value 16 at length seven and distance three. The all-length argument above is written mathematics.
+
+### Lean check of the transfer
+
+[FiniteLP.lean](FiniteLP.lean) imports the pinned declarations. It uses a vector indexed by `Fin (N+1)` and tests the primal, dual and distance constraints only through index $N$. The objective and dual coefficients use the [same finite sums as upstream](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000201-delsarte-lp-limit/lean/DelsarteLimit/Definitions.lean#L20-L37). Only the index domain is under test.
+
+* `exact_objectives` proves equality of the two sets of attainable values for every natural length and real relative distance, including zero length.
+* `limit_iff` and `overestimate_iff` replace the supremum in [the limit and exponential overestimate statements](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000201-delsarte-lp-limit/lean/DelsarteLimit/Statements.lean#L42-L54) with the finite-vector supremum, in both directions. The separate code bound `Gap` refers directly to the curve and has no program term to replace.
+
+Lean 4.34.1 checked these three proofs after building the four imported project modules from the pinned sources. The [axiom report](FiniteLP.log) lists only propositional extensionality, classical choice and quotient soundness. The compactness argument identifying a maximum is still a written argument. This check does not replay the analytic proof of the limit or the code bound.
+
+To reproduce, set `SOURCE_ROOT` to the absolute path of a clean source checkout at the pinned commit. Set `LEAN_PATH` to the absolute library search path for the compatible built Mathlib and its dependencies. With the pinned Lean toolchain installed in Elan, run [`bash build.sh`](build.sh). The script builds the four dependencies in a temporary directory, checks the proof and compares its output with the log. We ran the dependency build and proof check in separate steps with the same Lean options.
