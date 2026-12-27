@@ -1,0 +1,8 @@
+Variation and difference checks on 1888 rows through length 60
+n=11 d=3 certified optimum=512/3, rounded size=162, loss=26/3
+n=18 d=7 certified optimum=5376/37, rounded size=136, loss=344/37
+n=24 d=4 certified optimum=1048576/3, rounded size=349516, loss=28/3
+n=24 d=4 size with local tables=348160, pair unit=128
+Checked total projected distance counts for every table size
+Checked all 2325 tables on 0 through 3 positions and every one-position projection
+Checked integer parity squares at all levels, with complementary masks paired

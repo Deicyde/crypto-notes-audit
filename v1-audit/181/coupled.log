@@ -1,0 +1,9 @@
+A^8 and A^215 R strictly positive, RS=SR=A, S strictly positive
+S = [[6481, 1296, 216, 36, 6], [32406, 6481, 1080, 180, 30], [162030, 32406, 5401, 900, 150], [972180, 194436, 32406, 5401, 900], [5833080, 1166616, 194436, 32406, 5401]]
+m=2, closed words=154, (orbit count, turn sum modulo length, inversions at shorter lengths)={2: (66, 1, 0), 1: (22, 0, 30)}, residue=1
+m=3, closed words=27893, (orbit count, turn sum modulo length, inversions at shorter lengths)={3: (9282, 1, 0)}, residue=1
+m=4, closed words=6468930, (orbit count, turn sum modulo length, inversions at shorter lengths)={4: (1616776, 3, 0), 2: (892, 1, 76195), 1: (42, 0, 186)}, residue=1
+degree-four correction modulo 4 = 0
+signed step residues = [1, 1, 1]
+12 distinct classes, sixth power (0, 0, 2) has nonzero class (0, 2)
+Upstream sign-gyration numbers and nonvanishing agree

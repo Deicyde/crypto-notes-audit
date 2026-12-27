@@ -8,7 +8,9 @@ An independent, AI-assisted review of the Lean specifications in [anthropics/cry
 
 **[Main-theorem audit for v1.0](v1-audit/README.md)** · Evidence and decisions from the 48-hour review
 
-[December 27 theorem rechecks](audit-dec27/README.md) · **[Browse all 107 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
+[December 27 theorem rechecks](audit-dec27/README.md) · **[Browse all 110 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
+
+[Findings 108–110](FINDINGS.md) cover the [starting histogram in Note 201](v1-audit/201/Sampled.md), the [error estimate in Note 205](v1-audit/205/Radius.md) and the [per-bit factor in Note 207](v1-audit/207/Arch.md). All three formal bounds survive these checks.
 
 [Finding 107 in Note 195](v1-audit/195/Bridges.md) explains how a function constant on every row can produce a row of degree 15. The formal theorem accounts for the increase. In [Note 211](v1-audit/211/Lifts.md) every saved outcome can be impossible under the paper’s construction while still passing Lean’s family conditions. The proof uses those conditions in a direction that remains valid.
 

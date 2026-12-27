@@ -1,0 +1,10 @@
+k=2: length=16, codewords=4, last unnormalized dual sum=-1, minimum loss from parity=1/2
+k=3: length=24, codewords=8, last unnormalized dual sum=-3, minimum loss from parity=3/4
+k=4: length=32, codewords=16, last unnormalized dual sum=-7, minimum loss from parity=7/8
+k=5: length=40, codewords=32, last unnormalized dual sum=-15, minimum loss from parity=15/16
+k=6: length=48, codewords=64, last unnormalized dual sum=-31, minimum loss from parity=31/32
+k=7: length=56, codewords=128, last unnormalized dual sum=-63, minimum loss from parity=63/64
+k=8: length=64, codewords=256, last unnormalized dual sum=-127, minimum loss from parity=127/128
+k=9: length=72, codewords=512, last unnormalized dual sum=-255, minimum loss from parity=255/256
+k=10: length=80, codewords=1024, last unnormalized dual sum=-511, minimum loss from parity=511/512
+Length 16, probability of a sample with zero antipodal pairs = 286287464/286313677

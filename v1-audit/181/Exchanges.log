@@ -1,0 +1,4 @@
+'Exchanges.quotient' depends on axioms: [propext, Quot.sound]
+'Exchanges.truePowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchanges.falsePositives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchanges.onto' depends on axioms: [propext, Quot.sound]

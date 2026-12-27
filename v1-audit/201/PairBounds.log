@@ -1,0 +1,5 @@
+'PairBounds.sampled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairBounds.odd_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairBounds.antipodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairBounds.integral_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairBounds.slack' depends on axioms: [propext, Classical.choice, Quot.sound]

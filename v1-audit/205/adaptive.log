@@ -1,0 +1,5 @@
+16 coordinate identities verified symbolically before setting the cubic to zero
+symbol 0, 28 histograms representing 4561 received words
+symbol 3, 28 histograms representing 4561 received words
+Minimum success on corrupted words across the unmixed modes 3/4 at e=1/4, 2/3 at e=1/3
+At e=1/3 the optimal radius is strictly between 0.7424617106 and 0.7424617107

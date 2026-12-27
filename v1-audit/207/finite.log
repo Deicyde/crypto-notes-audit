@@ -1,0 +1,19 @@
+n=0: 2 degree <= 3 tables, 2 maximizers, best squared 1
+n=1: 4 degree <= 3 tables, 2 maximizers, best squared 3/4
+n=2: 16 degree <= 3 tables, 2 maximizers, best squared 9/16
+n=3: 256 degree <= 3 tables, 4 maximizers, best squared 31/64
+n=4: 32768 degree <= 3 tables, 2 maximizers, best squared 121/256
+n=5: 67108864 degree <= 3 tables, 4 maximizers, best squared 381/1024
+D=4: checked all 4 steps, first ratio above curve at n=4, 1 changes of side
+D=8: checked all 8 steps, first ratio above curve at n=6, 1 changes of side
+D=16: checked all 16 steps, first ratio above curve at n=6, 3 changes of side
+D=32: checked all 32 steps, first ratio above curve at n=8, 3 changes of side
+D=64: checked all 64 steps, first ratio above curve at n=8, 5 changes of side
+D=128: checked all 128 steps, first ratio above curve at n=10, 5 changes of side
+D=256: checked all 256 steps, first ratio above curve at n=10, 7 changes of side
+D=512: checked all 512 steps, first ratio above curve at n=12, 7 changes of side
+D=1024: checked all 1024 steps, first ratio above curve at n=12, 9 changes of side
+D=32, n=36: one periodic witness beats the plotted factor times the unrestricted previous optimum
+D=128, n=400: one periodic witness beats the plotted factor times the unrestricted previous optimum
+D=256, n=1024: one periodic witness beats the plotted factor times the unrestricted previous optimum
+D=1024, n=16384: one periodic witness beats the plotted factor times the unrestricted previous optimum

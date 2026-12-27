@@ -1,0 +1,4 @@
+'Arch.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arch.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arch.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arch.crosses' depends on axioms: [propext, Classical.choice, Quot.sound]

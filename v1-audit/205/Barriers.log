@@ -1,0 +1,5 @@
+'Audit205.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit205.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit205.two_thirds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit205.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit205.below' depends on axioms: [propext, Classical.choice, Quot.sound]
