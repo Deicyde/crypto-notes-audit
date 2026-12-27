@@ -41,7 +41,7 @@ It accepts when shifting q right by k leaves a positive number. This is equivale
 
 ## Scope and reproduction
 
-Lean checks the source execution, the two contrasting verdicts, the library verifier computation and the space for the entire array. The general choice of deadlines and its use with the verifier quantifiers above are written proofs. This check supplies no matching in-memory upper bound and makes no claim about optimal instruction counts. The [separation in Theorem 1.1](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000165-ram-nondeterministic-linear-time/lean/RamLinearTime/Separation.lean#L86-L115) only needs a verifier at its chosen exponent.
+Lean checks the source execution, the two contrasting verdicts, the library verifier computation and the space for the entire array. The [native extension](../clock165/README.md#the-exact-minimum-for-a-fixed-library-program) also checks the general choice of deadlines, both lower bounds and the matching library upper bound with the original verifier quantifiers. This check supplies no matching in-memory upper bound and makes no claim about optimal instruction counts. The [separation in Theorem 1.1](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000165-ram-nondeterministic-linear-time/lean/RamLinearTime/Separation.lean#L86-L115) only needs a verifier at its chosen exponent.
 
 Run from this directory with Lean 4.34.1 and Python 3.10 or later.
 
