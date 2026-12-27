@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [search hierarchy test in note 173](audit-dec27/search173/README.md#reproduction-and-scope) uses six reports with the original arithmetic and decision-tree definitions.
+
 The [RAM qualification for finding 17](audit-dec27/programs187/README.md#reproduction-and-scope) has 20 standalone Lean reports and exact tests including 49,152 relation and box pairs. The transfer of exponents and the simulation argument are written proofs.
 
 The [correlation check for finding 110](audit-dec27/curve207/README.md#reproduction-and-scope) replays 18 Lean reports and two independent calculations. One evaluates the two shifted digits at 256 successive lengths in integer arithmetic. The other checks the Fourier expansion numerically.

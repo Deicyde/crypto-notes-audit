@@ -1,0 +1,6 @@
+'DepthHierarchy.Arithmetic.Audit.lookup_class' depends on axioms: [propext]
+'DepthHierarchy.Arithmetic.Audit.meaning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthHierarchy.Arithmetic.Audit.lookup_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthHierarchy.Arithmetic.Audit.address_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthHierarchy.Arithmetic.Audit.short_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthHierarchy.Arithmetic.Audit.no_common_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
