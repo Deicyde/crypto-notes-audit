@@ -1,0 +1,2 @@
+'CheckCost.cutoff' depends on axioms: [propext, Quot.sound]
+'CheckCost.previous' does not depend on any axioms

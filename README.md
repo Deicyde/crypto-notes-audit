@@ -8,7 +8,9 @@ An independent, AI-assisted review of the Lean specifications in [anthropics/cry
 
 **[Main-theorem audit for v1.0](v1-audit/README.md)** · Evidence and decisions from the 48-hour review
 
-[December 27 theorem rechecks](audit-dec27/README.md) · **[Browse all 104 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
+[December 27 theorem rechecks](audit-dec27/README.md) · **[Browse all 106 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
+
+[Finding 105 in Note 150](v1-audit/150/README.md) shows that two explicit polynomials disagree on almost half the inputs however the variables are reordered. [Finding 106 in Note 158](v1-audit/158/README.md) identifies the exact length where a particular circuit encoding starts to fit. Both main results survive.
 
 [Finding 103 in Note 163](v1-audit/163/README.md) shows why the simulation proof adds one to the space budget. For two valid 688-bit SAT instances, a Turing machine can distinguish the answers with zero charged work space. Every RAM needs at least 10 bits under the paper’s space measure. The lower bound survives. [Findings 101 and 102](v1-audit/152/README.md) compare the elementary formula constructions in Appendix B of Note 152. [Finding 104](v1-audit/175/README.md) concerns conflicting values for one variable in a separate corollary.
 

@@ -1,0 +1,8 @@
+'MajorityAudit.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MajorityAudit.loss_budget' depends on axioms: [propext, Quot.sound]
+'MajorityAudit.rate' depends on axioms: [propext, Quot.sound]
+'MajorityAudit.cutoff' depends on axioms: [propext]
+'MajorityAudit.length_bound' depends on axioms: [propext, Quot.sound]
+'MajorityAudit.pure_power' depends on axioms: [propext, Quot.sound]
+'MajorityAudit.threshold_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MajorityAudit.binary_cases' depends on axioms: [propext]

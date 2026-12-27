@@ -1,0 +1,7 @@
+Two-round trees computing zero with fixed / changing answers: 156 / 145
+Circuit descriptions: 43650
+Comparisons over inputs and all relevant oracle tables: 1483764
+Malformed programs rejected: 5
+m=1024: w=1015, literal chain description exceeds 2^m-1 bits
+Length inequalities checked: 3078
+Cutoff certificates checked at m=159999, 160000, 160001, 639999, 640000

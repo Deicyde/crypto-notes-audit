@@ -1,0 +1,6 @@
+m=1  5 directions, 11 nonempty flats, max advantage 1/2, max zero/one flat 2/1
+m=2  67 directions, 307 nonempty flats, max advantage 1/4, max zero/one flat 4/2
+m=3  2825 directions, 26387 nonempty flats, max advantage 1/8, max zero/one flat 8/4
+m=2  3 OR gates and 1 AND agree on all 16 inputs, 10 zeros
+m=4  9 OR gates and 1 AND agree on all 256 inputs, 136 zeros
+m=6  33 OR gates and 1 AND agree on all 4096 inputs, 2080 zeros
