@@ -1,0 +1,4 @@
+cyclic n 4 M 8 lists 4096 sets 62 mean max discrepancy 6336/12288
+cyclic n 5 M 4 lists 1024 sets 16 mean max discrepancy 1800/6144
+XOR n 4 M 8 lists 4096 sets 62 mean max discrepancy 6336/12288
+XOR n 5 M 4 lists 1024 sets 16 mean max discrepancy 1800/6144

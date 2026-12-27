@@ -1,0 +1,10 @@
+all truth tables n 0 counts for k=0..n [2]
+all truth tables n 1 counts for k=0..n [0, 0]
+all truth tables n 2 counts for k=0..n [0, 0, 8]
+all truth tables n 3 counts for k=0..n [0, 0, 0, 128]
+all truth tables n 4 counts for k=0..n [0, 0, 0, 0, 60544]
+even n 2 normalized descriptions 2 full-dimension dispersers 1
+even n 4 normalized descriptions 16 full-dimension dispersers 7
+even n 6 normalized descriptions 512 full-dimension dispersers 217
+even n 8 normalized descriptions 65536 full-dimension dispersers 27559
+sharp endpoint examples n=2..12 passed, odd converse rejected at n=3

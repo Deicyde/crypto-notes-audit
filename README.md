@@ -8,7 +8,9 @@ An independent, AI-assisted review of the Lean specifications in [anthropics/cry
 
 **[Main-theorem audit for v1.0](v1-audit/README.md)** · Evidence and decisions from the 48-hour review
 
-[December 27 theorem rechecks](audit-dec27/README.md) · **[Browse all 97 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
+[December 27 theorem rechecks](audit-dec27/README.md) · **[Browse all 100 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
+
+[Finding 99 in Note 187](v1-audit/187/README.md) shows why the formal solver cannot achieve exact linear time. It reads one bit per instruction and needs at least order n log n bit reads for constant success. All the strict exponent conclusions survive. [Finding 98](v1-audit/162/README.md) tracks an intermediate difference that cancels in a RAM simulation. [Finding 100](v1-audit/190/README.md) checks what happens when a network in a group proof is run backwards.
 
 [Finding 97 in Note 168](v1-audit/168/README.md) shows that one extra bit can change the cost of finding the sink. On 70 cubes, one query to Lean’s objective finds it with certainty. Even a quantum algorithm needs two queries to the paper’s objective for a two-thirds chance. The theorem still holds because its proof covers both choices of objective on the hard distribution.
 

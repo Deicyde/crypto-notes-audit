@@ -1,0 +1,10 @@
+n=3, W=27, d=2: 3025 other-entry tuples, 644 adaptive sets, 60 cylinders, max variance=1785684/9150625, mean max error=7604622/9150625
+n=5, W=4, d=2: 6561 other-entry tuples, 88 adaptive sets, 24 cylinders, max variance=1055/19683, mean max error=241147/531441
+Conservative success bounds at T=n, rounded up to six places:
+  n = 2^16: <= 92545/1000000
+  n = 2^32: <= 42368/1000000
+  n = 2^64: <= 20839/1000000
+  n = 2^128: <= 10417/1000000
+  n = 2^256: <= 5209/1000000
+  n = 2^1024: <= 1303/1000000
+  n = 2^1344: <= 993/1000000

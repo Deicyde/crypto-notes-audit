@@ -1,0 +1,5 @@
+'Boundary144.enlarge' does not depend on any axioms
+'Boundary144.restrict_product' does not depend on any axioms
+'Boundary144.fresh_pair' does not depend on any axioms
+'Boundary144.rounding' depends on axioms: [propext, Quot.sound]
+'Boundary144.no_collision' depends on axioms: [propext, Quot.sound]

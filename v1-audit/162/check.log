@@ -1,0 +1,6 @@
+w=2, N=9, W=234, B=262144, initial nonzero cells=2^232
+Steps 1..5 (write address, write data, cell 0, cell 4): [(0, 1, 1, 1), (0, 0, 0, 1), (0, 0, 0, 1), (0, 0, 0, 1), (0, 0, 0, 1)]
+First halt at step 5, output 1. Both layouts and both completions agree.
+Non-encoding u=1835008, next(u,0)=1835009 vs 0
+p=2819, support candidates=64, differing nonzero rounds=2817/2818
+First new halt bit: c versus c^2. Both sums over nonzero c are 0.

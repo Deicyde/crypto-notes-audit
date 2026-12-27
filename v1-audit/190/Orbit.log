@@ -1,0 +1,12 @@
+'Bridge.pass_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.extra' does not depend on any axioms
+'Bridge.split_wire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.even_wire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.odd_wire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.free_odd' depends on axioms: [propext, Quot.sound]
+'Bridge.original_invariant' does not depend on any axioms
+'Bridge.preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.hits' does not depend on any axioms
+'Bridge.backward' depends on axioms: [propext]
+'Bridge.no_extra' depends on axioms: [propext]
+'Bridge.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
