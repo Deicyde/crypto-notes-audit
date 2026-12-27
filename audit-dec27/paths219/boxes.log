@@ -1,0 +1,5 @@
+d=4 facets=11 vertices=14 diameter=4 minimum=2 total_at_O=12 connected_labels=111 checked=intersections
+d=5 facets=15 vertices=34 diameter=5 minimum=4 total_at_O=32 connected_labels=423 checked=intersections
+d=6 facets=19 vertices=82 diameter=6 minimum=8 total_at_O=80 connected_labels=1539 checked=intersections
+d=7 facets=23 vertices=194 diameter=7 minimum=16 total_at_O=192 connected_labels=5427 checked=listed
+d=8 facets=27 vertices=450 diameter=8 minimum=32 total_at_O=448 connected_labels=18711 checked=listed

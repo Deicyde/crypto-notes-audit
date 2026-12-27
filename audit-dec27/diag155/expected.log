@@ -1,0 +1,10 @@
+'Matched155.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matched155.unique_highest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matched155.diff_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matched155.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matched155.zero_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matched155.matched_even' does not depend on any axioms
+'Matched155.arrange_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matched155.arrange_inverse' depends on axioms: [propext, Quot.sound]
+'Matched155.matched_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matched155.blocked' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+h=2: 9 minor terms, 4/4 matched rows, 1 groups each of rank 4 after removing common factors
+h=3: 30 minor terms, 30/32 matched rows, 4 groups each of rank 8 after removing common factors
+h=4: 111 minor terms, 256/256 matched rows, 16 groups each of rank 16 after removing common factors
+h=5: 502 minor terms, 8176/8192 matched rows, 256 groups each of rank 32 after removing common factors

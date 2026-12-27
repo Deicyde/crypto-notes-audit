@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [sumset partition](audit-dec27/orbits143/README.md#reproduction-and-scope), [permanent comparison](audit-dec27/diag155/README.md#limits-and-reproduction) and [distance layers](audit-dec27/paths219/README.md#reproduction-and-scope) include 18, 10 and 12 Lean reports respectively, with independent finite computations. The [automaton criterion](audit-dec27/reach165/README.md#reproduction-and-scope) checks 11 reports using the original membership module.
+
 The [variable coverage check in note 154](audit-dec27/support154/README.md#reproduction-and-scope), [distance check in note 204](audit-dec27/expand204/README.md#replay-and-scope) and [common guess in note 209](audit-dec27/or209/README.md#reproduction-and-limits) each replay ten Lean reports. The first and last also check 128 layouts and 96,000 cases respectively.
 
 The [error bound for finding 105](audit-dec27/cubic150/README.md#reproduction-and-scope) includes four finite Lean checks. The [decoder check for finding 106](audit-dec27/digits158/README.md#reproduction-and-scope) includes 19 reports on lengths, query limits and oracle dependence. Both use Lean 4.34.1 and Std.

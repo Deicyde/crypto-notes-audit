@@ -1,0 +1,3 @@
+2 bits, arbitrary labels: 225 view pairs, 69 combinable, 143 cells, 31 with repeated sums
+3 bits, Boolean labels up to inversion: 16384 view pairs, 64 combinable, 71 cells, 71 with repeated sums
+6 bits, shared parity: 2 cells of 32, 32 representations per sum, direct sides 4 and 8

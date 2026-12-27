@@ -1,0 +1,18 @@
+'Rectangles.normalized_block' depends on axioms: [propext, Quot.sound]
+'Rectangles.sums_iff' depends on axioms: [propext, Quot.sound]
+'Rectangles.partitions' does not depend on any axioms
+'FullCut143.periods' depends on axioms: [propext, Quot.sound]
+'FullCut143.free' depends on axioms: [propext, Quot.sound]
+'FullCut143.align' depends on axioms: [propext, Quot.sound]
+'FullCut143.image_move' depends on axioms: [propext, Quot.sound]
+'FullCut143.partition' depends on axioms: [propext, Quot.sound]
+'FullCut143.period_iff' depends on axioms: [propext, Quot.sound]
+'FullCut143.fiber' depends on axioms: [propext, Quot.sound]
+'FullCut143.covers' depends on axioms: [propext, Quot.sound]
+'FullCut143.unique' depends on axioms: [propext, Quot.sound]
+'FullCut143.enough' depends on axioms: [propext, Quot.sound]
+'FullCut143.margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullCut143.log_constant' does not depend on any axioms
+'FullCut143.losses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullCut143.planted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullCut143.subgroup_failure' depends on axioms: [propext]
