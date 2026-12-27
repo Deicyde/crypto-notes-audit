@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [equal-block comparison for note 161](audit-dec27/balance161/README.md#reproduction-and-scope) checks 15 reports, including the earlier one-product test. The [independent relator tests for note 189](audit-dec27/decision189/README.md#reproduction-and-scope) check three reports against the original group definitions.
+
 The [compiler comparison for finding 98](audit-dec27/completion162/README.md#reproduction-and-scope) rechecks 20 Lean reports on the original machine semantics and compares 468 coordinates using integer polynomials.
 
 The [Frege system comparison for finding 83](audit-dec27/rules171/README.md#reproduction-and-limits) checks 20 axiom reports. A [separate replay](audit-dec27/rules171/Four.md#reproduction-and-limits) checks 12 more for the four-symbol case. The full conversion to a fixed system is a written argument.

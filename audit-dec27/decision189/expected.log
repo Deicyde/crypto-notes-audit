@@ -1,0 +1,3 @@
+'TwoRelators.Audit.detectSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRelators.Audit.detectFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRelators.Audit.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
