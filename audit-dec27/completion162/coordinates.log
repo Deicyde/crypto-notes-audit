@@ -1,0 +1,19 @@
+Rows are coefficients of Lean minus zero-on-invalid, powers c^0 through c^6.
+64 candidates. Total weight: [1, 0, 0, 0, 0, 0, 0]
+word 1 bit 0 [0, 1, -1, 0, 0, 0, 0] nonzero rounds 2817
+word 1 bit 1 [0, 0, 2, -2, 0, 0, 0] nonzero rounds 2817
+word 1 bit 18 [0, 1, -1, 0, 0, 0, 0] nonzero rounds 2817
+word 1 bit 19 [0, 2, -3, 1, 0, 0, 0] nonzero rounds 2816
+word 1 bit 20 [0, 1, 0, -1, 0, 0, 0] nonzero rounds 2816
+word 1 bit 72 [0, 2, 0, -2, 0, 0, 0] nonzero rounds 2816
+word 1 bit 90 [0, 2, 0, -2, 0, 0, 0] nonzero rounds 2816
+word 1 changed 7 unchanged 227
+word 2 bit 0 [0, 1, 0, -1, 0, 0, 0] nonzero rounds 2816
+word 2 bit 1 [0, 0, 3, -3, 0, 0, 0] nonzero rounds 2817
+word 2 bit 18 [0, -2, 4, -2, 0, 0, 0] nonzero rounds 2817
+word 2 bit 19 [0, 1, -1, 0, 0, 0, 0] nonzero rounds 2817
+word 2 bit 20 [0, 2, -2, 0, 0, 0, 0] nonzero rounds 2817
+word 2 bit 72 [0, 2, 0, -2, 0, 0, 0] nonzero rounds 2816
+word 2 bit 90 [0, 2, 0, -2, 0, 0, 0] nonzero rounds 2816
+word 2 changed 7 unchanged 227
+No change after summing any coordinate over the 2818 nonzero scalars.
