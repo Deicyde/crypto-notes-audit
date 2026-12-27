@@ -1,0 +1,12 @@
+P=L=h=1, worst error of filling in heavy: 12884705281/281474976710656
+conditional best sink masses in units of 2^-16: 1037/1725 1048/1725
+exact hypergeometric/binomial moment cases: 1960
+smallest active children and last scheduled passes: 3528
+one-based release slots: 6084
+log2 n | paper log2 T | same law | retuned | fourfold
+64 | 100 | 130 | 189 | 117
+128 | 676 | 910 | 1071 | 1162
+256 | 3364 | 4582 | 5221 | 7107
+512 | 14884 | 20374 | 23377 | 35037
+1024 | 61504 | 84382 | 98704 | 155365
+2048 | 254016 | 348894 | 407434 | 655051

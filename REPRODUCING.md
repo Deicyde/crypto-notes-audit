@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [joint objective check in note 168](audit-dec27/joint168/README.md#replay-and-scope) compares 24 standalone Lean reports and exact finite calculations. The probability, quantum and asymptotic arguments are written proofs.
+
 The [guard and tie check for note 175](audit-dec27/pair175/README.md#reproduction-and-limits) checks 47 Lean reports, using source excerpts for the refutation, solution relation and binary circuits.
 
 The [view-size bound in note 161](audit-dec27/views161/README.md#reproduction-and-scope) checks 19 reports, importing the original two-block theorem.
