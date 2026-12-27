@@ -1,0 +1,18 @@
+'StartAudit.all_starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale167.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale167.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+h=2..12: the replacement alphabet omits every strict superset of I.
+P T restores U, and every nonempty selector product is E_ii.
+h=2: 18 tests on 1,048,576 machines with arbitrary silent moves.
+8 pass: two renamings, each with four choices of silent self-loops.
+Every survivor has both states initial and final. No single-start survivor.
+The 25-term sum at 41/50 exceeds 10 by 41838038163561/1953125000000000.
+small relation tables serialized and checked: 16682
+m=1 q=2 unknowns=96 rows=512 incidences=1536 atoms=608 table_bits=454700575
+m=2 q=2 unknowns=768 rows=317952 incidences=1844736 atoms=318720 table_bits=64754131697258527
+m=3 q=2 unknowns=2592 rows=2306560 incidences=13616640 atoms=2309152 table_bits=24625716539392059935
+m=4 q=2 unknowns=6144 rows=7539200 incidences=44754432 atoms=7545344 table_bits=859147107038002544671
+m=5 q=2 unknowns=12000 rows=17588736 incidences=104695296 atoms=17600736 table_bits=10904924294367129540127
+m=6 q=2 unknowns=20736 rows=34028032 incidences=202876416 atoms=34048768 table_bits=78946756487269154320415
+m=7 q=2 unknowns=32928 rows=58429952 incidences=348734976 atoms=58462880 table_bits=399641577869358000001567
+two disjoint edges, globally even but inconsistent: [(0, 1, 0, 1), (0, 1, 1, 0), (1, 0, 0, 1), (1, 0, 1, 0)]
