@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [error bound for finding 105](audit-dec27/cubic150/README.md#reproduction-and-scope) includes four finite Lean checks. The [decoder check for finding 106](audit-dec27/digits158/README.md#reproduction-and-scope) includes 19 reports on lengths, query limits and oracle dependence. Both use Lean 4.34.1 and Std.
+
 The [equal-block comparison for note 161](audit-dec27/balance161/README.md#reproduction-and-scope) checks 15 reports, including the earlier one-product test. The [independent relator tests for note 189](audit-dec27/decision189/README.md#reproduction-and-scope) check three reports against the original group definitions.
 
 The [compiler comparison for finding 98](audit-dec27/completion162/README.md#reproduction-and-scope) rechecks 20 Lean reports on the original machine semantics and compares 468 coordinates using integer polynomials.

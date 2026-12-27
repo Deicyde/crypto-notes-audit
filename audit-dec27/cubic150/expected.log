@@ -1,0 +1,4 @@
+'CubicErrors.goodSample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicErrors.eventBound' depends on axioms: [propext, Quot.sound]
+'CubicErrors.noLiteral' depends on axioms: [propext, Quot.sound]
+'CubicErrors.manyEvents' depends on axioms: [propext, Classical.choice, Quot.sound]
