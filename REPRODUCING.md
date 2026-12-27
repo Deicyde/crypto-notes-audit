@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [RAM quantifier comparison in note 187](audit-dec27/local187/README.md#reproduction-and-limits) builds the original WordRAM module and checks eight reports on the finite table compiler, its running time and the common-cutoff equivalence.
+
 The [row-size check for note 167](audit-dec27/choice167/README.md#reproduction-and-scope) checks eight Lean reports and compares the pair algorithm with exhaustive solutions of 16,007 systems. The program implementation and application of the grid theorem are written proofs.
 
 The [edge-input check for note 153](audit-dec27/matching153/README.md#verification-boundary) contains 18 Lean reports and 36,864 finite projection tests. The global assembly, connectivity, space and lower bound arguments are written out.

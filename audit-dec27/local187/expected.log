@@ -1,0 +1,8 @@
+'Local187.emits' depends on axioms: [propext, Quot.sound]
+'Local187.branch' depends on axioms: [propext, Quot.sound]
+'Local187.length_build' depends on axioms: [propext, Quot.sound]
+'Local187.runs' depends on axioms: [propext, Quot.sound]
+'Local187.table' depends on axioms: [propext, Quot.sound]
+'Local187.later' depends on axioms: [propext, Quot.sound]
+'Local187.within' depends on axioms: [propext, Quot.sound]
+'Local187.common_iff' depends on axioms: [propext, Quot.sound]
