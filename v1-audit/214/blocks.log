@@ -1,0 +1,7 @@
+n=0: matrices=1, premise=1, both full polynomials zero=0, only nonprincipal splits=0
+n=1: matrices=3, premise=2, both full polynomials zero=0, only nonprincipal splits=0
+n=2: matrices=81, premise=56, both full polynomials zero=0, only nonprincipal splits=0
+First example (row-major, indices start at 0): (0, -1, -1, -1, 0, -1, -1, 1, 0)
+All successful (row, column) choices: [((0,), (1,)), ((0,), (2,)), ((0, 1), (0, 2)), ((0, 1), (1, 2)), ((0, 2), (0, 1)), ((0, 2), (1, 2)), ((1,), (0,)), ((1,), (2,)), ((1, 2), (0, 1)), ((1, 2), (0, 2)), ((2,), (0,)), ((2,), (1,))]
+n=3: matrices=19683, premise=15632, both full polynomials zero=768, only nonprincipal splits=32
+No discrepancies in split witnesses. Graph controls: 0, 0, 6.

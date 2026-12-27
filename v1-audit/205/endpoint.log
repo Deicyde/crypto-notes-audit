@@ -1,0 +1,3 @@
+40 admissible (codeword, received word, target) triples
+8 clean triples succeed with probability 1
+32 triples at distance 1 succeed with probability 3/4

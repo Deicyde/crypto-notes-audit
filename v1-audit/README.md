@@ -1,0 +1,24 @@
+# Main-theorem audit for v1.0
+
+**In progress.** The review window runs from December 27 at 16:31:53 UTC through December 29, 2026 at 16:31:53 UTC. The report is due after the window closes. These entries record the work completed so far. Elapsed time does not measure hours of computation.
+
+We are checking whether the formal proofs establish the main conclusions of the papers at [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). The [opening index](https://github.com/Deicyde/crypto-notes-audit/blob/66bf3be6ee0f88d6ab3328ba21b0f6533af06432/FINDINGS.md) had 92 observations, including disclosed choices and tests on synthetic data. Follow-ups to those observations keep their original numbers.
+
+## Decisions
+
+| Note | Question | What the evidence shows |
+| --- | --- | --- |
+| [201 · Delsarte bound](201/Review201.md) | Can extra entries of a sequence change the optimum or its limit? | **No impact from #4.** Extending by zeros preserves every attainable size at each length. The finite check covered 44 programs and 551 vertices counted by program. |
+| [205 · Three-query codes](205/Note205.md) | Does admitting the empty code or changing the randomness model narrow the size bound? | **No impact from #3.** Both directions keep the same constant in the query model. A nonempty example attains both boundary conditions. |
+| [214 · List 1-2-3](214/Review.md) | Does the matrix theorem require the same row and column sets? | **Rejected.** That extra restriction fails on a three-by-three matrix. Both sources allow the necessary independent choices. All 19,768 small matrices gave identical sets of witnesses. |
+| [219 · Polyhedron diameter](219/README.md) | Can the cycle in #74 defeat the path bound? | **No.** The cycle changes the basis at a single vertex. The proof needs the existence of a short path. The boundary family with as many facets as dimensions has diameter zero. |
+
+## How we decide
+
+A **refutation** requires an example that meets the paper’s actual assumptions and violates its stated conclusion. A **proof gap** requires identifying a missing implication and checking whether a separate argument in the source supplies it. A **repaired mismatch** needs an explicit argument transferring the formal result back to the claim. A **rejected lead** records the hypothesis or proof step that rules it out. We leave a question **open** when the available evidence is insufficient.
+
+The review covers mathematical specifications and their proof dependencies. It excludes cryptanalysis, cryptographic hardness assessments and searches for vulnerabilities. Each decision is limited to the issue investigated. A finite check exercises the interpretation of a theorem. It cannot prove the universal claim. A successful Lean replay is recorded separately when available.
+
+## Work log
+
+**December 27, opening pass.** Compared the four papers above with the definitions and final proof steps at the pinned revision. Re-ran the three finite checks and reviewed the written arguments. No main theorem failed these checks. The reviews link to the relevant source lines. To reproduce a computation, use Python 3.10 or later with assertions enabled in the linked directory and compare the output with its log. No new finding number was assigned.

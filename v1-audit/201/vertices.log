@@ -1,0 +1,9 @@
+N=0, d=0,...,1, maxima: 1, 1
+N=1, d=0,...,2, maxima: 2, 2, 1
+N=2, d=0,...,3, maxima: 4, 4, 2, 1
+N=3, d=0,...,4, maxima: 8, 8, 4, 2, 1
+N=4, d=0,...,5, maxima: 16, 16, 8, 8/3, 2, 1
+N=5, d=0,...,6, maxima: 32, 32, 16, 4, 8/3, 2, 1
+N=6, d=0,...,7, maxima: 64, 64, 32, 8, 4, 12/5, 2, 1
+N=7, d=0,...,8, maxima: 128, 128, 64, 16, 8, 3, 12/5, 2, 1
+44 programs, 551 vertices counted by program; tested tails -1, 0, +1.
