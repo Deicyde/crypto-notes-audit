@@ -1,0 +1,9 @@
+'ProjectiveIncidence.nonsquare_two' does not depend on any axioms
+'ProjectiveIncidence.generators' does not depend on any axioms
+'ProjectiveIncidence.norm_signs' does not depend on any axioms
+'ProjectiveIncidence.first_return' does not depend on any axioms
+'ProjectiveIncidence.extension_lengths' depends on axioms: [propext]
+'ProjectiveIncidence.pair_count' depends on axioms: [propext, Quot.sound]
+'ProjectiveIncidence.needs_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectiveIncidence.needs_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectiveIncidence.bounds' does not depend on any axioms

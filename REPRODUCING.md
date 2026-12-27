@@ -12,6 +12,8 @@ The [compiler comparison for finding 98](audit-dec27/completion162/README.md#rep
 
 The [row degree calculation for finding 107](audit-dec27/degree195/README.md#reproduction-and-scope) checks four Lean reports and all positive monomial degrees over two fields. The [label agreement analysis for finding 15](audit-dec27/tree216/README.md#reproduction-and-scope) checks ten integer comparisons with Lean. The probability argument is written separately.
 
+The [projective-line test for note 203](audit-dec27/regular203/README.md#reproduction-and-scope) checks nine Lean reports and reconstructs all parallel pairs in two finite-field examples.
+
 The [local cutting-planes derivation for note 177](audit-dec27/lines177/README.md#reproduction-and-scope) extracts the inference rules from the pinned checkout and checks 24 Lean reports.
 
 The [threshold check for finding 91](audit-dec27/locality170/README.md#reproduction-and-scope) and [bisection counts for findings 89 and 90](audit-dec27/second185/README.md#reproduction-and-scope) each compare 15 Lean reports and an independent Python calculation. The [simultaneous probability event for note 202](audit-dec27/listevent202/README.md#reproduction-and-scope) checks five reports against the original coding statements.
