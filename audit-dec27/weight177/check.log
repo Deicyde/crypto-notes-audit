@@ -1,0 +1,5 @@
+r=8: 4 cycles, 526 distinct triples, 957 positive cylinders, 512 equally weighted triples at denominator 7
+r=16: 16 cycles, 4152 distinct triples, 5845 positive cylinders, 4096 equally weighted triples at denominator 15
+r=24: 36 cycles, 13950 distinct triples, 17713 positive cylinders, 13824 equally weighted triples at denominator 23
+r=32: 64 cycles, 32992 distinct triples, 39673 positive cylinders, 32768 equally weighted triples at denominator 31
+r=48: 144 cycles, 111096 distinct triples, 126061 positive cylinders, 110592 equally weighted triples at denominator 47

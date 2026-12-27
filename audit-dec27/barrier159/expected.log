@@ -1,0 +1,8 @@
+'Barrier159.five_forms' does not depend on any axioms
+'Barrier159.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barrier159.two_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barrier159.credit_step' depends on axioms: [propext, Quot.sound]
+'Barrier159.run_cost' depends on axioms: [propext, Quot.sound]
+'Barrier159.no_run' depends on axioms: [propext, Quot.sound]
+'Barrier159.rows' depends on axioms: [propext, Quot.sound]
+'Barrier159.columns' depends on axioms: [propext, Quot.sound]
