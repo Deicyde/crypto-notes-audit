@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [matrix dimension selection in note 157](audit-dec27/orders157/README.md#replay-and-scope) checks 12 reports on availability, growth and interval coverage. Oracle scheduling and the asymptotic counts are written arguments.
+
 The [presentation check in note 169](audit-dec27/spelling169/README.md#replay) checks 13 reports about extended proofs using extracted definitions. The upper bounds and spelling arguments are written out.
 
 The [grid calculation in note 183](audit-dec27/grid183/README.md#replay) checks ten reports on moments, tail counts, integer block sizes and exponent comparisons. The application to the matrix dimensions is written out.

@@ -1,0 +1,12 @@
+'Orders157.rising' depends on axioms: [propext, Quot.sound]
+'Orders157.stays_ahead' depends on axioms: [propext, Quot.sound]
+'Orders157.greedy_two' depends on axioms: [propext, Quot.sound]
+'Orders157.cap' depends on axioms: [propext]
+'Orders157.grow' does not depend on any axioms
+'Orders157.scanning' depends on axioms: [propext, Quot.sound]
+'Orders157.optimal' depends on axioms: [propext, Quot.sound]
+'Orders157.next_size' does not depend on any axioms
+'Orders157.jump' does not depend on any axioms
+'Orders157.coverage' does not depend on any axioms
+'Orders157.forced' does not depend on any axioms
+'Orders157.cannot_skip' does not depend on any axioms
