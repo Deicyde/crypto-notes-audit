@@ -16,7 +16,7 @@ The [row degree calculation for finding 107](audit-dec27/degree195/README.md#rep
 
 The [projective-line test for note 203](audit-dec27/regular203/README.md#reproduction-and-scope) checks nine Lean reports and reconstructs all parallel pairs in two finite-field examples.
 
-The [rank-splitting test for note 211](audit-dec27/rank211/README.md#reproduction-and-scope) checks four Lean reports on the scalar failure probability. The joint probability estimate is a written proof.
+The [rank-splitting test for note 211](audit-dec27/rank211/README.md#reproduction-and-scope) checks nine Lean reports on the scalar failure probability and the joint probability bound. The latter uses the original probability law and assumes the estimates identified in the proof.
 
 The [local cutting-planes derivation for note 177](audit-dec27/lines177/README.md#reproduction-and-scope) extracts the inference rules from the pinned checkout and checks 24 Lean reports. The [first crossing](audit-dec27/lines177/First.md#reproduction-and-scope) adds four numerical checks.
 

@@ -61,4 +61,15 @@ The [translation to forms](https://github.com/anthropics/crypto-notes/blob/a9d52
 
 ## Reproduction and scope
 
-Run `sh replay.sh` here with Lean 4.34.1 and Std. [Branch.lean](Branch.lean) proves the scalar probability calculation and the strict bounds for all $Q≥4$ after clearing denominators. The [runner](replay.sh) checks [four axiom reports](expected.log). The joint probability argument, identification of failing branches and consequences for the main theorem are written proofs. This replay does not rebuild the upstream tensor proof.
+Use absolute paths, the [pinned revision](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9) and Lean 4.34.1.
+
+```sh
+AUDIT=/path/to/crypto-notes-audit
+SOURCE=/path/to/crypto-notes
+cd "$SOURCE/notes/000017-index-of-encryption-and-complexity-notes"
+lake exe cache get
+lake build Shared.Probability.Events
+lake env sh "$AUDIT/audit-dec27/rank211/replay.sh" "$SOURCE"
+```
+
+[Joint.lean](Joint.lean) uses the original [probability law and Markov inequality](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000017-index-of-encryption-and-complexity-notes/lean/shared/Shared/Probability/Events.lean#L112-L125). It proves the recurrence estimate, weighted bound and simultaneous event, including zero rank, from the hypotheses above. [Branch.lean](Branch.lean) checks the scalar count and strict bounds after clearing denominators. The [runner](replay.sh) compares [nine axiom reports](expected.log). Identifying the hypotheses with the upstream family, the Taylor split, the identification of failing branches, and the consequences for both field ranges are written checks. This replay does not rebuild the tensor proof.

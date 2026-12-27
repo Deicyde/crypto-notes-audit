@@ -2,3 +2,8 @@
 'ScalarSplit.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ScalarSplit.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ScalarSplit.rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointHalving.growth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointHalving.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointHalving.sum_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointHalving.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointHalving.common' depends on axioms: [propext, Classical.choice, Quot.sound]
