@@ -1,0 +1,8 @@
+as printed
+  Seven labels per axis, degree 2, raw and reduced nullities 49
+  Full 64 by 64, degree 16: 2312 remaining variables, rank 135
+  Original 32768 by 17408 matrix: rank 15231, nullity 2177
+reversed
+  Seven labels per axis, degree 2, raw and reduced nullities 25
+  Full 64 by 64, degree 16: 2312 remaining variables, rank 1223
+  Original 32768 by 17408 matrix: rank 16319, nullity 1089

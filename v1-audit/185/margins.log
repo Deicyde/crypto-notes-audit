@@ -1,0 +1,6 @@
+corner pairs, same and different slots: 32385 65025
+mean constant range: 351425667/1024 to 87857819/256   quarter of mean pair count: 58529385/512
+D0/g = 1339445489/1348075520  D/g = 1170936049/1348075520
+bisection and cubic, original: e=2^-83, residual >= 214006/10^6 g
+sparsest, original: e=2^-91, residual >= 389702/10^6 g
+sparsest, tightened threshold: e=2^-90, residual >= 43174/10^6 g

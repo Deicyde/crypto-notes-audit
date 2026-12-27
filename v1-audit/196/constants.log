@@ -1,0 +1,6 @@
+N=1342177280, 21 < ln N < 21.1, 3 < ln ln N < 3.1, 0.69 < ln 2 < 0.697.
+Small-degree constant < 10^7. Initial t < n/3. Doubled trace uses 2(t+j) <= 255n/256.
+At N, the original 40-step numerical comparison with exp(N^(1/3)) fails.
+Thirteen increments suffice, including integer rounding.
+High levels <= 1/n. Low levels <= 49/n. Uniformity error <= 1638400/n < 1.
+Large-degree constant <= 4,000,039. Uniform constant 10^7 works for all n >= 3.

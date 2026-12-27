@@ -1,0 +1,8 @@
+raw [1, 8, 27, 48, 42, 0, -43, -56, -54, -56, -43, 0, 42, 48, 27, 8, 1]
+cutoff 5
+ Q  degrees 0..8 [1, 8, 27, 48, 42, 0, 0, 0, 0]
+F2  degrees 0..8 [1, 8, 27, 48, 43, 8, 0, 0, 0]
+F3  degrees 0..8 [1, 8, 27, 49, 50, 27, 7, 0, 0]
+F5  degrees 0..8 [1, 8, 27, 48, 42, 1, 0, 0, 0]
+F7  degrees 0..8 [1, 8, 27, 48, 42, 0, 0, 0, 0]
+All quotient components above degree 8 vanish by the eight squares.
