@@ -1,0 +1,4 @@
+'Prices.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prices.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prices.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prices.oddCut' depends on axioms: [propext, Classical.choice, Quot.sound]

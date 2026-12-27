@@ -1,0 +1,10 @@
+h = 21
+5-simplex boundary: (6, 15, 20, 15, 6), facet/tetrahedron steps (0, 36) -> (42, 231, 524, 555, 222)
+5-cross-polytope boundary: (10, 40, 80, 80, 32), facet/tetrahedron steps (1, 31) -> (42, 231, 524, 555, 222)
+graphs: 1574 vertices, 18036 edges, 169274 nonempty cliques
+all 31 color-subset counts agree with each other and the formula
+h = 27
+5-simplex boundary: (6, 15, 20, 15, 6), facet/tetrahedron steps (6, 42) -> (54, 297, 668, 705, 282)
+5-cross-polytope boundary: (10, 40, 80, 80, 32), facet/tetrahedron steps (7, 37) -> (54, 297, 668, 705, 282)
+graphs: 2006 vertices, 22932 edges, 215066 nonempty cliques
+all 31 color-subset counts agree with each other and the formula

@@ -1,0 +1,6 @@
+K4: all 729 prices within 1/4. Signed optimizer reaches positive excess 1/2.
+K4: 64 binary prices exact, no matching in the model.
+K6: 32768 binary prices exact, no matching in the model.
+2 cycles of order 4, 2 padding vertices: 945 matchings x 8 odd sets.
+3 cycles of order 4, 0 padding vertices: 10395 matchings x 8 odd sets.
+2 cycles of order 6, 0 padding vertices: 10395 matchings x 32 odd sets.

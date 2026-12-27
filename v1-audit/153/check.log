@@ -1,0 +1,9 @@
+Local branch evaluations including wrong root guesses: 340
+Correct root rejects for every raw pair of selected entries: 170
+Contexts including all masks, active blocks and internal allowed sets: 25344
+1 distinct guesses give failure on 1/4 of the location pairs.
+2 distinct guesses give failure on 2/4 of the location pairs.
+3 distinct guesses give failure on 3/4 of the location pairs.
+4 distinct guesses give failure on 4/4 of the location pairs.
+Missed branches admit exact width-one projections at every gate.
+Hit branches have a full root and no child contains a width-one cube.
