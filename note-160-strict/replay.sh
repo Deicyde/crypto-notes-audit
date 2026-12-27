@@ -16,7 +16,8 @@ for name in SlotsMachine FreshPadding PairEnd TimedPad PaddedFormat DomainTrial 
     else
         cp "$root/../note-160-layout/$name.lean" "$out/"
     fi
-    if ! lean +leanprover/lean4:v4.34.1 -j1 -DautoImplicit=false -DrelaxedAutoImplicit=false \
+    # lake env can put the native Lean binary ahead of the elan proxy.
+    if ! elan run leanprover/lean4:v4.34.1 lean -j1 -DautoImplicit=false -DrelaxedAutoImplicit=false \
          -Dlinter.all=false -R "$out" -o "$out/$name.olean" "$out/$name.lean" >> "$out/run.log" 2>&1; then
         cat "$out/run.log"
         exit 1
