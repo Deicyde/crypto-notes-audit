@@ -1,0 +1,4 @@
+Coupled leaf tables: 64 transcripts, exactly 3 changed leaves on the exceptional seed
+19 rational distances, both codewords: signed and normalized equations, tree coupling and sharp bound verified
+n=2..32: 117800 codeword/histogram pairs, 176 within n/16 errors
+2366 reach success 3/4 or higher, exactly when 3m^2 - mn - n^2 >= 0 for m clean positions

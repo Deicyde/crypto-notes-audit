@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [critical fixed point check in note 205](audit-dec27/stable205/README.md#reproduction-and-scope) uses 16 Lean reports and two exact computations of corrector behavior.
+
 The [tensor PCA check in note 188](audit-dec27/rotate188/README.md#reproduction-and-scope) compares 23 Lean reports and exact computations. The [list-weighting check in note 214](audit-dec27/lists214/README.md#reproduction-and-limits) compares 15 reports on the examples and the general proof’s finite steps. Both reports identify the remaining written arguments.
 
 The [private and public transcript comparison in note 200](audit-dec27/coin200/README.md#reproduction-and-scope) checks 24 Lean reports against extracted rules with support predicates and replays an exact two-message calculation.
