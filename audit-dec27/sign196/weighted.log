@@ -1,0 +1,15 @@
+n=5, odd permutations=60, positive weights=48
+  first-step collision scores, t=0..n: 1 11/10 6/5 7/5 14/5 14/5
+  r=1, exact support=48, reached by r=49, weight at q=0
+  r=2, exact support=60, reached by r=108, weight at q=0
+  r=3, exact support=60, reached by r=120, weight at q=3600
+  r=4, exact support=60, reached by r=120, weight at q=0
+  r=5, exact support=60, reached by r=120, weight at q=12960000
+n=6, odd permutations=360, positive weights=300
+  first-step collision scores, t=0..n: 1 16/15 17/15 6/5 4/3 8/3 8/3
+  r=1, exact support=300, reached by r=301, weight at q=0
+  r=2, exact support=360, reached by r=660, weight at q=0
+  r=3, exact support=360, reached by r=720, weight at q=129600
+  r=4, exact support=360, reached by r=720, weight at q=0
+  r=5, exact support=360, reached by r=720, weight at q=16796160000
+All checks passed. These small degrees are below the logarithmic threshold.

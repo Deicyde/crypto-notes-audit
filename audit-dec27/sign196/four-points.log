@@ -1,0 +1,5 @@
+Uniform even walk. Support of every positive power: 12 of 24.
+Signed pointwise error: 0. Collision scores for t=0 through 4: 1 1 1 2 2
+Positive words of length at most 1 reach 13 elements. Length 2 reaches all 24.
+The inverse of (0 1 2 3) takes two positive letters or one inverse letter.
+The growth threshold is not met on four points.
