@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [guard and tie check for note 175](audit-dec27/pair175/README.md#reproduction-and-limits) checks 47 Lean reports, using source excerpts for the refutation, solution relation and binary circuits.
+
+The [view-size bound in note 161](audit-dec27/views161/README.md#reproduction-and-scope) checks 19 reports, importing the original two-block theorem.
+
 The [search hierarchy test in note 173](audit-dec27/search173/README.md#reproduction-and-scope) uses six reports with the original arithmetic and decision-tree definitions.
 
 The [RAM qualification for finding 17](audit-dec27/programs187/README.md#reproduction-and-scope) has 20 standalone Lean reports and exact tests including 49,152 relation and box pairs. The transfer of exponents and the simulation argument are written proofs.
