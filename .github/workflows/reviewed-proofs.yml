@@ -1,0 +1,73 @@
+name: Repeat the Note 160 and 174 audit proofs
+on:
+  workflow_dispatch:
+permissions: {}
+
+jobs:
+  replay:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      UPSTREAM: a9d52cd52f439085d5bcb306a8c318cd258878e9
+      MATHLIB_REV: d13f23b723b8a846827a245b89c10fc7d3f11612
+      PAPERS: upstream/notes/000017-index-of-encryption-and-complexity-notes
+    steps:
+      - name: Prepare the disposable Linux runner and Lean installer
+        shell: bash
+        run: |
+          set -euo pipefail
+          # The hosted image includes the Android SDK. Make room for Mathlib.
+          if [[ "${RUNNER_ENVIRONMENT:-}" == github-hosted && -d /usr/local/lib/android/sdk ]]; then
+            sudo rm -rf -- /usr/local/lib/android/sdk
+          fi
+          df -h .
+          curl --retry 4 -fsSL https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz -o elan.tar.gz
+          echo '797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4  elan.tar.gz' | sha256sum -c -
+          tar -xzf elan.tar.gz
+          ./elan-init -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Check out the upstream sources and audit at fixed revisions
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init -q upstream
+          git -C upstream fetch --depth=1 https://github.com/anthropics/crypto-notes.git "$UPSTREAM"
+          git -C upstream checkout --detach "$UPSTREAM"
+          git init -q audit
+          git -C audit fetch --depth=1 "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
+          git -C audit checkout --detach "$GITHUB_SHA"
+          echo "Audit $GITHUB_SHA, upstream $UPSTREAM, Mathlib $MATHLIB_REV"
+          echo "AUDIT=$PWD/audit" >> "$GITHUB_ENV"
+          echo "SOURCE=$PWD/upstream" >> "$GITHUB_ENV"
+
+      - name: Load dependencies and check the Mathlib revision
+        id: setup
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$PAPERS"
+          lean --version
+          lake exe cache get
+          test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = "$MATHLIB_REV"
+          git diff --exit-code -- lake-manifest.json lean-toolchain
+          df -h .
+
+      - name: Replay Note 160 strict alternation and clause width
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$PAPERS"
+          LEAN_NUM_THREADS=3 lake build SizeDepth.LowerBound SizeDepth.RAM.Textbook
+          lake env sh "$AUDIT/note-160-strict/replay.sh" "$SOURCE"
+
+      - name: Replay Note 174 input costs and proof search
+        shell: bash
+        if: always() && !cancelled() && steps.setup.outcome == 'success'
+        run: |
+          set -euo pipefail
+          cd "$PAPERS"
+          LEAN_NUM_THREADS=3 lake build DenseCNF.ProofSearch DenseCNF.ProofSearch.Converse \
+            ParityInterpolation.Refutations.Equations Shared.Complexity.PolyTime.Calculus.Matrix
+          lake env sh "$AUDIT/note-174-automation/replay.sh" "$SOURCE"
