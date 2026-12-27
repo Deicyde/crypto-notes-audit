@@ -1,0 +1,2 @@
+'SizeDepth.GuessedPacking.Domain.simultaneous_layouts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.GuessedPacking.Domain.simultaneous_packings' depends on axioms: [propext, Classical.choice, Quot.sound]
