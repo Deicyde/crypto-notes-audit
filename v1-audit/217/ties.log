@@ -1,0 +1,4 @@
+Original: 12 edges, each cut once. Essential cuts per plane: [2, 2, 2, 2, 4]
+Zero factors at each vertex: 1. Product identically zero on the cube.
+Additional plane-edge incidences -> number of tie resolutions: {8: 16, 9: 64, 10: 96, 11: 64, 12: 16}
+Reduced product: mass 8. Weighted count 24 <= energy 32 <= 64.

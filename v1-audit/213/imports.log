@@ -1,0 +1,10 @@
+AdditiveBases.Background.Families
+AdditiveBases.Background.Nilpotent
+AdditiveBases.Definitions
+AdditiveBases.Levels
+AdditiveBases.LinearForms
+AdditiveBases.LinearForms.Basic
+AdditiveBases.LinearForms.Contraction
+AdditiveBases.LinearForms.Truncated
+AdditiveBases.Statements
+The source import closure includes Levels and excludes Conjecture and its submodules.

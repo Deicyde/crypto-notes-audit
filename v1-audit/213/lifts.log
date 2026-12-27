@@ -1,0 +1,6 @@
+969 submultiset count vectors, 372 with nonzero top coefficient
+3876 sample products, 313956 individual coefficient comparisons
+20349 multisets of reduced basis types, 3281 distinct pools
+Every pool has a certificate. Minimum choices 1, maximum 372
+224 pools lack two directions of multiplicity at least eight
+Example pool (16, 6, 5, 5), selection (0, 6, 5, 5), coefficient 1 modulo 3
