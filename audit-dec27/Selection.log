@@ -1,0 +1,5 @@
+'Selection.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.common_of_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.no_skipping_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.constant_link_boundary' depends on axioms: [propext, Quot.sound]
