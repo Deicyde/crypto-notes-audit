@@ -1,8 +1,10 @@
 # Note 160 · The three-literal restriction needs its own proof
 
-**One answer rule gets every strictly alternating formula right and every output of the original Lean construction wrong.** This holds whether the first quantifier is ∃ or ∀, at every clause width. The [scope check](Scope.lean#L16-L55) also proves that the rule cannot run in the proposed fast time. The paper’s restricted lower bound needs another argument. We [proved it in Lean](StrictBound.lean#L90-L151) and [strengthened it further](#a-solver-can-ignore-almost-all-lengths).
+**One answer rule gets every strictly alternating formula right and every output of the original Lean construction wrong.** This holds whether the first quantifier is ∃ or ∀, at every clause width. The [scope check](Scope.lean#L16-L55) also proves that the rule cannot run in the proposed fast time. The paper gives a circuit argument. The Lean table construction needs an extra step for this restriction. We [proved the restricted bound in Lean](StrictBound.lean#L90-L151) and [strengthened it further](#a-solver-can-ignore-almost-all-lengths).
 
 The distinction concerns which inputs must get a correct answer. Quantified Boolean formulas (QBF) ask whether a statement is true after variables are chosen by existential and universal quantifiers. A clause is an OR of literals, and the matrix requires all its clauses to hold.
+
+[The December 27 recheck](../audit-dec27/strict160/Recheck.md) derives both numbered conclusion types from the sparse proof and explains exactly which starting quantifiers it covers.
 
 ## What the two arguments establish
 

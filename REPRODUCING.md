@@ -6,7 +6,7 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 The [restricted SAT construction for note 163](audit-dec27/dense163/README.md#reproduction) uses Lean 4.34.1 with Std and Python for the independent encoding check.
 
-The [finite-length check for note 202](audit-dec27/rounding202/README.md#reproduction) uses only Lean 4.34.1 and Std. The [note 160 replay](note-160-strict/README.md#reproduction) rechecks 21 modules against the pinned source.
+The [finite-length check for note 202](audit-dec27/rounding202/README.md#reproduction) uses only Lean 4.34.1 and Std. The [note 160 replay](note-160-strict/README.md#reproduction) rechecks 21 modules against the pinned source. The [extension](audit-dec27/strict160/Recheck.md#reproduction) checks the two numbered conclusion types. The [orientation and packing checks](audit-dec27/tight215/README.md#reproduction-and-scope) use Std and Python exact arithmetic.
 
 The [graph cover checks for finding 55](audit-dec27/ring195/README.md#reproduction) use four Lean files and an independent finite-field calculation.
 

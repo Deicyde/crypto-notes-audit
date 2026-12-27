@@ -1,0 +1,39 @@
+Three vertices with m ab edges, one ac and m-1 bc
+m  tau   feasible   strong   trees   excess on cut c at t=1/10000
+ 2    2          4        2       5   1/40001
+ 3    3          9        6      11   1/45001
+ 4    4         16       12      19   3/160003
+ 5    5         25       20      29   1/62501
+ 6    6         36       30      41   1/72001
+ 7    7         49       42      55   3/245003
+ 8    8         64       56      71   7/640007
+ 9    9         81       72      89   1/101251
+10   10        100       90     109   9/1000009
+11   11        121      110     131   1/121001
+12   12        144      132     155   11/1440011
+13   13        169      156     181   3/422503
+14   14        196      182     209   13/1960013
+15   15        225      210     239   7/1125007
+16   16        256      240     271   3/512003
+17   17        289      272     305   1/180626
+18   18        324      306     341   17/3240017
+19   19        361      342     379   9/1805009
+20   20        400      380     419   19/4000019
+21   21        441      420     461   1/220501
+22   22        484      462     505   21/4840021
+23   23        529      506     551   11/2645011
+24   24        576      552     599   23/5760023
+25   25        625      600     649   3/781253
+26   26        676      650     701   1/270401
+27   27        729      702     755   13/3645013
+28   28        784      756     811   27/7840027
+29   29        841      812     869   7/2102507
+30   30        900      870     929   29/9000029
+31   31        961      930     991   3/961003
+32   32       1024      992    1055   31/10240031
+Matched individual labeled orientations for m=2 through 7
+Checked 6 positive networks per m by two exact methods
+125 labeled multiplicity triples x 5 moduli = 625 cases
+All prescriptions feasible in 425, including 115 with tau < m
+All prescriptions strongly feasible in 222, exactly tau > m
+PASS. Finite checks only.
