@@ -1,0 +1,4 @@
+'SharpStep.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpStep.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpStep.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpStep.degree' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+k=2 r=1 cube=1024 first ratio=4/3 later product=256/193 final flag=True -> False
+k=2 r=2 cube=2048 first ratio=8/5 later product=1280/713 final flag=True -> False
+k=2 r=3 cube=4096 first ratio=16/9 later product=256/109 final flag=True -> False
+k=2 r=4 cube=8192 first ratio=32/17 later product=4352/1517 final flag=True -> False
+k=2 r=5 cube=16384 first ratio=64/33 later product=2816/863 final flag=True -> False
+k=2 r=6 cube=32768 first ratio=128/65 later product=16640/4733 final flag=True -> False
+d=3: 160 signed block size and activation tests
+d=7: 960 signed block size and activation tests
+d=10: 2288 signed block size and activation tests
+d=14: 5440 signed block size and activation tests

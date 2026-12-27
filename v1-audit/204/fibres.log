@@ -1,0 +1,11 @@
+m=2: list 2, multiplicities 1,6,1, return 97/128
+m=3: list 4, multiplicities 1,14,1, return 193/256
+m=4: list 8, multiplicities 1,30,1, return 385/512
+m=5: list 16, multiplicities 1,62,1, return 769/1024
+m=6: list 32, multiplicities 1,126,1, return 1537/2048
+m=7: list 64, multiplicities 1,254,1, return 3073/4096
+m=8: list 128, multiplicities 1,510,1, return 6145/8192
+d=15, beta 1/13177032454057536 density 1/18014398509481984 return 216172782113783809/288230376151711744
+pairing bound at sizes 8,9: 382720/653543 29440/59413
+product on 1024 positions, 889 hashes: {'large constant': 30, 'many large': 30, 'additive': 30}
+projection: 65536 Boolean functions, 12870 balanced, least maximum degree-two influence among balanced 3/4

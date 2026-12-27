@@ -1,0 +1,9 @@
+m= 3  p=[1, 2, 2, 2]  mincut= 7  minimum=108/7  next tested gap=18/35  clique size=164513
+m= 5  p=[3, 3, 3, 4]  mincut=11  minimum=300/13  next tested gap=5/26  clique size=3396095
+m= 7  p=[4, 5, 5, 5]  mincut=15  minimum=588/19  next tested gap=392/209  clique size=24271623
+m= 9  p=[6, 6, 6, 7]  mincut=19  minimum=972/25  next tested gap=2592/1925  clique size=105423741
+m=11  p=[7, 8, 8, 8]  mincut=23  minimum=1452/31  next tested gap=1694/527  clique size=341387299
+m=13  p=[9, 9, 9, 10]  mincut=27  minimum=2028/37  next tested gap=8281/3145  clique size=909910711
+m=17  p=[12, 12, 12, 13]  mincut=35  minimum=3468/49  next tested gap=57800/14651  clique size=4411821489
+m=21  p=[15, 15, 15, 16]  mincut=43  minimum=5292/61  next tested gap=74529/14152  clique size=15357538921
+All checks passed. Exactly two optimal boundaries and a separate strong orientation at each modulus.

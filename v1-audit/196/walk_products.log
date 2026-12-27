@@ -1,0 +1,15 @@
+P,Q: full support, equal masses by fixed set, uniform cycle counts, all 30 input rows agree
+All 720 probabilities verified for P^2, Q^2, Q^3. The first and last laws are uniform.
+k, common input excess beyond min(k,5)/2 in d^2, Q^2 excess in d^4, reverse product excess beyond min(k,5)/4 in d^4
+0 0 0 0
+1 0 0 0
+2 0 0 0
+3 25 144 625
+4 125 720 3125
+5 375 2160 9375
+6 375 2160 9375
+Fixed two-point transitions, weights 0,5: third score excess 0 d^4
+Fixed two-point transitions, weights 3,4: third score excess 225 d^4
+Fixed two-point transitions, weights 4,3: third score excess 400 d^4
+Fixed two-point transitions, weights 5,0: third score excess 625 d^4
+p=0: input score 2, square trace 27/25, raw shuffled traces 1-4*sqrt(2)/10 and 1-2*sqrt(2)/10
