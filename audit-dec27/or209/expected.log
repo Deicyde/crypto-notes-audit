@@ -1,0 +1,10 @@
+'Common209.charge' depends on axioms: [propext, Quot.sound]
+'Common209.shared_count' depends on axioms: [propext, Quot.sound]
+'Common209.kept' depends on axioms: [propext]
+'Common209.same_guess' depends on axioms: [propext, Quot.sound]
+'Common209.capped_threshold' depends on axioms: [propext, Quot.sound]
+'Common209.terminal_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Common209.shifted_window' depends on axioms: [propext, Quot.sound]
+'Common209.all_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Common209.tail_product' depends on axioms: [propext]
+'Common209.witness_counts' does not depend on any axioms

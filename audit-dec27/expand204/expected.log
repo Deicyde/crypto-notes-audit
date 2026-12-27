@@ -1,0 +1,10 @@
+'Audit204.far_of_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit204.exact_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit204.exact_index_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit204.guards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Affine204.half_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Affine204.exit_at_most_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Affine204.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Affine204.cutoff' does not depend on any axioms
+'Affine204.average' depends on axioms: [propext, Quot.sound]
+'Affine204.return_denominator' does not depend on any axioms

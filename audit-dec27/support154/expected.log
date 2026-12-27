@@ -1,0 +1,10 @@
+'FullSupport.distinct' does not depend on any axioms
+'FullSupport.layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullSupport.redraw' depends on axioms: [propext, Quot.sound]
+'FullSupport.refresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullSupport.triple_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullSupport.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullSupport.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullSupport.filler' does not depend on any axioms
+'FullSupport.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullSupport.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
