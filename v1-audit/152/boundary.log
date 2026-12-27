@@ -1,0 +1,6 @@
+'Boundary.code_distance' does not depend on any axioms
+'Boundary.strict_edges' does not depend on any axioms
+'Boundary.missed_trial' does not depend on any axioms
+'Boundary.no_missed_strict_pair' depends on axioms: [propext, Quot.sound]
+'Boundary.centered_contradiction' depends on axioms: [propext, Quot.sound]
+'Boundary.fiber_injection' does not depend on any axioms

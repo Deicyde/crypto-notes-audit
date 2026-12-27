@@ -1,0 +1,2 @@
+'ParityInterpolation.transfer' depends on axioms: [propext]
+'ParityInterpolation.transferNodes' depends on axioms: [propext]

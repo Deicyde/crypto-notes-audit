@@ -1,0 +1,9 @@
+Solutions per block U, V: 0 1
+Finite-control states: 1253
+r=1 n=688 first change=619 RAM lower=10 TM time=689 space=0 RAM (time,space) no,yes: (3182, 10) (3182, 10)
+r=2 n=1304 first change=1235 RAM lower=11 TM time=1305 space=0 RAM (time,space) no,yes: (6022, 11) (6022, 11)
+r=13 n=8000 first change=7931 RAM lower=13 TM time=8001 space=0 RAM (time,space) no,yes: (36856, 13) (36856, 13)
+r=125 n=76104 first change=76035 RAM lower=17 TM time=76105 space=0 RAM (time,space) no,yes: (350490, 17) (350490, 17)
+r=128 n=77928 first change=77859 RAM lower=17 TM time=77929 space=0 RAM (time,space) no,yes: (358894, 17) (358894, 17)
+r=431 n=262152 first change=262083 RAM lower=18 TM time=262153 space=0 RAM (time,space) no,yes: (1207298, 19) (1207298, 19)
+All 4 controls take the fallback branch.

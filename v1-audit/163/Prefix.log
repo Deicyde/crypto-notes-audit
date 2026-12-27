@@ -1,0 +1,7 @@
+'SatTimeSpace.RAM.first_halting' depends on axioms: [propext]
+'SatTimeSpace.RAM.first_registers' depends on axioms: [propext, Quot.sound]
+'SatTimeSpace.RAM.zero_forces_constant' depends on axioms: [propext]
+'SatTimeSpace.RAM.step_eq' depends on axioms: [propext]
+'SatTimeSpace.RAM.prefix_eq' depends on axioms: [propext, Quot.sound]
+'SatTimeSpace.RAM.halted' depends on axioms: [propext]
+'SatTimeSpace.RAM.opposite' depends on axioms: [propext, Quot.sound]

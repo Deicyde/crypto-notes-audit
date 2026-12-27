@@ -1,0 +1,6 @@
+strict assignments 32000 misses 0
+closed assignments 131072 misses 5652
+essential bits 12 vs 108 restriction cases 4096
+accept counts full, padded, intersection 17160831653301630 30898983380563091661482140631040 6764742256041120
+full given padded 1084093310263/4951760157141521099596496896
+mask inequality for sizes 2..80 passed
