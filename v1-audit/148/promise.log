@@ -1,0 +1,5 @@
+k = 20: upstream lower bound 0.029963257, conditioning upper bound 0.443681771
+k = 21: upstream lower bound 0.034731628, conditioning upper bound 0.198062688
+k = 22: upstream lower bound 0.037115814, conditioning upper bound 0.043571770
+k = 24: upstream lower bound 0.038903954, conditioning upper bound 0.000210169
+Exact rational tests passed. Displayed decimals are rounded.

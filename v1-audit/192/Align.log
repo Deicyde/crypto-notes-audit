@@ -1,0 +1,3 @@
+'Align.pair' depends on axioms: [propext, Quot.sound]
+'Align.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Align.aligned' depends on axioms: [propext, Quot.sound]

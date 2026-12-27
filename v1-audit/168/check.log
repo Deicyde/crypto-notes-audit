@@ -1,0 +1,7 @@
+P=2 h=1 L=1 n=128: 4 sinks, 2 paper and 4 Lean responses at v, 309 additional off-region comparisons
+P=3 h=1 L=1 n=192: 6 sinks, 3 paper and 6 Lean responses at v, 664 additional off-region comparisons
+P=4 h=2 L=1 n=512: 8 sinks, 4 paper and 8 Lean responses at v, 244 additional off-region comparisons
+P=3 h=1 L=2 n=3072: 6 sinks, 3 paper and 6 Lean responses at v, 184 additional off-region comparisons
+P=35 h=1 L=1 n=2240: 70 sinks, 35 paper and 70 Lean responses at v, 1190 additional off-region comparisons
+P=h=L=1 conditional weights [[110, 176], [352, 512]] optimal full-sink success times 2^16: 1037/1725 1048/1725
+Quantum threshold: 34 pairs still suffice for a 2/3 guess, 35 do not.

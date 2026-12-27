@@ -1,0 +1,5 @@
+s=6: distinct 16-point signatures = 65536
+s=8: selector lower=25, binary-index upper=397, Lean S=100000
+s=128: selector lower=100041, binary-index upper=149129, Lean S=219700000
+s=1024: selector lower=10252702, binary-index upper=12599308, Lean S=108004557600
+Full output and one-bit compression: exact answers and additive costs on 2540 runs.

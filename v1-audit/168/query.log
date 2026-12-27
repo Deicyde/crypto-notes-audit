@@ -1,0 +1,4 @@
+'Query168.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query168.bias_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query168.bounded_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query168.exact_error' depends on axioms: [propext, Classical.choice, Quot.sound]
