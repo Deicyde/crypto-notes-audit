@@ -8,6 +8,8 @@ We are checking whether the formal proofs establish the main conclusions of the 
 
 | Note | Question | What the evidence shows |
 | --- | --- | --- |
+| [160 · Circuit size and depth](160/README.md) | Does a less precise reduction invalidate a lower bound? | **No impact on the main proof from #47, #73 or #92.** Two deliberately slow examples meet the formal requirement but exceed the paper’s length limit. The exponents in the main argument absorb every fixed power of the logarithm. The strictly alternating case needs a separate argument. |
+| [174 · Random formulas](174/README.md) | Does #71 affect the lower bound on the length of refutations? | **No.** The proof uses no proof-search algorithm. We checked that sampling allows repeated clauses, the title case has refutations, and the general inequality can become weak near its upper endpoint. |
 | [201 · Delsarte bound](201/Review201.md) | Can extra entries of a sequence change the optimum or its limit? | **No impact from #4.** Extending by zeros preserves every attainable size at each length. The finite check covered 44 programs and 551 vertices counted by program. |
 | [205 · Three-query codes](205/Note205.md) | Does admitting the empty code or changing the randomness model narrow the size bound? | **No impact from #3.** Both directions keep the same constant in the query model. A nonempty example attains both boundary conditions. |
 | [214 · List 1-2-3](214/Review.md) | Does the matrix theorem require the same row and column sets? | **Rejected.** That extra restriction fails on a three-by-three matrix. Both sources allow the necessary independent choices. All 19,768 small matrices gave identical sets of witnesses. |
@@ -22,3 +24,5 @@ The review covers mathematical specifications and their proof dependencies. It e
 ## Work log
 
 **December 27, opening pass.** Compared the four papers above with the definitions and final proof steps at the pinned revision. Re-ran the three finite checks and reviewed the written arguments. No main theorem failed these checks. The reviews link to the relevant source lines. To reproduce a computation, use Python 3.10 or later with assertions enabled in the linked directory and compare the output with its log. No new finding number was assigned.
+
+**December 27, second pass.** Traced the use of the reduction in Note 160 and independently checked the exponent calculation and the two examples. In Note 174 we inspected the final proof, checked its local imports and counted a sampling example exactly. See the linked reviews for reproduction and scope. Neither review reports a new Lean build.

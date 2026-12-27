@@ -1,0 +1,8 @@
+Source: a9d52cd52f439085d5bcb306a8c318cd258878e9
+Local import closure from DenseCNF.Random, excluding Mathlib: 71
+Note modules: DenseCNF.Criterion, DenseCNF.Criterion.Adversary, DenseCNF.Criterion.Batches, DenseCNF.Criterion.Closures, DenseCNF.Criterion.Excess, DenseCNF.Criterion.Gains, DenseCNF.Criterion.Interrogation, DenseCNF.Criterion.Parameters, DenseCNF.Criterion.Walk, DenseCNF.Definitions, DenseCNF.Expansion, DenseCNF.Lines, DenseCNF.Matroids.Polytope, DenseCNF.Matroids.Rado, DenseCNF.Matroids.Rank, DenseCNF.Matroids.SwapRounding, DenseCNF.Random, DenseCNF.Spaces, DenseCNF.Sparsity, DenseCNF.Statements, DenseCNF.WellSpread, DenseCNF.WellSpread.LeadingTerms, DenseCNF.WellSpread.Ordinary, DenseCNF.WellSpread.Paths, DenseCNF.WellSpread.Pivots, DenseCNF.WellSpread.Solving, DenseCNF.WellSpread.Vertex
+ProofSearch statement present. ProofSearch proof modules absent.
+Eight independent draws, all 48 ordered clauses equally likely.
+Unsatisfiable outcomes: 67722117120 of 28179280429056
+Unsatisfiable probability: 315/131072
+Selecting all eight distinct unordered clauses instead: 1
