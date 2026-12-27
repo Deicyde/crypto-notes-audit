@@ -1,6 +1,6 @@
 # Note 178 · The general proof's machine misses the faster bound even on empty graphs
 
-Give the general graph algorithm two graphs on 1,024 vertices, both with **no edges**. The correct answer is yes. The input qualifies for the bounded-degree result, which promises polynomial time on this family. Yet the machine built by the general proof takes **more than $2^{102}$ Turing machine steps** on this pair. The cost arises before its graph solver starts. The general construction exceeds every polynomial on a sequence of these inputs.
+Give the general graph algorithm two graphs on 1,024 vertices, both with **no edges**. The correct answer is yes, since the identity map preserves every adjacency. The input qualifies for the bounded-degree result, which promises polynomial time on this family. Yet the machine built by the general proof takes **more than $2^{102}$ Turing machine steps** on this pair. The cost arises before its graph solver starts. The general construction exceeds every polynomial on a sequence of these inputs.
 
 This strengthens [finding 13](../../FINDINGS.md). The [paper][intro] describes a string algorithm that gets faster on a restricted class. The [Lean account][scope] discloses that the restricted solver takes an extra parameter and uses a different test. We can now show that replacing the restricted machine with the one constructed for the general theorem would actually **fail the required time bound**. This matters even for the graph corollaries, where the output is just a Boolean. No oversized output, invalid input or modification of the general construction is needed.
 
@@ -30,13 +30,13 @@ This is an explicit counterexample for **each** proposed exponent. Any larger $n
 
 * **The general construction cannot serve as the faster one unchanged.** Even if padding were free, a [separate family of string inputs](Probe.md) forces the proof's first group test to represent $n^{\Theta(\log n)}$ permutations on instances with a unique answer and a restricted bound of $n^{O(\log\log n)}$.
 * **The two theorem statements still stand.** They permit different machines. The restricted graph proof uses the smaller parameter. The paper's Algorithm 11.6 uses a different branching test. Neither is refuted by these examples. There is also a [separate route to one algorithm](README.md) using additional group theory.
-* **What Lean checked here.** [Padding.lean](Padding.lean) proves a lower bound for every implementation satisfying the indicated initialization, test, update and simulation contracts. It also constructs a machine that returns the required answer given any total padded solver. The graph and string specializations above follow by counting the entries in the original input tables. The connection to the specific calls in the general proof is by source inspection. Lean's existence statements do not single out a unique executable. We did not rebuild the full isomorphism proof.
+* **What Lean checked here.** [Padding.lean](Padding.lean) proves a lower bound for every implementation satisfying the indicated initialization, test, update and simulation contracts. It also constructs a machine that returns the required answer given any total padded solver. [Empty.lean](Empty.lean) imports the upstream graph and string definitions. It checks both input bounds, verifies the empty graph’s maximum degree and proves that the specified strings have exactly one isomorphism in a group belonging to $\Gamma_2$. It proves the two families of missed deadlines and the 1,024-vertex graph example. The connection to the specific calls in the general proof is by source inspection. Lean's existence statements do not single out a unique executable. We did not rebuild the full isomorphism proof.
 
 ## Replay
 
 For the two input lengths we used the [table encoding][tables]. Each index $i$ takes $2i+1$ nodes and a pair adds one node. A table of $n$ empty letters or false entries occupies $n^2+3n+1$ nodes, including the terminal leaf. Nesting tables gives $2n^3+8n^2+8n+5$ nodes for the graph pair and $2n^2+8n+7$ for the strings with an empty generator list. The script checks these counts directly through $n=1024$ and tests both polynomial comparisons for exponents zero through 100.
 
-Use Lean 4.34.1 with the pinned shared modules, Mathlib and GraphIsomorphism.Definitions on LEAN_PATH. Build the audit module in a temporary directory and compare the [machine log](Padding.log).
+Use Lean 4.34.1 with the pinned shared modules, Mathlib and GraphIsomorphism.Definitions on LEAN_PATH. Build the audit module in a temporary directory and compare the [machine](Padding.log) and [input](Empty.log) logs.
 
 ~~~sh
 set -eo pipefail
@@ -45,6 +45,7 @@ out=$(mktemp -d)
 trap 'rm -rf "$out"' EXIT
 export LEAN_PATH="$out:$LEAN_PATH"
 lean +leanprover/lean4:v4.34.1 -j1 -DautoImplicit=false -o "$out/Padding.olean" Padding.lean | diff -u Padding.log -
+lean +leanprover/lean4:v4.34.1 -j1 -DautoImplicit=false Empty.lean | diff -u Empty.log -
 ~~~
 
 [intro]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000178-graph-isomorphism-n-log-n/tex/intro.tex#L16-L42
