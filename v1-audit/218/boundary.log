@@ -1,0 +1,13 @@
+F2 n=1 families=2 essential below real bound=0 minimal failures of count test=0
+F2 n=2 families=6 essential below real bound=0 minimal failures of count test=0
+F2 n=3 families=105 essential below real bound=1 minimal failures of count test=1
+  First failure: 1 parallel families, 0 others. n = 2m - 1.
+  Only the full family is tight in every case.
+F3 n=1 families=3 essential below real bound=0 minimal failures of count test=0
+F3 n=2 families=12 essential below real bound=0 minimal failures of count test=0
+F3 n=3 families=780 essential below real bound=0 minimal failures of count test=0
+F3 n=4 families=7260 essential below real bound=0 minimal failures of count test=0
+F3 n=5 families=7972327 essential below real bound=136 minimal failures of count test=136
+  First failure: 16 parallel families, 120 others. n = 2m - 1.
+  Only the full family is tight in every case.
+7980495 families checked
