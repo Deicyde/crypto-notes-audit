@@ -1,0 +1,6 @@
+Satisfying assignments out of 64: S=3, U=0
+Two-clause suffixes: 71 bits; first disagreement at position 22 (one-based)
+k=0, m=0: 27 literals, 229 bits, first difference at bit 180
+k=0, m=40: 147 literals, 16749 bits, first difference at bit 16700
+k=4096, m=1: 30 literals, 24867 bits, first difference at bit 24818
+Matched 30 pairs including consecutive and sparse variable names

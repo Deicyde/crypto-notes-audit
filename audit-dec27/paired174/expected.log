@@ -1,0 +1,23 @@
+Checking Pair
+'Audit174.Pair.witness' does not depend on any axioms
+'Audit174.Pair.sat' does not depend on any axioms
+'Audit174.Pair.unsat' depends on axioms: [propext, Quot.sound]
+'Audit174.Pair.proper_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit174.Pair.proper_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit174.Pair.signed_perm' depends on axioms: [propext]
+'Audit174.Pair.histogram' depends on axioms: [propext, Quot.sound]
+'Audit174.Pair.equal_bits' depends on axioms: [propext]
+Checking Padding
+'Audit174.Pair.pad_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit174.Pair.pad_valid' depends on axioms: [propext, Quot.sound]
+'Audit174.Pair.valid_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit174.Pair.valid_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit174.Pair.padded_sat' depends on axioms: [propext, Quot.sound]
+'Audit174.Pair.padded_unsat' depends on axioms: [propext, Quot.sound]
+'Audit174.Pair.padded_perm' depends on axioms: [propext]
+'Audit174.Pair.padded_bits' depends on axioms: [propext, Quot.sound]
+'Audit174.Pair.long_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Upstream
+'Audit174.Pair.actual_size' depends on axioms: [propext]
+'Audit174.Pair.same_definitions' does not depend on any axioms
+'Audit174.Pair.actual_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

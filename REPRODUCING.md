@@ -4,7 +4,7 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
-The [replay guide](audit-dec27/README.md#reproduction) covers the circuit selection argument and the rerun of findings 16 and 17.
+The [replay guide](audit-dec27/README.md#reproduction) covers the circuit selection argument and the rerun of findings 16 and 17. The [matched-input checks for finding 71](audit-dec27/paired174/Review.md#reproduction) compile the pinned CNF definitions directly.
 
 ## Finding 62 and the exact four-fiber cutoff
 
