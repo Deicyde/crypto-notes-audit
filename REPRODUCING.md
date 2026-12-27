@@ -10,6 +10,8 @@ The [equal-block comparison for note 161](audit-dec27/balance161/README.md#repro
 
 The [compiler comparison for finding 98](audit-dec27/completion162/README.md#reproduction-and-scope) rechecks 20 Lean reports on the original machine semantics and compares 468 coordinates using integer polynomials.
 
+The [row degree calculation for finding 107](audit-dec27/degree195/README.md#reproduction-and-scope) checks four Lean reports and all positive monomial degrees over two fields. The [label agreement analysis for finding 15](audit-dec27/tree216/README.md#reproduction-and-scope) checks ten integer comparisons with Lean. The probability argument is written separately.
+
 The [threshold check for finding 91](audit-dec27/locality170/README.md#reproduction-and-scope) and [bisection counts for findings 89 and 90](audit-dec27/second185/README.md#reproduction-and-scope) each compare 15 Lean reports and an independent Python calculation. The [simultaneous probability event for note 202](audit-dec27/listevent202/README.md#reproduction-and-scope) checks five reports against the original coding statements.
 
 The [Frege system comparison for finding 83](audit-dec27/rules171/README.md#reproduction-and-limits) checks 20 axiom reports. A [separate replay](audit-dec27/rules171/Four.md#reproduction-and-limits) checks 12 more for the four-symbol case. The full conversion to a fixed system is a written argument.
