@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [private and public transcript comparison in note 200](audit-dec27/coin200/README.md#reproduction-and-scope) checks 24 Lean reports against extracted rules with support predicates and replays an exact two-message calculation.
+
+The [native check for note 143](audit-dec27/orbits143/README.md#reproduction-and-scope) adds seven reports on the original products of alternatives, separately from the Boolean model.
+
 The [joint objective check in note 168](audit-dec27/joint168/README.md#replay-and-scope) compares 24 standalone Lean reports and exact finite calculations. The probability, quantum and asymptotic arguments are written proofs.
 
 The [guard and tie check for note 175](audit-dec27/pair175/README.md#reproduction-and-limits) checks 47 Lean reports, using source excerpts for the refutation, solution relation and binary circuits.

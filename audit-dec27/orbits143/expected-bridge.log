@@ -1,0 +1,7 @@
+'FiveNGates.Audit.equivariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNGates.Audit.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNGates.Audit.preserves_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNGates.Audit.same_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNGates.Audit.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNGates.Audit.fiberEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNGates.Audit.multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]

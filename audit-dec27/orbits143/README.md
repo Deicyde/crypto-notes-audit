@@ -48,4 +48,15 @@ Run `sh audit-dec27/orbits143/replay.sh` from the audit root with Lean 4.34.1 an
 
 [Fibers.lean](Fibers.lean) uses [the previous Boolean model](../../v1-audit/143/Partition.lean). It proves the partition and constant multiplicity from the view equations, coverage and uniqueness given complementary sections, the size and rounding inequalities and the effect of changing a subspace. The [runner](replay.sh) checks [15 new reports plus three prior ones](expected.log). [finite.py](finite.py) independently enumerates [all two-bit view partitions, three-bit Boolean views up to relabeling, and a six-bit parity test](finite.log).
 
+[Bridge.lean](Bridge.lean) independently proves the partition of distinct sums and the exact multiplicity on the original [products of alternatives](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000143-beyond-five-n-gates/lean/FiveNGates/Decompositions.lean#L89-L115). Given the source's `Combinable` hypothesis, each represented input has an explicit bijection from the simultaneous shifts that preserve its product to the pairs representing that input. The [native runner](replay-bridge.sh) checks [seven reports](expected-bridge.log). Use absolute paths.
+
+~~~sh
+AUDIT=/path/to/crypto-notes-audit
+SOURCE=/path/to/crypto-notes
+cd "$SOURCE/notes/000017-index-of-encryption-and-complexity-notes"
+lake exe cache get
+lake build FiveNGates.Decompositions
+lake env sh "$AUDIT/audit-dec27/orbits143/replay-bridge.sh" "$SOURCE"
+~~~
+
 The basis and coset choices, the application of the source inequalities with the new cutoff, and the final agreement estimate are written arguments. The checks do not rebuild the full circuit proof. The stronger conclusion uses its construction and need not follow from the abstract decomposition predicate alone.
