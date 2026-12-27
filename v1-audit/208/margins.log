@@ -1,0 +1,14 @@
+pi lower bound 1231847548/392109375, margin over 3t = 1856009/3136875000
+d=2: d^2 * rate lower bound exceeds 100/1003 by 8027005321122385488769219866097826969/162543854518550419947520000000000000000000
+d=3: d^2 * rate lower bound exceeds 25/208 by 13182068566366007660781511561729/1936222143916037120000000000000000000
+d>=4: d^2 * rate lower bound exceeds 1/8 by 1499684454871/1024000000000000
+quadratic odd-characteristic bound at 1/25: 1
+circuit factor: 39*(8/5)^2 = 2496/25 < 100
+n=1 nonconstant degree <= 2 counts (F2, F3, real): (2, 2, 2) F3 but not real: 0
+  exact maximum norms at 1/25: 1/25, 1/25, 1/25
+n=2 nonconstant degree <= 2 counts (F2, F3, real): (14, 14, 14) F3 but not real: 0
+  exact maximum norms at 1/25: 338/625, 338/625, 338/625
+n=3 nonconstant degree <= 2 counts (F2, F3, real): (126, 84, 68) F3 but not real: 16
+  exact maximum norms at 1/25: 338/625, 338/625, 338/625
+n=4 nonconstant degree <= 2 counts (F2, F3, real): (2046, 332, 220) F3 but not real: 112
+  exact maximum norms at 1/25: 338/625, 338/625, 338/625

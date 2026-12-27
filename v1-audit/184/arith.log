@@ -1,0 +1,7 @@
+'Gap184.odd_divisor' depends on axioms: [propext, Quot.sound]
+'Gap184.impossible' depends on axioms: [propext, Quot.sound]
+'Gap184.pullback' depends on axioms: [propext, Quot.sound]
+'Gap184.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap184.contradiction' depends on axioms: [propext, Quot.sound]
+'Gap184.parameters' does not depend on any axioms
+'Gap184.degree_margin' does not depend on any axioms

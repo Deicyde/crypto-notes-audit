@@ -1,0 +1,11 @@
+length 4, d=1: guard failures 61/67, detected by constants 41, by characters 61
+length 4, d=2: guard failures 66/67, detected by constants 61, by characters 66
+length 4, d=3: guard failures 66/67, detected by constants 65, by characters 66
+length 4, d=4: guard failures 66/67, detected by constants 66, by characters 66
+affine space size 64 dual word counts at weights 1..4 [0, 0, 0, 1240]
+every pair separated by 16/31 hashes, every triple by 0/31
+mean odd counts in all 64 syndrome classes: 0 once, 1 x 32, 32/31 x 31
+low weight 33/4096 vs weakened expansion lemma bound 3/512
+all 62 buckets: expected squared influence 16/65536 vs weakened bound 9/65536
+k=100, gamma 1/2 first even weight allowed by pairing 7242 Hamming radius 3620
+k=100, gamma 1/10 first even weight allowed by pairing 47082 Hamming radius 23540

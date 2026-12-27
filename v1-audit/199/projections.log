@@ -1,0 +1,6 @@
+1 factors of size 2, 2 values: 12 tables with supports, 8 classes, 32 minima, 4 nonminimal tables
+2 factors of size 2, 2 values: 144 tables with supports, 40 classes, 320 minima, 104 nonminimal tables
+3 factors of size 2, 2 values: 6912 tables with supports, 416 classes, 6656 minima, 6496 nonminimal tables
+2 factors of size 2, 3 values: 729 tables with supports, 129 classes, 1548 minima, 600 nonminimal tables
+2 factors of size 3, 2 values: 25088 tables with supports, 1178 classes, 9424 minima, 21432 nonminimal tables
+Totals: 32885 1771 17980 28636

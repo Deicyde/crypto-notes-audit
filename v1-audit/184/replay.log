@@ -1,0 +1,7 @@
+Toy changed rows: TV=61/128, marker=49/512, 11 uniform marginals.
+j=23: fallback 7.15257101546e-07, rejection shift at least 1.78814275386e-07.
+Minimum shift in gap units: 805,307,903 (rounded down).
+One round uses 2024 bit slots. A sufficient repetition count is 2^53, giving 18,230,571,291,595,767,808 slots.
+j=24: fallback 3.57628209713e-07, rejection shift at least 8.94070524282e-08.
+j=32: fallback 1.39698386713e-09, rejection shift at least 3.49245966782e-10.
+All 9 branch-budget vertices, including zero, pass the strengthened 2^(-50) list threshold.
