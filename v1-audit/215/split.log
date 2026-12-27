@@ -1,0 +1,3 @@
+simple partitions n=2..8: 5294 targets n=5 denominator 6: 1296
+m=2 partitions n=2..8: 5294 targets n=5 denominator 6: 1296
+m=3 partitions n=2..8: 5294 targets n=5 denominator 6: 1296

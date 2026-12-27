@@ -1,0 +1,11 @@
+FourSphere.Definitions.PiecewiseLinear
+FourSphere.Homotopy.Defs
+FourSphere.Topology.OpenEmbedding
+FourSphere.Homotopy.Paths
+FourSphere.Homotopy.Holonomy
+FourSphere.Homotopy.Marking
+FourSphere.Homotopy.Equivalence
+FourSphere.Homotopy.Gluing
+FourSphere.Homotopy.Hypersurface
+'Audit142.cyclic_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit142.excludes_free_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
