@@ -1,0 +1,9 @@
+linear changes 64 largest equal-output pair count 28
+n 3 d by fibre size [(2, 4), (4, 3), (8, 1)] full kernels 28 of 64
+original bits 13/8 resampled bits 2.340055612
+n 5 d by fibre size [(2, 16), (4, 15), (32, 1)] full kernels 124 of 1024
+original bits 51/32 resampled bits 4.002028513
+n 7 d by fibre size [(2, 64), (4, 63), (128, 1)] full kernels 508 of 16384
+original bits 197/128 resampled bits 5.976982347
+n 9 d by fibre size [(2, 256), (4, 255), (512, 1)] full kernels 2044 of 262144
+original bits 775/512 resampled bits 7.988334325
