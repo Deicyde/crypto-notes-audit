@@ -1,0 +1,15 @@
+'FirstCrossing.twice_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstCrossing.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstCrossing.crossing_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstCrossing.board' depends on axioms: [propext, Quot.sound]
+'FirstCrossing.no_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstCrossing.stays_after' depends on axioms: [propext, Quot.sound]
+'FirstCrossing.last_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstCrossing.all_later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstCrossing.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstCrossing.thresholds' does not depend on any axioms
+'FirstCrossing.dip_tests' does not depend on any axioms
+'FirstCrossing.first_peak' does not depend on any axioms
+'FirstCrossing.peak_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstCrossing.trough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstCrossing.doubled' depends on axioms: [propext, Classical.choice, Quot.sound]

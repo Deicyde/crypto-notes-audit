@@ -1,0 +1,7 @@
+n=2 d=6 old opt=1 old counts=2,0 new counts=2,4 local profiles=278
+n=2 d=8 old opt=1 old counts=2,0 new counts=2,4 local profiles=466
+n=4 d=8 old opt=0 old counts=2,4 new counts=2,4 local profiles=18
+n=4 d=8 old opt=1 old counts=2,2 new counts=2,6 local profiles=466
+n=4 d=8 old opt=2 old counts=4,0 new counts=4,48 local profiles=10178
+n=4 d=10 old opt=2 old counts=6,0 new counts=6,72 local profiles=20862
+n=4 d=12 old opt=1 old counts=2,2 new counts=2,6 local profiles=986
