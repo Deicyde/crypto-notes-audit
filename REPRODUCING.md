@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [circuit lower bound comparison in note 156](audit-dec27/runs156/README.md#reproduction-and-scope) checks 24 reports on the simultaneous intervals, proof interfaces and a counterexample to a weaker quantifier argument. The application of the original lemmas is written out.
+
 The [fixed subgroup and list comparison in note 190](audit-dec27/fixed190/README.md#reproduction-and-scope) checks six reports on the original word problems and generating tuples.
 
 The [decoder and selected-language comparison in note 158](audit-dec27/main158/README.md#reproduction-and-limits) checks 27 new reports and replays 12 earlier cutoff reports. The proof uses pinned extracts plus explicit hypotheses for the digit and indexing lemmas.
