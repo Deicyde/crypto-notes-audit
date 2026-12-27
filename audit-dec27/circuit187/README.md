@@ -37,13 +37,23 @@ For [uniform integer lists](https://github.com/anthropics/crypto-notes/blob/a9d5
 
 Consequently the circuit case ε = 1 of Theorem 1.1 has an impossible solver premise. Lean checks that removing just that endpoint leaves the full statement equivalent. This calculation leaves the RAM case intact and does not exclude an exponent of one with subpolynomial overhead.
 
+## Does the exact endpoint weaken the main implication?
+
+[Mixtures.lean](Mixtures.lean) and [Robust.lean](Robust.lean) test three changes to the premise of [Theorem 1.1](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000187-3sum-worst-to-average/lean/AverageThreeSum/Statements.lean#L21-L25).
+
+* **Random circuit selection.** Allow a distribution over affordable circuits at each length, independent of the particular input. Each circuit may still use coins. Average success is the average of the components’ scores, so one component reaches at least the mixture’s score. Choosing such a component separately at each length gives the original circuit premise. This step relies on a cost bound for every component. It gives no uniform selection algorithm.
+* **Scoring only lists with a solution.** Keep the cost bound on all inputs. Unconditional success is the probability that a solution exists times conditional success. Under the note’s [probability bound](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000187-3sum-worst-to-average/lean/AverageThreeSum/Statements.lean#L40-L43), conditional success p gives unconditional success at least p/17, and unconditional success p gives conditional success at least 16p for all sufficiently large lengths. The set of exponents allowing any positive constant success is identical in both formulations, for time and for circuit size.
+* **Arbitrarily small overhead.** Even at ε = 1, it suffices to have a solver at every exponent 1 + δ with δ positive. Its success constant and the solver itself may depend on δ. For a requested saving ε′ < ε/6 choose δ positive and smaller than both ε and ε − 6ε′. Apply the original theorem at ε − δ. This preserves the full strict conclusion for ε′.
+
+The last implication explains why the impossible exact linear circuit premise costs no exponent in this formulation. These are implications between statements. The checks assume the stated probability bound where indicated and do not reprove the source reduction or produce a sampler.
+
 ## The graph statements
 
-Here is a written check of why the wire condition does not leave a gap for the circuit version of [Theorem 7.2](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000187-3sum-worst-to-average/lean/AverageThreeSum/Statements.lean#L132-L137). The incoming exponent 3 − ξ can equal 2. The [graph representation](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000187-3sum-worst-to-average/lean/AverageThreeSum/Definitions/Problems.lean#L20-L29) uses a fixed number of n × n tables with entries of O(log n) bits because the modulus has an [eventual polynomial upper bound](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000187-3sum-worst-to-average/lean/AverageThreeSum/Statements.lean#L84-L89). The answer is an optional tuple of indices. Counting all those wires requires O(n² log n) bits.
+[Graphs.lean](Graphs.lean) handles the wire condition in the circuit version of [Theorem 7.2](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000187-3sum-worst-to-average/lean/AverageThreeSum/Statements.lean#L132-L137). The incoming exponent 3 − ξ can equal 2. The [graph representation](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000187-3sum-worst-to-average/lean/AverageThreeSum/Definitions/Problems.lean#L20-L29) uses a fixed number of n × n tables with entries of O(log n) bits because the modulus has an [eventual polynomial upper bound](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000187-3sum-worst-to-average/lean/AverageThreeSum/Statements.lean#L84-L89). The answer is an optional tuple of indices. Counting all those wires requires O(n² log n) bits.
 
 Write g = τ − (3 − ι(ξ − 4x)/2). The theorem requires g > 0 and ι > 0. Choose 0 < δ < 2g/ι and invoke that same theorem at ξ − δ. The lower bound on τ rises by ιδ/2, which is less than g. All other premises still hold. The enlarged budget has exponent 3 − ξ + δ > 2, so the wires fit. Apply the final lemma with the same target problem to return to the original incoming budget and the original τ.
 
-For [Remark 7.8](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000187-3sum-worst-to-average/lean/AverageThreeSum/Statements.lean#L162-L167), use g = τ − (k − ι(ξ − (k + 1)x)/2). The change is again ιδ/2. The fixed number of parts k changes the constant in the wire count. This argument uses the *quantified* statements, including their strict slack. One isolated reduction at an infeasible budget would not suffice. The two graph applications here are written deductions from the checked general lemma.
+For [Remark 7.8](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000187-3sum-worst-to-average/lean/AverageThreeSum/Statements.lean#L162-L167), use g = τ − (k − ι(ξ − (k + 1)x)/2). The change is again ιδ/2. The fixed number of parts k changes the constant in the wire count. This argument uses the *quantified* statements, including their strict slack. One isolated reduction at an infeasible budget would not suffice. The native checks take the original propositions `PlantedTriangles` and `PlantedCliques` as premises and derive the common cutoff for both.
 
 ## Reproduction
 
@@ -54,8 +64,8 @@ AUDIT=/path/to/crypto-notes-audit
 SOURCE=/path/to/crypto-notes
 cd "$SOURCE/notes/000017-index-of-encryption-and-complexity-notes"
 lake exe cache get
-lake build AverageThreeSum.Statements Shared.Probability.Uniform Shared.LinearAlgebra.GrowthTactic Shared.LinearAlgebra.Logb
+lake build AverageThreeSum.Statements Shared.Probability.Uniform Shared.LinearAlgebra.GrowthTactic Shared.LinearAlgebra.Logb Shared.Probability.Conditioning Shared.Complexity.Circuit.Boolean
 lake env sh "$AUDIT/audit-dec27/circuit187/replay.sh" "$SOURCE"
 ```
 
-[The runner](replay.sh) checks the revision, compiles in a temporary directory, checks for placeholders and compares all 26 axiom reports. The recorded output combines the four native compiler runs with prebuilt dependencies at this revision. The only reported axioms are propositional extensionality, classical choice and quotient soundness.
+[The runner](replay.sh) checks the revision, compiles in a temporary directory, checks for placeholders and compares all 44 axiom reports. The recorded output combines the seven native compiler runs with prebuilt dependencies at this revision. The only reported axioms are propositional extensionality, classical choice and quotient soundness.
