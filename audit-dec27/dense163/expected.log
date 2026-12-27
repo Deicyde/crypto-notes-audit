@@ -1,0 +1,9 @@
+'Dense163.guard_iff' does not depend on any axioms
+'Dense163.choose_last' does not depend on any axioms
+'Dense163.read_clause' does not depend on any axioms
+'Dense163.encode' depends on axioms: [propext, Quot.sound]
+'Dense163.decode' depends on axioms: [propext, Quot.sound]
+'Dense163.exact_core' depends on axioms: [propext, Quot.sound]
+'Dense163.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dense163.byte_count' depends on axioms: [propext, Quot.sound]
+'Dense163.matching_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]

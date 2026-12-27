@@ -1,0 +1,9 @@
+Truth tables: 16 fixed (A,B,C,H) settings with both z choices; 128 copy/H settings
+λ=0 all 8 ordered formulas: satisfiability agrees
+λ=1 all 4,096 ordered formulas: satisfiability agrees
+λ=0 m=1 N=99 V=clauses=107 R=47 bytes checked=1281/1281 paired bits checked=10248 min occurrences=2 signed duplicates=0 repeated supports=10
+λ=1 m=2 N=999 V=clauses=1014 R=891 bytes checked=14190/14190 paired bits checked=113520 min occurrences=2 signed duplicates=0 repeated supports=20
+λ=2 m=4 N=999 V=clauses=1028 R=779 bytes checked=14608/14608 paired bits checked=116864 min occurrences=2 signed duplicates=0 repeated supports=40
+λ=4 m=16 N=999 V=clauses=1112 R=107 bytes checked=17116/17116 paired bits checked=136928 min occurrences=2 signed duplicates=0 repeated supports=160
+λ=5 m=32 N=9999 V=clauses=10224 R=8211 bytes checked=174886/174886 paired bits checked=1399088 min occurrences=2 signed duplicates=0 repeated supports=320
+PASS. Finite controls only. No RAM or asymptotic proof is certified here.
