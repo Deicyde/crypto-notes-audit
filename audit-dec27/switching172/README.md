@@ -21,6 +21,10 @@ Suppose W passes that test for an original circuit U. Given a formula on the ext
 
 For each draw of the original random projection, composing the two substitutions gives the same set of projected terms in each group. Thus the very same decision trees work, and every failure probability is unchanged. The projection still reduces the constraints by [transitivity](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Basics/Projections.lean#L143-L155). For the size bound, increasing the existential constant C to C + 2 pays for both extra nodes whenever h, k and the original size are positive. Taking h = k = n and an original one-gate circuit that always says no, the polynomial budget fits below the paper’s ceiling $2^n$ for all sufficiently large n. The extended circuit can always say yes. This tests which witnesses the statement permits. The [paper’s particular wiring](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/tex/compiler.tex#L42-L52) gives a separate argument for equal satisfiability.
 
+[Inheritance.lean](Inheritance.lean) checks this probability argument on the original definitions. The theorem `precompose` works for **any** fixed reduction before a switching law. The identity in `grouped` holds separately for every draw and group, even when terms merge. No independence assumption enters.
+
+A second check asks how much the existence of a switching law alone can tell us. Given constraints P and Q with Q satisfiable, `switches_iff` says that a law from P to Q exists exactly when P is satisfiable. In one direction take any projection in the support and pull back a solution of Q. In the other direction fix a solution of P and substitute its constants. Every group then has a depth-zero decision tree. Indeed `separation` shows that when P has a solution and Q has none, the full switching test can hold for every width and depth parameter even though a reverse reduction is impossible. This isolates the missing implication at the level of constraints. It makes no claim that the published construction picks such a witness.
+
 ## Effect on the main theorems
 
 The [formal lifting theorem](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Lifting.lean#L83-L99) uses one-way reduction. The switch preserves that property, and any formula reducing to the extended circuit also reduces to W. The [use in the Frege proof](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Lifting.lean#L129-L136) takes the size and proof bound. Theorem 1.2 uses a [separate algebraic argument](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Algebraic.lean#L126-L134).
@@ -35,4 +39,16 @@ Run the following in this directory with Lean 4.34.1 and Python 3.11 or later.
 sh replay.sh /absolute/path/to/crypto-notes
 ```
 
-The script regenerates the [existing extraction](../../note-172/extract.py) from the pinned checkout, checks it byte for byte, and uses only its definition section before appending the new proof body. It represents sets by predicates and expands set-builder notation. The [13 axiom reports](expected.log) cover the circuit construction, projections, evaluation and exact range. The switching distribution, size comparison and application to the numbered theorems above are written arguments. This replay uses the standard library and does not rebuild the paper’s Mathlib project.
+The script regenerates the [existing extraction](../../note-172/extract.py) from the pinned checkout, checks it byte for byte, and uses only its definition section before appending the new proof body. It represents sets by predicates and expands set-builder notation. The [13 axiom reports](expected.log) cover the circuit construction, projections, evaluation and exact range. This first replay uses the standard library.
+
+The [native check](native.sh) of the switching law uses the upstream Mathlib project. From the pinned upstream checkout, with AUDIT set to this audit checkout’s absolute path, run
+
+```sh
+SOURCE="$PWD"
+cd notes/000017-index-of-encryption-and-complexity-notes
+lake exe cache get
+lake build CircuitBounds.Basics.Switches Shared.Probability.Events
+lake env sh "$AUDIT/audit-dec27/switching172/native.sh" "$SOURCE"
+```
+
+The [eight additional reports](native.log) cover the general implication and separation. The connection between the two files, the size comparison and the application to the numbered theorems remain written arguments. Neither check rebuilds the full lifting proof.

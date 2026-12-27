@@ -1,0 +1,8 @@
+'CircuitBounds.Audit.sat_of_reduces' does not depend on any axioms
+'CircuitBounds.Audit.project_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircuitBounds.Audit.grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircuitBounds.Audit.precompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircuitBounds.Audit.fixed_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircuitBounds.Audit.switches_of_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircuitBounds.Audit.switches_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircuitBounds.Audit.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
