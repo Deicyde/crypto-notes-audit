@@ -1,0 +1,10 @@
+reduced k, L, M, r 2 16 4 32
+triples checked 262144 filters with private rows 4093
+ordinary, special, total weight 32766 4 32768
+max doubled masses [65536, 2048, 64, 2]
+all 11 candidate special subsets ruled out
+start, move and column bit identities passed
+two semantic implications checked on 128 cases and all ordered premise pairs excluded
+standard w, k, L, N 256 16384 2748946841600 4210946
+prefix upper bounds below powers of two, semantic, ordinary, cutoff 140 192 253
+integer checks passed for admissibility, scores, margins, row and column densities

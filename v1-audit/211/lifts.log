@@ -1,0 +1,8 @@
+p=2: 8 starting triples, sharp scalar mass 7/384
+p=3: 27 starting triples, sharp scalar mass 26/10935
+p=5: 125 starting triples, sharp scalar mass 124/703125
+p=7: 343 starting triples, sharp scalar mass 342/10706059
+p=11: 1331 starting triples, sharp scalar mass 190/58461513
+Q=262144: first step surplus after 193 blocks and loss of 3 = 0.015251129
+Q=531441: first step surplus after 193 blocks and loss of 3 = 0.015440581
+Q=33554432: first step surplus after 193 blocks and loss of 3 = 0.015622079

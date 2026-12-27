@@ -1,0 +1,10 @@
+q=64, k=2, P=4096: 64 basis images verified, row degree of root(w^56) = 7
+  s=1: root((A^(q^s)-A) w^(h-1)) = a b^7
+q=64, k=3, P=262144: 1 basis images verified, row degree of root(w^56) = 7
+  s=1: root((A^(q^s)-A) w^(h-1)) = 0
+  s=2: root((A^(q^s)-A) w^(h-1)) = a b^7
+q=81, k=2, P=6561: 81 basis images verified, row degree of root(w^72) = 8
+  s=1: root((A^(q^s)-A) w^(h-1)) = a b^8
+q=81, k=3, P=531441: 1 basis images verified, row degree of root(w^72) = 8
+  s=1: root((A^(q^s)-A) w^(h-1)) = 0
+  s=2: root((A^(q^s)-A) w^(h-1)) = a b^8

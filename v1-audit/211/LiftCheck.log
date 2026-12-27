@@ -1,0 +1,3 @@
+'LiftCheck.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiftCheck.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiftCheck.slack' depends on axioms: [propext, Classical.choice, Quot.sound]

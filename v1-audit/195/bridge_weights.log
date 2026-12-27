@@ -1,0 +1,6 @@
+h=8: row residues 15..49, column residues 16..60; excluded caps (14, 15) for nonzero fiber sum
+h=16: row residues 31..193, column residues 32..248; excluded caps (30, 31) for nonzero fiber sum
+h=32: row residues 63..769, column residues 64..1008; excluded caps (62, 63) for nonzero fiber sum
+h=64: row residues 127..3073, column residues 128..4064; excluded caps (126, 127) for nonzero fiber sum
+h=128: row residues 255..12289, column residues 256..16320; excluded caps (254, 255) for nonzero fiber sum
+h=256: row residues 511..49153, column residues 512..65408; excluded caps (510, 511) for nonzero fiber sum
