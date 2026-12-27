@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [cutoff conversion for finding 101](audit-dec27/cutoff152/README.md#reproduction-and-scope) uses Std and compares 13 Lean reports. The [shared-variable check for finding 104](audit-dec27/shared175/README.md#reproduction-and-limits) extracts the original definitions and compares 22 reports.
+
 The [per-input cost check for finding 103](audit-dec27/unit163/README.md#reproduction) extracts the machine definitions and compares 28 Lean reports for the simulation criterion and four examples.
 
 The [orbit and computability check for finding 100](audit-dec27/guard190/README.md#reproduction-and-scope) combines the group test, orbit split and computability arguments in one Lean input with 26 axiom reports.

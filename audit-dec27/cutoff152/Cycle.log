@@ -1,0 +1,13 @@
+'Cycle152.cycle_hits' depends on axioms: [propext]
+'Cycle152.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle152.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle152.widen_iff' does not depend on any axioms
+'Cycle152.closed_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle152.selector_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle152.share' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle152.undo_choose' depends on axioms: [propext]
+'Cycle152.indexed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle152.degree_one_fails' depends on axioms: [propext, Quot.sound]
+'Cycle152.pair' depends on axioms: [propext]
+'Cycle152.demo_expands' depends on axioms: [propext]
+'Cycle152.each_shift_needed' depends on axioms: [propext, Quot.sound]
