@@ -1,0 +1,15 @@
+Tie (2, 1, 3, 1, 1) squared scores (136069632, 136069632, 7464960, 0, 0) threshold 68117760
+Tie (1, 2, 3, 1, 1) squared scores (544278528, 544278528, 29859840, 0, 0) threshold 272471040
+59049 positive vectors, 59049 exceptional, 27864 tied, 59049 distinct chosen partners
+m=2, n=2, influence per direction >= 19744/10000
+m=4, n=8, influence per direction >= 19658/10000
+m=8, n=24, influence per direction >= 19545/10000
+m=16, n=64, influence per direction >= 19362/10000
+m=32, n=160, influence per direction >= 19132/10000
+m=64, n=384, influence per direction >= 18885/10000
+m=128, n=896, influence per direction >= 18641/10000
+m=256, n=2048, influence per direction >= 18410/10000
+m=512, n=4608, influence per direction >= 18196/10000
+m=1024, n=10240, influence per direction >= 17999/10000
+m=2048, n=22528, influence per direction >= 17820/10000
+m=4096, n=49152, influence per direction >= 17656/10000

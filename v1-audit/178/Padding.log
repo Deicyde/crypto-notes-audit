@@ -1,0 +1,7 @@
+'PaddingAudit.reaches' depends on axioms: [propext, Quot.sound]
+'PaddingAudit.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaddingAudit.available' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaddingAudit.general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaddingAudit.visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaddingAudit.compiled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaddingAudit.paid_run' depends on axioms: [propext, Classical.choice, Quot.sound]

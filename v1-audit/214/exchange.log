@@ -1,0 +1,4 @@
+19768 matrices, 164149 successful splits
+marked rows in determinant [('both', 64456), ('duplicate present', 10312), ('shrink only', 144842), ('swap only', 36320)]
+rows ((1, -1, 0), (1, 1, 1), (1, 1, 1)) full permanent 0 swap product -1
+rows ((1, 0, 0), (0, 1, 1), (0, 1, 1)) full permanent 2 swap product 0

@@ -1,0 +1,5 @@
+'LengthAudit.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LengthAudit.unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LengthAudit.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LengthAudit.explicitBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LengthAudit.three' depends on axioms: [propext, Classical.choice, Quot.sound]

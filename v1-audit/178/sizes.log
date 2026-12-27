@@ -1,0 +1,4 @@
+Both tree sizes agree with the nested tables for n = 0 through 1024
+graphs bits 2155880453 time strictly above 5070602400912917605991124582414
+strings bits 2105351 time strictly above 5070602400912917605986817032210
+Both families beat the proposed deadline for c = 0 through 100
