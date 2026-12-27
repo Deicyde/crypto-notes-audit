@@ -1,0 +1,16 @@
+program 2769 instructions, template rows 11
+n=2, words=37506, steps=133144, largest number=37507
+n=3, words=37506, steps=133162, largest number=37508
+n=4, words=37506, steps=133180, largest number=37509
+n=5, words=61986, steps=219280, largest number=61990
+n=8, words=92586, steps=326840, largest number=92593
+n=9, words=92586, steps=326858, largest number=92594
+n=12, words=92586, steps=326912, largest number=92597
+program 3683 instructions, template rows 14
+n=2, words=46326, steps=176431, largest number=46327
+n=3, words=76566, steps=290601, largest number=76568
+n=4, words=76566, steps=290625, largest number=76569
+n=5, words=76566, steps=290649, largest number=76570
+n=8, words=114366, steps=433283, largest number=114373
+n=9, words=159726, steps=604285, largest number=159734
+n=12, words=212646, steps=803751, largest number=212657

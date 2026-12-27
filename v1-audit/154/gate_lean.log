@@ -1,0 +1,5 @@
+'PriceMenus.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PriceMenus.andGate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PriceMenus.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PriceMenus.triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PriceMenus.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]

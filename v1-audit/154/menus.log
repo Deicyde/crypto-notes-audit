@@ -1,0 +1,4 @@
+K4: 10 gates, 64 exact primal/dual pairs, 36 chosen witnesses have a negative coordinate
+K4: all objectives also checked against every distinct witness
+K6: 177 gates, 32768 exact primal/dual pairs, 24822 chosen witnesses have a negative coordinate
+K4: all 768 price-lowering tests passed for four triples

@@ -1,0 +1,5 @@
+d=4 rows=18 vertices=22 edges=32 all bases at O=12 minimum=2 connected labels=173 all intersections
+d=5 rows=30 vertices=50 edges=108 all bases at O=32 minimum=4 connected labels=1065 all intersections
+d=6 rows=50 vertices=114 edges=304 all bases at O=80 minimum=8 connected labels=7217 predicted points
+d=7 rows=86 vertices=258 edges=816 all bases at O=192 minimum=16 connected labels=49405 predicted points
+d=8 rows=154 vertices=578 edges=2112 all bases at O=448 minimum=32 connected labels=333485 predicted points

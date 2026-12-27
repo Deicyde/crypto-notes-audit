@@ -1,0 +1,5 @@
+D=2 S=2 functions=1: optimum 3 on 12, optimum 4 on 4
+D=2 S=3 functions=1: optimum 3 on 531, optimum 4 on 198
+D=2 S=3 functions=2: optimum 3 on 4050, optimum 4 on 324
+D=3 S=3 functions=1: optimum 4 on 333, optimum 5 on 396
+All one-word changes admit the lower target. All original tables admit one extra state.

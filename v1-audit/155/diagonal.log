@@ -1,0 +1,10 @@
+order 1: 1 determinant rows, 1 zero patterns
+order 2: 2 determinant rows, 2 zero patterns
+order 3: 15 determinant rows, 15 zero patterns
+order 4: 744 determinant rows, 655 zero patterns
+Both 4 by 4 rows always nonzero, paired minor 1 and 0
+h=2: symmetric rank 16, matched symmetric rank 7, rank for independent matched halves 16, support rank 1
+h=3: symmetric rank 512, matched symmetric rank 247, rank for independent matched halves 512, support rank 1
+q=256: verified Gram matrix, exceptional fraction at most 3677525/9437184
+q=512: verified Gram matrix, exceptional fraction at most 266604541/1358954496
+q=1024: verified Gram matrix, exceptional fraction at most 237794645/2415919104
