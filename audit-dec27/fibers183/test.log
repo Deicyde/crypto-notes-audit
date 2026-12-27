@@ -1,0 +1,8 @@
+delta=49/50 q=17 m=4 n=83520 omitted=(16,16,16,16)
+All middle-sum pairs: 83519 dropped: 96
+forward colors: 3 batch sizes: [96] pairs with a repeated suffix: 88 ordered cross terms checked: 9120
+reverse colors: 3 batch sizes: [96] pairs with a repeated suffix: 88 ordered cross terms checked: 9120
+stride colors: 7 batch sizes: [3, 10, 12, 13, 18, 18, 22] pairs with a repeated suffix: 2 ordered cross terms checked: 1458
+Digit and product counts matched. Squared rate: 300664692241/307200000000
+Fourth power of the batch-count ratio base lower bound: 21233664/13845841
+Base ratio > 1001/1000 for 17..63 individually and via a common bound for q >= 64.
