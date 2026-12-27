@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [layout comparison for finding 102](audit-dec27/layout152/README.md#theorem-impact-and-reproduction) replays 16 Lean reports and 22 finite counts, including five independent row enumerations.
+
 The [common-length proof for finding 73](audit-dec27/width160/README.md#reproduction-and-scope) reuses nine earlier QBF proof files with 43 reports and adds two more Lean results.
 
 The [cutoff conversion for finding 101](audit-dec27/cutoff152/README.md#reproduction-and-scope) uses Std and compares 13 Lean reports. The [shared-variable check for finding 104](audit-dec27/shared175/README.md#reproduction-and-limits) extracts the original definitions and compares 22 reports.

@@ -1,0 +1,22 @@
+repetition m= 2 k=  6 d= 2 enumerated=True  normalized_miss=1.211606711
+repetition m= 3 k=  9 d= 3 enumerated=True  normalized_miss=1.182473202
+repetition m= 4 k= 12 d= 4 enumerated=True  normalized_miss=1.152680435
+repetition m= 6 k= 18 d= 6 enumerated=False normalized_miss=1.127909788
+repetition m= 8 k= 24 d= 8 enumerated=False normalized_miss=1.111402589
+repetition m=12 k= 36 d=12 enumerated=False normalized_miss=1.081991528
+repetition m=16 k= 48 d=16 enumerated=False normalized_miss=1.062385567
+repetition m=24 k= 72 d=24 enumerated=False normalized_miss=1.041665981
+repetition m=32 k= 96 d=32 enumerated=False normalized_miss=1.031249996
+repetition m=48 k=144 d=48 enumerated=False normalized_miss=1.020833333
+parity     m= 3 k=  9 d= 2 enumerated=True  normalized_miss=0.661361322
+parity     m= 4 k= 12 d= 2 enumerated=True  normalized_miss=0.828490452
+parity     m= 5 k= 15 d= 2 enumerated=False normalized_miss=0.727489455
+parity     m= 6 k= 18 d= 2 enumerated=False normalized_miss=0.924849906
+parity     m= 7 k= 21 d= 2 enumerated=False normalized_miss=0.824302159
+two-block  m= 6 k= 18 d= 3 enumerated=False normalized_miss=0.964561118
+two-block  m= 8 k= 24 d= 4 enumerated=False normalized_miss=0.986939071
+two-block  m=12 k= 36 d= 6 enumerated=False normalized_miss=0.998678724
+two-block  m=16 k= 48 d= 8 enumerated=False normalized_miss=0.999886521
+two-block  m=24 k= 72 d=12 enumerated=False normalized_miss=0.999999317
+two-block  m=32 k= 96 d=16 enumerated=False normalized_miss=0.999999996
+two-block  m=48 k=144 d=24 enumerated=False normalized_miss=1.000000000
