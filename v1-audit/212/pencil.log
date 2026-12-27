@@ -1,0 +1,8 @@
+n 8 A (8, 22, 14) B (6, 21, 21) endpoint deficit 1 mixed (6, 7, 1)
+n 9 A (9, 29, 20) B (7, 28, 28) endpoint deficit 1 mixed (7, 12, 5)
+n 10 A (10, 37, 27) B (8, 36, 36) endpoint deficit 1 mixed (8, 18, 10)
+n 11 A (11, 46, 35) B (9, 45, 45) endpoint deficit 1 mixed (9, 25, 16)
+n 12 A (12, 56, 44) B (10, 55, 55) endpoint deficit 1 mixed (10, 33, 23)
+n 15 A (15, 92, 77) B (13, 91, 91) endpoint deficit 1 mixed (13, 63, 50)
+n 20 A (20, 172, 152) B (18, 171, 171) endpoint deficit 1 mixed (18, 133, 115)
+exact rational tests per dimension: 7

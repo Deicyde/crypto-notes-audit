@@ -1,0 +1,19 @@
+Froberg.Definitions
+Shared.LinearAlgebra.Definitions.Matrices
+Shared.LinearAlgebra.Subspaces
+Froberg.Background.Dimension
+Froberg.Background.Series
+Froberg.Background.Cokernels
+Froberg.Dual.Subspaces
+Froberg.Dual.Images
+Froberg.Dual.DirectSums
+Froberg.Dual.Graded
+Froberg.Dual.LeadingCoefficients
+Froberg.GrowthOfQuotients.Defect
+Froberg.Elementary.Semicontinuity
+Froberg.Dual.Semicontinuity
+Froberg.NoncommutativeRank.Corners
+Froberg.NoncommutativeRank.Telescoping
+Froberg.NoncommutativeRank
+Froberg.GrowthOfQuotients.Semicontinuity
+'Froberg.Dual.Audit.uniform_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
