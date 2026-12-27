@@ -1,0 +1,4 @@
+First acceptance, k = 0 through 17: 6 20 48 104 216 440 888 1784 3576 7160 14328 28664 57336 114680 229368 458744 917496 1835000
+Admissible boundary tests: 51317
+Of these, t + 8 would overflow in: 3
+At n = 3, d = 2, k = 0, t = 9 the correct decision is yes.
