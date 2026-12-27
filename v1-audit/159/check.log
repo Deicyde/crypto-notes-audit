@@ -1,0 +1,4 @@
+X^7 + X + 1 irreducible over F2. First Frobenius return of beta: k=7.
+Rank of [beta+t] on F8: 1 at all points. Required: 5/16
+F3, two variables, degree <= 2: all 265356 unordered pairs pass the common-point bound.
+Extension-size inequality: 62664 integer parameter tuples pass (including non-field sizes).

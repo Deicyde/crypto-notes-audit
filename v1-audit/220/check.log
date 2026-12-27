@@ -1,0 +1,16 @@
+D=2 t=2 alpha=0 posterior=0
+D=2 t=2 alpha=1/2 posterior=1/3
+D=2 t=2 alpha=1 posterior=1
+shared fair coin: both records match with probability 4/5
+D=2 side information, 25 checks passed
+  uniform real bases L1=1.000000 L2=0.500000
+D=3 side information, 25 checks passed
+D=4 side information, 25 checks passed
+  uniform real bases L1=1.000000 L2=0.250000
+equal: I(AB;E|CD)=0.136644 H(Z|CD)=0.819907 2r=1.924531 ZY=0.796149
+opposite: I(AB;E|CD)=0.257454 H(Z|CD)=0.875884 2r=1.875137 ZY=0.860179
+unrestricted: I(AB;E|CD)=0.421859 H(Z|CD)=1.878788 2r=1.985409 ZY=0.422782
+independent: both records match with probability 0.444444
+correlated: both records match with probability 0.634186
+equal: both records match with probability 0.899038
+opposite: both records match with probability 0.912798

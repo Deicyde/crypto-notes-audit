@@ -1,0 +1,4 @@
+'Binary203.frobenius_one' depends on axioms: [propext]
+'Binary203.two_involutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Binary203.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Binary203.growth' depends on axioms: [propext, Classical.choice, Quot.sound]

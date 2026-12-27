@@ -8,7 +8,9 @@ An independent, AI-assisted review of the Lean specifications in [anthropics/cry
 
 **[Main-theorem audit for v1.0](v1-audit/README.md)** · Evidence and decisions from the 48-hour review
 
-[December 27 theorem rechecks](audit-dec27/README.md) · **[Browse all 95 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
+[December 27 theorem rechecks](audit-dec27/README.md) · **[Browse all 96 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
+
+[Finding 96 in Note 203](v1-audit/203/README.md) gives a family where the edge count grows linearly in the girth parameter. The comment above the Lean statement suggests exponential growth. The paper excludes this family, and the exact inequalities hold throughout it.
 
 [Finding 95 in Note 184](v1-audit/184/README.md) shows that sampling a constraint with a bounded number of fair bits must change the rejection probability on a particular proof. A sharper calculation still gives more than twice the stated rejection guarantee on every no-instance. [Lean checks the arithmetic](v1-audit/184/Gap.lean).
 
