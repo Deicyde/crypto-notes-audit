@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [correlation check for finding 110](audit-dec27/curve207/README.md#reproduction-and-scope) replays 18 Lean reports and two independent calculations. One evaluates the two shifted digits at 256 successive lengths in integer arithmetic. The other checks the Fourier expansion numerically.
+
 The [sampling qualification for finding 108](audit-dec27/hist201/README.md#reproduction-and-scope) uses 15 Lean reports, exact variance checks over all subsets of three small cubes and a direct calculation of the optimal repair on three larger examples.
 
 The [sumset partition](audit-dec27/orbits143/README.md#reproduction-and-scope), [permanent comparison](audit-dec27/diag155/README.md#limits-and-reproduction) and [distance layers](audit-dec27/paths219/README.md#reproduction-and-scope) include 18, 10 and 12 Lean reports respectively, with independent finite computations. The [automaton criterion](audit-dec27/reach165/README.md#reproduction-and-scope) checks 11 reports using the original membership module.

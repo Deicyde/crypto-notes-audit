@@ -1,0 +1,7 @@
+Grid: 120 steps, 21120 folded sign patterns, strict drop and optimality of shifted digits confirmed numerically
+D=8, n=64, j=1: tuned gap / leading term 0.996970172, grid gap / leading term 1.000000000
+D=8, n=65, j=1: tuned gap / leading term 0.997016715, grid gap / leading term 1.000000000
+D=16, n=256, j=3: tuned gap / leading term 0.999973362, grid gap / leading term 1.000000000
+D=16, n=257, j=3: tuned gap / leading term 0.999973466, grid gap / leading term 1.000000000
+D=32, n=1024, j=7: tuned gap / leading term 0.999999625, grid gap / leading term 1.000000000
+D=32, n=1025, j=7: tuned gap / leading term 0.999999625, grid gap / leading term 1.000000000

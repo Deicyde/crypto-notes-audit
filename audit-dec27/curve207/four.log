@@ -1,0 +1,2 @@
+D=4, tan(pi*offset)=1/1024: 256 exact maxima over the two shifted digits
+After dividing by the upper bound: 128 strict falls and 127 strict rises from length 1 to 256
