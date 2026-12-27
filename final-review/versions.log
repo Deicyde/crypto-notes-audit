@@ -1,0 +1,6 @@
+5af57ac71ba2fd331868041f532c352fdb72a8c3239615927534ffac6d9b81c0  upstream/notes/000017-index-of-encryption-and-complexity-notes/lean/check.py
+ae70e35f9f2594340e3d67082bec4d0194b53b1caede837eff8fe80541646c6a  upstream/notes/000017-index-of-encryption-and-complexity-notes/lean/build.py
+c909d8450d224fe276529b1c8203853851b2deff2ba0c313d5a1c251f785f237  upstream/notes/000017-index-of-encryption-and-complexity-notes/lean/tools/Replay.lean
+69db575820a8a05a56aecc108626dfa14bc7a26b8746b50f9fee15c2bdfcefe6  audit/goldreich-repairs/checker/verdict.py
+Audit 80952db0fa28029b9c8f82701c9a18d340925d97, upstream a9d52cd52f439085d5bcb306a8c318cd258878e9, Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)

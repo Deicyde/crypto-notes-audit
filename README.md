@@ -2,6 +2,10 @@
 
 An independent, AI-assisted review of the Lean specifications in [anthropics/crypto-notes at `a9d52cd`](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9), dated December 22, 2026. The review asks whether the formal statements capture what the papers and standards say.
 
+**[Final specification report · 27 December 2026](FINAL-REPORT.md)** · [93 decisions](final-review/REGISTER.md) · [Reproduce the checks](final-review/README.md)
+
+**Goldreich’s full Note 18 project passed.** The [main theorem](final-review/note18.log#L42), all four groups and the [final coverage check](final-review/note18.log#L214) passed on Linux. The theorem is conditional. The result verifies the implication and leaves its starting assumption open. The specification review found no counterexample to a main theorem.
+
 **[Main-theorem audit for v1.0](v1-audit/README.md)** · Evidence and decisions from the 48-hour review
 
 [December 27 theorem rechecks](audit-dec27/README.md) · **[Browse all 93 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
@@ -240,7 +244,7 @@ For [finding 62](findings-62-65/Shift.md), three exact rank calculations tighten
 
 [The new Lean proofs](goldreich-repairs/README.md#finding-69--which-values-does-the-proof-need) give exact conditions under which both applications fit the tighter bound. The [paper patch](goldreich-repairs/paper/scope.patch) explains the difference where it arises. The [verdict tool](goldreich-repairs/checker/verdict.py) now distinguishes a passing group from a passing project. Proving and registering the unused statement fixed the separate test case from finding 70.
 
-The [three new arithmetic proofs passed the authors’ checker](goldreich-repairs/results/ranges.log). The [full Note 18 run](goldreich-repairs/results/note18.log) stopped before proof checking because the required Mathlib build was unavailable.
+The [three new arithmetic proofs passed the authors’ checker](goldreich-repairs/results/ranges.log). An [early attempt](goldreich-repairs/results/note18.log) stopped while locating Mathlib. The [full Linux replay](final-review/note18.log) subsequently passed.
 
 [Reproduce the repairs](goldreich-repairs/README.md#reproduction) · [Download the patch, proofs and logs](Goldreich-repairs.zip)
 
@@ -254,7 +258,7 @@ In [finding 61](findings-59-61/Conditioning.md), two sampling procedures agree o
 
 ## How far did the Goldreich verification get?
 
-I checked [the last step of Theorem 10.2](goldreich-verification/README.md) in Lean, taking the preceding results as hypotheses. The [22 named theorem headers](goldreich-verification/trace/Registry.md) match distinct statement definitions. The source checks passed on 1,408 files. A full independent replay of Note 18 remains open.
+The [initial check](goldreich-verification/README.md) matched the 22 theorem headers to distinct statements and checked the final logical step in isolation. The [completed Linux run](final-review/README.md#3-replay-all-of-goldreichs-note-18) subsequently verified all 22 named theorems, all 134 registered supporting steps and project-wide coverage. All three deliberately invalid cases were rejected.
 
 [Finding 70](goldreich-verification/README.md#finding-70--what-does-a-pass-line-establish) shows why the final exit status matters. In a separate arithmetic test, four proofs passed and all three controls worked. The full checker still rejected the project because an extra statement went unused.
 

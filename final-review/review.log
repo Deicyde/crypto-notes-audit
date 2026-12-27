@@ -1,0 +1,13 @@
+Source and register checks matched.
+Standards: reading_counts matched.
+Standards: historical_sample matched.
+Processor: form_counts matched.
+Processor: count_mutations matched.
+Processor: prefix_coverage matched.
+Processor: bytes_check matched.
+Processor: tally matched.
+Processor CSV matched after newline normalization.
+Note 173: witness matched.
+Note 173: indices matched.
+Note 173: growth matched.
+Note 18: the saved checker transcript matched. All 12 altered copies were rejected.

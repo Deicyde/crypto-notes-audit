@@ -6,6 +6,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 The [replay guide](audit-dec27/README.md#reproduction) covers the circuit selection argument and the rerun of findings 16 and 17. The [renaming proof for finding 54](audit-dec27/dense192/README.md#reproduction) preserves every selected word. The [width criteria for finding 18](audit-dec27/access162/README.md#evidence-and-reproduction) use the original word machine and the checked introductory computer extraction. The [two-node extension for finding 12](audit-dec27/switching172/README.md#reproduction-and-limits) reuses the pinned definition extracts. The [matched-input checks for finding 71](audit-dec27/paired174/Review.md#reproduction) compile the pinned CNF definitions directly.
 
+## Final specification review and full Goldreich replay
+
+The [reproduction guide](final-review/README.md) separates the source inventory and selected experiments from the full Note 18 proof replay. The [Linux run](final-review/note18.log) passed all groups, coverage and controls. See the [reported versions and file hashes](final-review/versions.log), [transcript check](final-review/check_replay.py) and [93 decisions](final-review/REGISTER.md).
+
 ## Finding 62 and the exact four-fiber cutoff
 
 The [guide](fiber-sums/README.md#reproduction) covers the written proofs, standalone checks and their limitations. The [evidence archive](Fiber-sums.zip) includes the reports, check script, expected logs and hashes.

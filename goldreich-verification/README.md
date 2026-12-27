@@ -1,6 +1,8 @@
 # Goldreich · How far did the independent check get?
 
-**The final step of Theorem 10.2 checks in isolation.** I also matched all 22 named theorem headers to 22 different proposition definitions in the registered statement files. No mismatch surfaced in those checks. The earlier results on which the last step relies still need a full independent replay.
+> **27 December update.** The [full Note 18 replay passed](https://github.com/Deicyde/crypto-notes-audit/blob/main/final-review/note18.log#L214). This page preserves the earlier, narrower checks. See the [final report](https://github.com/Deicyde/crypto-notes-audit/blob/main/FINAL-REPORT.md#goldreichs-theorem) for the project-wide result.
+
+**The final step of Theorem 10.2 checks in isolation.** I also matched all 22 named theorem headers to 22 different proposition definitions in the registered statement files. No mismatch surfaced in those checks. This first check treated the preceding results as hypotheses.
 
 [Statement and assumptions explained](https://github.com/Deicyde/crypto-notes-audit/blob/19ff4a5cbb110f0975c19351330815c4dcce83a1/proof-followups/goldreich/README.md) · [Map of all 22 named results](trace/Registry.md) · [Checker experiment](#finding-70--what-does-a-pass-line-establish)
 
@@ -63,4 +65,4 @@ sh reproduce.sh /path/to/crypto-notes
 
 I ran this on macOS with the pinned `check.py` and `tools/Replay.lean` unchanged. In the temporary copy of [`build.py`](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000017-index-of-encryption-and-complexity-notes/lean/build.py#L33-L35), the runner omits the Linux stack-limit adjustment on macOS because the OS rejected it. It retains the data-limit setting. The arithmetic project uses the Lean standard library. The checker processes on macOS ran with network access denied and writes limited to a temporary directory and the null device.
 
-**Limits.** I did not complete a full Note 18 replay. The [documented Linux procedure](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000017-index-of-encryption-and-complexity-notes/lean/README.md#L80-L107) requires a particular compiled Mathlib revision. I could not obtain that build here. I found the checker registration and source in the pinned tree, but no saved full transcript for the headline theorem there. That says nothing about whether the authors ran it. This review does not evaluate the underlying hardness assumption.
+**Limits of this earlier run.** I did not complete a full Note 18 replay on that machine. The [documented Linux procedure](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000017-index-of-encryption-and-complexity-notes/lean/README.md#L80-L107) requires a particular compiled Mathlib revision. I could not obtain that build here. I found the checker registration and source in the pinned tree, but no saved full transcript for the headline theorem there. That says nothing about whether the authors ran it. This review does not evaluate the underlying hardness assumption.

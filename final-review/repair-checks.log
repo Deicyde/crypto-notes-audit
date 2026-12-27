@@ -1,0 +1,39 @@
+README.md: OK
+UPSTREAM-LICENSE-MIT: OK
+arithmetic/Applications/Main.lean: OK
+arithmetic/Applications/Statements.lean: OK
+arithmetic/Bounds.lean: OK
+arithmetic/Range.lean: OK
+arithmetic/Range.log: OK
+arithmetic/project.json: OK
+checker/fixture/BoundsReview/Bounds.lean: OK
+checker/fixture/BoundsReview/Main.lean: OK
+checker/fixture/BoundsReview/Statements.lean: OK
+checker/fixture/project.json: OK
+checker/macos-stack.patch: OK
+checker/prepare.sh: OK
+checker/test_exits.py: OK
+checker/test_verdict.py: OK
+checker/verdict.py: OK
+paper/scope.patch: OK
+paper/test_patch.sh: OK
+reproduce.sh: OK
+results/baseline.log: OK
+results/missing-driver.log: OK
+results/missing-module.log: OK
+results/note18.log: OK
+results/ranges.log: OK
+results/repaired-full.log: OK
+results/tests.log: OK
+results/typesetting.log: OK
+results/unused-full.log: OK
+results/unused-selected.log: OK
+results/wrong-driver.log: OK
+Prepared a9d52cd52f439085d5bcb306a8c318cd258878e9 with unchanged check.py and tools/Replay.lean.
+Arithmetic, source preparation and paper checks passed.
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
+All checker verdicts and exit codes matched.

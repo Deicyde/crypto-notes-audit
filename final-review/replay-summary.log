@@ -1,0 +1,6 @@
+Full-project verdict confirmed in the supplied transcript.
+Compiled 1,408 project and dependency modules. Recompiled 37 statement-side modules in isolation.
+Passed groups: general, kinder, main, quantum
+Matched 22 named theorem/statement pairs and all 134 registered supporting steps.
+Reported axioms: Classical.choice, Quot.sound, propext
+All three negative controls were rejected.

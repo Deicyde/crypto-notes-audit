@@ -1,5 +1,7 @@
 # Goldreich follow-up · What needed fixing?
 
+> **27 December update.** The [full Note 18 replay passed](https://github.com/Deicyde/crypto-notes-audit/blob/main/final-review/note18.log#L214). This page preserves the earlier, narrower checks. See the [final report](https://github.com/Deicyde/crypto-notes-audit/blob/main/FINAL-REPORT.md#goldreichs-theorem) for the project-wide result.
+
 **Neither finding establishes an error in Note 18’s main theorem.** Finding 69 concerns the range of an intermediate statement. Finding 70 concerns how to read a checker log. I wrote a clarification for the paper, proved the arithmetic needed to support it and added a tool that reports the scope and final result of each run.
 
 The [full Note 18 attempt](results/note18.log) stopped while locating Mathlib, before the verifier reached a proof. The [three new arithmetic proofs](results/ranges.log) passed the authors’ checker as a separate project. Those are different runs.
@@ -65,6 +67,6 @@ shared=./source-copy/notes/000017-index-of-encryption-and-complexity-notes/lean
 MATHLIB=/path/to/compiled/mathlib4 python3 -B checker/verdict.py "$shared" pke-from-three-xors
 ```
 
-My [attempt](results/note18.log) ended with `there is no module Mathlib`. The matching build was unavailable locally, and attempts to fetch the dependency did not complete. The full independent replay remains open. None of these checks establishes the hardness assumption.
+My [attempt](results/note18.log) ended with `there is no module Mathlib`. The matching build was unavailable locally, and attempts to fetch the dependency did not complete. The later Linux run completed the replay. None of these checks establishes the hardness assumption.
 
 The patches refer to code and text from [the upstream release](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Its [MIT notice](UPSTREAM-LICENSE-MIT) is included.

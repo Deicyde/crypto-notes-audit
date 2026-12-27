@@ -1,0 +1,214 @@
+built 1408 of 1408 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.Probability.Definitions 5s
+OK Shared.Algebra.Hamming 4s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.LinearAlgebra.Definitions.Spectral 7s
+OK Shared.Cryptography.Definitions.Queries 4s
+OK Shared.Cryptography.Definitions.Algorithms 4s
+OK Shared.Complexity.Definitions.Netlist 4s
+OK Shared.Quantum.Definitions.States 4s
+OK Shared.Cryptography.Definitions.LocalFunctions 4s
+OK Shared.Cryptography.Definitions.Pseudorandomness 4s
+OK Shared.Cryptography.Definitions.Encryption 4s
+OK Shared.Cryptography.Definitions.Obfuscation 4s
+OK Shared.Complexity.Definitions.Oracle 4s
+OK Shared.Cryptography.Definitions.NoisyEquations 4s
+OK Shared.Quantum.Definitions.Circuits 4s
+OK ThreeXors.Paper.Definitions 4s
+OK Shared.Complexity.Definitions.Classes 4s
+OK Shared.Algebra.MvPolynomial.Defs 4s
+OK Shared.Quantum.Definitions.Adversaries 4s
+OK ThreeXors.Paper.StatementsInFull 5s
+OK Shared.Complexity.Definitions.Promise 4s
+OK ThreeXors.Paper.General.Pads 4s
+OK BeyondAlekhnovich.Definitions 4s
+OK ThreeXors.Paper.Statements 4s
+OK Shared.Quantum.Definitions.Efficient 4s
+OK ThreeXors.KinderWorld.Definitions 3s
+OK ThreeXors.Paper.General.Hypothesis 4s
+OK Shared.Quantum.Definitions.PublicKey 4s
+OK ThreeXors.KinderWorld.Statements 4s
+OK ThreeXors.Paper.General.PadStatements 4s
+OK ThreeXors.Paper.General.Statements 4s
+OK ThreeXors.Paper.QuantumStatements 3s
+built 37 of 37 modules
+TRUSTED 11 files, 1004 lines
+LIBRARY 26 files, 2165 lines
+PASS ThreeXors.Paper.main_theorem : ThreeXors.Paper.MainTheorem (22820 declarations replayed)
+PASS ThreeXors.Paper.for_any_predicate : ThreeXors.Paper.ForAnyPredicate (0 declarations replayed)
+PASS ThreeXors.Paper.theorems_in_full : ThreeXors.Paper.TheoremsInFull (0 declarations replayed)
+PROOF-ONLY ThinTables.dimension [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY ThinTables.product_rule [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY ThinTables.thin_spaces_are_small [48 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Compression.encoding_is_thin [27 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Compression.encoding_is_biased [36 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Compression.thin_table_acts_as_indicator [21 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Compression.changing_one_point [28 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Compression.encoding_hides_input [57 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Compression.few_entries_suffice [14 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Compression.majority_decodes [35 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Compression.compression_is_cheap [42 declarations outside the trusted modules] (18 declarations replayed)
+PROOF-ONLY Compression.compression_hides [51 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Compression.absorption [71 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Compression.translation [73 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY PublicKeys.path_hiding [136 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY PublicKeys.obfuscation_from_path_hiding [42 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY PublicKeys.encapsulation_is_correct [82 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY PublicKeys.encapsulation_is_secure [120 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY PublicKeys.encryption_from_compression [271 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PublicKeys.obfuscation_from_compression [266 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeObjects.inverting_to_distinguishing [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeObjects.matrix_and_function [43 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeObjects.labels [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeObjects.one_hard_bit [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeObjects.hint_problem_is_hard [52 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeObjects.generator_and_hint_problem [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Pads.splitting [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Pads.one_lookup [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Pads.two_part_decomposition [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Pads.fewer_factors [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Pads.pads_from_decomposition [91 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Pads.lookup_matrix_gives_pads [83 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY IndependentFactors.share [239 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY IndependentFactors.quadratic_generator [173 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY IndependentFactors.invariance_under_shifts [1557 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY IndependentFactors.compression_and_generator [249 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GeneralTheorem.compression [249 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GeneralTheorem.three_objects_give_encryption [200 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GeneralTheorem.three_objects_give_obfuscation [195 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GeneralTheorem.local_generator_suffices [129 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GeneralTheorem.from_local_generator [111 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.triSumAnd_balanced (0 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.outputs_rounds_down (3 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.power_has_polynomial_stretch (1 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.guessing_fails (52 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.labels_are_needed (1 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.circuits_agree (1 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.gate_lists_have_descriptions (1 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.conclusion_gives_obfuscation (9 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.conclusion_gives_one_way_function (701 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.one_wayness_gives_other_assumptions (25 declarations replayed)
+PROOF-ONLY Pke.IndependentFactors.exists_ptime_compressing_obfuscator [148 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Pke.IndependentFactors.UObf.exists_perfect [107 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Pke.Schemes.ofEnc_errs [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Pke.IndependentFactors.exists_encryption_of_compression [148 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Pke.Schemes.obfuscation_of_compression_scheme [150 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXors.main_theorem [114 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY PuncturedKeys.from_local_generator [126 declarations outside the trusted modules] (340 declarations replayed)
+PROOF-ONLY PuncturedKeys.from_pseudorandomness [127 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY PuncturedKeys.from_one_wayness [130 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY ThreeXors.three_objects_can_exist [152 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Pke.WeakPrfs.Lin.fits_gen [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Pke.WeakPrfs.rowStatement' [71 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Pke.IndependentFactors.Quad.Frame.all_short [415 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Pke.IndependentFactors.Quad.exists_law_holds [471 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Pke.WeakPrfs.Lin.exists_shift_invariance [996 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Pke.WeakPrfs.Lin.noise_system_of_hard_data [696 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.elimination_inverts (37 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.and_gate_is_needed (8 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.truth_table_is_secure (2 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.description_is_not_secure [3 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY ThreeXors.InFull.from_one_wayness [121 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXors.InFull.from_local_generators [124 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXors.InFull.from_pseudorandomness [120 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 2a3c87770bc24117 passed
+PASS ThreeXors.KinderWorld.scheme_works : ThreeXors.KinderWorld.SchemeWorks (1336 declarations replayed)
+PASS ThreeXors.KinderWorld.independent_noise : ThreeXors.KinderWorld.IndependentNoise (313 declarations replayed)
+PASS ThreeXors.KinderWorld.pads_and_labels_give_encryption : ThreeXors.KinderWorld.PadsAndLabelsGiveEncryption (90 declarations replayed)
+PASS ThreeXors.KinderWorld.kind_under_lpn : ThreeXors.KinderWorld.KindUnderLPN (1521 declarations replayed)
+PASS ThreeXors.KinderWorld.goldreich_gives_labels : ThreeXors.KinderWorld.GoldreichGivesLabels (22332 declarations replayed)
+PROOF-ONLY ThreeXors.KinderWorld.change_coefficient (0 declarations replayed)
+PROOF-ONLY ThreeXors.KinderWorld.down_through_gate [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXors.KinderWorld.leave_input (0 declarations replayed)
+PROOF-ONLY ThreeXors.KinderWorld.Garbler.closing_the_circle [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXors.KinderWorld.Garbler.entries_look_uniform [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXors.KinderWorld.Garbler.reduction_works [44 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXors.KinderWorld.garbling [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXors.KinderWorld.choose_sizes (0 declarations replayed)
+PROOF-ONLY ThreeXors.KinderWorld.labels_of_worst_case [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXors.KinderWorld.pad_needs_its_key [1 declarations outside the trusted modules] (9 declarations replayed)
+PROOF-ONLY ThreeXors.KinderWorld.labels_need_hidden_bits (2 declarations replayed)
+PROOF-ONLY ThreeXors.KinderWorld.kind_world_has_one_way_functions (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP kinder f6f2aef024769985 passed
+CONTROL the wrong proof was rejected
+PASS ThreeXors.Paper.general_construction : ThreeXors.Paper.GeneralConstruction (20268 declarations replayed)
+PASS ThreeXors.Paper.local_generators_give_hypothesis : ThreeXors.Paper.LocalGeneratorsGiveHypothesis (1410 declarations replayed)
+PASS ThreeXors.Paper.one_wayness_gives_hypothesis : ThreeXors.Paper.OneWaynessGivesHypothesis (1038 declarations replayed)
+PASS ThreeXors.Paper.halves_meet : ThreeXors.Paper.HalvesMeet (4 declarations replayed)
+PASS ThreeXors.Paper.same_schemes_for_every_function : ThreeXors.Paper.SameSchemesForEveryFunction (13 declarations replayed)
+PASS ThreeXors.Paper.forms_give_pads : ThreeXors.Paper.FormsGivePads (52 declarations replayed)
+PASS ThreeXors.Paper.identity_gives_pads : ThreeXors.Paper.IdentityGivesPads (31 declarations replayed)
+PASS ThreeXors.Paper.decomposition_gives_pads : ThreeXors.Paper.DecompositionGivesPads (15 declarations replayed)
+PASS ThreeXors.Paper.decompositions_exist : ThreeXors.Paper.DecompositionsExist (17 declarations replayed)
+PASS ThreeXors.Paper.matrix_gives_pads : ThreeXors.Paper.MatrixGivesPads (0 declarations replayed)
+PASS ThreeXors.Paper.generators_give_matrix : ThreeXors.Paper.GeneratorsGiveMatrix (0 declarations replayed)
+PASS ThreeXors.Paper.generators_give_pads : ThreeXors.Paper.GeneratorsGivePads (0 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.settings_exist (0 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.PadTree.existsUnique_segment (0 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.PadTree.segment_nonempty (7 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.PadTree.exists_node_iff (9 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.root_has_perfect_pads (7 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.products_are_needed (5 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.depth_bounds_degree (1 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.program_size_bounds_degree (1 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.and_is_shallow (1 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.and_needs_a_product (3 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.key_is_needed (19 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.pseudorandomWithin_univ (1 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.structure_must_be_hidden (1 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.hint_problems_agree (1 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.PadTree.columns_exist (1 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.PadTree.card_nodes_le (4 declarations replayed)
+PROOF-ONLY ThreeXors.parities_give_schemes [117 declarations outside the trusted modules] (1973 declarations replayed)
+PROOF-ONLY ThreeXors.parities_give_circuit_families [52 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ThreeXors.predicate_gives_parities [38 declarations outside the trusted modules] (459 declarations replayed)
+PROOF-ONLY ThreeXors.search_gives_decision [37 declarations outside the trusted modules] (9 declarations replayed)
+PROOF-ONLY ThreeXors.any_predicate_gives_schemes [124 declarations outside the trusted modules] (19 declarations replayed)
+PROOF-ONLY ThreeXors.any_predicate_gives_circuit_families [59 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ThreeXors.distinct_positions_give_schemes [122 declarations outside the trusted modules] (253 declarations replayed)
+PROOF-ONLY ThreeXors.distinct_positions_give_circuit_families [57 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ThreeXors.lpn_at_inverse_polynomial_rate [113 declarations outside the trusted modules] (157 declarations replayed)
+PROOF-ONLY ThreeXors.lpn_at_constant_rate [112 declarations outside the trusted modules] (169 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.shallow_functions_are_not_free (30 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.long_keys_are_free (8 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.lookups_are_not_free (5 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.pads_are_not_free (5 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.decompositions_are_not_free (1 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.lookups_give_identity (5 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.identity_gives_forms (18 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.decompositions_leave_room (10 declarations replayed)
+PROOF-ONLY ThreeXors.pads_give_public_keys [161 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP general 9ee02a14b264d3cc passed
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS ThreeXors.Paper.quantum_theorem : ThreeXors.Paper.QuantumTheorem (24422 declarations replayed)
+PASS ThreeXors.Paper.quantum_theorems_in_full : ThreeXors.Paper.QuantumTheoremsInFull (0 declarations replayed)
+PROOF-ONLY ThreeXors.PostQuantum.against_extra_gates [150 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXors.PostQuantum.fixing_answers [62 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXors.PostQuantum.secure_of_punctured [73 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.finite_gate_sets_are_allowed (6 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.three_qubit_gates_are_allowed (26 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.quantum_conclusion_is_stronger (72 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.circuits_give_public_keys (13 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.quantum_conclusions_in_library_terms (7 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.clear_text_fails (5 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.standard_gates_are_allowed (4 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.quantum_circuits_include_circuits (2 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.large_gates_invert [1 declarations outside the trusted modules] (13 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.quantum_one_wayness_gives_generators (31 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP quantum 75fb9b14f792adeb passed
+
+CHECK_RESULT {"exit_code": 0, "groups": [], "project": "pke-from-three-xors", "project_coverage": "confirmed", "scope": "project", "status": "passed"}

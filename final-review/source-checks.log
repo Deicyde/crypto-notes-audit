@@ -1,0 +1,22 @@
+README.md: OK
+checker.log: OK
+compose/Specialize.lean: OK
+compose/Specialize.log: OK
+compose/specialize.py: OK
+fixture/BoundsReview/Bounds.lean: OK
+fixture/BoundsReview/Main.lean: OK
+fixture/BoundsReview/Statements.lean: OK
+fixture/project.json: OK
+receipts/baseline.log: OK
+receipts/extra-full.log: OK
+receipts/extra-group.log: OK
+reproduce.sh: OK
+run_fixture.py: OK
+trace/Registry.md: OK
+trace/imports.log: OK
+trace/imports.py: OK
+trace/preflight.log: OK
+trace/preflight.py: OK
+trace/registry.py: OK
+Imports, source filters, theorem map and abstract specialization matched.
+All three checker outcomes matched, including the expected coverage failure.
