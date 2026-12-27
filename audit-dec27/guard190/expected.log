@@ -1,0 +1,26 @@
+'Orbit190.Path.cons' does not depend on any axioms
+'Orbit190.Path.trans' does not depend on any axioms
+'Orbit190.Path.reverse' does not depend on any axioms
+'Orbit190.Path.mono' does not depend on any axioms
+'_private.Joined.0.Orbit190.advance' does not depend on any axioms
+'_private.Joined.0.Orbit190.finite_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit190.infinite_of_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit190.signed_trace' depends on axioms: [propext, Quot.sound]
+'Orbit190.projects' depends on axioms: [propext, Quot.sound]
+'Orbit190.path_forces' does not depend on any axioms
+'Orbit190.double_iff_component' depends on axioms: [propext, Quot.sound]
+'Orbit190.component_split' depends on axioms: [propext]
+'Orbit190.cycle_bounds_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit190.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit190.infinite_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit190.component_iff' does not depend on any axioms
+'Orbit190.guard_iff' depends on axioms: [propext]
+'Orbit190.two_sided' does not depend on any axioms
+'Orbit190.guard_of_begins' does not depend on any axioms
+'Orbit190.guard_of_past' does not depend on any axioms
+'Guard190.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Guard190.still_undecidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Guard190.wait_for' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Guard190.guarded_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Guard190.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Guard190.component_hard' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [orbit and computability check for finding 100](audit-dec27/guard190/README.md#reproduction-and-scope) combines the group test, orbit split and computability arguments in one Lean input with 26 axiom reports.
+
 The [bit-probe check for finding 99](audit-dec27/probes187/README.md#reproduction-and-limits) compares ten Lean reports and the exact adaptive test results for four finite groups.
 
 The [model and size rechecks for findings 80 and 81](audit-dec27/sizes167/README.md#reproduction) compare three Lean reports and both finite enumerations. The [strongly connected example for finding 84](audit-dec27/classes181/README.md#reproduction) checks all positive lags and all complements in Std.

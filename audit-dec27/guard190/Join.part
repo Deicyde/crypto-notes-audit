@@ -1,0 +1,12 @@
+namespace Guard190
+open Orbit190
+theorem component_hard {X : Type} {T : X → X → Prop} {o : X} {mark : ℕ → X} {test F : ℕ → Prop}
+    (inj : PartialInjection T) (inf : InfiniteForward T o)
+    (hit : ∀ n, test n ↔ Conn T o (mark n))
+    (listed : ∀ n, Path T o (mark n) ↔ F n)
+    (forward : REPred F) (back : REPred (fun n => StrictBack T o (mark n)))
+    (hard : ¬ComputablePred F) : ¬ComputablePred test := by
+  obtain ⟨eq, apart⟩ := infinite_split inj inf hit listed
+  exact still_undecidable forward back eq apart hard
+#print axioms component_hard
+end Guard190
