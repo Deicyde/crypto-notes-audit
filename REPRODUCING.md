@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [read and randomness comparison in note 164](audit-dec27/model164/README.md#reproduction-and-limits) checks 12 reports using the pinned branching program definitions with Boolean labels. The probability argument is given in writing.
+
 The [comparison of the two cubic families in note 150](audit-dec27/test150/README.md#consequence-and-verification) has 13 reports for the finite restriction and incidence arguments. The asymptotic thresholds are derived in writing.
 
 The [critical fixed point check in note 205](audit-dec27/stable205/README.md#reproduction-and-scope) uses 16 Lean reports and two exact computations of corrector behavior.

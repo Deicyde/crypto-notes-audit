@@ -1,0 +1,15 @@
+Pin a9d52cd52f439085d5bcb306a8c318cd258878e9 leanprover/lean4:v4.34.1
+Definitions.lean lines 20–42 SHA-256 a07da5b66ef72b4f2b6e81e37754bd881b2f2cf2db10d0cc14b7bf9f61ce744d
+'BranchingTimeSpace.Clip.unique' does not depend on any axioms
+'BranchingTimeSpace.Clip.exact_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchingTimeSpace.Clip.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchingTimeSpace.Clip.exact_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchingTimeSpace.Clip.tableCosts' depends on axioms: [propext]
+'BranchingTimeSpace.Clip.tableEval' depends on axioms: [propext]
+'BranchingTimeSpace.Clip.fallback_identity' does not depend on any axioms
+'BranchingTimeSpace.Clip.product_identity' depends on axioms: [propext]
+'BranchingTimeSpace.Clip.square' depends on axioms: [propext, Quot.sound]
+'BranchingTimeSpace.Clip.joint_tape' depends on axioms: [propext, Quot.sound]
+'BranchingTimeSpace.Clip.joint_square' depends on axioms: [propext, Quot.sound]
+'BranchingTimeSpace.Clip.fixed_eval' depends on axioms: [propext]
+PASS 12 axiom reports
