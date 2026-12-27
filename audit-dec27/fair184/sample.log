@@ -1,0 +1,22 @@
+Toy example. N=144, P=256, X=4, 8 extra idle lists
+All 144 old indices retained, 11 uniform slots, 4096 rejection patterns verified
+Synthetic dimensions. No claim that the curve construction selects these values.
+j=23, s=1, b=1, L=1, full coin count=4419, bit length of idle copies=4055
+j=23, s=1, b=1, L=41538374868278621028243970633760768, full coin count=5109, bit length of idle copies=4745
+j=23, s=2, b=3, L=2, full coin count=10773, bit length of idle copies=9857
+j=23, s=2, b=3, L=83076749736557242056487941267521536, full coin count=11463, bit length of idle copies=10547
+j=23, s=8, b=12, L=8, full coin count=39351, bit length of idle copies=35951
+j=23, s=8, b=12, L=332306998946228968225951765070086144, full coin count=40041, bit length of idle copies=36641
+j=24, s=1, b=1, L=1, full coin count=4611, bit length of idle copies=4231
+j=24, s=1, b=1, L=1329227995784915872903807060280344576, full coin count=5331, bit length of idle copies=4951
+j=24, s=2, b=3, L=2, full coin count=11241, bit length of idle copies=10285
+j=24, s=2, b=3, L=2658455991569831745807614120560689152, full coin count=11961, bit length of idle copies=11005
+j=24, s=8, b=12, L=8, full coin count=41061, bit length of idle copies=37513
+j=24, s=8, b=12, L=10633823966279326983230456482242756608, full coin count=41781, bit length of idle copies=38233
+j=31, s=1, b=1, L=1, full coin count=5955, bit length of idle copies=5463
+j=31, s=1, b=1, L=45671926166590716193865151022383844364247891968, full coin count=6885, bit length of idle copies=6393
+j=31, s=2, b=3, L=2, full coin count=14517, bit length of idle copies=13281
+j=31, s=2, b=3, L=91343852333181432387730302044767688728495783936, full coin count=15447, bit length of idle copies=14211
+j=31, s=8, b=12, L=8, full coin count=53031, bit length of idle copies=48447
+j=31, s=8, b=12, L=365375409332725729550921208179070754913983135744, full coin count=53961, bit length of idle copies=49377
+All 18 budget tests passed.
