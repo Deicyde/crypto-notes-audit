@@ -1,0 +1,9 @@
+4-bit predicates: 65536, threshold search errors: 0, point search errors: 51604
+GF(2) n=3 s=0: matrices=512 sparse=1 checks=1141 equalities=531
+GF(2) n=3 s=1: matrices=512 sparse=34 checks=559 equalities=72
+GF(2) n=3 s=2: matrices=512 sparse=265 checks=247 equalities=6
+GF(2) n=3 s=3: matrices=512 sparse=512 checks=0 equalities=0
+GF(2) n=4 s=1: matrices=65536 sparse=209 checks=113077 equalities=3072
+Exact padding inequalities: 216 checks at and around powers of 2^33
+Encoded output lengths: all 531 binary matrices of orders 0 through 3
+Almost-linear rank and edits: 100000 exact endpoint checks, nu=10000..109999

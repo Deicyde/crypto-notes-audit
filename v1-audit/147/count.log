@@ -1,0 +1,6 @@
+3 variables: 104 unate functions, 10816 ordered pairs covered
+4 variables: 2170 unate functions, 4708900 ordered pairs covered
+n 3 consistent second gate orientations [0, 7]
+n 7 consistent second gate orientations [0, 127]
+999 bits at depth 4: 12..22 gates, exactly 22 with common input orientation
+Binary counts and previous-wire comparisons checked through 4095 bits

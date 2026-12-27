@@ -1,0 +1,15 @@
+Best equal-weight threshold advantage, including the complement
+  n=1: 1/2
+  n=2: 5/16
+  n=3: 3/16
+  n=6: 75/2048
+  n=12: 25081/8388608
+  n=22: 282756569/4398046511104
+  n=23: 197506589/4398046511104
+  n=64: 6168214901146730132814045475/340282366920938463463374607431768211456
+F_3 gate tests through arity 5 and the 165-test error cutoff passed.
+Depth two after local preprocessing
+  n=2: largest zero/one rectangles [1, 2], gate lower bound 4, upper bound 4
+  n=3: largest zero/one rectangles [3, 4], gate lower bound 8, upper bound 8
+  n=4: largest zero/one rectangles [9, 8], gate lower bound 13, upper bound 16
+Layered upper construction passed for n=2..7 and block sizes 2, 3, 4.

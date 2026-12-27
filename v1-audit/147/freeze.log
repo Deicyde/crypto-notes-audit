@@ -1,0 +1,3 @@
+'Freeze.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Freeze.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Freeze.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
