@@ -1,0 +1,7 @@
+n=1: all 2 graphs, cutoff 1, failures one earlier despite divisibility: 0
+n=2: all 16 graphs, cutoff 2, failures one earlier despite divisibility: 2
+n=3: all 512 graphs, cutoff 5, failures one earlier despite divisibility: 6
+n=4: all 65536 graphs, cutoff 10, failures one earlier despite divisibility: 24
+2604 signed pairs with lag in 1..3 and orders in 1..2
+stable rows: 29656 passing, 1648 failing, 20783 cases before both delays reach N
+unstable rows: 1168 failures with good module and transitive products

@@ -8,7 +8,9 @@ An independent, AI-assisted review of the Lean specifications in [anthropics/cry
 
 **[Main-theorem audit for v1.0](v1-audit/README.md)** · Evidence and decisions from the 48-hour review
 
-[December 27 theorem rechecks](audit-dec27/README.md) · **[Browse all 93 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
+[December 27 theorem rechecks](audit-dec27/README.md) · **[Browse all 94 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
+
+[Finding 94 in Note 183](v1-audit/183/Greedy.md) separates the paper’s coloring from the first-fit procedure in the Lean proof. At one input size, every ordering forces at least 60,687 batches the paper’s coloring forbids. Both procedures keep the cross pairs needed for correct clique counts.
 
 [Finding 93 in Note 173](v1-audit/173/README.md) concerns extra variables that turn into extra clauses in the next round. The [relative difference in clause counts](v1-audit/173/Growth.md) grows without bound as the depth increases. Substituting variables transfers the proof bounds between the two families.
 

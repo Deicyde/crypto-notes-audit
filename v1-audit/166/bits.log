@@ -1,0 +1,9 @@
+h=2 upstream=5 arbitrary-start minima={5: 24}
+h=3 upstream=8 arbitrary-start minima={8: 12, 9: 12}
+h=4 upstream=11 arbitrary-start minima={11: 12, 12: 12}
+h=8 upstream=23 arbitrary-start minima={23: 12, 24: 12}
+h=64 upstream=191 arbitrary-start minima={191: 12, 192: 12}
+h=127 upstream=380 arbitrary-start minima={380: 12, 381: 12}
+h=256 upstream=767 arbitrary-start minima={767: 12, 768: 12}
+Verified lower and upper witnesses for 6 normalized codes at h=2..64,127,256.
+Independent rectangle minimization matched all 24 codes at h=2..8 (168 cases).

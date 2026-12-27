@@ -1,0 +1,12 @@
+depth 0, nodes 9, n=0..8 passed, subsets at n=8: 9
+depth 1, nodes 28, n=0..8 passed, subsets at n=8: 37
+depth 2, nodes 47, n=0..8 passed, subsets at n=8: 163
+depth 3, nodes 66, n=0..8 passed, subsets at n=8: 256
+mod 2: all 64 two-by-two systems passed
+mod 3: all 729 two-by-two systems passed
+mod 4: all 4096 two-by-two systems passed
+mod 2: all 8 one-row matrices, largest minimum support 1
+mod 3: all 27 one-row matrices, largest minimum support 1
+mod 4: all 64 one-row matrices, largest minimum support 1
+mod 6: all 216 one-row matrices, largest minimum support 2
+four-set alternative: 374 binary systems with 0..2 rows and 0..3 unknowns passed

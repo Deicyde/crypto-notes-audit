@@ -2,7 +2,7 @@
 
 [Final specification review of findings 1–93](FINAL-REPORT.md) · [Decision for every finding in that review](final-review/REGISTER.md) · [Full Goldreich replay](final-review/note18.log#L214)
 
-**93 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
+**94 distinct observations** from the review of [upstream revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9). Each row links to its evidence. The numbers are reference IDs. They do not rank severity.
 
 The count includes disclosed choices, differences in wording, out-of-domain examples and test reporting. A single cause gets one row even when several records or papers illustrate it. The deeper checks for notes 159, 172 and 178 and the clause-table theorem recount update existing entries. Rows 32, 33, 45, 46 and 70 demonstrate reporting behavior on synthetic data. The [degree check in note 217](theorem-examples/README.md#note-217--a-distinction-about-degree) confirms a distinction the specification already makes and is excluded.
 
@@ -105,3 +105,4 @@ The [decision-problem checks](decision-problems/README.md) for Notes 189 and 191
 | 91 | [170](pigeonhole/Locality.md) | Proof parameter | Lean uses degree two where the paper gives degree one. A revised lemma recovers one and improves the graph case from four to two. [Splitting the grid crossings can make two necessary.](pigeonhole/Planar.md) |
 | 92 | [160](note-160-strict/README.md) | Restricted theorem | The original Lean construction misses every strictly alternating input. One rule works for either starting quantifier and reverses every answer on that construction. [The repaired lower bound](note-160-strict/README.md#a-solver-can-ignore-almost-all-lengths) holds for at most three literals per clause, strict alternation and lengths $2^j+11$ together. |
 | 93 | [173](v1-audit/173/README.md) | Formula construction | Two extra table indices per chain produce unused color variables. Later rounds generate clauses for them. The [clause-count ratio is unbounded](v1-audit/173/Growth.md), but substitutions preserve the depth separation. |
+| 94 | [183](v1-audit/183/Greedy.md) | Coloring construction | At 256⁵−1 vertices the displayed Lean first-fit loop forces at least 60,687 batches excluded by the paper’s coordinate separation. Both constructions keep every required cross pair. The main theorems survive. |

@@ -1,0 +1,8 @@
+n=1: checked 2 masks. Equality (kept: count) {0: 1, 1: 1}
+n=2: checked 16 masks. Equality (kept: count) {0: 1, 2: 2, 4: 1}
+n=3: checked 512 masks. Equality (kept: count) {0: 1, 3: 6, 6: 6, 9: 1}
+n=4: checked 65536 masks. Equality (kept: count) {0: 1, 4: 24, 12: 24, 16: 1}
+Checked 32805 unequal and padded block cases at five rational exponents.
+Schoolbook grid: eta * ln 2 = 2^(-40), so eta > 2 * 2^(-41).
+Checked 36 grid identities. q=256 gives alpha > 1/16 and excess > 3/64 at tau=9/4.
+m=5 parity coloring: label ((2, 0, 0, 28, 232), 54612, 0), both crosses kept, Hamming distance 1.
