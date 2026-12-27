@@ -28,21 +28,30 @@ jobs:
           ./elan-init -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
 
-      - name: Fetch only the pinned sources and audit wrapper
+      - name: Fetch the pinned upstream revision in one batch
+        timeout-minutes: 12
         shell: bash
         run: |
           set -euo pipefail
           git init -q upstream
           git -C upstream remote add origin https://github.com/anthropics/crypto-notes.git
-          git -C upstream fetch --depth=1 --filter=blob:none origin "$UPSTREAM"
+          # Path-by-path checkout in a blobless clone can make thousands of fetches.
+          git -C upstream fetch --depth=1 origin "$UPSTREAM"
           test "$(git -C upstream rev-parse FETCH_HEAD)" = "$UPSTREAM"
           git -C upstream checkout FETCH_HEAD -- "$DRIVER" \
             notes/000018-pke-from-three-xors/lean \
             notes/000053-pke-from-lpn-beyond-alekhnovich/lean \
             notes/000068-pke-from-plain-minrank/lean
+          echo "Pinned source checkout complete"
+
+      - name: Pin the audit wrapper and Mathlib source
+        timeout-minutes: 8
+        shell: bash
+        run: |
+          set -euo pipefail
           git init -q audit
           git -C audit remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
-          git -C audit fetch --depth=1 --filter=blob:none origin "$GITHUB_SHA"
+          git -C audit fetch --depth=1 origin "$GITHUB_SHA"
           git -C audit checkout "$GITHUB_SHA" -- goldreich-repairs/checker/verdict.py
           git init -q mathlib
           git -C mathlib remote add origin https://github.com/leanprover-community/mathlib4.git
@@ -62,6 +71,14 @@ jobs:
           test -s .lake/build/lib/lean/Mathlib.olean
           git diff --exit-code -- lake-manifest.json lean-toolchain
           df -h .
+
+      - name: Build Note 18 and all project dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          export JOBS=4 MATHLIB="$PWD/mathlib" OUT="$PWD/compiled"
+          cd "upstream/$DRIVER"
+          python3 -B build.py pke-from-three-xors
 
       - name: Run all Note 18 groups, project coverage and negative controls
         shell: bash
