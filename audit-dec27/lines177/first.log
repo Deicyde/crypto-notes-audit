@@ -1,0 +1,4 @@
+'First.earlier' depends on axioms: [propext, Quot.sound]
+'First.first' does not depend on any axioms
+'First.admissible' depends on axioms: [propext]
+'First.scores' does not depend on any axioms

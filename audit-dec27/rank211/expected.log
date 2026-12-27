@@ -1,0 +1,4 @@
+'ScalarSplit.normalise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarSplit.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarSplit.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarSplit.rank' depends on axioms: [propext, Classical.choice, Quot.sound]

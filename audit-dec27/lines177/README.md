@@ -16,6 +16,8 @@ $$B≤(m+L)^{3ℓ}\quad\Longrightarrow\quad vB+1≤2^{4wℓ}.$$
 
 The [variable estimate](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000177-cutting-planes-need-large-coefficients/lean/LargeCoefficients/Separation.lean#L39-L56) and [growth bound](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000177-cutting-planes-need-large-coefficients/lean/LargeCoefficients/Parameters.lean#L111-L137) supply these size hypotheses eventually. The right side is [at most $R$](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000177-cutting-planes-need-large-coefficients/lean/LargeCoefficients/Parameters.lean#L75-L86). This contradicts the node requirement, even for any fixed polynomial allowance in $m,L$ once $w$ is large enough. The [variable renaming](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000177-cutting-planes-need-large-coefficients/lean/LargeCoefficients/Separation.lean#L29-L37) works in both directions. The lower bound survives.
 
+A [separate numerical check](First.md) finds the first parameter where the lower bound beats the actual clause count. It verifies the hypotheses directly at $w=133$, before the general estimate kicks in at 160.
+
 ## How to keep the small-coefficient proof local
 
 A partial assignment $p$ forbids itself by the line
