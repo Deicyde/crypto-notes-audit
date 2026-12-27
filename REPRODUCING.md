@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [Frege system comparison for finding 83](audit-dec27/rules171/README.md#reproduction-and-limits) checks 20 axiom reports. A [separate replay](audit-dec27/rules171/Four.md#reproduction-and-limits) checks 12 more for the four-symbol case. The full conversion to a fixed system is a written argument.
+
 The [layout comparison for finding 102](audit-dec27/layout152/README.md#theorem-impact-and-reproduction) replays 16 Lean reports and 22 finite counts, including five independent row enumerations.
 
 The [common-length proof for finding 73](audit-dec27/width160/README.md#reproduction-and-scope) reuses nine earlier QBF proof files with 43 reports and adds two more Lean results.

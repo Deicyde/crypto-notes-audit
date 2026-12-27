@@ -1,0 +1,9 @@
+'Rules171.strict_valid' depends on axioms: [propext]
+'Rules171.self' does not depend on any axioms
+'Rules171.same_lines' depends on axioms: [propext]
+'Rules171.event_iff' depends on axioms: [propext]
+'Rules171.random' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rules171.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rules171.nodup' depends on axioms: [propext, Quot.sound]
+'Rules171.sub_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rules171.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
