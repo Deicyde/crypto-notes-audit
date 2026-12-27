@@ -1,0 +1,5 @@
+'Fixed183.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed183.floors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed183.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed183.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed183.grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
