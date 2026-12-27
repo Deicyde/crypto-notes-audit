@@ -1,0 +1,6 @@
+108 schedules on lengths 0 through 8, widths 1 through 3
+511 strings per schedule per layout
+bitwise: 42 preserve the length verdict, 42 preserve all cells and both registers
+bitwise: 0 preserve only the verdict of these two tests
+packed: 96 preserve the length verdict, 72 preserve all cells and both registers
+packed: 24 preserve only the verdict of these two tests
