@@ -1,0 +1,9 @@
+All 63 nonzero elements invert in the selected field.
+Checked interpolation on both halves for every monomial of degree 0 through 16.
+Seed labels: (0, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49)
+Free coordinates before the twist: 578
+Remaining constraint rank: 1
+Independent vectors in its kernel: 577
+n=2, sheets=4, dimension per sheet=577/4
+n=3, sheets=6, dimension per sheet=577/6
+n=2048, sheets=4096, dimension per sheet=577/4096
