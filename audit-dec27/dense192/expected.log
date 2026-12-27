@@ -1,0 +1,8 @@
+'Audit192.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit192.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit192.pull' depends on axioms: [propext, Quot.sound]
+'Audit192.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit192.push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit192.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit192.all_names' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit192.exact_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
