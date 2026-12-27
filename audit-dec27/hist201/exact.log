@@ -1,0 +1,9 @@
+N=2, all 16 subsets, 12 unions and sizes checked
+N=3, all 256 subsets, 56 unions and sizes checked
+N=4, all 65536 subsets, 240 unions and sizes checked
+N=80 original row minimum=2069/2560 required=1/256 optimal relative change=1/46810
+N=80 m=1024 erased=1 rare bins=22 rare pairs=2->4 antipodal=1 template change=3 dual rows >= 1/4: 81
+N=88 original row minimum=49/512 required=1/256 optimal relative change=1/174038
+N=88 m=2048 erased=2 rare bins=25 rare pairs=9->16 antipodal=1 template change=1/4 dual rows >= 1/4: 89
+N=96 original row minimum=83045/98304 required=1/256 optimal relative change=1/628634
+N=96 m=4096 erased=4 rare bins=28 rare pairs=18->21 antipodal=1 template change=17/39 dual rows >= 1/4: 97
