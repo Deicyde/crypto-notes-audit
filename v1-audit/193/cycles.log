@@ -1,0 +1,7 @@
+cycle constraint ranks and point counts: 50362 signed permutations on 1..6 sheets
+tree-normalized octahedral assignments 2097152
+overlap 2047504 strict clean-cycle saving 1376552
+minimum union 2 of 16, attained by 64 assignments
+union histogram [(2, 64), (4, 1008), (5, 1344), (6, 11424), (7, 24640), (8, 66320), (9, 124544), (10, 232960), (11, 339584), (12, 398608), (13, 390208), (14, 304928), (15, 151872), (16, 49648)]
+relations fixed fraction at least 3917/4760
+sofic table fixed fraction at least 30973/35700

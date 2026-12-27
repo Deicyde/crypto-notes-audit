@@ -1,0 +1,8 @@
+block 1 prime 809 valuation 3 leading residue 752 multiplier valuation 89
+block 2 prime 811 valuation 11 leading residue 236 multiplier valuation 65
+block 3 prime 821 valuation 19 leading residue 210 multiplier valuation 41
+block 4 prime 823 valuation 27 leading residue 53 multiplier valuation 17
+blocks (1, 2, 3) good 4 R W R mod 1009 (593, 288, 542, 789)
+blocks (1, 2, 4) good 3 R W R mod 1009 (13, 1000, 929, 133)
+blocks (1, 3, 4) good 2 R W R mod 1009 (588, 990, 728, 505)
+blocks (2, 3, 4) good 1 R W R mod 1009 (256, 987, 365, 213)
