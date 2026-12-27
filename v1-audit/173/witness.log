@@ -1,0 +1,4 @@
+Clause counts: {'onePartner': 9680, 'root': 11, 'row': 11, 'sameColor': 968, 'sameValue': 726, 'somePartner': 1144}
+12540 clauses, 1617 variables occurring, 88 additional declared bits
+All 12 choices of 0 through 11 uncolored rows on each extra table passed.
+With the occurring variables fixed, all 2^88 extensions satisfy the clauses.

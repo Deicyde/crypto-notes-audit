@@ -1,0 +1,4 @@
+Checked 960 nonzero seeds with parameter choices, including both coordinate axes.
+n=2, k=1, d=0,...,30: exact final count bound holds
+n=3, k=2, d=0,...,30: exact final count bound holds
+n=4, k=4, d=0,...,30: exact final count bound holds
