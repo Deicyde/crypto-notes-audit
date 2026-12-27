@@ -1,0 +1,11 @@
+p=2 modulus=8 candidates=16 consecutive=8 offsets=[0, 1]
+p=3 modulus=9 candidates=27 consecutive=9 offsets=[-1, 0, 1]
+p=3 n=0 forced=1/1 q=1 mean=1
+p=3 n=1 forced=81/81 q=1 mean=1
+p=3 n=2 forced=3681/6561 q=409/729 mean=1547/2187
+  6561 cubics, 13122 other tables with exact agreement 8/9
+p=3 n=3 forced=89649/531441 q=9961/59049 mean=78971/177147
+p=5 n=1 forced=369/625 q=369/625 mean=2101/3125
+  625 cubics, 2500 other tables with exact agreement 4/5
+p=5 n=2 forced=58849/390625 q=58849/390625 mean=626021/1953125
+p=7 n=1 forced=1105/2401 q=1105/2401 mean=9031/16807

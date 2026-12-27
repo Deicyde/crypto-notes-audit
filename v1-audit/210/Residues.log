@@ -1,0 +1,6 @@
+'Residues.two' depends on axioms: [propext, Quot.sound]
+'Residues.three' depends on axioms: [propext, Quot.sound]
+'Residues.liftedTwo' does not depend on any axioms
+'Residues.liftedThree' does not depend on any axioms
+'Residues.shiftedTwo' depends on axioms: [propext, Quot.sound]
+'Residues.shiftedThree' depends on axioms: [propext, Quot.sound]

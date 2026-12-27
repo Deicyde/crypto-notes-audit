@@ -1,0 +1,8 @@
+n=1..7, tau by cycle type and all sigma: 84503 tests, 4692 with a one-sided failure
+n=4, keep only (01) in (01)(23): commutation errors = 0, forced defect = 2
+n=8, (01)(23)(4567), exchange halves: corrected defect = commutation errors = 4
+n=4, all representative tau, edge triples and lamp values: 138240 tests
+overlapping closure and lamp failures: 7296, naive reversal changes defect: 57120
+dimension margin above 1/9: 47/9216
+relations, tolerance 1/200: fixed fraction >= 15489/23800 (65.079832%)
+multiplication table, tolerance 1/600: fixed fraction >= 5273/7140 (73.851541%)

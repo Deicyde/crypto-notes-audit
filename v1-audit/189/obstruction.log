@@ -1,0 +1,4 @@
+group order 24 quotient order 12
+associativity triples 13824 homomorphism pairs 576
+lifts of the first involution [(2, 0), (-2, 0)] squares [(-1, 0), (-1, 0)]
+all 8 lift choices give delta = i, whose square is -1

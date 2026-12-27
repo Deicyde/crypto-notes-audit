@@ -1,0 +1,7 @@
+Conjugacy check: all 401 integers from -200 through 200
+Operations, guesses, axis hits: 1 64 4
+Operations, guesses, axis hits: 2 4096 13
+Operations, guesses, axis hits: 3 262144 41
+Sign control: false hit (6,0) with constant signs only
+Toy machine: 24 starts, successful translations: [12, 48, 192, 768]
+Inserted disconnected loop pairs preserve all hits, single loops do not

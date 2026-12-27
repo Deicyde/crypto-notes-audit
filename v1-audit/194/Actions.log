@@ -1,0 +1,3 @@
+'Actions.Five.deletesLast' depends on axioms: [propext]
+'Actions.Eight.allFive' depends on axioms: [propext]
+'Actions.sums' depends on axioms: [propext, Classical.choice, Quot.sound]
