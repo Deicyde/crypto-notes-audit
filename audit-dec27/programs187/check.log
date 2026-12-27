@@ -1,0 +1,8 @@
+grid 2 3 relation/box pairs 16384 unique recoveries 2952
+grid 3 2 relation/box pairs 32768 unique recoveries 9513
+exact isolation bounds checked for projection sizes 1 through 512
+separated index triples 46376
+full planted and target laws sum 6 to 3 rows 1296
+full planted and target laws xor 4 to 2 rows 256
+slot positions 63421 gap positions 67648
+triangle row restrictions 1090

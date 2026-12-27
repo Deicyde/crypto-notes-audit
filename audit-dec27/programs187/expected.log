@@ -1,0 +1,20 @@
+'Audit187.isolate_from_projections' depends on axioms: [Quot.sound]
+'Audit187.padding' depends on axioms: [Classical.choice, Quot.sound]
+'Audit187.recover' depends on axioms: [propext, Quot.sound]
+'Audit187.no_false_positive' does not depend on any axioms
+'Audit187.aggregate' depends on axioms: [propext, Quot.sound]
+'Audit187.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit187.indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit187.count_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit187.isolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit187.majority' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit187.joint_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit187.uniform_answer' depends on axioms: [propext, Quot.sound]
+'Audit187.translate' does not depend on any axioms
+'Audit187.force' does not depend on any axioms
+'Audit187.ordered' depends on axioms: [propext, Quot.sound]
+'Audit187.unambiguous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit187.reaches' depends on axioms: [propext, Quot.sound]
+'Audit187.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit187.dilution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit187.common_cutoff' depends on axioms: [propext, Quot.sound]
