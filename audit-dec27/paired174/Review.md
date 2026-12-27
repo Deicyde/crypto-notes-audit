@@ -27,7 +27,15 @@ $$B = 229 + 9m^2 + (53 + 6k)m.$$
 
 The final two clauses including the formula terminator occupy 71 bits. Their first 21 bits agree and the next bit differs. So the first disagreement occurs at bit B − 49, counting from 1. A deterministic sequential machine producing different outputs on both tapes must reach that cell on both runs. The same argument applies if it is given their common length and signed occurrence counts in advance. With m fixed above the threshold and at least 1, increasing k rules out any time bound depending only on the literal count. Even at k = 0, with consecutive names, the input distance to this cell grows quadratically in the number of literals.
 
-**Scope of the evidence.** The argument from the output gap and the tape bound above is a written derivation. [Independent Python checks](check.py) exhaust all 64 assignments on the base variables and verify the encoding calculation on [30 pairs](check.log). The Lean files in this directory check the input family. The finite check does not determine how large m must be for the output gap.
+## What the native Lean proof adds
+
+[Transfer.lean](Transfer.lean#L18-L33) splits the original `DenseCNF.ProofSearch` proposition by definitional equality. It keeps the entire output requirement, including both proof-size inequalities, and drops only the time requirement for the separation argument. Its [threshold and conversion](Transfer.lean#L71-L112) actually show that **any sufficiently large satisfiable input has a different output from every unsatisfiable input** of the allowed width. Only the satisfiable input needs the size lower bound.
+
+[Prefix.lean](Prefix.lean#L107-L158) then proves both runs visit the first differing cell, even if the machine is chosen after seeing the pair. The two deadlines may differ. For every proposed time bound depending on the literal count alone, and every minimum count, there is one pair above that count on which no single machine meets both deadlines. The two inputs remain indistinguishable to any machine selection rule based on their common length and signed occurrence counts.
+
+For consecutive names, [WordLength.lean](WordLength.lean) and [Consecutive.lean](Consecutive.lean) verify the exact bit cost using the upstream encoder. They prove that for all sufficiently large m, **both runs require at least L²/4 steps** for L = 3m + 27 literals. Neither the sparse names nor an exceptionally long first variable is needed for this quadratic bound.
+
+These are implications from the output conditions. They do not rebuild the construction of the reduction. [Independent Python checks](check.py) exhaust all 64 assignments on the base variables and verify the encoding calculation on [30 pairs](check.log). The finite check does not determine how large m must be for the output gap.
 
 **Finding 71 remains a distinction about time measurement.** The [original polynomial-time definition](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000017-index-of-encryption-and-complexity-notes/lean/shared/Shared/Complexity/Definitions/PolyTime.lean#L19-L25) charges all B bits. The lower bound is consistent with that budget. The paper does not explicitly demand a tape running time depending only on the number of literals for arbitrary variable names. This test also leaves the [random-formula lower bound](../../v1-audit/174/README.md) intact.
 
@@ -39,3 +47,16 @@ Run from this directory with Lean 4.34.1 and Python 3.10 or later. The script co
 sh replay.sh /absolute/path/to/crypto-notes
 python3 -B check.py | diff -u check.log -
 ```
+
+
+For the gap and the sequential time bound, start at the pinned upstream checkout with AUDIT set to this audit repository’s absolute path.
+
+```sh
+SOURCE="$PWD"
+cd notes/000017-index-of-encryption-and-complexity-notes
+lake exe cache get
+lake build DenseCNF.ProofSearch.Writing DenseCNF.Statements Shared.Complexity.PolyTime.Bridge Shared.LinearAlgebra.GrowthTactic
+lake env sh "$AUDIT/audit-dec27/paired174/branches.sh" "$SOURCE"
+```
+
+The [second runner](branches.sh) builds seven modules, including [the earlier sequential machine check](../../note-174-automation/InputCost.lean), and compares [56 axiom reports](branches.log). These include the shared input lemmas of the first replay. The recorded log combines the individual successful compilations, with the machine check taken from the independently matched [automation replay](../../note-174-automation/expected.log).
