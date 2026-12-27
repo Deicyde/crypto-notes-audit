@@ -1,0 +1,7 @@
+basis (1, 2): success 431/512, 4521 restrictions, 80 ties
+basis (1, 3): success 431/512, 4521 restrictions, 80 ties
+basis (2, 1): success 431/512, 4521 restrictions, 80 ties
+basis (2, 3): success 431/512, 4521 restrictions, 80 ties
+basis (3, 1): success 431/512, 4521 restrictions, 80 ties
+basis (3, 2): success 431/512, 4521 restrictions, 80 ties
+27126 restrictions checked, no strict majority for one

@@ -1,0 +1,9 @@
+Connected labelled loopless graphs on 2 to 4 vertices, multiplicities 0 to 2
+646 graphs, 116538 orientations
+m=3 graphs with a modulo orientation 427, with a strong one 135
+m=5 graphs with a modulo orientation 132, with a strong one 84
+m=7 graphs with a modulo orientation 84, with a strong one 84
+Both flow comparisons agreed on existence for every graph and modulus.
+K6, m=3, 32768 orientations
+Modulo orientations 80, strong modulo orientations 0
+Orientations supporting positive circular flow at 3: 2640, below 3: 0
