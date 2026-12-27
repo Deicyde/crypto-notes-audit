@@ -1,0 +1,5 @@
+'Probes187.total_avg' does not depend on any axioms
+'Probes187.orthogonal_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Probes187.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Probes187.young' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Probes187.selected' depends on axioms: [propext, Classical.choice, Quot.sound]

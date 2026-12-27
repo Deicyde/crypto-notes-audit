@@ -1,0 +1,5 @@
+'Probes187.Test.cut_depth' depends on axioms: [propext, Quot.sound]
+'Probes187.Test.cut_exact' depends on axioms: [propext]
+'Probes187.Test.same_support' depends on axioms: [propext, Quot.sound]
+'Probes187.Test.extra_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Probes187.Test.shallow' depends on axioms: [propext, Classical.choice, Quot.sound]

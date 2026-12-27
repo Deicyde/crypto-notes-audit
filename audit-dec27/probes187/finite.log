@@ -1,0 +1,13 @@
+signed M=5 n=5 assignments=625 depth=0 tests=2 rank=1 mean_energy=0 mean_best_discrepancy=0
+signed M=5 n=5 assignments=625 depth=1 tests=8 rank=4 mean_energy=1/2 mean_best_discrepancy=762/3125
+signed M=5 n=5 assignments=625 depth=2 tests=28 rank=5 mean_energy=2/3 mean_best_discrepancy=1013/3125
+signed M=7 n=5 assignments=2401 depth=0 tests=2 rank=1 mean_energy=0 mean_best_discrepancy=0
+signed M=7 n=5 assignments=2401 depth=1 tests=8 rank=4 mean_energy=1/2 mean_best_discrepancy=4269/16807
+signed M=7 n=5 assignments=2401 depth=2 tests=62 rank=7 mean_energy=1 mean_best_discrepancy=6171/16807
+cyclic M=8 n=5 assignments=4096 depth=0 tests=2 rank=1 mean_energy=0 mean_best_discrepancy=0
+cyclic M=8 n=5 assignments=4096 depth=1 tests=8 rank=4 mean_energy=1/2 mean_best_discrepancy=261/1024
+cyclic M=8 n=5 assignments=4096 depth=2 tests=62 rank=7 mean_energy=1 mean_best_discrepancy=787/2048
+xor M=8 n=5 assignments=4096 depth=0 tests=2 rank=1 mean_energy=0 mean_best_discrepancy=0
+xor M=8 n=5 assignments=4096 depth=1 tests=8 rank=4 mean_energy=1/2 mean_best_discrepancy=131/512
+xor M=8 n=5 assignments=4096 depth=2 tests=62 rank=7 mean_energy=1 mean_best_discrepancy=99/256
+Checked the dimension estimates at integer coefficients 4 through 64.
