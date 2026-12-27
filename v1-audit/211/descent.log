@@ -1,0 +1,3 @@
+c=2: 8 coefficient triples, 6 ones. Trace(1)=0. Rank at x=1: 2 for T and all 2 projected terms.
+F4: 4096 triples. Bias, zero contraction, all 3 character means: 49/256.
+c=18: 5832 coefficient triples, 406 ones. Trace(1)=0. Rank at x=1: 18 for T and all 18 projected terms.

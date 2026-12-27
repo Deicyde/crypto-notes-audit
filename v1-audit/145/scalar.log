@@ -1,0 +1,6 @@
+Four-position enumeration, h=2
+raw correlation 1/64, routable 16, constrained 4
+mean squared 1/4096, indexed 5/18432, concatenated 0
+32-position count, h=31
+bias 1/31, concatenated error / claimed bound > 125,804,903
+Indexed character multipliers verified for 4323 (N,h,s) triples
