@@ -1,0 +1,4 @@
+Remark 5.4  n=1048576  q=1045896  A=1096811  M=838458  E=317848
+binomial bit length=318910  required bit length=317864
+floor(log2(binomial / required))=1046
+All seven conditions hold and 6 / 2^43 < 1 / 2^40.

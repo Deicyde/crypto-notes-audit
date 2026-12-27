@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [hypergraph comparison for note 188](audit-dec27/bias188/README.md#reproduction-and-scope) checks the original formal extension in Lean and compares finite graph restrictions and held-out scores. The spectral analysis is a written proof.
+
+The [parameter comparison in note 144](audit-dec27/length144/README.md#reproduction-and-limits) checks 18 reports on the integer conditions for both schedules and one exact finite example.
+
 The [row comparison in note 177](audit-dec27/weight177/README.md#reproduction-and-scope) checks 17 arithmetic reports and five finite examples. The rounding argument, graph construction and transfer to the main bounds are written out.
 
 The [rank test comparison in note 159](audit-dec27/barrier159/README.md#reproduction-and-limits) checks eight finite estimates. The application to the program, the minimax argument and the support bound are written proofs.
