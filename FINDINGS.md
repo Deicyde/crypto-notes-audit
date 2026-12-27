@@ -34,7 +34,7 @@ The [decision-problem checks](decision-problems/README.md) for Notes 189 and 191
 | 20 | [MLS](follow-up/Further-review.md#the-generic-list-encoder-can-lose-elements) | Boundary | The generic list writer collapses the empty list and a list with one zero-byte element. |
 | 21 | [TLS 1.3](follow-up/Further-review.md#a-reserved-version-value-changes-the-tls-label) | Disclosed | A reserved placeholder changes the version label while leaving the offer predicate true. |
 | 22 | [204](follow-up/Further-review.md#5-note-204-can-assign-influence-3-to-a-constant-function) | Boundary | A constant function can receive influence 3 outside the required distance condition. |
-| 23 | [199](follow-up/Further-review.md#6-three-further-domain-checks) | Boundary | Counting measure on two points can make the raw probability helper return −1. |
+| 23 | [199](follow-up/Further-review.md#6-three-further-domain-checks) | Boundary | Counting measure on two points can make the raw probability helper return −1. [Theorem 10.1 excludes that example and even allows fixed finite lists of choices.](audit-dec27/menu199/Review.md) |
 | 24 | [208](follow-up/Further-review.md#6-three-further-domain-checks) | Boundary | At degree zero no largest finite radius exists. |
 | 25 | [215](follow-up/Further-review.md#6-three-further-domain-checks) | Boundary | An empty flow satisfies the integer predicate below the minimum parameter of the circular definition. [The applications exclude both bad bounds.](proof-scope/Flows215.md) |
 | 26 | [15](note-015/Processor-review.md#1-the-shared-fault-counter-only-reads-the-processors-outcome) | Reporting | 192 hardware trials labeled as shared faults skipped model execution. An emulator adds 96. |

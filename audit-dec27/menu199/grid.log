@@ -1,0 +1,5 @@
+outside coordinates=0, events=2, grids per event=1, diagonals per grid=1
+outside coordinates=1, events=4, grids per event=4, diagonals per grid=2
+outside coordinates=2, events=16, grids per event=16, diagonals per grid=4
+outside coordinates=3, events=256, grids per event=64, diagonals per grid=8
+All diagonal laws, average identities and finite convexity inequalities matched.

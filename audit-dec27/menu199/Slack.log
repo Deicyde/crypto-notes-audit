@@ -1,0 +1,3 @@
+'Menu199.cantelli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Menu199.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Menu199.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
