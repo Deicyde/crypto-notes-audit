@@ -4,6 +4,14 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [presentation check in note 169](audit-dec27/spelling169/README.md#replay) checks 13 reports about extended proofs using extracted definitions. The upper bounds and spelling arguments are written out.
+
+The [grid calculation in note 183](audit-dec27/grid183/README.md#replay) checks ten reports on moments, tail counts, integer block sizes and exponent comparisons. The application to the matrix dimensions is written out.
+
+The [restriction rates check in note 151](audit-dec27/majority151/README.md#replay) builds the upstream formula definition and checks six reports on exact minimum sizes, restriction recovery and constants.
+
+The [number sorting check in note 145](audit-dec27/packed145/README.md#replay-and-scope) compares 13 Lean reports on packing and injectivity. The transfer to the circuit model and asymptotic bounds are written proofs.
+
 The [RAM quantifier comparison in note 187](audit-dec27/local187/README.md#reproduction-and-limits) builds the original WordRAM module and checks eight reports on the finite table compiler, its running time and the common-cutoff equivalence.
 
 The [row-size check for note 167](audit-dec27/choice167/README.md#reproduction-and-scope) checks eight Lean reports and compares the pair algorithm with exhaustive solutions of 16,007 systems. The program implementation and application of the grid theorem are written proofs.

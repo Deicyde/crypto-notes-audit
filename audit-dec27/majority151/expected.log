@@ -1,0 +1,6 @@
+'Menu.add_exact' depends on axioms: [propext, Quot.sound]
+'Menu.clause_exact' depends on axioms: [propext, Quot.sound]
+'Menu.pad_exact' depends on axioms: [propext, Quot.sound]
+'Menu.pad_recover' depends on axioms: [propext]
+'Menu.survival' depends on axioms: [propext, Quot.sound]
+'Menu.constant_margin' does not depend on any axioms

@@ -1,0 +1,13 @@
+'Packed145.same_readout' depends on axioms: [propext, Quot.sound]
+'Packed145.no_increase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed145.tagged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed145.count' depends on axioms: [propext, Quot.sound]
+'Packed145.slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed145.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed145.pair_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed145.within_word' depends on axioms: [propext, Quot.sound]
+'Packed145.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed145.different' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed145.low' depends on axioms: [propext]
+'Packed145.length' depends on axioms: [propext, Quot.sound]
+'Packed145.sixteen' does not depend on any axioms

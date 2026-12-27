@@ -28,6 +28,8 @@ whenever $L>0$. The lower bound follows by Cauchy–Schwarz. For each kept row $
 
 ## Which cost dominates?
 
+**Follow-up.** This comparison concerns the three displayed upper estimates. [Counting the actual grid labels and retained rows](../audit-dec27/grid183/README.md) shows that the kept product dominates the square-block charges throughout the interval, including the example below.
+
 Write $\gamma=\omega-2>0$. The [cost table and following sentence](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000183-clique-counting-beats-matrix-product/tex/idea.tex#L64-L77) give three exponent savings, in order,
 
 $$
