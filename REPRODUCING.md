@@ -4,6 +4,14 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [search and orbit comparison for note 190](audit-dec27/halts190/README.md#verification-boundary) checks 20 standalone Lean reports on search, partial bijections and paths. The application to the evaluator, computability and subgroup membership is by hand.
+
+The [game comparison in note 175](audit-dec27/winner175/README.md#independent-finite-check) checks 14 Lean reports on the position updates and ten finite cases. The general query count and its comparison with the time guarantee are written arguments.
+
+The [local reduction for note 163](audit-dec27/word163/README.md#what-lean-checks) uses 12 Lean reports on the original length and bit predicates. The overhead bounds, encoding compositions and use of length advice are written arguments.
+
+The [address and output comparison for note 162](audit-dec27/runs162/README.md#replay-and-limits) checks 16 Lean reports on the original instructions, 85,995 word and modulus pairs, 512 prime sets and four gap sequences. The counting proof and two fixed programs are analyzed by hand.
+
 The [sphere construction in note 189](audit-dec27/discs189/README.md#verification-boundary) has 15 standalone Lean reports on words, the group calculation and paired chains. The topological and computability arguments are by hand.
 
 The [proof-system comparison for note 170](audit-dec27/depth170/README.md#replay) checks 17 Lean reports under the indicated rule conditions and nine finite cases. The matching bound, choice of schemes and exact simulation cost are written proofs.

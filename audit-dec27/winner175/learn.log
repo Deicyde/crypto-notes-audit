@@ -1,0 +1,10 @@
+n=1 distinct-queries=31 E_n-queries=2 E_n-entries=2 positions-postchecked=31
+n=2 distinct-queries=68 E_n-queries=3 E_n-entries=4 positions-postchecked=70
+n=3 distinct-queries=119 E_n-queries=4 E_n-entries=8 positions-postchecked=141
+n=4 distinct-queries=184 E_n-queries=5 E_n-entries=16 positions-postchecked=276
+n=7 distinct-queries=463 E_n-queries=8 E_n-entries=128 positions-postchecked=2089
+n=10 distinct-queries=868 E_n-queries=11 E_n-entries=1024 positions-postchecked=16446
+n=11 distinct-queries=1031 E_n-queries=12 E_n-entries=2048 positions-postchecked=32837
+n=12 distinct-queries=1208 E_n-queries=13 E_n-entries=4096 positions-postchecked=65612
+n=20 distinct-queries=3128 E_n-queries=21 E_n-entries=1048576 positions-postchecked=omitted
+n=32 distinct-queries=7688 E_n-queries=33 E_n-entries=4294967296 positions-postchecked=omitted

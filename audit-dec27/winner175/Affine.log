@@ -1,0 +1,5 @@
+'ParityInterpolation.Dispute.Possible.three' depends on axioms: [propext, Quot.sound]
+'ParityInterpolation.Dispute.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityInterpolation.Dispute.pick_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityInterpolation.Dispute.answer_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityInterpolation.Dispute.terminal_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,20 @@
+'Before.SearchCheck.WhileProgram.exact_index' does not depend on any axioms
+'Before.SearchCheck.WhileProgram.no_predecessor' depends on axioms: [propext]
+'Before.partial_bijection' depends on axioms: [propext, Quot.sound]
+'Before.backward_closed' depends on axioms: [propext]
+'Before.previous_zero' depends on axioms: [propext, Quot.sound]
+'Before.previous_slot' depends on axioms: [propext, Quot.sound]
+'Before.Trip.reach' does not depend on any axioms
+'Before.Trip.reverse' does not depend on any axioms
+'Before.only_visits' does not depend on any axioms
+'Before.all_live' does not depend on any axioms
+'Before.runs' does not depend on any axioms
+'Before.Cycle.weak' does not depend on any axioms
+'Before.Cycle.step' does not depend on any axioms
+'Before.Cycle.forward_hits' does not depend on any axioms
+'Before.Cycle.backward_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Before.Cycle.all_iterates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Before.disjoint' depends on axioms: [propext, Quot.sound]
+'Before.range' depends on axioms: [propext, Quot.sound]
+'Before.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Before.exact_visits' depends on axioms: [propext, Classical.choice, Quot.sound]

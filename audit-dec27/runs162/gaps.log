@@ -1,0 +1,4 @@
+R 128 bits 69 time 1113 separating primes with false acceptance 13
+R 512 bits 237 time 3959 separating primes with false acceptance 43
+R 2048 bits 777 time 13511 separating primes with false acceptance 137
+R 8192 bits 2770 time 49591 separating primes with false acceptance 464
