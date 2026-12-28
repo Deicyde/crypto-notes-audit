@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [graph isomorphism comparison in note 178](audit-dec27/guess178/README.md#reproduction-and-scope) checks ten reports using the original oracle and Turing machine predicates. The changes to the group recursion are a written argument.
+
 The [circuit check in note 176](audit-dec27/max176/README.md#reproduction-and-scope) uses the original gate and node definitions, 11 reports and five finite graph counts. Instantiation of the node bound and the general counting proof are written out.
 
 The [rank logic comparison in note 141](audit-dec27/copies141/README.md#reproduction-and-scope) checks 16 reports on the original linear systems and formula invariance. Two finite tests accompany the written criterion for general primes.
