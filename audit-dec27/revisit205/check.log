@@ -1,0 +1,9 @@
+Rational evaluation blocks | parameter triples 144 | distinct target answers summed over blocks 1338 | target and erasure pairs 25418
+F5 quadratic evaluations | codewords 125 | target and promised word pairs 113125 | worst menu success 1/5 | cube target symbols [0, 1, 2, 3, 4]
+Binary generator multisets | target/query/radius tests 101931 | nonzero packings 50022 | interior menu checks 40155
+Fixed fraction 1/12 | grid dimension 2 | total length 384 | denominator 5985
+Fixed fraction 1/12 | grid dimension 3 | total length 69984 | denominator 33076889785
+Fixed fraction 1/12 | grid dimension 4 | total length 25165824 | denominator 1537230871833083905
+Fixed fraction 1/12 | grid dimension 5 | total length 15000000000 | denominator 325520834114583333750000001
+Fixed fraction 1/12 | grid dimension 6 | total length 13374150672384 | denominator 230729777013997320870516545745321985
+Fixed fraction 1/12 | grid dimension 7 | total length 16668010238337024 | denominator 446638634543782581683519319047809064221333505
