@@ -1,0 +1,13 @@
+cyclic support tests 38914
+n 3 m 3 net vectors 9 nonempty supports 7
+n 5 m 3 net vectors 81 nonempty supports 7
+n 5 m 5 net vectors 625 nonempty supports 31
+n 7 m 3 net vectors 729 nonempty supports 7
+k 3 i 0 direct rim arcs 2 one doubled spoke works
+single directed edges excluded 156 successful directed simple pairs 3302
+k 5 i 1 direct rim arcs 2 one doubled spoke works
+single directed edges excluded 420 successful directed simple pairs 68040
+k 17 i 0 direct rim arcs 4 one doubled spoke works
+k 19 i 1 direct rim arcs 4 one doubled spoke works
+k 31 i 0 direct rim arcs 6 one doubled spoke works
+k 33 i 1 direct rim arcs 6 one doubled spoke works

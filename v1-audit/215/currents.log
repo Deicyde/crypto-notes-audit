@@ -1,0 +1,34 @@
+labeled tournaments through six vertices checked directly
+k 3 i 0 external choices 262144
+  backwards 1 1 entry residue 4 orientations 376358400
+  backwards 2 2 entry residue 2 orientations 12554818560
+  backwards 3 3 entry residue 0 orientations 38861475840
+  backwards 4 4 entry residue 5 orientations 12554818560
+  backwards 5 5 entry residue 3 orientations 376358400
+  total 64723829760
+k 5 i 1 external choices 2147483648
+  backwards 0 11 entry residue 0 orientations 5566673125336770478080
+  backwards 2 2 entry residue 7 orientations 3951301696953525927936000
+  backwards 3 3 entry residue 5 orientations 484213006074882901082112000
+  backwards 4 4 entry residue 3 orientations 10079000323511912949252096000
+  backwards 5 5 entry residue 1 orientations 46109067705719352229212979200
+  backwards 6 6 entry residue 10 orientations 46109067705719352229212979200
+  backwards 7 7 entry residue 8 orientations 10079000323511912949252096000
+  backwards 8 8 entry residue 6 orientations 484213006074882901082112000
+  backwards 9 9 entry residue 4 orientations 3951301696953525927936000
+  backwards 11 0 entry residue 0 orientations 5566673125336770478080
+  total 113352475807352453884491202560
+witnesses k 3 i 0 Fano blocks 0 repeat 1 max boost 1 blocked [1, 6]
+witnesses k 4 i 0 Fano blocks 0 repeat 1 max boost 1 blocked [1, 8]
+witnesses k 9 i 0 Fano blocks 0 repeat 1 max boost 1 blocked [1, 18]
+witnesses k 16 i 0 Fano blocks 0 repeat 1 max boost 1 blocked [1, 32]
+witnesses k 24 i 0 Fano blocks 0 repeat 8 max boost 8 blocked [1, 48]
+witnesses k 17 i 0 Fano blocks 1 repeat 1 max boost 3 blocked [1, 3, 32, 34]
+witnesses k 31 i 0 Fano blocks 2 repeat 1 max boost 3 blocked [1, 3, 5, 58, 60, 62]
+witnesses k 5 i 1 Fano blocks 0 repeat 1 max boost 1 blocked [2, 9]
+witnesses k 6 i 1 Fano blocks 0 repeat 1 max boost 1 blocked [2, 11]
+witnesses k 9 i 1 Fano blocks 0 repeat 1 max boost 1 blocked [2, 17]
+witnesses k 16 i 1 Fano blocks 0 repeat 1 max boost 1 blocked [2, 31]
+witnesses k 26 i 1 Fano blocks 0 repeat 8 max boost 8 blocked [2, 51]
+witnesses k 19 i 1 Fano blocks 1 repeat 1 max boost 3 blocked [2, 4, 35, 37]
+witnesses k 33 i 1 Fano blocks 2 repeat 1 max boost 3 blocked [2, 4, 6, 61, 63, 65]

@@ -1,0 +1,19 @@
+k 1 score lists 3 feasible even-degree profiles 18
+k 2 score lists 7 feasible even-degree profiles 125
+k 3 score lists 11 feasible even-degree profiles 527
+k 4 score lists 17 feasible even-degree profiles 2049
+k 5 score lists 24 feasible even-degree profiles 6225
+k 6 score lists 35 feasible even-degree profiles 18803
+k 7 score lists 48 feasible even-degree profiles 48195
+k 8 score lists 68 feasible even-degree profiles 124963
+k 1 d 2 distinct ports 2 largest extra bisection 2 realized 3 terminal residues
+k 2 d 4 distinct ports 4 largest extra bisection 4 realized 5 terminal residues
+k 3 d 7 distinct ports 7 largest extra bisection 4 realized 7 terminal residues
+k 4 d 9 distinct ports 9 largest extra bisection 6 realized 9 terminal residues
+k 5 d 12 distinct ports 12 largest extra bisection 6 realized 11 terminal residues
+k 6 d 14 distinct ports 14 largest extra bisection 8 realized 13 terminal residues
+k 3 d 7 distinct ports 6 largest extra bisection 4 realized 7 terminal residues
+k 3 d 7 distinct ports 1 largest extra bisection 12 realized 7 terminal residues
+k 4 d 9 distinct ports 7 largest extra bisection 6 realized 9 terminal residues
+k 4 d 9 distinct ports 1 largest extra bisection 16 realized 9 terminal residues
+first obstructed k checked for i = 0 through 31

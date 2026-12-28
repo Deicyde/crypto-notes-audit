@@ -1,0 +1,200 @@
+CircularFlows.jaeger_conjecture_fails
+  CircularFlows.not_forcesOrientation
+  CircularFlows.exists_half_large
+  CircularFlows.Multigraph.boundary_parity
+  CircularFlows.Multigraph.hasModuloOrientation_iff
+  CircularFlows.Counterexample.sum_signs_parity
+  CircularFlows.Counterexample.wheel_isLoopless
+  CircularFlows.Counterexample.dvd_entry_add_exit
+  CircularFlows.Counterexample.boundary_wheel
+  CircularFlows.Counterexample.wheel_not_hasModuloOrientation
+  CircularFlows.Counterexample.card_cut_wheel
+  CircularFlows.Counterexample.exists_leaves
+  CircularFlows.Counterexample.wheel_isEdgeConnected
+  CircularFlows.Counterexample.exists_layout
+  CircularFlows.Counterexample.card_cut_core
+  CircularFlows.Counterexample.card_cut_gadget
+  CircularFlows.Counterexample.le_card_cut_of_separates
+  CircularFlows.Counterexample.IsLayout.isLoopless
+  CircularFlows.Counterexample.IsLayout.le_card_cut
+  CircularFlows.Counterexample.boundary_gadget_inner
+  CircularFlows.Counterexample.gadget_cannotCarry
+  CircularFlows.Counterexample.audit_turn
+  CircularFlows.Counterexample.audit_closed
+  CircularFlows.Counterexample.audit_missing
+  CircularFlows.Counterexample.audit_odd
+  CircularFlows.Counterexample.audit_needed
+CircularFlows.least_connectivity
+  CircularFlows.not_forcesOrientation
+  CircularFlows.exists_half_large
+  CircularFlows.Multigraph.boundary_parity
+  CircularFlows.Multigraph.hasModuloOrientation_iff
+  CircularFlows.Counterexample.sum_signs_parity
+  CircularFlows.Counterexample.wheel_isLoopless
+  CircularFlows.Counterexample.dvd_entry_add_exit
+  CircularFlows.Counterexample.boundary_wheel
+  CircularFlows.Counterexample.wheel_not_hasModuloOrientation
+  CircularFlows.Counterexample.card_cut_wheel
+  CircularFlows.Counterexample.exists_leaves
+  CircularFlows.Counterexample.wheel_isEdgeConnected
+  CircularFlows.Counterexample.exists_layout
+  CircularFlows.Counterexample.card_cut_core
+  CircularFlows.Counterexample.card_cut_gadget
+  CircularFlows.Counterexample.le_card_cut_of_separates
+  CircularFlows.Counterexample.IsLayout.isLoopless
+  CircularFlows.Counterexample.IsLayout.le_card_cut
+  CircularFlows.Counterexample.boundary_gadget_inner
+  CircularFlows.Counterexample.gadget_cannotCarry
+  CircularFlows.Counterexample.audit_turn
+  CircularFlows.Counterexample.audit_closed
+  CircularFlows.Counterexample.audit_missing
+  CircularFlows.Counterexample.audit_odd
+  CircularFlows.Counterexample.audit_needed
+  CircularFlows.modulo_orientations
+  CircularFlows.strength_from_connectivity
+  CircularFlows.Multigraph.exists_stronglyConnected
+  CircularFlows.Multigraph.exists_orientation
+  CircularFlows.Multigraph.exists_boundary
+  CircularFlows.Multigraph.PartitionInequalities.exists_boundary
+  CircularFlows.Multigraph.exists_rounding
+  CircularFlows.Multigraph.isStronglyConnected_reverse
+CircularFlows.least_connectivity_of_simple_graphs
+  CircularFlows.not_forcesOrientation
+  CircularFlows.exists_half_large
+  CircularFlows.Multigraph.boundary_parity
+  CircularFlows.Multigraph.hasModuloOrientation_iff
+  CircularFlows.Counterexample.sum_signs_parity
+  CircularFlows.Counterexample.wheel_isLoopless
+  CircularFlows.Counterexample.dvd_entry_add_exit
+  CircularFlows.Counterexample.boundary_wheel
+  CircularFlows.Counterexample.wheel_not_hasModuloOrientation
+  CircularFlows.Counterexample.card_cut_wheel
+  CircularFlows.Counterexample.exists_leaves
+  CircularFlows.Counterexample.wheel_isEdgeConnected
+  CircularFlows.Counterexample.exists_layout
+  CircularFlows.Counterexample.card_cut_core
+  CircularFlows.Counterexample.card_cut_gadget
+  CircularFlows.Counterexample.le_card_cut_of_separates
+  CircularFlows.Counterexample.IsLayout.isLoopless
+  CircularFlows.Counterexample.IsLayout.le_card_cut
+  CircularFlows.Counterexample.boundary_gadget_inner
+  CircularFlows.Counterexample.gadget_cannotCarry
+  CircularFlows.Counterexample.audit_turn
+  CircularFlows.Counterexample.audit_closed
+  CircularFlows.Counterexample.audit_missing
+  CircularFlows.Counterexample.audit_odd
+  CircularFlows.Counterexample.audit_needed
+  CircularFlows.modulo_orientations
+  CircularFlows.strength_from_connectivity
+  CircularFlows.Multigraph.exists_stronglyConnected
+  CircularFlows.Multigraph.exists_orientation
+  CircularFlows.Multigraph.exists_boundary
+  CircularFlows.Multigraph.PartitionInequalities.exists_boundary
+  CircularFlows.Multigraph.exists_rounding
+  CircularFlows.Multigraph.isStronglyConnected_reverse
+  CircularFlows.simple_graphs_suffice
+  CircularFlows.forcesOrientation_of_simple
+  CircularFlows.Multigraph.withCliques_isSimple
+  CircularFlows.Multigraph.IsEdgeConnected.withCliques
+  CircularFlows.Multigraph.HasModuloOrientation.of_withCliques
+  CircularFlows.Multigraph.isEdgeConnected_iff
+  CircularFlows.Multigraph.hasModuloOrientation_of_digraph
+  CircularFlows.Multigraph.IsOrientationOf.digraph
+CircularFlows.least_odd_connectivity
+  CircularFlows.not_forcesOrientation
+  CircularFlows.exists_half_large
+  CircularFlows.Multigraph.boundary_parity
+  CircularFlows.Multigraph.hasModuloOrientation_iff
+  CircularFlows.Counterexample.sum_signs_parity
+  CircularFlows.Counterexample.wheel_isLoopless
+  CircularFlows.Counterexample.dvd_entry_add_exit
+  CircularFlows.Counterexample.boundary_wheel
+  CircularFlows.Counterexample.wheel_not_hasModuloOrientation
+  CircularFlows.Counterexample.card_cut_wheel
+  CircularFlows.Counterexample.exists_leaves
+  CircularFlows.Counterexample.wheel_isEdgeConnected
+  CircularFlows.Counterexample.exists_layout
+  CircularFlows.Counterexample.card_cut_core
+  CircularFlows.Counterexample.card_cut_gadget
+  CircularFlows.Counterexample.le_card_cut_of_separates
+  CircularFlows.Counterexample.IsLayout.isLoopless
+  CircularFlows.Counterexample.IsLayout.le_card_cut
+  CircularFlows.Counterexample.boundary_gadget_inner
+  CircularFlows.Counterexample.gadget_cannotCarry
+  CircularFlows.Counterexample.audit_turn
+  CircularFlows.Counterexample.audit_closed
+  CircularFlows.Counterexample.audit_missing
+  CircularFlows.Counterexample.audit_odd
+  CircularFlows.Counterexample.audit_needed
+  CircularFlows.Multigraph.PartitionInequalities.exists_boundary
+  CircularFlows.Multigraph.exists_rounding
+  CircularFlows.orientation_iff_circular
+  CircularFlows.flows_from_odd_cuts
+  CircularFlows.hasCircularFlow_of_odd_cuts
+  CircularFlows.Multigraph.exists_splitOff
+  CircularFlows.Multigraph.HasCircularFlow.of_splitOff
+  CircularFlows.Multigraph.IsStrongOn.hasCircularFlow
+  CircularFlows.Multigraph.IsDenseOn.exists_isStrongOn
+  CircularFlows.Multigraph.isReducible_of_degree
+'CircularFlows.jaeger_conjecture_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.least_connectivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.least_connectivity_of_simple_graphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.least_odd_connectivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.not_forcesOrientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.exists_half_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.boundary_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.hasModuloOrientation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.sum_signs_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.wheel_isLoopless' depends on axioms: [propext, Quot.sound]
+'CircularFlows.Counterexample.dvd_entry_add_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.boundary_wheel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.wheel_not_hasModuloOrientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.card_cut_wheel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.exists_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.wheel_isEdgeConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.exists_layout' depends on axioms: [propext, Quot.sound]
+'CircularFlows.Counterexample.card_cut_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.card_cut_gadget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.le_card_cut_of_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.IsLayout.isLoopless' depends on axioms: [propext]
+'CircularFlows.Counterexample.IsLayout.le_card_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.boundary_gadget_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.gadget_cannotCarry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.audit_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.audit_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.audit_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.audit_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.audit_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.audit_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.audit_odd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.Carries.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.audit_even_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.modulo_orientations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.strength_from_connectivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.exists_stronglyConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.exists_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.exists_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.PartitionInequalities.exists_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CircularFlows.Multigraph.exists_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.isStronglyConnected_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.simple_graphs_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.forcesOrientation_of_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.withCliques_isSimple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.IsEdgeConnected.withCliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.HasModuloOrientation.of_withCliques' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CircularFlows.Multigraph.isEdgeConnected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.hasModuloOrientation_of_digraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.IsOrientationOf.digraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.orientation_iff_circular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.flows_from_odd_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.hasCircularFlow_of_odd_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.exists_splitOff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.HasCircularFlow.of_splitOff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.IsStrongOn.hasCircularFlow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.IsDenseOn.exists_isStrongOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.isReducible_of_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Counterexample.audit_layout_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

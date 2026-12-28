@@ -1,0 +1,8 @@
+doubled edge modulus 7, old orientations 2 local lifts 0
+modulus 3 sorted compatible prescriptions at 5 vertices 7
+modulus 5 sorted compatible prescriptions at 9 vertices 143
+modulus 7 sorted compatible prescriptions at 13 vertices 3876
+modulus 9 sorted compatible prescriptions at 17 vertices 120175
+compatible slot patterns through k=15, including larger stars 10782
+k 3 i 0 vertices 742 edges 4537 root flows 57 exact connectivity 12 all-clique order 190060
+k 5 i 1 vertices 2962 edges 31122 root flows 141 exact connectivity 21 all-clique order 2070328
