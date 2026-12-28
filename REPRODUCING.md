@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [support equality check for Note 214](audit-dec27/exact214/README.md#reproduction-and-limits) verifies 21 Lean reports including downstream specializations and replays the finite coefficient checks.
+
 The [five-cubes check for Note 212](audit-dec27/form212/README.md#replay-and-limits) rebuilds ten source files in a bundle and checks seven Lean reports including the sharp minimum in degree four. Exact rational elimination checks the ranks, determinants and coefficient certificates separately.
 
 The [stabilization clock test for Note 160](audit-dec27/time160/README.md#verification-and-limits) replays the earlier evaluator and constructor simulation, then checks 19 further Lean reports. The alternating and clock lower bounds are unconditional. The implementation of the RAM signal is a written argument.

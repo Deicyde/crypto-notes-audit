@@ -1,0 +1,5 @@
+All ternary matrices in the stated ranges | instances 29281 protected or unrestricted supports 113271 successful target tests 512622
+Block | rows 4 targets 18 first four row counts [0, 1] [2, 3, 4] minimum menus 2
+Block | rows 7 targets 18 first four row counts [0, 1] [2, 3, 4] minimum menus 2
+Protecting one row | nonzero xy coefficients [1, 2] [-6, 3]
+Two simultaneous protected rows | lost balanced exponent on the 2 by 2 block
