@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [layer invariant check for Note 178](audit-dec27/layer178/README.md#replay-and-scope) gives 21 Lean reports on the actual source group, row update and component predicates. The running-time variant remains a written argument.
+
 The [explicit sampler check for Note 159](audit-dec27/recheck159/README.md#replay) has 13 Lean reports, nine finite comparisons and 1,080 congruence tests. The path interpretation of the count and the application to adaptive draw budgets are written arguments.
 
 The [section recheck for Note 189](audit-dec27/recheck189/README.md#replay-and-limits) gives five new Lean reports, eleven replays and the previous finite calculations. The construction of the universal central extension and transfer of undecidability are written arguments.
