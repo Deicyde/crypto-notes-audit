@@ -1,0 +1,71 @@
+OrDegree.audit_corollary
+  OrDegree.sqrt_logb_le_pdeg
+  OrDegree.card_le_of_dependsOnAll
+  OrDegree.logb_blockSensitivity_le
+  OrDegree.exists_dependsOnAll_pdeg_le
+  OrDegree.audit_positive
+  OrDegree.audit_threshold
+  OrDegree.audit_margin
+  OrDegree.audit_lower
+  OrDegree.audit_upper
+  OrDegree.le_pdeg_OR
+  OrDegree.logb_le_pdeg_OR
+  OrDegree.pdeg_OR_le_classical
+  OrDegree.le_pr_scaleMixture
+  OrDegree.le_pdeg_of_one_scale
+  OrDegree.lt_pdeg_of_many_scales
+OrDegree.least_degree_of_any_function
+  OrDegree.eventually_le_pdeg
+  OrDegree.eventually_exists_pdeg_le
+  OrDegree.eventually_sqrt_div_le_pdeg
+  OrDegree.eventually_exists_pdeg_le_sqrt
+  OrDegree.sqrt_logb_le_pdeg
+  OrDegree.card_le_of_dependsOnAll
+  OrDegree.logb_blockSensitivity_le
+  OrDegree.exists_dependsOnAll_pdeg_le
+  OrDegree.le_pdeg_OR
+  OrDegree.logb_le_pdeg_OR
+  OrDegree.pdeg_OR_le_classical
+  OrDegree.le_pr_scaleMixture
+  OrDegree.le_pdeg_of_one_scale
+  OrDegree.lt_pdeg_of_many_scales
+OrDegree.lower_bound
+  OrDegree.le_pdeg_OR
+  OrDegree.le_pr_scaleMixture
+  OrDegree.le_pdeg_of_one_scale
+  OrDegree.lt_pdeg_of_many_scales
+OrDegree.upper_bound
+  OrDegree.pdeg_OR_le
+OrDegree.tight_at_every_error
+  OrDegree.le_pdeg_OR
+  OrDegree.pdeg_OR_le
+  OrDegree.le_pr_scaleMixture
+  OrDegree.le_pdeg_of_one_scale
+  OrDegree.lt_pdeg_of_many_scales
+OrDegree.one_polynomial_at_many_scales
+  OrDegree.le_pr_scaleMixture
+OrDegree.audit_lower
+  OrDegree.sqrt_logb_le_pdeg
+  OrDegree.card_le_of_dependsOnAll
+  OrDegree.logb_blockSensitivity_le
+  OrDegree.audit_positive
+  OrDegree.le_pdeg_OR
+  OrDegree.logb_le_pdeg_OR
+  OrDegree.pdeg_OR_le_classical
+  OrDegree.le_pr_scaleMixture
+  OrDegree.le_pdeg_of_one_scale
+  OrDegree.lt_pdeg_of_many_scales
+OrDegree.audit_upper
+  OrDegree.exists_dependsOnAll_pdeg_le
+  OrDegree.pdeg_OR_le_classical
+'OrDegree.audit_corollary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.least_degree_of_any_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.tight_at_every_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.one_polynomial_at_many_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.audit_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.audit_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.audit_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.audit_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.audit_margin' depends on axioms: [propext, Classical.choice, Quot.sound]

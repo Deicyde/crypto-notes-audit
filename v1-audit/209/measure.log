@@ -1,0 +1,4 @@
+n=2 first two inputs, error cap 1/3, intersection gap 1/3
+n=2 degree at most 1, 15 error patterns, 55 examples, 825 subset tests
+n=3 first two inputs, error cap 1/3, intersection gap 1/3
+n=3 degree at most 2, 255 error patterns, 1445 examples, 368475 subset tests

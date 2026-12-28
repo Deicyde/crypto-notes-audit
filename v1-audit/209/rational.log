@@ -1,0 +1,8 @@
+n=3  degree=1  layer patterns checked=5  optimum error=5/16
+n=4  degree=2  layer patterns checked=11  optimum error=1/6
+n=5  degree=3  layer patterns checked=21  optimum error=3/32
+n=6  degree=4  layer patterns checked=34  optimum error=5/103
+n=7  degree=5  layer patterns checked=52  optimum error=11/437
+n=8  degree=6  layer patterns checked=76  optimum error=1/78
+n=9  degree=7  layer patterns checked=108  optimum error=4/601
+n=10  degree=8  layer patterns checked=147  optimum error=2/585

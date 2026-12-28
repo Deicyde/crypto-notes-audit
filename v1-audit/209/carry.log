@@ -1,0 +1,15 @@
+2 matrices 25 retained 1 worst error 11/16
+3 matrices 125 retained 1 worst error 109/256
+4 matrices 625 retained 1 worst error 65/256
+5 matrices 16807 retained 1 worst error 8941/65536
+6 column multisets 924 retained 1 worst error 157867/2097152
+7 column multisets 1716 retained 1 worst error 1378295/33554432
+8 column multisets 3003 retained 1 worst error 2987245/134217728
+9 column multisets 5005 retained 1 worst error 25784993/2147483648
+10 column multisets 8008 retained 1 worst error 888073237/137438953472
+11 column multisets 12376 retained 1 worst error 7638148025/2199023255552
+12 column multisets 18564 retained 1 worst error 32843666735/17592186044416
+13 column multisets 27132 retained 1 worst error 282633954331/281474976710656
+14 column multisets 38760 retained 1 worst error 4870204888207/9007199254740992
+15 column multisets 54264 retained 1 worst error 42027821412155/144115188075855872
+16 column multisets 74613 retained 9221519016665956735/9223372036854775808 worst error 1239770101413913/9221519016665956735

@@ -1,0 +1,10 @@
+three bits: 29 independent systems, maximum score 6 of 11
+weighted hits 6 6 6 6 6 6 6 conditional error 5/11 optimal error 5/16
+central binomial bounds through 2048
+exceptional scale bounds for degrees 1..128 and g=4..128
+degree 1 excluded at m >= 5
+degree 2 excluded at m >= 60
+degree 3 excluded at m >= 645
+degree 4 excluded at m >= 6840
+degree 5 excluded at m >= 68275
+support gap at the cutoff 1/120
