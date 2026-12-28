@@ -1,0 +1,3 @@
+'BisectionDrift.norm' does not depend on any axioms
+'BisectionDrift.decimal' does not depend on any axioms
+'BisectionDrift.counts' depends on axioms: [propext, Classical.choice, Quot.sound]

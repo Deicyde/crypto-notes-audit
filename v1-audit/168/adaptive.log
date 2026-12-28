@@ -1,0 +1,6 @@
+level 1 blocks 8 h 2 seed 0 m 256 queries 183 swappable pairs 16 paper transcripts 1, terminal patterns 64
+level 2 blocks 64 h 2 seed 0 m 2048 queries 1519 swappable pairs 128 paper transcripts 1, terminal patterns 2
+log2 n 32 certified L >= 2 coupling error below 2^(-1024)
+log2 n 64 certified L >= 5 coupling error below 2^(-4096)
+log2 n 128 certified L >= 13 coupling error below 2^(-16384)
+log2 n 256 certified L >= 29 coupling error below 2^(-65536)

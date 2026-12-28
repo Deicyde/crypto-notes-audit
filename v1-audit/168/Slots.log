@@ -1,0 +1,3 @@
+'TerminalSlots.protect' depends on axioms: [propext, Quot.sound]
+'TerminalSlots.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalSlots.unique' depends on axioms: [propext, Classical.choice, Quot.sound]

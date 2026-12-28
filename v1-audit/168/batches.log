@@ -1,0 +1,7 @@
+4 rounds, m 256 queries 2173 same printed transcript, changed terminal bits 32
+log2 n 32 Chernoff exponent 1.030612, single mass exponent 1.679733
+log2 n 64 Chernoff exponent 1.055823, single mass exponent 1.591427
+log2 n 128 Chernoff exponent 1.074908, single mass exponent 1.543989
+log2 n 256 Chernoff exponent 1.089010, single mass exponent 1.519296
+log2 n 512 Chernoff exponent 1.099273, single mass exponent 1.506979
+log2 n 1024 Chernoff exponent 1.106673, single mass exponent 1.501214

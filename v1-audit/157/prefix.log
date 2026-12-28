@@ -1,0 +1,24 @@
+n 3 r 1 s 1, first failure 78 decomposable 431 decomposable after failure 353
+n 4 r 1 s 1, first failure 60 decomposable 17786 decomposable after failure 17726
+n 4 r 2 s 1, every counter decomposable
+corrected rank 299 cap 299 max row edits 30 cap 64
+corrected rank 66 cap 299 max row edits 26 cap 64
+corrected rank 63 cap 299 max row edits 29 cap 64
+log order 990 q 4 bit lengths of L-r, U-r 33 38
+log order 990 q 9 bit lengths of L-r, U-r 30 36
+log order 990 q 25 bit lengths of L-r, U-r 26 35
+log order 990 q 2 bit lengths of L-r, U-r 311 314
+log order 990 q 3 bit lengths of L-r, U-r 310 314
+log order 990 q 5 bit lengths of L-r, U-r 309 314
+log order 3300 q 4 bit lengths of L-r, U-r 105 109
+log order 3300 q 9 bit lengths of L-r, U-r 101 108
+log order 3300 q 25 bit lengths of L-r, U-r 99 107
+log order 3300 q 2 bit lengths of L-r, U-r 1311 1315
+log order 3300 q 3 bit lengths of L-r, U-r 1310 1315
+log order 3300 q 5 bit lengths of L-r, U-r 1309 1315
+log order 9900 q 4 bit lengths of L-r, U-r 307 311
+log order 9900 q 9 bit lengths of L-r, U-r 302 310
+log order 9900 q 25 bit lengths of L-r, U-r 301 308
+log order 9900 q 2 bit lengths of L-r, U-r 4361 4365
+log order 9900 q 3 bit lengths of L-r, U-r 4359 4365
+log order 9900 q 5 bit lengths of L-r, U-r 4359 4365

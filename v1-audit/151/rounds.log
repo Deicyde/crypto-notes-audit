@@ -1,0 +1,5 @@
+Printed exponent caps checked for c=1..512
+next(3) bits 20892 required bits 438
+Shorter round choices checked 16256
+Nested floors and size checks 38850
+Parity and inverter size checks 170751

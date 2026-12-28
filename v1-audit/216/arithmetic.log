@@ -1,0 +1,6 @@
+tail exponent divided by 2^174, c = 3 : 128/9
+tail exponent divided by 2^174, c = 9 : 128/81
+red excess interval 0.0000007383943520266093782 0.0000023616056355733906342
+cut upper bound before changes 0.1201791651269283698713414
+cut upper bound after changes 0.1201998651269283698713414
+remaining margin 0.0000001348730716301286586
