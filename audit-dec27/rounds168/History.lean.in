@@ -1,0 +1,64 @@
+/-- Public control tree of pending writes. A final write has a
+    prescribed surrogate bit. A block branches on heavy or light.
+    Any pending write may be refused. -/
+inductive Plan
+  | finish (value : Bool)
+  | step (heavy light : Plan)
+
+inductive Path : Plan → Type
+  | refused {p} : Path p
+  | completed {b} : Path (.finish b)
+  | heavy {p q} : Path p → Path (.step p q)
+  | light {p q} : Path q → Path (.step p q)
+
+def printed : {p : Plan} → Path p → List Bool
+  | _, .refused => [true]
+  | _, .completed => [false]
+  | _, .heavy x => false :: false :: printed x
+  | _, .light x => false :: true :: printed x
+
+def predicted : {p : Plan} → Path p → List Bool
+  | _, .refused => []
+  | .finish b, .completed => [b]
+  | _, .heavy x => true :: predicted x
+  | _, .light x => false :: predicted x
+
+theorem lossless {p : Plan} (x y : Path p) :
+    predicted x = predicted y ↔ printed x = printed y := by
+  induction x with
+  | refused => cases y <;> simp [predicted,printed]
+  | completed => cases y <;> simp [predicted,printed]
+  | heavy x ih => cases y <;> simp [predicted,printed,ih]
+  | light x ih => cases y <;> simp [predicted,printed,ih]
+
+theorem reverse_order {p : Plan} (x y : Path p) (ordered : printed x < printed y) :
+    predicted y < predicted x := by
+  induction x with
+  | refused =>
+    cases y <;> simp [printed,List.cons_lt_cons_iff] at ordered
+  | completed =>
+    cases y <;> simp [printed,predicted,List.cons_lt_cons_iff] at *
+  | heavy x ih =>
+    cases y <;> simp [printed,predicted,List.cons_lt_cons_iff] at *
+    exact ih _ ordered
+  | light x ih =>
+    cases y <;> simp [printed,predicted,List.cons_lt_cons_iff] at *
+    exact ih _ ordered
+
+/-- For different public histories, the edge order is correct
+    for the exact high-part coding and every legal low part. -/
+theorem rank_descends {p : Plan} (x y : Path p) (ordered : printed x < printed y)
+    (n a b : Nat) (short : (predicted y).length < n) (low : b < 2^n) :
+    2^n * position n (predicted y) + b < 2^n * position n (predicted x) + a := by
+  have h := position_lt_position short (reverse_order x y ordered)
+  have step := Nat.mul_le_mul_left (2^n) (Nat.succ_le_of_lt h)
+  rw [Nat.mul_succ] at step
+  omega
+
+end Three168
+
+#print axioms Three168.position_lt
+#print axioms Three168.position_lt_position
+#print axioms Three168.lossless
+#print axioms Three168.reverse_order
+#print axioms Three168.rank_descends

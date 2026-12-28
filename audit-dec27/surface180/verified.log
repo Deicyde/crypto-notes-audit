@@ -1,0 +1,15 @@
+'Surface180.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Surface180.signatures' depends on axioms: [propext, Quot.sound]
+'Surface180.complete' depends on axioms: [propext]
+'Surface180.fifteen' depends on axioms: [propext, Quot.sound]
+'Surface180.threeTypes' depends on axioms: [propext]
+'Surface180.named' depends on axioms: [propext]
+'Surface180.sixActions' depends on axioms: [propext]
+'Surface180.matchingPromiseInsufficient' does not depend on any axioms
+'Surface180.twoClosedCodes' does not depend on any axioms
+'Surface180.prod_fixes' depends on axioms: [propext]
+'Surface180.local_fixes' depends on axioms: [propext]
+'Surface180.iter_fixes' does not depend on any axioms
+'Surface180.signed_fixes' does not depend on any axioms
+'Surface180.word_fixes' depends on axioms: [propext]
+'Surface180.no_curves' does not depend on any axioms

@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [surface domain check for note 180](audit-dec27/surface180/README.md#verification-boundary) has 15 Lean reports covering the finite pairings and conditional statements about representations. The bridges to the original topology results are written deductions.
+
+The [round comparison for note 168](audit-dec27/rounds168/README.md#replay-and-limits) has 20 Lean reports. Pass the pinned upstream checkout to the runner to reproduce the history ranks. The applications to the full query distributions and quantum states use written arguments.
+
 The [coloring check for note 216](audit-dec27/scale216/README.md#replay-and-limits) has 13 Lean reports using an unchanged copy of the message update. The Gaussian continuity and graph variance arguments are written out. The new cutoff is located in an interval.
 
 The [two-cut comparison for note 185](audit-dec27/paired185/README.md#reproduction-and-limits) includes 18 Lean reports and checks 24,576 decompositions of small error sets. The decoder, mixing and transfer to cut guarantees are written deductions from the cited estimates.
