@@ -1,0 +1,14 @@
+Middle test: 32886 (n,q) pairs, 24318 pass, 16692 pass below the proof cutoff
+Radius test: 16002 (n,r) pairs, 11041 have all the required jumps
+At n = 12: (q, possible middle jumps)
+3 [4, 5, 7, 8]
+8 [7, 9]
+10 [9]
+11 []
+12 []
+t=1: n=16, s=t, tree budget=96, n^2=256
+t=2: n=256, s=t, tree budget=11520, n^2=65536
+t=4: n=65536, s=t, tree budget=307560448, n^2=4294967296
+t=8: n=4294967296, s=t, tree budget=318446076669460480, n^2=18446744073709551616
+t=16: n=18446744073709551616, s=t, tree budget=478406922109480276945976474747273216, n^2=340282366920938463463374607431768211456
+Leaf model: checked 786390 (assignment, deficit) pairs through 17 inputs

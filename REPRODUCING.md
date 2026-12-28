@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [counting comparison for Note 151](audit-dec27/mod151/README.md#replay) replays 52 Lean reports in batches. It also checks 32,886 length and modulus pairs and 786,390 input and deficit pairs independently.
+
 The [simultaneous basis check for Note 219](audit-dec27/bounded219/README.md#replay) builds PolyhedronDiameter.Main and checks 40 Lean reports. The integer calculations check every retained label for three box and four polygon examples. General geometric arguments are written proofs.
 
 The [success quantifier check for Note 206](audit-dec27/card206/README.md#replay-and-limits) uses the original decoder module for 42 Lean reports and independently checks 662,349 query sets. The transfer of the asymptotic conclusion takes the source length statements as inputs.
