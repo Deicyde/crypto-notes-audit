@@ -1,0 +1,35 @@
+'Triple147.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple147.star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple147.Ends.bounds' depends on axioms: [propext]
+'Triple147.vary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple147.pairFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple147.starFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple147.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple147.total' depends on axioms: [propext, Quot.sound]
+'Triple147.twoParts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple147.onePart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple147.finish' depends on axioms: [propext]
+'Triple147.readPair' depends on axioms: [propext]
+'Triple147.readStar' depends on axioms: [propext]
+'Triple147.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple147.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple147.primary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple147.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple147.complement_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple147.four_budget' depends on axioms: [propext, Quot.sound]
+'Triple147.round_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple147.numeric' does not depend on any axioms
+'Triple147.thick' depends on axioms: [propext, Quot.sound]
+'Triple147.gates' depends on axioms: [propext, Quot.sound]
+four bits (0, 0, 0, 4) 4741632 triples, fewest common edges 4
+four bits (0, 0, 1, 3) 4741632 triples, fewest common edges 2
+four bits (0, 0, 2, 2) 4741632 triples, fewest common edges 4
+four bits (0, 1, 1, 2) 4741632 triples, fewest common edges 2
+four bits (1, 1, 1, 1) 4741632 triples, fewest common edges 4
+s=4..14, depth s-2: all width bounds and all counts match the constructions
+depth four, 11 gates: triple product 384 with groups of four 384 at (1, 1, 8)
+depth four, 12 gates: triple product 576 with groups of four 576 at (1, 5, 5)
+depth four, 13 gates: triple product 1024 with groups of four 960 at (1, 1, 10)
+depth four, 14 gates: triple product 1536 with groups of four 1536 at (1, 1, 11)
+four-gate budget checked through k=1000
+13 gates with integer rounding (940, (1, 1, 10))
