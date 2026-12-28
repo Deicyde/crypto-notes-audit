@@ -1,0 +1,8 @@
+k=1 b=1 r=3 vertices=256 step=1 paper product=256/151 Lean product=256/151
+k=1 b=2 r=1 vertices=1024 step=4/3 paper product=512/193 Lean product=2048/579
+k=1 b=2 r=6 vertices=32768 step=128/65 paper product=33280/4733 Lean product=65536/4733
+k=1 b=2 r=7 vertices=65536 step=128/65 paper product=33280/4733 Lean product=65536/4733
+k=1 b=3 r=4 vertices=131072 step=64/19 paper product=155648/12137 Lean product=524288/12137
+k=1 b=4 r=1 vertices=262144 step=16/9 paper product=131072/14679 Lean product=2097152/132111
+k=2 b=1 r=6 vertices=32768 step=128/65 paper product=16640/4733 Lean product=32768/4733
+k=2 b=2 r=1 vertices=262144 step=16/9 paper product=65536/14679 Lean product=1048576/132111

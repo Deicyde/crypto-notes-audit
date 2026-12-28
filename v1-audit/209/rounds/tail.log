@@ -1,0 +1,13 @@
+k=2 d=5 r=1 cap/original=4/3
+k=2 d=5 r=5 cap/original=64/33
+k=2 d=5 r=6 cap/original=64/33
+k=3 d=7 r=2 cap/original=8/5
+k=3 d=8 r=2 cap/original=16/7
+k=4 d=11 r=1 cap/original=16/9
+d=2 reverse cases=32 max original/cap=2
+d=3 reverse cases=128 max original/cap=4
+d=4 reverse cases=512 max original/cap=8
+d=5 reverse cases=2048 max original/cap=16
+Additional signed polynomial cases=500
+d=2 h=1 mean uncapped minus capped log loss / ln 2 = 1/2361183382172310962176
+d=2 h=2 mean uncapped minus capped log loss / ln 2 = 1/664614037506539193584072326912147456

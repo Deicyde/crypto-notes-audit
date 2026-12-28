@@ -1,0 +1,419 @@
+OrDegree.lower_bound
+  OrDegree.le_pdeg_OR
+  OrDegree.exists_κ
+  OrDegree.variables_last
+  OrDegree.le_pdeg_of_one_scale
+  OrDegree.lt_pdeg_of_many_scales
+  OrDegree.pr_scaleMixture_origin_le
+  OrDegree.exists_small_support
+  OrDegree.pr_isGood_ge
+  OrDegree.card_not_good_le
+  OrDegree.bestScore_succ
+  OrDegree.IsGood.le_μ_support
+  OrDegree.admissible_of_best
+  OrDegree.degree_deriv_of_mem_candidates
+  OrDegree.Multilinear.degree_deriv
+  OrDegree.derivUnion_subset_cylinder
+  OrDegree.derivUnion_subset_support
+  OrDegree.ex_totalLoss_le
+  OrDegree.ex_loss_le
+  OrDegree.ex_lifetime_le
+  OrDegree.ex_log_maxGrowth_le
+  OrDegree.card_admissibleUnions_le
+  OrDegree.mem_admissibleUnions
+  OrDegree.IsSupport.biUnion
+  OrDegree.ex_μ_support_atRound
+  OrDegree.pr_le_lifetime
+  OrDegree.paper_scales
+  OrDegree.conditional_tangent
+  OrDegree.average_true
+  OrDegree.true_budget
+  OrDegree.interior_mass
+  OrDegree.geometric_sum
+  OrDegree.finite_transfer
+  OrDegree.Printed.toTest
+  OrDegree.DerivativeTest.toPrinted
+  OrDegree.shift_up
+  OrDegree.derivative_criterion
+OrDegree.lower_bound_for_any_distribution
+  OrDegree.lower_bound
+  OrDegree.pdeg_le_of_measure
+  OrDegree.le_pdeg_OR
+  OrDegree.exists_κ
+  OrDegree.variables_last
+  OrDegree.le_pdeg_of_one_scale
+  OrDegree.lt_pdeg_of_many_scales
+  OrDegree.pr_scaleMixture_origin_le
+  OrDegree.exists_small_support
+  OrDegree.pr_isGood_ge
+  OrDegree.card_not_good_le
+  OrDegree.bestScore_succ
+  OrDegree.IsGood.le_μ_support
+  OrDegree.admissible_of_best
+  OrDegree.degree_deriv_of_mem_candidates
+  OrDegree.Multilinear.degree_deriv
+  OrDegree.derivUnion_subset_cylinder
+  OrDegree.derivUnion_subset_support
+  OrDegree.ex_totalLoss_le
+  OrDegree.ex_loss_le
+  OrDegree.ex_lifetime_le
+  OrDegree.ex_log_maxGrowth_le
+  OrDegree.card_admissibleUnions_le
+  OrDegree.mem_admissibleUnions
+  OrDegree.IsSupport.biUnion
+  OrDegree.ex_μ_support_atRound
+  OrDegree.pr_le_lifetime
+  OrDegree.paper_scales
+  OrDegree.conditional_tangent
+  OrDegree.average_true
+  OrDegree.true_budget
+  OrDegree.interior_mass
+  OrDegree.geometric_sum
+  OrDegree.finite_transfer
+  OrDegree.Printed.toTest
+  OrDegree.DerivativeTest.toPrinted
+  OrDegree.shift_up
+  OrDegree.derivative_criterion
+OrDegree.logarithmic
+  OrDegree.le_pdeg_OR
+  OrDegree.logb_le_pdeg_OR
+  OrDegree.exists_κ
+  OrDegree.variables_last
+  OrDegree.le_pdeg_of_one_scale
+  OrDegree.lt_pdeg_of_many_scales
+  OrDegree.pr_scaleMixture_origin_le
+  OrDegree.exists_small_support
+  OrDegree.pr_isGood_ge
+  OrDegree.card_not_good_le
+  OrDegree.bestScore_succ
+  OrDegree.IsGood.le_μ_support
+  OrDegree.admissible_of_best
+  OrDegree.degree_deriv_of_mem_candidates
+  OrDegree.Multilinear.degree_deriv
+  OrDegree.derivUnion_subset_cylinder
+  OrDegree.derivUnion_subset_support
+  OrDegree.ex_totalLoss_le
+  OrDegree.ex_loss_le
+  OrDegree.ex_lifetime_le
+  OrDegree.ex_log_maxGrowth_le
+  OrDegree.card_admissibleUnions_le
+  OrDegree.mem_admissibleUnions
+  OrDegree.IsSupport.biUnion
+  OrDegree.ex_μ_support_atRound
+  OrDegree.pr_le_lifetime
+  OrDegree.paper_scales
+  OrDegree.conditional_tangent
+  OrDegree.average_true
+  OrDegree.true_budget
+  OrDegree.interior_mass
+  OrDegree.geometric_sum
+  OrDegree.finite_transfer
+  OrDegree.Printed.toTest
+  OrDegree.DerivativeTest.toPrinted
+  OrDegree.shift_up
+  OrDegree.derivative_criterion
+OrDegree.tight_at_every_error
+  OrDegree.lower_bound
+  OrDegree.le_pdeg_OR
+  OrDegree.exists_κ
+  OrDegree.variables_last
+  OrDegree.le_pdeg_of_one_scale
+  OrDegree.lt_pdeg_of_many_scales
+  OrDegree.pr_scaleMixture_origin_le
+  OrDegree.exists_small_support
+  OrDegree.pr_isGood_ge
+  OrDegree.card_not_good_le
+  OrDegree.bestScore_succ
+  OrDegree.IsGood.le_μ_support
+  OrDegree.admissible_of_best
+  OrDegree.degree_deriv_of_mem_candidates
+  OrDegree.Multilinear.degree_deriv
+  OrDegree.derivUnion_subset_cylinder
+  OrDegree.derivUnion_subset_support
+  OrDegree.ex_totalLoss_le
+  OrDegree.ex_loss_le
+  OrDegree.ex_lifetime_le
+  OrDegree.ex_log_maxGrowth_le
+  OrDegree.card_admissibleUnions_le
+  OrDegree.mem_admissibleUnions
+  OrDegree.IsSupport.biUnion
+  OrDegree.ex_μ_support_atRound
+  OrDegree.pr_le_lifetime
+  OrDegree.paper_scales
+  OrDegree.conditional_tangent
+  OrDegree.average_true
+  OrDegree.true_budget
+  OrDegree.interior_mass
+  OrDegree.geometric_sum
+  OrDegree.finite_transfer
+  OrDegree.Printed.toTest
+  OrDegree.DerivativeTest.toPrinted
+  OrDegree.shift_up
+  OrDegree.derivative_criterion
+OrDegree.least_degree_of_any_function
+  OrDegree.le_pdeg_OR
+  OrDegree.logb_le_pdeg_OR
+  OrDegree.exists_κ
+  OrDegree.variables_last
+  OrDegree.le_pdeg_of_one_scale
+  OrDegree.lt_pdeg_of_many_scales
+  OrDegree.pr_scaleMixture_origin_le
+  OrDegree.exists_small_support
+  OrDegree.pr_isGood_ge
+  OrDegree.card_not_good_le
+  OrDegree.bestScore_succ
+  OrDegree.IsGood.le_μ_support
+  OrDegree.admissible_of_best
+  OrDegree.degree_deriv_of_mem_candidates
+  OrDegree.Multilinear.degree_deriv
+  OrDegree.derivUnion_subset_cylinder
+  OrDegree.derivUnion_subset_support
+  OrDegree.ex_totalLoss_le
+  OrDegree.ex_loss_le
+  OrDegree.ex_lifetime_le
+  OrDegree.ex_log_maxGrowth_le
+  OrDegree.card_admissibleUnions_le
+  OrDegree.mem_admissibleUnions
+  OrDegree.IsSupport.biUnion
+  OrDegree.ex_μ_support_atRound
+  OrDegree.pr_le_lifetime
+  OrDegree.paper_scales
+  OrDegree.conditional_tangent
+  OrDegree.average_true
+  OrDegree.true_budget
+  OrDegree.interior_mass
+  OrDegree.geometric_sum
+  OrDegree.finite_transfer
+  OrDegree.Printed.toTest
+  OrDegree.DerivativeTest.toPrinted
+  OrDegree.shift_up
+  OrDegree.derivative_criterion
+OrDegree.one_polynomial_at_many_scales
+  OrDegree.pr_isGood_ge
+  OrDegree.card_not_good_le
+  OrDegree.bestScore_succ
+  OrDegree.IsGood.le_μ_support
+  OrDegree.admissible_of_best
+  OrDegree.degree_deriv_of_mem_candidates
+  OrDegree.Multilinear.degree_deriv
+  OrDegree.derivUnion_subset_cylinder
+  OrDegree.derivUnion_subset_support
+  OrDegree.ex_totalLoss_le
+  OrDegree.ex_loss_le
+  OrDegree.ex_lifetime_le
+  OrDegree.ex_log_maxGrowth_le
+  OrDegree.card_admissibleUnions_le
+  OrDegree.mem_admissibleUnions
+  OrDegree.IsSupport.biUnion
+  OrDegree.ex_μ_support_atRound
+  OrDegree.pr_le_lifetime
+  OrDegree.paper_scales
+  OrDegree.conditional_tangent
+  OrDegree.average_true
+  OrDegree.true_budget
+  OrDegree.interior_mass
+  OrDegree.geometric_sum
+  OrDegree.finite_transfer
+  OrDegree.Printed.toTest
+  OrDegree.DerivativeTest.toPrinted
+  OrDegree.shift_up
+  OrDegree.derivative_criterion
+OrDegree.guess_conditions
+OrDegree.derivative_criterion
+  OrDegree.Multilinear.degree_deriv
+OrDegree.true_loss
+  OrDegree.Multilinear.degree_deriv
+  OrDegree.ex_totalLoss_le
+  OrDegree.ex_loss_le
+  OrDegree.ex_lifetime_le
+  OrDegree.ex_log_maxGrowth_le
+  OrDegree.card_admissibleUnions_le
+  OrDegree.mem_admissibleUnions
+  OrDegree.IsSupport.biUnion
+  OrDegree.pr_le_lifetime
+  OrDegree.true_budget
+  OrDegree.interior_mass
+  OrDegree.finite_transfer
+  OrDegree.Printed.toTest
+  OrDegree.DerivativeTest.toPrinted
+  OrDegree.shift_up
+  OrDegree.derivative_criterion
+OrDegree.no_loss_later
+OrDegree.lower_bound : OrDegree.LowerBound
+OrDegree.lower_bound_for_any_distribution : OrDegree.LowerBoundForAnyDistribution
+OrDegree.logarithmic : OrDegree.Logarithmic
+OrDegree.tight_at_every_error : OrDegree.TightAtEveryError
+OrDegree.least_degree_of_any_function : OrDegree.LeastDegreeOfAnyFunction
+OrDegree.one_polynomial_at_many_scales : OrDegree.OnePolynomialAtManyScales
+def OrDegree.LowerBound : Prop :=
+∀ (F : Type) [inst : Field F] [CharZero F] (n : ℕ) (ε : ℝ),
+  1 / 2 ^ n ≤ ε →
+    ε ≤ 1 / 3 →
+      have ℓ := Real.logb 2 (1 / ε);
+      ℓ * Real.logb 2 (2 * ↑n / ℓ) / 3300 ≤ ↑(OrDegree.pdeg F ε (OrDegree.OR (Fin n)))
+def OrDegree.LowerBoundForAnyDistribution : Prop :=
+∀ (F : Type) [inst : Field F] [CharZero F] (n d : ℕ) (ε : ℝ),
+  1 / 2 ^ n ≤ ε →
+    ε ≤ 1 / 3 →
+      ∀ (Ω : Type) [inst_2 : MeasurableSpace Ω] (ν : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure ν]
+        (P : Ω → MvPolynomial (Fin n) F),
+        (∀ᵐ (ω : Ω) ∂ν, (P ω).totalDegree ≤ d) →
+          ν.real {ω | (MvPolynomial.eval 0) (P ω) ≠ 0} ≤ ε →
+            (∀ (x : Fin n → F),
+                (∀ (i : Fin n), x i = 0 ∨ x i = 1) → x ≠ 0 → ν.real {ω | (MvPolynomial.eval x) (P ω) ≠ 1} ≤ ε) →
+              have ℓ := Real.logb 2 (1 / ε);
+              ℓ * Real.logb 2 (2 * ↑n / ℓ) / 3300 ≤ ↑d
+def OrDegree.Logarithmic : Prop :=
+∀ (n : ℕ),
+  2 ≤ n →
+    Real.logb 2 ↑n / 3300 ≤ ↑(OrDegree.pdeg ℝ (1 / 3) (OrDegree.OR (Fin n))) ∧
+      ↑(OrDegree.pdeg ℝ (1 / 3) (OrDegree.OR (Fin n))) ≤ 16 * Real.logb 2 ↑n
+def OrDegree.TightAtEveryError : Prop :=
+∃ c > 0,
+  ∃ C,
+    ∀ (F : Type) [inst : Field F] [CharZero F] (n : ℕ) (ℓ : ℝ),
+      2 ≤ ℓ →
+        ℓ ≤ ↑n →
+          have d := OrDegree.pdeg F (2 ^ (-ℓ)) (OrDegree.OR (Fin n));
+          c * (ℓ * Real.logb 2 (2 * ↑n / ℓ)) ≤ ↑d ∧ ↑d ≤ C * (ℓ * Real.logb 2 (2 * ↑n / ℓ))
+def OrDegree.LeastDegreeOfAnyFunction : Prop :=
+∀ (δ : ℝ),
+  0 < δ →
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      (∀ (f : (Fin n → Bool) → Bool),
+          OrDegree.DependsOnAll f → Real.logb 2 ↑n ^ (1 / 2 - δ) ≤ ↑(OrDegree.pdeg ℝ (1 / 3) f)) ∧
+        ∃ f, OrDegree.DependsOnAll f ∧ ↑(OrDegree.pdeg ℝ (1 / 3) f) ≤ Real.logb 2 ↑n ^ (1 / 2 + δ)
+def OrDegree.OnePolynomialAtManyScales : Prop :=
+∀ (F : Type) [inst : Field F] [CharZero F] (n κ m : ℕ) [inst_2 : NeZero m] (P : MvPolynomial (Fin n) F),
+  1 ≤ κ →
+    20 * P.totalDegree ≤ κ * m →
+      (MvPolynomial.eval 0) P ≠ 0 → 1.8 / 3 ^ κ ≤ (OrDegree.scaleMixture (Fin n) m).pr fun x => x ∈ OrDegree.supp P
+def OrDegree.scaleMixture : (ι : Type) → [Fintype ι] → (m : ℕ) → [NeZero m] → Law (ι → Bool) :=
+fun ι [Fintype ι] m [NeZero m] => (unif (Fin m)).bind fun j => (coin (OrDegree.θ ^ (↑j + 1) / 2)).iid ι
+def OrDegree.candidates : {ι : Type} → [Fintype ι] → ℕ → (ι → ℕ) → ℕ → Finset (Finset ι) :=
+fun {ι} [Fintype ι] κ life D => {W | (∀ i ∈ W, 0 < life i) ∧ D ≤ OrDegree.durability κ life W}
+def OrDegree.derivUnion : {ι : Type} →
+  [Fintype ι] → [DecidableEq ι] → ℕ → OrDegree.Multilinear ι → (ι → ℕ) → ℕ → Set (ι → Bool) :=
+fun {ι} [Fintype ι] [DecidableEq ι] κ Q life D =>
+  {x | ∃ W ∈ OrDegree.candidates κ life D, x ∈ Function.support (Q.deriv W)}
+def OrDegree.admissibleUnions : {ι : Type} →
+  [Fintype ι] → [DecidableEq ι] → ℕ → ℕ → OrDegree.Multilinear ι → (ι → ℕ) → Finset (Set (ι → Bool)) :=
+fun {ι} [Fintype ι] [DecidableEq ι] κ b Q life =>
+  {B | ∃ D, OrDegree.Printed κ b Q life D ∧ OrDegree.derivUnion κ Q life (OrDegree.shiftGuess κ b D) = B}
+'OrDegree.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.lower_bound_for_any_distribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.tight_at_every_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.least_degree_of_any_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.one_polynomial_at_many_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.pdeg_le_iff_exists_pmf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.pdeg_le_of_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.le_pdeg_OR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.logb_le_pdeg_OR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.exists_κ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.variables_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.le_pdeg_of_one_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.lt_pdeg_of_many_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.pr_scaleMixture_origin_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.exists_small_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.pr_isGood_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.card_not_good_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.bestScore_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.IsGood.le_μ_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.admissible_of_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.degree_deriv_of_mem_candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.Multilinear.degree_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.derivUnion_subset_cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.derivUnion_subset_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.ex_totalLoss_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.ex_loss_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.ex_lifetime_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.ex_log_maxGrowth_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.card_admissibleUnions_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.mem_admissibleUnions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.IsSupport.biUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.ex_μ_support_atRound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrDegree.pr_le_lifetime' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure OrDegree.DerivativeTest {ι : Type} [Fintype ι] [DecidableEq ι] (κ b : ℕ) (Q : OrDegree.Multilinear ι)
+  (life : ι → ℕ) (D : ℕ) : Prop
+number of parameters: 8
+fields:
+  OrDegree.DerivativeTest.nonempty : (OrDegree.derivUnion κ Q life D).Nonempty
+  OrDegree.DerivativeTest.near_largest : ∀ (D' : ℕ), (OrDegree.derivUnion κ Q life D').Nonempty → D' < D + 2 * (κ * b)
+  OrDegree.DerivativeTest.low_degree : ∀ W ∈ OrDegree.candidates κ life D, HasCubeDegreeLE (Q.deriv W) (3 * (κ * b))
+constructor:
+  OrDegree.DerivativeTest.mk {ι : Type} [Fintype ι] [DecidableEq ι] {κ b : ℕ} {Q : OrDegree.Multilinear ι}
+    {life : ι → ℕ} {D : ℕ} (nonempty : (OrDegree.derivUnion κ Q life D).Nonempty)
+    (near_largest : ∀ (D' : ℕ), (OrDegree.derivUnion κ Q life D').Nonempty → D' < D + 2 * (κ * b))
+    (low_degree : ∀ W ∈ OrDegree.candidates κ life D, HasCubeDegreeLE (Q.deriv W) (3 * (κ * b))) :
+    OrDegree.DerivativeTest κ b Q life D
+structure OrDegree.Printed {ι : Type} [Fintype ι] [DecidableEq ι] (κ b : ℕ) (Q : OrDegree.Multilinear ι) (life : ι → ℕ)
+  (D : ℤ) : Prop
+number of parameters: 8
+fields:
+  OrDegree.Printed.nonempty : (OrDegree.derivUnion κ Q life (OrDegree.shiftGuess κ b D)).Nonempty
+  OrDegree.Printed.window : ∀ (E : ℤ),
+      (OrDegree.derivUnion κ Q life (OrDegree.shiftGuess κ b E)).Nonempty → E < D + ↑(2 * (κ * b))
+  OrDegree.Printed.degree : ∀ W ∈ OrDegree.candidates κ life (OrDegree.shiftGuess κ b D),
+      ∀ S ∈ Q.monomials, W ⊆ S → S.card ≤ W.card + 3 * (κ * b)
+constructor:
+  OrDegree.Printed.mk {ι : Type} [Fintype ι] [DecidableEq ι] {κ b : ℕ} {Q : OrDegree.Multilinear ι} {life : ι → ℕ}
+    {D : ℤ} (nonempty : (OrDegree.derivUnion κ Q life (OrDegree.shiftGuess κ b D)).Nonempty)
+    (window : ∀ (E : ℤ), (OrDegree.derivUnion κ Q life (OrDegree.shiftGuess κ b E)).Nonempty → E < D + ↑(2 * (κ * b)))
+    (degree :
+      ∀ W ∈ OrDegree.candidates κ life (OrDegree.shiftGuess κ b D),
+        ∀ S ∈ Q.monomials, W ⊆ S → S.card ≤ W.card + 3 * (κ * b)) :
+    OrDegree.Printed κ b Q life D
+def OrDegree.shiftGuess : ℕ → ℕ → ℤ → ℕ :=
+fun κ b D => (D - ↑(κ * b)).toNat
+def OrDegree.geometric : {ι : Type} → [Fintype ι] → (ι → ℕ) → ℝ :=
+fun {ι} [Fintype ι] x => ∏ i, OrDegree.θ ^ x i * (1 - OrDegree.θ)
+def OrDegree.spent : {ι : Type} → [Fintype ι] → [DecidableEq ι] → ℕ → OrDegree.Multilinear ι → ℕ → (ι → ℕ) → ℝ :=
+fun {ι} [Fintype ι] [DecidableEq ι] κ P j x =>
+  OrDegree.totalLoss κ (P.atRound x j) (OrDegree.after j x) (Finset.univ.sup x)
+OrDegree.paper_scales {ι : Type} [Fintype ι] [DecidableEq ι] {κ m d : ℕ} [NeZero m] {B : Set (ι → Bool)}
+  (hB : OrDegree.IsSupport d B) (h0 : OrDegree.origin ∈ B) (hκ : 0 < κ) (low : 20 * d ≤ κ * m) :
+  1.8 / 3 ^ κ ≤ (OrDegree.scaleMixture ι m).pr fun x => x ∈ B
+'OrDegree.paper_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrDegree.conditional_tangent {Ω : Type} {ν : Law Ω} {G : Ω → Prop} {Y Z : Ω → ℝ} {c q a : ℝ} (hc : 0 ≤ c) (ha : 0 ≤ a)
+  (hY : ∀ (ω : Ω), 0 ≤ Y ω) (hZ : ∀ (ω : Ω), 0 ≤ Z ω) (likely : q ≤ ν.pr G)
+  (large : ∀ (ω : Ω), G ω → c * Real.exp (-Y ω) ≤ Z ω) : c * Real.exp (-a) * (q * (a + 1) - ν.ex Y) ≤ ν.ex Z
+'OrDegree.conditional_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrDegree.average_true {ι : Type} [Fintype ι] [DecidableEq ι] {Y Z : (ι → ℕ) → ℝ} {c a q R : ℝ} (hc : 0 ≤ c)
+  (point : ∀ (x : ι → ℕ), c * Real.exp (-a) * (q * (a + 1) - Y x) ≤ Z x)
+  (budget : ∀ (s : Finset (ι → ℕ)), ∑ x ∈ s, OrDegree.geometric x * Y x ≤ q * a)
+  (output : ∀ (s : Finset (ι → ℕ)), ∑ x ∈ s, OrDegree.geometric x * Z x ≤ R) : c * Real.exp (-a) * q ≤ R
+'OrDegree.average_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrDegree.true_budget {ι : Type} [Fintype ι] [DecidableEq ι] (κ : ℕ) (P : OrDegree.Multilinear ι) (j : ℕ)
+  (s : Finset (ι → ℕ)) : ∑ x ∈ s, OrDegree.geometric x * OrDegree.spent κ P j x ≤ 0.34 * ↑κ
+'OrDegree.true_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrDegree.interior_mass {ι : Type} [Fintype ι] {H : ℕ} {x : ι → ℕ} (hx : ∀ (i : ι), x i < H) :
+  OrDegree.geometric x = ((OrDegree.lifetime H).iid ι).mass x
+'OrDegree.interior_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrDegree.geometric_sum {ι : Type} [Fintype ι] : HasSum OrDegree.geometric 1
+'OrDegree.geometric_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrDegree.finite_transfer {ι : Type} [Fintype ι] {f : (ι → ℕ) → ℝ} (hf : ∀ (x : ι → ℕ), 0 ≤ f x) {m : ℕ} {c : ℝ}
+  (cap : ∀ H ≥ m, ((OrDegree.lifetime H).iid ι).ex f ≤ c) (s : Finset (ι → ℕ)) : ∑ x ∈ s, OrDegree.geometric x * f x ≤ c
+'OrDegree.finite_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrDegree.Printed.toTest {ι : Type} [Fintype ι] {κ b : ℕ} {life : ι → ℕ} {Q : OrDegree.Multilinear ι} [DecidableEq ι]
+  {D : ℤ} (h : OrDegree.Printed κ b Q life D) : OrDegree.DerivativeTest κ b Q life (OrDegree.shiftGuess κ b D)
+'OrDegree.Printed.toTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrDegree.DerivativeTest.toPrinted {ι : Type} [Fintype ι] {κ b D : ℕ} {life : ι → ℕ} {Q : OrDegree.Multilinear ι}
+  [DecidableEq ι] (h : OrDegree.DerivativeTest κ b Q life D) : OrDegree.Printed κ b Q life (↑D + ↑(κ * b))
+'OrDegree.DerivativeTest.toPrinted' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrDegree.shift_up (κ b D : ℕ) : OrDegree.shiftGuess κ b (↑D + ↑(κ * b)) = D
+'OrDegree.shift_up' depends on axioms: [propext, Quot.sound]
+OrDegree.guess_conditions {ι : Type} [Fintype ι] {κ b : ℕ} {life : ι → ℕ} {W : Finset ι} [DecidableEq ι] {D : ℤ} :
+  W ∈ OrDegree.candidates κ life (OrDegree.shiftGuess κ b D) ↔
+    (∀ i ∈ W, 0 < life i) ∧ ∀ (c : ℕ), D ≤ ↑({i ∈ W | c < life i}.card + κ * (b + c))
+'OrDegree.guess_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrDegree.derivative_criterion {ι : Type} [Fintype ι] {Q : OrDegree.Multilinear ι} {W : Finset ι} [DecidableEq ι]
+  {k : ℕ} : HasCubeDegreeLE (Q.deriv W) k ↔ ∀ S ∈ Q.monomials, W ⊆ S → S.card ≤ W.card + k
+'OrDegree.derivative_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrDegree.true_loss {ι : Type} [Fintype ι] [DecidableEq ι] (κ : ℕ) (P : OrDegree.Multilinear ι) (j : ℕ) :
+  (Summable fun x => OrDegree.geometric x * OrDegree.spent κ P j x) ∧
+    ∑' (x : ι → ℕ), OrDegree.geometric x * OrDegree.spent κ P j x ≤ 0.34 * ↑κ
+'OrDegree.true_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrDegree.no_loss_later {ι : Type} [Fintype ι] [DecidableEq ι] (κ : ℕ) (P : OrDegree.Multilinear ι) (j : ℕ) (x : ι → ℕ)
+  {b : ℕ} (late : Finset.univ.sup x < b) : OrDegree.loss κ (P.atRound x j) (OrDegree.after j x) b = 0
+'OrDegree.no_loss_later' depends on axioms: [propext, Classical.choice, Quot.sound]

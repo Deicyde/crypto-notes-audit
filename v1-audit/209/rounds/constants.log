@@ -1,0 +1,4 @@
+Growth loss < 0.34 and exp(-0.34/0.9) > 2/3 verified.
+Fixing, floor bounds and m <= 0 exponent verified.
+Original denominators 3264 and 189 both < 3300.
+960 log2(3) + 54 < 960(317/200) + 54 = 7878/5 < 1576.
