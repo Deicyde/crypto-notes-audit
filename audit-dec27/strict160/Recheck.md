@@ -8,7 +8,7 @@ Take a machine required to answer every closed formula with at most three litera
 
 Every formula in the [sparse promise](../../note-160-strict/Sparse.lean#L15-L20) still belongs to that set. The [underlying restriction](../../note-160-strict/StrictBound.lean#L16-L27) requires an existential first quantifier, and the sparse promise imposes further conditions including bit length 2ʲ + 11. An algorithm that works throughout the larger set works on this subset too. The sparse result supplies a failing input above any proposed cutoff. This rules out a solver on either of the two individual restrictions as well.
 
-The quantifiers matter. Each machine, time constant and minimum length can give a different witness. The result allows many easy lengths, including some of the displayed sparse lengths, and the restricted witnesses start with ∃. A solver only required to answer universal-first inputs would need a separate argument. The [flipped rule](../../note-160-strict/Scope.lean#L16-L55) agrees with QBF on both orientations and disagrees on the original raw prefix, but has no promised fast implementation.
+The quantifiers matter. Each machine, time constant and minimum length can give a different witness. The result allows many easy lengths, including some of the displayed sparse lengths, and the restricted witnesses start with ∃. The [separate universal-first argument](../universal160/README.md) transfers these bounds by changing exactly six bits of the prefix. The [flipped rule](../../note-160-strict/Scope.lean#L16-L55) agrees with QBF on both orientations and disagrees on the original raw prefix, but has no promised fast implementation.
 
 ## Time and encoding
 

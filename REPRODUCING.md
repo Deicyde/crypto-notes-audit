@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [universal-first check for note 160](audit-dec27/universal160/README.md#replay) adds 11 Lean reports to the original 130. This pass reused the verified prerequisite build. The reproduction script includes both stages.
+
 The [four-sphere move comparison in note 142](audit-dec27/peaks142/README.md#replay-and-scope) checks 20 Lean reports and two finite labelings. The geometric and computability inputs to the conditional proof are given in writing.
 
 The [verifier repair in note 165](audit-dec27/repair165/README.md) checks 50 Lean reports. In that directory run `sh replay.sh /absolute/path/to/crypto-notes`. It builds the original WordRAM and compares the two generated definition files before checking the compiler and the equivalence for arbitrary source predicates. The connection to the real-valued ceiling is a written argument.
