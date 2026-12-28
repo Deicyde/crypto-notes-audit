@@ -1,0 +1,6 @@
+'BallRadius.degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallRadius.no_short_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallRadius.unit_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallRadius.trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallRadius.cyclic_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallRadius.first_term' depends on axioms: [propext, Classical.choice, Quot.sound]

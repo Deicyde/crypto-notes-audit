@@ -1,0 +1,6 @@
+4 girth 6 cycles per edge 18 edges checked 64 of 64
+4 girth 8 cycles per edge 45 edges checked 256 of 256
+16 girth 6 cycles per edge 3150 edges checked 1 of 4096
+16 girth 8 cycles per edge 44325 edges checked 1 of 65536
+formula only: 65536 girth 6 cycles per edge 281457797169150
+formula only: 65536 girth 8 cycles per edge 18445055283977912325

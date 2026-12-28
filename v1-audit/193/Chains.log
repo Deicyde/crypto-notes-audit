@@ -1,0 +1,3 @@
+'Intrinsic.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Intrinsic.potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Intrinsic.duality' depends on axioms: [propext, Classical.choice, Quot.sound]
