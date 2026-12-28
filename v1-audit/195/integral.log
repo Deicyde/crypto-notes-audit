@@ -1,0 +1,8 @@
+012 triangles 154 unit pivots 73 residual support 12 largest coefficient 1
+001 triangles 150 unit pivots 73 residual support 4 largest coefficient 1
+010 triangles 150 unit pivots 73 residual support 8 largest coefficient 2
+011 triangles 150 unit pivots 73 residual support 4 largest coefficient 1
+000 triangles 146 unit pivots 73 residual support 4 largest coefficient 1
+binary lift: 24576 rows, 13056 columns, 2415616 supported entries
+mod 3: one matched permutation block per column, distinct rows
+mod 8: six independent constant vectors killed in every row

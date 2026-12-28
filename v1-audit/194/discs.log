@@ -1,0 +1,4 @@
+uuu 8 faces, signed labels {-5: 1, 1: 3, 3: 3, 5: 1}
+rows [1, 3, 5] nonzero relations at primes through 7 [(2, [(0, 0, 1)])]
+aa 12 faces, signed labels {-2: 6, 4: 2, 6: 4}
+rows [2, 4, 6] nonzero relations at primes through 7 [(3, [(0, 0, 1), (0, 0, 2)])]
