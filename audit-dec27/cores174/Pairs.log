@@ -1,0 +1,10 @@
+'Pairs174.semantics' depends on axioms: [propext, Quot.sound]
+'Pairs174.one' does not depend on any axioms
+'Pairs174.both' does not depend on any axioms
+'Pairs174.square' depends on axioms: [propext, Quot.sound]
+'Pairs174.balanced' depends on axioms: [propext, Quot.sound]
+'Pairs174.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pairs174.several' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pairs174.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pairs174.square_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pairs174.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]

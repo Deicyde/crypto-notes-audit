@@ -1,0 +1,23 @@
+'Weights213.full_prefix' depends on axioms: [propext, Quot.sound]
+'Weights213.necessary' depends on axioms: [propext, Quot.sound]
+'Weights213.cut_step' depends on axioms: [propext, Quot.sound]
+'Weights213.reserve_bounds' depends on axioms: [propext, Quot.sound]
+'Weights213.split' depends on axioms: [propext, Quot.sound]
+'Weights213.packing_iff' depends on axioms: [propext, Quot.sound]
+'Weights213.profile' depends on axioms: [propext]
+'Weights213.counts_bound' does not depend on any axioms
+'Weights213.augment' depends on axioms: [propext, Quot.sound]
+'Weights213.criterion' depends on axioms: [propext, Quot.sound]
+'Weights213.share_one' depends on axioms: [propext, Quot.sound]
+'Weights213.disjoint_two' depends on axioms: [propext, Quot.sound]
+'Weights213.Examples.low_mod' depends on axioms: [propext]
+'Weights213.Examples.low_mono' depends on axioms: [propext, Quot.sound]
+'Weights213.Examples.low_perm' depends on axioms: [propext, Quot.sound]
+'Weights213.Examples.normalized_need' depends on axioms: [propext, Quot.sound]
+'Weights213.Examples.several_need' depends on axioms: [propext, Quot.sound]
+'Weights213.Examples.choices_iff' depends on axioms: [propext, Quot.sound]
+'Weights213.Examples.covers_iff' depends on axioms: [propext, Quot.sound]
+'Weights213.Examples.fixed_only' depends on axioms: [propext, Quot.sound]
+'Weights213.Examples.every_lift' does not depend on any axioms
+'Weights213.Examples.odd_prime' depends on axioms: [propext, Quot.sound]
+'Weights213.Examples.tight_profile' does not depend on any axioms

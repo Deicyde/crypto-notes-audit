@@ -4,6 +4,14 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [cyclic coverage comparison for note 213](audit-dec27/weights213/README.md#recheck-and-replay) has 23 Lean reports for packing, shared positions, normalized lists and finite coefficient tests. The group-ring and main-theorem comparisons are written.
+
+The [threshold check for note 174](audit-dec27/sharp174/README.md#replay-and-limits) has 19 Lean reports on the deterministic tree construction and support invariant, plus 2,761,008 proper-subfamily checks. The probabilistic proof and asymptotic comparison are written.
+
+The [title-case check for note 174](audit-dec27/cores174/README.md#replay-and-limits) builds seven pinned modules, checks 20 Lean reports and counts exact solution sets at ten small sizes. The limiting probability argument is written.
+
+The [basis and advice comparison for note 164](audit-dec27/advice164/README.md#replay-and-limits) has 14 Lean reports and tests all ordered bases through dimension four. The field and advice arguments use written deductions from the finite steps.
+
 The [parity wiring check for note 217](audit-dec27/layers217/README.md#replay-and-limits) has 19 Lean reports, including pruning with the pinned circuit definitions. Finite checks include 1,353,400 signed triples of four-bit derivative masks. The general chain and endpoint arguments are written proofs.
 
 The [resolution and table check for note 153](audit-dec27/cover153/README.md#replay-and-limits) has 24 Lean reports against extracted definitions. It tests all 512 normalized two-name families, the two smallest table lengths and the extremal layers on five, seven and nine variables. The strategy analysis is a written proof.

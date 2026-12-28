@@ -1,0 +1,4 @@
+k=3 connectors=1..6 families=873 strict subfamilies=804046
+k=4 connectors=1..4 families=202 strict subfamilies=777324
+k=5 connectors=1..2 families=5 strict subfamilies=1179638
+15 variables, 32768 assignments, private witnesses per clause (sorted)=[224, 224, 224, 224, 336, 336, 336, 336, 672, 672, 784, 784, 1008, 1008, 1568, 1568]

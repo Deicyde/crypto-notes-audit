@@ -1,0 +1,11 @@
+N=2 ordered bases=6 distinct functions=3 representatives per function=2 index slots=6
+N=2 direct truth-table pairs=3 max correlation=700/1024
+N=3 ordered bases=168 distinct functions=56 representatives per function=3 index slots=112
+N=3 direct truth-table pairs=1540 max correlation=18368/32768
+N=4 ordered bases=20160 distinct functions=5040 representatives per function=4 index slots=10920
+N=2 rank-one change correlation=700/1024
+N=3 rank-one change correlation=16704/32768
+N=4 rank-one change correlation=308480/1048576
+N=5 rank-one change correlation=5870080/33554432
+N=6 rank-one change correlation=112223232/1073741824
+N=7 rank-one change correlation=2354806784/34359738368
