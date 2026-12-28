@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [fixed point comparison for note 141](audit-dec27/path141/README.md#replay-and-limits) has 62 Lean reports using the source algorithm, plus finite checks on 4,441 scopes and 14,769 transition inputs. The numerical thresholds specialize a proof for all levels of at least three.
+
 The [dimension and rounding checks for note 198](audit-dec27/affine198/README.md#reproduction-and-limits) include 14 Lean reports and 420 admissible cases. The cutoff concerns the proof conditions for the chosen parameters. The comparison to the real-valued bounds is by hand.
 
 The [chain equivalence check for note 194](audit-dec27/wall194/README.md#replay-and-limitations) includes 13 Lean reports on the algebraic implications and two examples. The passage from the source topology to those hypotheses is by hand.
