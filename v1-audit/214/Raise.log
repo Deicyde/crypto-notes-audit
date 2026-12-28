@@ -1,0 +1,4 @@
+'Raise.pair' depends on axioms: [propext]
+'Raise.enlarge' does not depend on any axioms
+'Raise.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Raise.all_sets' depends on axioms: [propext, Classical.choice, Quot.sound]

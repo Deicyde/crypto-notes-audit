@@ -1,0 +1,12 @@
+Hall inputs 5292 valid 2041 obstructing coordinate flats 3251 valid input/set pairs permitting a zero-capacity exchange 2946
+one row 2 flats 4 positive 1 bases 3 minimum 1 coefficient 2
+one row 3 flats 11 positive 4 bases 4 minimum 2 coefficient 6
+one row 4 flats 26 positive 11 bases 5 minimum 3 coefficient 24
+one row 5 flats 57 positive 26 bases 6 minimum 4 coefficient 120
+one row 6 flats 120 positive 57 bases 7 minimum 5 coefficient 720
+one row 7 flats 247 positive 120 bases 8 minimum 6 coefficient 5040
+one row 8 flats 502 positive 247 bases 9 minimum 7 coefficient 40320
+one row 9 flats 1013 positive 502 bases 10 minimum 8 coefficient 362880
+triangle inactive 0 flats 14 positive 4 bases 16 minima 3 2
+triangle inactive 3 flats 119 positive 10 bases 16 minima 3 2
+Complete graphs on odd orders 5 to 51, all proposed principal minors full rank

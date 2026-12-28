@@ -1,0 +1,17 @@
+n 2 Laurent terms 2 least order 2 nonzero splits along last row 2
+orders 0 through 4 columns 15 independent 9 zero 6
+n 3 Laurent terms 7 least order 6 nonzero splits along last row 3
+orders 0 through 8 columns 165 independent 155 zero 10
+n 4 Laurent terms 25 least order 12 nonzero splits along last row 4
+orders 0 through 14 columns 3060 independent 3045 zero 15
+n 5 Laurent terms 91 least order 20 nonzero splits along last row 5
+n 6 Laurent terms 336 least order 30 nonzero splits along last row 6
+n 7 Laurent terms 1254 least order 42 nonzero splits along last row 7
+n 8 Laurent terms 4719 least order 56 nonzero splits along last row 8
+n 9 Laurent terms 17875 least order 72 nonzero splits along last row 9
+normalized sign matrices 2 tested 2 permanent zero 1
+normalized sign matrices 3 tested 16 permanent zero 0
+normalized sign matrices 4 tested 512 permanent zero 168
+normalized ternary matrices 1 admissible 1 one nonzero per row 1 basis fractions 2
+normalized ternary matrices 2 admissible 14 one nonzero per row 2 basis fractions 70
+normalized ternary matrices 3 admissible 1954 one nonzero per row 6 basis fractions 28000
