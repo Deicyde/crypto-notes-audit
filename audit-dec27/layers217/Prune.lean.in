@@ -1,0 +1,65 @@
+/-- Physical gates with a wire into the chosen output gate. -/
+def incoming (C : Circuit ι Unit) (g : Fin C.size) : Prop :=
+  ∃ j, C.out () = .gate j ∧ ∃ a, C.arg j a = .gate g
+
+open Classical in
+noncomputable def pruned (C : Circuit ι Unit) (g : Fin C.size) (x : Vertex ι) : Bool :=
+  if incoming C g then firstLayer C g x else false
+
+theorem no_output_entry {g : Fin C.size} (e : C.out () = .gate g) : ¬incoming C g := by
+  rintro ⟨j,observed,a,link⟩
+  rw [e] at observed
+  cases observed
+  have := C.acyclic g a g link
+  omega
+
+theorem bottom (depth : C.DepthAtMost 2) {g : Fin C.size} (h : incoming C g)
+    (b : Fin (C.gate g).arity) (i : Fin C.size) : C.arg g b ≠ .gate i := by
+  obtain ⟨j,_,a,read⟩ := h
+  obtain ⟨level,below⟩ := depth
+  intro older
+  have := below j a g read
+  have := below g b i older
+  omega
+
+/-- Reuse the exact upstream top function. The artificial output entry
+    and every other gate outside its predecessor set are now constant. -/
+theorem pruned_correct (depth : C.DepthAtMost 2) (x : Vertex ι) :
+    topLayer C (Sum.elim x fun g => pruned C g x) = C.eval x () := by
+  have read {v : Fin C.size → Bool} (w : Source ι C.size)
+      (h : ∀ g, w = .gate g → v g = C.value x g) : w.value x v = C.wire x w := by
+    cases w with
+    | input => rfl
+    | const => rfl
+    | gate => exact h _ rfl
+  rw [C.eval_eq]
+  refine read _ fun j selected => ?_
+  rw [C.value_eq]
+  refine congrArg _ (funext fun a => read _ fun g link => ?_)
+  have h : incoming C g := ⟨j,selected,a,link⟩
+  change pruned C g x = C.value x g
+  rw [pruned,ite_eq_left h,C.value_eq]
+  refine congrArg (C.gate g).fn (funext fun b => read _ fun i earlier => ?_)
+  exact (bottom depth h b i earlier).elim
+
+/-- Sensitivity after pruning implies both a real input wire and a
+    real wire from that gate into the output. -/
+theorem changed {g : Fin C.size} {i : ι} {x y : Vertex ι}
+    (same : ∀ j, j ≠ i → x j = y j) (different : pruned C g x ≠ pruned C g y) :
+    incoming C g ∧ ∃ b, C.arg g b = .input i := by
+  by_cases used : incoming C g
+  · refine ⟨used,Classical.byContradiction fun missing => different ?_⟩
+    rw [pruned,pruned,ite_eq_left used,ite_eq_left used]
+    refine congrArg (C.gate g).fn (funext fun b => ?_)
+    cases h : C.arg g b with
+    | input k => exact same k (fun eq => missing ⟨b,by rw [h,eq]⟩)
+    | const => rfl
+    | gate => rfl
+  · exact False.elim (different (by simp [pruned,used]))
+
+end HypercubeSlicing
+
+#print axioms HypercubeSlicing.no_output_entry
+#print axioms HypercubeSlicing.bottom
+#print axioms HypercubeSlicing.pruned_correct
+#print axioms HypercubeSlicing.changed

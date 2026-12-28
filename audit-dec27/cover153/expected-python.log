@@ -1,0 +1,8 @@
+v=2 families=512 width<=1, width=2, satisfiable=[368, 49, 95]
+J=1 bit=0 row sets=3 conditional pairs=2 max area=1
+J=1 bit=1 row sets=3 conditional pairs=2 max area=1
+J=2 bit=0 row sets=255 conditional pairs=32 max area=4
+J=2 bit=1 row sets=255 conditional pairs=32 max area=4
+v=5 balanced vertices=20 edges=30 allowed clauses=20
+v=7 balanced vertices=70 edges=140 allowed clauses=70
+v=9 balanced vertices=252 edges=630 allowed clauses=252

@@ -1,0 +1,8 @@
+n=4 sign distributions=15 weight triples=126 min bottom gates by missing bits=[2, 3, 4, 4, 4]
+n=5 sign distributions=21 weight triples=252 min bottom gates by missing bits=[2, 3, 4, 5, 5, 5]
+n=6 sign distributions=28 weight triples=462 min bottom gates by missing bits=[3, 4, 5, 6, 6, 6, 6]
+n=7 sign distributions=36 weight triples=792 min bottom gates by missing bits=[3, 4, 5, 6, 7, 7, 7, 7]
+n=8 sign distributions=45 weight triples=1287 min bottom gates by missing bits=[4, 5, 6, 7, 8, 8, 8, 8, 8]
+n=9 sign distributions=55 weight triples=2002 min bottom gates by missing bits=[4, 5, 6, 7, 8, 9, 9, 9, 9, 9]
+n=10 sign distributions=66 weight triples=3003 min bottom gates by missing bits=[5, 6, 7, 8, 9, 10, 10, 10, 10, 10, 10]
+n=4 monotone functions=168 nonempty derivative masks=100 signed triples=1353400 necessary-test survivors=42 survivors without a private endpoint=0
