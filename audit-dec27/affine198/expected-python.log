@@ -1,0 +1,5 @@
+pinned formula fragments checked: 12
+counterexample at c = 3*2^92, k = 2^9360: only dimension fails
+admissible long-output parameter checks: 420
+short-output bin ratios: 12 cases, all exactly 63/64
+coefficient rounding: True

@@ -4,6 +4,12 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [dimension and rounding checks for note 198](audit-dec27/affine198/README.md#reproduction-and-limits) include 14 Lean reports and 420 admissible cases. The cutoff concerns the proof conditions for the chosen parameters. The comparison to the real-valued bounds is by hand.
+
+The [chain equivalence check for note 194](audit-dec27/wall194/README.md#replay-and-limitations) includes 13 Lean reports on the algebraic implications and two examples. The passage from the source topology to those hypotheses is by hand.
+
+The [set calculus check for note 173](audit-dec27/clauses173/README.md#replay) uses the source defender interface for 15 Lean reports. Translating gate sets, mapping inputs and bounding the printed construction size are written arguments.
+
 The [endpoint comparison for note 163](audit-dec27/edge163/README.md#replay-and-limits) checks 17 Lean reports with the source machine and simulation predicates. It treats the general implication for arbitrary problems. It leaves the SAT endpoint open.
 
 The [table size check for note 160](audit-dec27/alternation160/README.md#reproduction-and-limits) has 13 Lean reports on the counts and padding inequalities. The connection to the printer, its running time and the bit upper bound are written arguments.
