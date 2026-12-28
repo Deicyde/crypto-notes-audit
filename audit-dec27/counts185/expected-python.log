@@ -1,0 +1,2 @@
+159 field powers from 4^3 through 4^161. All helpers and both integer event bounds verified.
+Ratios strictly interleave. Both threshold formulas match direct gadget counts at every tested scale.

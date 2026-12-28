@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [graph threshold check for note 185](audit-dec27/counts185/README.md#reproduction-and-limits) includes 16 Lean reports and exact counts at 159 field powers. The graph interpretation and probability bounds are written deductions for the concrete generators before the cubic conversion.
+
 The [masking comparison for note 172](audit-dec27/lifting172/README.md#replay-and-limits) has 33 Std reports and 21 reports under direct imports, with 19 in common. A separate calculation checks the mask wiring. The choice of gate occurrences, the generator property and the size estimates are related to the source in writing.
 
 The [shared table bound for note 184](audit-dec27/robust184/README.md#reproduction-and-limits) has 21 Lean reports, 110,592 coefficient checks and 669 incidence counts. The application of the source distance estimate and the verifier coupling are written arguments.
