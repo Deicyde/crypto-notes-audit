@@ -1,0 +1,13 @@
+m 3 paths [3, 4, 4] cut sizes [0, 7, 7, 7, 8, 14, 14, 15]
+endpoint orientations 9324 signed assignments 18648 maps 503496
+m 3 paths [1, 1, 6] cut sizes [0, 2, 7, 7, 7, 9, 14, 14]
+endpoint orientations 1764 signed assignments 3528 maps 95256
+m 5 paths [5, 6, 6] cut sizes [0, 11, 11, 11, 12, 22, 22, 23]
+endpoint orientations 1329900 signed assignments 2659800 maps 332475000
+m 9 paths [9, 10, 10] cut sizes [0, 19, 19, 19, 20, 38, 38, 39]
+endpoint orientations 54146944800 signed assignments 108293889600 maps 78946245518400
+m 15 paths [15, 16, 16] cut sizes [0, 31, 31, 31, 32, 62, 62, 63]
+endpoint orientations 728300473013119500 signed assignments 1456600946026239000 maps 4916028192838556625000
+Both dual layouts passed. All normalized maps tested at m=3.
+Cycle, leaf and isolate: m 5 normalized floor tests 660
+Cycle, leaf and isolate: m 9 normalized floor tests 46512

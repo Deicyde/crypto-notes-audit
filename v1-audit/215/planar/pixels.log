@@ -1,0 +1,9 @@
+mesh 1/256 pixels 570 root component 480 removed 90 components 5
+column ranges and sizes [(11, 12, 2), (21, 26, 8), (41, 54, 24), (81, 110, 56), (127, 256, 480)]
+mesh 1/1024 pixels 2512 root component 2302 removed 210 components 6
+column ranges and sizes [(11, 12, 2), (21, 26, 8), (41, 54, 24), (81, 110, 56), (161, 222, 120), (255, 1024, 2302)]
+mesh 1/4096 pixels 10437 root component 9979 removed 458 components 7
+column ranges and sizes [(11, 12, 2), (21, 26, 8), (41, 54, 24), (81, 110, 56), (161, 222, 120), (321, 446, 248), (511, 4096, 9979)]
+mesh 1/16384 pixels 42407 root component 41445 removed 962 components 8
+column ranges and sizes [(11, 12, 2), (21, 26, 8), (41, 54, 24), (81, 110, 56), (161, 222, 120), (321, 446, 248), (641, 894, 504), (1023, 16384, 41445)]
+Both enumerations agree point by point on all four grids.

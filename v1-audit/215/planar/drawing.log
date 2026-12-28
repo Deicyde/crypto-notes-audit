@@ -1,0 +1,9 @@
+Disjoint pairs 77 minimum certified gap 1/64
+t = 2 mesh 1/256 components 5 root component columns (127, 256)
+  All column intervals: [(11, 12), (21, 26), (41, 54), (81, 110), (127, 256)]
+t = 3 mesh 1/1024 components 6 root component columns (255, 1024)
+t = 4 mesh 1/4096 components 7 root component columns (511, 4096)
+t = 5 mesh 1/16384 components 8 root component columns (1023, 16384)
+t = 6 mesh 1/65536 components 9 root component columns (2047, 65536)
+t = 7 mesh 1/262144 components 10 root component columns (4095, 262144)
+t = 8 mesh 1/1048576 components 11 root component columns (8191, 1048576)

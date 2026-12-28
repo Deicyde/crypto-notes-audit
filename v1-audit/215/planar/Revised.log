@@ -1,0 +1,121 @@
+CircularFlows.planar_homomorphisms
+  CircularFlows.planar_duality
+  CircularFlows.exists_grid_minor
+  CircularFlows.exists_minor_of_links
+  CircularFlows.exists_pixels
+  CircularFlows.grid_hasDual
+  CircularFlows.gridDual_isDualOf
+  CircularFlows.Multigraph.HasDual.minor
+  CircularFlows.Multigraph.Minor.isTension_iff
+  CircularFlows.Multigraph.exists_flow_of_contract
+  CircularFlows.Multigraph.IsDualOf.isOddEdgeConnected
+  CircularFlows.Multigraph.IsFlow.even_card_cut
+  CircularFlows.isBipartite_of_even_cycles
+  CircularFlows.hasCircularFlow_of_odd_cuts
+  CircularFlows.Multigraph.exists_isDenseOn
+  CircularFlows.Multigraph.IsDenseOn.exists_isStrongOn
+  CircularFlows.Multigraph.IsStrongOn.hasCircularFlow
+  CircularFlows.Multigraph.exists_splitOff
+  CircularFlows.Multigraph.isReducible_of_degree
+  CircularFlows.Multigraph.PartitionInequalities.exists_boundary
+  CircularFlows.RankInequalities.attainsAll
+  CircularFlows.Multigraph.exists_rounding
+  CircularFlows.trim
+  CircularFlows.direct_flow
+  CircularFlows.round_scaled
+  CircularFlows.integer_tension
+  CircularFlows.labels_iff_flow
+  CircularFlows.labels_iff_cycle
+  CircularFlows.residue_step
+  CircularFlows.cycle_iff_flow
+CircularFlows.planar_duality
+  CircularFlows.exists_grid_minor
+  CircularFlows.exists_minor_of_links
+  CircularFlows.exists_pixels
+  CircularFlows.grid_hasDual
+  CircularFlows.gridDual_isDualOf
+  CircularFlows.Multigraph.HasDual.minor
+  CircularFlows.Multigraph.Minor.isTension_iff
+  CircularFlows.Multigraph.exists_flow_of_contract
+  CircularFlows.trim
+CircularFlows.flows_from_odd_cuts
+  CircularFlows.hasCircularFlow_of_odd_cuts
+  CircularFlows.Multigraph.exists_isDenseOn
+  CircularFlows.Multigraph.IsDenseOn.exists_isStrongOn
+  CircularFlows.Multigraph.IsStrongOn.hasCircularFlow
+  CircularFlows.Multigraph.exists_splitOff
+  CircularFlows.Multigraph.isReducible_of_degree
+  CircularFlows.Multigraph.PartitionInequalities.exists_boundary
+  CircularFlows.RankInequalities.attainsAll
+  CircularFlows.Multigraph.exists_rounding
+CircularFlows.planar_homomorphisms : CircularFlows.PlanarHomomorphisms
+CircularFlows.planar_duality {V : Type} {G : SimpleGraph V} [Fintype V] (planar : G.IsPlanar) :
+  ∃ E x H, H.IsSimple ∧ H.toSimpleGraph = G ∧ CircularFlows.Multigraph.HasDual H
+CircularFlows.flows_from_odd_cuts : CircularFlows.FlowsFromOddCuts
+CircularFlows.exists_grid_minor {V : Type} {G : SimpleGraph V} [Finite V] [Finite ↑G.edgeSet] (planar : G.IsPlanar) :
+  ∃ N H, (∀ (e : ↑G.edgeSet), H.ends e = ↑e) ∧ ∃ M, CircularFlows.Rooted M
+def CircularFlows.PlanarHomomorphisms : Prop :=
+∀ (V : Type) [Fintype V] (G : SimpleGraph V) (k : ℕ),
+  1 ≤ k → G.IsPlanar → CircularFlows.OddGirthAtLeast G (4 * k + 3) → Nonempty (G →g SimpleGraph.cycleGraph (2 * k + 1))
+'CircularFlows.planar_homomorphisms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.planar_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.flows_from_odd_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.exists_grid_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.exists_minor_of_links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.exists_pixels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.grid_hasDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.gridDual_isDualOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.HasDual.minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.Minor.isTension_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.exists_flow_of_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.IsDualOf.isOddEdgeConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.IsFlow.even_card_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.isBipartite_of_even_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.hasCircularFlow_of_odd_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.exists_isDenseOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.IsDenseOn.exists_isStrongOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.IsStrongOn.hasCircularFlow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.exists_splitOff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.isReducible_of_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.PartitionInequalities.exists_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CircularFlows.RankInequalities.attainsAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.exists_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.orientation_iff_circular' depends on axioms: [propext, Classical.choice, Quot.sound]
+CircularFlows.trim {V W E A : Type} {H : Multigraph V E} {Γ : Multigraph W A} (M : CircularFlows.Multigraph.Minor H Γ)
+  (roots : ∀ (v : V), M.root v ∈ M.branch v) : ∃ N, CircularFlows.Rooted N ∧ N.edge = M.edge ∧ N.root = M.root
+'CircularFlows.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+CircularFlows.direct_flow {F E : Type} [Fintype F] [Fintype E] {D : Multigraph F E} {k : ℕ} (pos : 1 ≤ k)
+  (large : CircularFlows.Multigraph.IsOddEdgeConnected D (4 * k + 3)) :
+  CircularFlows.Multigraph.HasCircularFlow D (2 + 1 / ↑k)
+'CircularFlows.direct_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+CircularFlows.round_scaled {E F : Type} [Fintype E] [Fintype F] {D : Multigraph F E} {p q : ℕ} (pos : 0 < q) {f : E → ℝ}
+  (flow : CircularFlows.Multigraph.IsFlow D f) (bounds : ∀ (e : E), 1 ≤ |f e| ∧ |f e| ≤ ↑p / ↑q - 1) :
+  ∃ g, CircularFlows.Multigraph.IsFlow D g ∧ ∀ (e : E), ↑q ≤ |g e| ∧ |g e| ≤ ↑p - ↑q ∧ 0 < f e * ↑(g e)
+'CircularFlows.round_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+CircularFlows.integer_tension {V E F : Type} [Fintype E] [Fintype F] {D : Multigraph F E} {H : Multigraph V E}
+  (dual : CircularFlows.Multigraph.IsDualOf D H) {g : E → ℤ} (flow : CircularFlows.Multigraph.IsFlow D g) :
+  ∃ z, ∀ (e : E), g e = z (H.tail e) - z (H.head e)
+'CircularFlows.integer_tension' depends on axioms: [propext, Classical.choice, Quot.sound]
+CircularFlows.labels_iff_flow {V E F : Type} [Fintype E] [Fintype F] {D : Multigraph F E} {H : Multigraph V E} {p q : ℕ}
+  (dual : CircularFlows.Multigraph.IsDualOf D H) (loopless : H.IsLoopless) (pos : 0 < q) (two : 2 * q ≤ p) :
+  CircularFlows.Labelled H.toSimpleGraph p q ↔ CircularFlows.Multigraph.HasCircularFlow D (↑p / ↑q)
+'CircularFlows.labels_iff_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+CircularFlows.labels_iff_cycle {V : Type} {G : SimpleGraph V} {k : ℕ} (pos : 1 ≤ k) :
+  CircularFlows.Labelled G (2 * k + 1) k ↔ Nonempty (G →g SimpleGraph.cycleGraph (2 * k + 1))
+'CircularFlows.labels_iff_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+CircularFlows.residue_step {k : ℕ} (pos : 1 ≤ k) {a b : Fin (2 * k + 1)} (h : ↑(a - b) = 1) :
+  have z := fun c => ↑↑(↑k * c);
+  ↑k ≤ |z a - z b| ∧ |z a - z b| ≤ ↑(2 * k + 1) - ↑k
+'CircularFlows.residue_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+CircularFlows.cycle_iff_flow {V E F : Type} [Fintype E] [Fintype F] {D : Multigraph F E} {H : Multigraph V E} {k : ℕ}
+  (dual : CircularFlows.Multigraph.IsDualOf D H) (loopless : H.IsLoopless) (pos : 1 ≤ k) :
+  Nonempty (H.toSimpleGraph →g SimpleGraph.cycleGraph (2 * k + 1)) ↔
+    CircularFlows.Multigraph.HasCircularFlow D (2 + 1 / ↑k)
+'CircularFlows.cycle_iff_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+CircularFlows.cycle_iff_orientation {V E F : Type} [Fintype E] [Fintype F] {D : Multigraph F E} {H : Multigraph V E}
+  {k : ℕ} (dual : CircularFlows.Multigraph.IsDualOf D H) (loopless : H.IsLoopless) (pos : 1 ≤ k) :
+  Nonempty (H.toSimpleGraph →g SimpleGraph.cycleGraph (2 * k + 1)) ↔
+    CircularFlows.Multigraph.HasModuloOrientation D (2 * k + 1)
+'CircularFlows.cycle_iff_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,82 @@
+CircularFlows.planar_homomorphisms
+  CircularFlows.planar_duality
+  CircularFlows.flows_from_odd_cuts
+  CircularFlows.exists_grid_minor
+  CircularFlows.exists_minor_of_links
+  CircularFlows.exists_pixels
+  CircularFlows.grid_hasDual
+  CircularFlows.gridDual_isDualOf
+  CircularFlows.Multigraph.HasDual.minor
+  CircularFlows.Multigraph.Minor.isTension_iff
+  CircularFlows.Multigraph.exists_flow_of_contract
+  CircularFlows.Multigraph.IsDualOf.isOddEdgeConnected
+  CircularFlows.Multigraph.IsFlow.even_card_cut
+  CircularFlows.isBipartite_of_even_cycles
+  CircularFlows.hasCircularFlow_of_odd_cuts
+  CircularFlows.Multigraph.exists_isDenseOn
+  CircularFlows.Multigraph.IsDenseOn.exists_isStrongOn
+  CircularFlows.Multigraph.IsStrongOn.hasCircularFlow
+  CircularFlows.Multigraph.exists_splitOff
+  CircularFlows.Multigraph.isReducible_of_degree
+  CircularFlows.Multigraph.PartitionInequalities.exists_boundary
+  CircularFlows.RankInequalities.attainsAll
+  CircularFlows.Multigraph.exists_rounding
+  CircularFlows.homomorphism_of_potential
+CircularFlows.planar_duality
+  CircularFlows.exists_grid_minor
+  CircularFlows.exists_minor_of_links
+  CircularFlows.exists_pixels
+  CircularFlows.grid_hasDual
+  CircularFlows.gridDual_isDualOf
+  CircularFlows.Multigraph.HasDual.minor
+  CircularFlows.Multigraph.Minor.isTension_iff
+  CircularFlows.Multigraph.exists_flow_of_contract
+CircularFlows.flows_from_odd_cuts
+  CircularFlows.hasCircularFlow_of_odd_cuts
+  CircularFlows.Multigraph.exists_isDenseOn
+  CircularFlows.Multigraph.IsDenseOn.exists_isStrongOn
+  CircularFlows.Multigraph.IsStrongOn.hasCircularFlow
+  CircularFlows.Multigraph.exists_splitOff
+  CircularFlows.Multigraph.isReducible_of_degree
+  CircularFlows.Multigraph.PartitionInequalities.exists_boundary
+  CircularFlows.RankInequalities.attainsAll
+  CircularFlows.Multigraph.exists_rounding
+CircularFlows.planar_homomorphisms : CircularFlows.PlanarHomomorphisms
+CircularFlows.planar_duality {V : Type} {G : SimpleGraph V} [Fintype V] (planar : G.IsPlanar) :
+  ∃ E x H, H.IsSimple ∧ H.toSimpleGraph = G ∧ CircularFlows.Multigraph.HasDual H
+CircularFlows.flows_from_odd_cuts : CircularFlows.FlowsFromOddCuts
+CircularFlows.exists_grid_minor {V : Type} {G : SimpleGraph V} [Finite V] [Finite ↑G.edgeSet] (planar : G.IsPlanar) :
+  ∃ N H, (∀ (e : ↑G.edgeSet), H.ends e = ↑e) ∧ Nonempty (CircularFlows.Multigraph.Minor H (CircularFlows.grid N))
+def CircularFlows.PlanarHomomorphisms : Prop :=
+∀ (V : Type) [Fintype V] (G : SimpleGraph V) (k : ℕ),
+  1 ≤ k → G.IsPlanar → CircularFlows.OddGirthAtLeast G (4 * k + 3) → Nonempty (G →g SimpleGraph.cycleGraph (2 * k + 1))
+'CircularFlows.planar_homomorphisms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.planar_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.flows_from_odd_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.exists_grid_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.exists_minor_of_links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.exists_pixels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.grid_hasDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.gridDual_isDualOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.HasDual.minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.Minor.isTension_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.exists_flow_of_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.IsDualOf.isOddEdgeConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.IsFlow.even_card_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.isBipartite_of_even_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.hasCircularFlow_of_odd_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.exists_isDenseOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.IsDenseOn.exists_isStrongOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.IsStrongOn.hasCircularFlow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.exists_splitOff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.isReducible_of_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.PartitionInequalities.exists_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CircularFlows.RankInequalities.attainsAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.Multigraph.exists_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularFlows.orientation_iff_circular' depends on axioms: [propext, Classical.choice, Quot.sound]
+CircularFlows.homomorphism_of_potential {V : Type} {G : SimpleGraph V} {k : ℕ} (pos : 1 ≤ k) (x : V → ℝ)
+  (differences : ∀ (u v : V), G.Adj u v → 1 ≤ |x u - x v| ∧ |x u - x v| ≤ 1 + 1 / ↑k) :
+  Nonempty (G →g SimpleGraph.cycleGraph (2 * k + 1))
+'CircularFlows.homomorphism_of_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
