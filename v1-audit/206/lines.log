@@ -1,0 +1,13 @@
+m=2 blocks=4 k=8 n=256 lines per target=128 paper scale=4 stronger scale=8
+m=3 blocks=4 k=12 n=6561 lines per target=2187 paper scale=4 stronger scale=8
+m=4 blocks=4 k=16 n=65536 lines per target=16384 paper scale=4 stronger scale=8
+m=6 blocks=2 k=12 n=1296 lines per target=216 paper scale=2 stronger scale=4
+h 0 best 8 of 8 over 4096 adaptive address trees
+h 1 best 60 of 64 over 4096 adaptive address trees
+h 2 best 196 of 224 over 4096 adaptive address trees
+h 3 best 364 of 448 over 4096 adaptive address trees
+h 4 best 420 of 560 over 4096 adaptive address trees
+h 5 best 308 of 448 over 4096 adaptive address trees
+h 6 best 140 of 224 over 4096 adaptive address trees
+h 7 best 36 of 64 over 4096 adaptive address trees
+h 8 best 4 of 8 over 4096 adaptive address trees

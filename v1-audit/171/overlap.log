@@ -1,0 +1,8 @@
+q1 support packings by size [1, 56, 1120, 10080, 42840, 84000, 70560, 22080, 840]
+q 1 orders 1 mean rows 7.999361, mean solutions 87.971911
+q 1 orders 6 mean rows 7.999893, mean solutions 87.965221
+q 2 orders 1 mean rows 48.619620, mean solutions 0.401825
+q 2 orders 6 mean rows 53.665106, mean solutions 0.200976
+q1 largest witness, exact second moment ratio 33603673194496/33232930569601
+q2 unsatisfiable witness, all assignments tested 256 seed 0
+conditional tail and degree slack checked at 12 endpoint sizes

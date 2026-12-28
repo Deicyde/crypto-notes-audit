@@ -1,0 +1,9 @@
+q=2 r=3 answers=10 erasures=26 failures=0,1 matching=2 scale boundary R=5000/121
+q=3 r=4 answers=35 erasures=99 failures=0,1 matching=2 scale boundary R=100000000/250563
+q=4 r=5 answers=126 erasures=382 failures=0,1 matching=2 scale boundary R=250000000000/148035889
+permutation partition: 35 events of 144 orders
+toggle matchings verified for 4 <= s <= 9, 1 <= c <= 3
+q=2 k=32 n=1431655764 r=357913941 c=3 C=64051195117946653
+q=3 k=48 n=46912496118444 r=11728124029611 c=2 C=268865080036457531260104614768410869964
+42 parameter checks at or beyond the theorem threshold
+105 checks of the arbitrary large radius construction

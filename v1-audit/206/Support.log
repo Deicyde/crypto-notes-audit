@@ -1,0 +1,3 @@
+'SupportCheck.exclusive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCheck.uniqueSurvivors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCheck.margins' depends on axioms: [propext, Classical.choice, Quot.sound]

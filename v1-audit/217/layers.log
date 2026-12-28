@@ -1,0 +1,8 @@
+5 bits: 7581 monotone functions, 28739571 unordered pairs including repeats, 1 surviving pair(s)
+n 4 real first layer 2 zero-substitution count 3 wires 14 ordered squares 48
+n 5 real first layer 2 zero-substitution count 3 wires 17 ordered squares 160
+n 6 real first layer 3 zero-substitution count 4 wires 27 ordered squares 480
+n 7 real first layer 3 zero-substitution count 4 wires 31 ordered squares 1344
+n 8 real first layer 4 zero-substitution count 5 wires 44 ordered squares 3584
+n 9 real first layer 4 zero-substitution count 5 wires 49 ordered squares 9216
+n 10 real first layer 5 zero-substitution count 6 wires 65 ordered squares 23040
