@@ -1,0 +1,3 @@
+p=2 d=6 facets=24 vertices=89 edges=312 levels=[1, 32, 32, 8, 16] diameter=5 labels_forced=16 max_per_basis=2 bases_per_middle=1 connected_labels=1279
+p=3 d=8 facets=32 vertices=337 edges=1560 levels=[1, 128, 128, 16, 64] diameter=5 labels_forced=64 max_per_basis=2 bases_per_middle=2 connected_labels=11215
+p=4 d=10 facets=40 vertices=1313 edges=7488 levels=[1, 512, 512, 32, 256] diameter=5 labels_forced=256 max_per_basis=2 bases_per_middle=4 connected_labels=99679

@@ -1,0 +1,4 @@
+m=4 d=6 facets=24 vertices=89 edges=312 levels=[1, 32, 32, 8, 16] shell_high_pairs=96 low_middle_pairs=0 labels_forced=16 max_per_basis=2 bases_per_middle=1 connected_labels=1279
+m=8 d=6 facets=40 vertices=337 edges=1232 levels=[1, 128, 128, 16, 64] shell_high_pairs=4480 low_middle_pairs=128 labels_forced=64 max_per_basis=2 bases_per_middle=2 connected_labels=4427
+m=12 d=6 facets=56 vertices=745 edges=2760 levels=[1, 288, 288, 24, 144] shell_high_pairs=28512 low_middle_pairs=1440 labels_forced=144 max_per_basis=2 bases_per_middle=3 connected_labels=9483
+m=16 d=6 facets=72 vertices=1313 edges=4896 levels=[1, 512, 512, 32, 256] shell_high_pairs=99840 low_middle_pairs=4608 labels_forced=256 max_per_basis=2 bases_per_middle=4 connected_labels=16459
