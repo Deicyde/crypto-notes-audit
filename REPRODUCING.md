@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [binary prime test for Note 141](audit-dec27/binary141/README.md#replay-and-scope) includes 20 Lean reports, 3,370 signed fixing tests and 3,018 conflicting pair targets. The arbitrary-level construction uses the source flow theorem and a written conditioning proof.
+
 The [witness transfer for Notes 184 and 185](audit-dec27/decode184/README.md#checks) has 24 Lean reports, including opposite CircuitSAT answers for two orderings of a three-gate graph. The full probability, graph and complexity arguments are written proofs.
 
 The [Note 216 probability comparison](audit-dec27/smooth216/README.md#reproduction-and-limits) has 17 Lean reports and independent checks of 4,356 covariances and 780,333 ordered pairs. The Gaussian comparison and bisection argument are written proofs.

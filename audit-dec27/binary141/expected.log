@@ -1,0 +1,20 @@
+'Binary141.read_pack' does not depend on any axioms
+'Binary141.encode' does not depend on any axioms
+'Binary141.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Binary141.portOp' does not depend on any axioms
+'Binary141.preserve' does not depend on any axioms
+'Binary141.affineInt' depends on axioms: [propext, Quot.sound]
+'Binary141.taylor' depends on axioms: [propext]
+'Binary141.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Binary141.subset' depends on axioms: [propext, Quot.sound]
+'Binary141.storedFull' depends on axioms: [propext, Quot.sound]
+'Binary141.same_iff' depends on axioms: [propext, Quot.sound]
+'Binary141.push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Binary141.legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Binary141.count_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Binary141.inherits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Binary141.transpose' depends on axioms: [propext]
+'Binary141.zeroSum' depends on axioms: [propext]
+'Binary141.row' depends on axioms: [propext, Quot.sound]
+'Binary141.column' depends on axioms: [propext, Quot.sound]
+'Binary141.pinned' depends on axioms: [propext]

@@ -1,0 +1,32 @@
+'Binary141.read_pack' does not depend on any axioms
+'Binary141.encode' does not depend on any axioms
+'Binary141.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Binary141.portOp' does not depend on any axioms
+'Binary141.preserve' does not depend on any axioms
+'Binary141.affineInt' depends on axioms: [propext, Quot.sound]
+'Binary141.taylor' depends on axioms: [propext]
+'Binary141.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Binary141.subset' depends on axioms: [propext, Quot.sound]
+'Binary141.storedFull' depends on axioms: [propext, Quot.sound]
+'Binary141.same_iff' depends on axioms: [propext, Quot.sound]
+'Binary141.push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Binary141.legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Binary141.count_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Binary141.inherits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Binary141.transpose' depends on axioms: [propext]
+'Binary141.zeroSum' depends on axioms: [propext]
+'Binary141.row' depends on axioms: [propext, Quot.sound]
+'Binary141.column' depends on axioms: [propext, Quot.sound]
+'Binary141.pinned' depends on axioms: [propext]
+p=2 | all five occurrence partitions, 11 legal triples after self-constraints
+p=2 | k=1, p^4 rows | 156 original and 16 pushed restriction identities, all counts preserved
+p=2 | k=2, 65 targets, denominator 4, 312 negative pair entries | k=3, 48 conflicting pair targets
+p=3 | all five occurrence partitions, 18 legal triples after self-constraints
+p=3 | k=1, p^4 rows | 156 original and 16 pushed restriction identities, all counts preserved
+p=3 | k=2, 199 targets, denominator 9, 3924 negative pair entries | k=3, 162 conflicting pair targets
+p=5 | all five occurrence partitions, 41 legal triples after self-constraints
+p=5 | k=1, p^4 rows | 156 original and 16 pushed restriction identities, all counts preserved
+p=5 | k=2, 851 targets, denominator 25, 71280 negative pair entries | k=3, 750 conflicting pair targets
+p=7 | all five occurrence partitions, 71 legal triples after self-constraints
+p=7 | k=1, p^4 rows | 156 original and 16 pushed restriction identities, all counts preserved
+p=7 | k=2, 2255 targets, denominator 49, 439404 negative pair entries | k=3, 2058 conflicting pair targets
