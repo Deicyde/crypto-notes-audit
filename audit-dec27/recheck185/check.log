@@ -1,0 +1,5 @@
+GF(4) vanishing: 3328 coefficient/scalar/partition cases
+GF(4) redistribution: 1024 pairs of two-entry functions and scalars
+Two-direction cube: all 16384 full hit patterns, zero shift distinguished
+Consistency padding: 6144 target/ordered-pair/coordinate cases
+All 65536 ordered two-word choices: best absolute oriented sum 16/24
