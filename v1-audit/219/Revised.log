@@ -1,0 +1,206 @@
+PolyhedronDiameter.short_paths
+  PolyhedronDiameter.IsPolyhedron.ediam_lt
+  PolyhedronDiameter.IsPolyhedron.exists_inequalities
+  PolyhedronDiameter.Inequalities.isLabeling
+  PolyhedronDiameter.Inequalities.exists_walk
+  PolyhedronDiameter.IsLabeling.ediam_lt
+  PolyhedronDiameter.IsComplex.mean_part_le
+  PolyhedronDiameter.IsComplex.container_full
+  PolyhedronDiameter.IsComplex.exists_fingerprint
+  PolyhedronDiameter.Z_le_of_containers
+  PolyhedronDiameter.IsComplex.smallInside_of_containers
+  PolyhedronDiameter.IsComplex.exists_dense
+  PolyhedronDiameter.IsComplex.exists_colors
+  PolyhedronDiameter.exists_large_overlap
+  PolyhedronDiameter.IsDense.three_quarters
+  PolyhedronDiameter.le_Φ_inter
+  PolyhedronDiameter.IsDense.share
+  PolyhedronDiameter.share_or_split
+  PolyhedronDiameter.AfterSteps.step
+  PolyhedronDiameter.IsComplex.exists_small_link
+  PolyhedronDiameter.AfterSteps.given_up_le
+  PolyhedronDiameter.AfterSteps.few_light
+  PolyhedronDiameter.AfterSteps.steps_le
+  PolyhedronDiameter.InRound.step
+  PolyhedronDiameter.InRound.steps_le
+  PolyhedronDiameter.exists_splitting_windows
+  PolyhedronDiameter.potential_moveDown
+  PolyhedronDiameter.Small.moveDown
+  PolyhedronDiameter.one_round
+  PolyhedronDiameter.many_rounds
+  PolyhedronDiameter.Parameters.admissible
+  PolyhedronDiameter.Parameters.cost_le
+  PolyhedronDiameter.Parameters.fraction_left
+  PolyhedronDiameter.long_minor
+  PolyhedronDiameter.recursion
+  PolyhedronDiameter.F_le_pow
+  PolyhedronDiameter.iterated_bound
+  PolyhedronDiameter.logarithmic_bound
+  PolyhedronDiameter.audit_split
+  PolyhedronDiameter.audit_delete
+  PolyhedronDiameter.audit_nest
+  PolyhedronDiameter.audit_increment
+  PolyhedronDiameter.IsComplex.audit_profile
+  PolyhedronDiameter.IsComplex.audit_marked
+  PolyhedronDiameter.audit_pair_step
+  PolyhedronDiameter.audit_harris
+  PolyhedronDiameter.absorb_twos
+  PolyhedronDiameter.IsPolyhedron.dim_le
+  PolyhedronDiameter.F_le_rpow
+PolyhedronDiameter.diameter_bound
+  PolyhedronDiameter.IsPolyhedron.ediam_lt
+  PolyhedronDiameter.IsPolyhedron.exists_inequalities
+  PolyhedronDiameter.Inequalities.isLabeling
+  PolyhedronDiameter.Inequalities.exists_walk
+  PolyhedronDiameter.IsLabeling.ediam_lt
+  PolyhedronDiameter.IsComplex.mean_part_le
+  PolyhedronDiameter.IsComplex.container_full
+  PolyhedronDiameter.IsComplex.exists_fingerprint
+  PolyhedronDiameter.Z_le_of_containers
+  PolyhedronDiameter.IsComplex.smallInside_of_containers
+  PolyhedronDiameter.IsComplex.exists_dense
+  PolyhedronDiameter.IsComplex.exists_colors
+  PolyhedronDiameter.exists_large_overlap
+  PolyhedronDiameter.IsDense.three_quarters
+  PolyhedronDiameter.le_Φ_inter
+  PolyhedronDiameter.IsDense.share
+  PolyhedronDiameter.share_or_split
+  PolyhedronDiameter.AfterSteps.step
+  PolyhedronDiameter.IsComplex.exists_small_link
+  PolyhedronDiameter.AfterSteps.given_up_le
+  PolyhedronDiameter.AfterSteps.few_light
+  PolyhedronDiameter.AfterSteps.steps_le
+  PolyhedronDiameter.InRound.step
+  PolyhedronDiameter.InRound.steps_le
+  PolyhedronDiameter.exists_splitting_windows
+  PolyhedronDiameter.potential_moveDown
+  PolyhedronDiameter.Small.moveDown
+  PolyhedronDiameter.one_round
+  PolyhedronDiameter.many_rounds
+  PolyhedronDiameter.Parameters.admissible
+  PolyhedronDiameter.Parameters.cost_le
+  PolyhedronDiameter.Parameters.fraction_left
+  PolyhedronDiameter.long_minor
+  PolyhedronDiameter.recursion
+  PolyhedronDiameter.F_le_pow
+  PolyhedronDiameter.iterated_bound
+  PolyhedronDiameter.logarithmic_bound
+  PolyhedronDiameter.audit_split
+  PolyhedronDiameter.audit_delete
+  PolyhedronDiameter.audit_nest
+  PolyhedronDiameter.audit_increment
+  PolyhedronDiameter.IsComplex.audit_profile
+  PolyhedronDiameter.IsComplex.audit_marked
+  PolyhedronDiameter.audit_pair_step
+  PolyhedronDiameter.audit_harris
+  PolyhedronDiameter.polyhedron_bound
+  PolyhedronDiameter.Δ_le_floor
+  PolyhedronDiameter.F_le_rpow
+  PolyhedronDiameter.length_bound
+PolyhedronDiameter.asymptotic_diameter_bound
+  PolyhedronDiameter.IsPolyhedron.ediam_lt
+  PolyhedronDiameter.IsPolyhedron.exists_inequalities
+  PolyhedronDiameter.Inequalities.isLabeling
+  PolyhedronDiameter.Inequalities.exists_walk
+  PolyhedronDiameter.IsLabeling.ediam_lt
+  PolyhedronDiameter.IsComplex.mean_part_le
+  PolyhedronDiameter.IsComplex.container_full
+  PolyhedronDiameter.IsComplex.exists_fingerprint
+  PolyhedronDiameter.Z_le_of_containers
+  PolyhedronDiameter.IsComplex.smallInside_of_containers
+  PolyhedronDiameter.IsComplex.exists_dense
+  PolyhedronDiameter.IsComplex.exists_colors
+  PolyhedronDiameter.exists_large_overlap
+  PolyhedronDiameter.IsDense.three_quarters
+  PolyhedronDiameter.le_Φ_inter
+  PolyhedronDiameter.IsDense.share
+  PolyhedronDiameter.share_or_split
+  PolyhedronDiameter.AfterSteps.step
+  PolyhedronDiameter.IsComplex.exists_small_link
+  PolyhedronDiameter.AfterSteps.given_up_le
+  PolyhedronDiameter.AfterSteps.few_light
+  PolyhedronDiameter.AfterSteps.steps_le
+  PolyhedronDiameter.InRound.step
+  PolyhedronDiameter.InRound.steps_le
+  PolyhedronDiameter.exists_splitting_windows
+  PolyhedronDiameter.potential_moveDown
+  PolyhedronDiameter.Small.moveDown
+  PolyhedronDiameter.one_round
+  PolyhedronDiameter.many_rounds
+  PolyhedronDiameter.Parameters.admissible
+  PolyhedronDiameter.Parameters.cost_le
+  PolyhedronDiameter.Parameters.fraction_left
+  PolyhedronDiameter.long_minor
+  PolyhedronDiameter.recursion
+  PolyhedronDiameter.F_le_pow
+  PolyhedronDiameter.iterated_bound
+  PolyhedronDiameter.logarithmic_bound
+  PolyhedronDiameter.audit_split
+  PolyhedronDiameter.audit_delete
+  PolyhedronDiameter.audit_nest
+  PolyhedronDiameter.audit_increment
+  PolyhedronDiameter.IsComplex.audit_profile
+  PolyhedronDiameter.IsComplex.audit_marked
+  PolyhedronDiameter.audit_pair_step
+  PolyhedronDiameter.audit_harris
+  PolyhedronDiameter.polyhedron_bound
+  PolyhedronDiameter.Δ_le_floor
+  PolyhedronDiameter.asymptotic_length_bound
+  PolyhedronDiameter.levels_le
+'PolyhedronDiameter.short_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.diameter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.asymptotic_diameter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsPolyhedron.ediam_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsPolyhedron.exists_inequalities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.Inequalities.isLabeling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.Inequalities.exists_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsLabeling.ediam_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsComplex.mean_part_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsComplex.container_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsComplex.exists_fingerprint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.Z_le_of_containers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsComplex.smallInside_of_containers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsComplex.exists_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsComplex.exists_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.exists_large_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsDense.three_quarters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.le_Φ_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsDense.share' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.share_or_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.AfterSteps.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsComplex.exists_small_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.AfterSteps.given_up_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.AfterSteps.few_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.AfterSteps.steps_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.InRound.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.InRound.steps_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.exists_splitting_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.potential_moveDown' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.Small.moveDown' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.one_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.many_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.Parameters.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.Parameters.cost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.Parameters.fraction_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.long_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.F_le_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.iterated_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.logarithmic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.audit_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.audit_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.audit_nest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.audit_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsComplex.audit_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsComplex.audit_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.audit_pair_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.audit_harris' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.audit_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.polyhedron_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.Δ_le_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.absorb_twos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsPolyhedron.dim_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.F_le_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.asymptotic_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.levels_le' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+reduced W 18 faces 867 encodings 5317 mass 757050442/1819125 envelope 504002215044491/139992980400
+reduced W 15 faces 238 encodings 1155 mass 1821370363/13825350 envelope 863753995724861/279985960800
+actual r 16 dimension bits 1489 layers bits 20961 blocks bits 1392 t/k > 1 - 3/2199023255552 no split
+actual r 32 dimension bits 6049 layers bits 73601 blocks bits 5856 t/k > 1 - 3/18889465931478580854784 no split
+actual r 64 dimension bits 24385 layers bits 272001 blocks bits 24000 t/k > 1 - 3/696898287454081973172991196020261297061888 no split

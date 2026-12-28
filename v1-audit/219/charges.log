@@ -1,0 +1,6 @@
+r=3, 2^105 < q < 2^107, length M has 2648 bits
+rank d, full support, block fraction 1/72 three strict left choices
+exceptions needed strictly above 80/3 rho n, allowed 16 rho n
+every unchanged-weight loss < 8, required charge > 2^37
+singleton and reduced weights suffice, remaining supported data fit in exceptions
+three labels, 19 complexes, 1007 qualified cases, 126 with nonempty exclusions
