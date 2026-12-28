@@ -1,0 +1,9 @@
+coefficient 1000000 n/t at least 1 first t 16626509 first n 16626509 ceiling retries 0
+coefficient 1000000 n/t at least 3 first t 19030801 first n 57092403 ceiling retries 0
+coefficient 4096 n/t at least 1 first t 43774 first n 43774 ceiling retries 0
+coefficient 4096 n/t at least 3 first t 54094 first n 162282 ceiling retries 0
+coefficient 4096 n/t at least 17/8 first t 50771 first n 107889 ceiling retries 0
+n 1048576 original threshold impossible, reduced first t 70513
+n 1048576 t 131072 r 133857 3t <= n True
+n 1048576 t 393216 r 402350 3t <= n False
+n 1048576 t 493447 r 505112 3t <= n False

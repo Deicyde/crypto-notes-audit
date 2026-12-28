@@ -1,0 +1,13 @@
+affine 16 order 322560 index 64864800 minimum C when four points qualify 1037836768
+fixed points [(0, 125685), (1, 93184), (2, 93120), (4, 10360), (8, 210), (16, 1)] scores [1, 1, 1, 1, 2, 6]
+affine 32 order 319979520 index 822336494953469303808000000 minimum C when four points qualify 26314767838511017721855999936
+S6 same split errors 19/2 19/4 19/8 19/16 19/32 19/64 19/128
+S6 rotating splits errors 19/2 11/36 11/72 91/11664 91/23328 811/3779136 811/7558272
+seven factors, maximum n times error through 1000 is 45 at n=5
+six factors, n 6 floor(n times error) 1
+six factors, n 24 floor(n times error) 3
+six factors, n 96 floor(n times error) 7
+six factors, n 384 floor(n times error) 15
+six factors, n 1536 floor(n times error) 31
+six factors, n 6144 floor(n times error) 62
+six factors, n 24576 floor(n times error) 125

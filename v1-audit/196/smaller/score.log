@@ -1,0 +1,8 @@
+n = 8, t = 4, permutations 40320 signed support 1440
+F squared uniform, F* F = U + cP, P squared = P, J squared zero, J* J = J0
+c, alpha squared, delta: 3/14 7/9 1/252
+length 4 input and alternating pair score 2 7/6
+length 5 input and alternating pair score 169345/63504 5152968577/4032758016
+Threshold instance 999999998999999998 1000000000
+Four-factor identity excess from P alone is between one and two.
+Six-factor excess from P alone times n is between three and four.

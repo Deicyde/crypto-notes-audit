@@ -1,0 +1,13 @@
+S 6 order 720 directed diameters 10 15 reduced first m with a2 <= 2 11
+A 6 order 360 directed diameters 10 11 reduced first m with a2 <= 2 8
+S 7 order 5040 directed diameters 15 21 reduced first m with a2 <= 2 17
+A 7 order 2520 directed diameters 15 16 reduced first m with a2 <= 2 13
+S 10 size 125 first m with a1 <= 2 126
+A 10 size 65 first m with a1 <= 2 66
+S 12 size 726 first m with a1 <= 2 1006
+A 12 size 366 first m with a1 <= 2 507
+S 16 size 40328 first m with a1 <= 2 93995
+A 16 size 20168 first m with a1 <= 2 47007
+S 20 size 3628810 first m with a1 <= 2 12824642
+A 20 size 1814410 first m with a1 <= 2 6412339
+n 68719476736 t < 226000000 log(size) > 389410368170

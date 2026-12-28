@@ -1,0 +1,343 @@
+GroupDiameter.diameter_bound
+  GroupDiameter.doubling_theorem
+  GroupDiameter.whole_group
+  GroupDiameter.WholeGroupFrom.words
+  GroupDiameter.WholeGroupFrom.words_of_large
+  GroupDiameter.WholeGroupFrom.words_of_mixes
+  GroupDiameter.WholeGroupFrom.uniform_pow
+  GroupDiameter.IsProductOfAtMost.card
+  GroupDiameter.IsProductOfAtMost.of_walk
+  GroupDiameter.UniformUpToSign.near_support
+  GroupDiameter.transitive_of_alternatingGroup_le
+  GroupDiameter.some_walk_mixes_few_points
+  GroupDiameter.mixes_pow_of_transitive
+  GroupDiameter.sum_pr_sq_le_two
+  GroupDiameter.sum_sq_afterStep_pow_le
+  GroupDiameter.edge_sq_le
+  GroupDiameter.sum_sq_le_of_edges
+  GroupDiameter.threshold_order
+  GroupDiameter.third_of_the_points
+  GroupDiameter.exists_doublings
+  GroupDiameter.exists_blocks
+  GroupDiameter.Mixes.doubling
+  GroupDiameter.collisions_mul_le_fixedTuples_sq
+  GroupDiameter.collisions_eq_fixedTuples
+  GroupDiameter.positiveDefinite_symmetrize
+  GroupDiameter.transform_symmetrize
+  GroupDiameter.holder
+  GroupDiameter.high_level
+  GroupDiameter.fixedTuples_eq_sum_levels
+  GroupDiameter.PositiveDefinite.levelTrace_sq_le
+  GroupDiameter.adding_entries
+  GroupDiameter.fixedTuples_sq_le_ex_twistedTrace_sq
+  GroupDiameter.twistedTrace_le_numCycles
+  GroupDiameter.trace_sq_le_ex_twisted_sq
+  GroupDiameter.third_to_whole_group
+  GroupDiameter.uniformUpToSign_remainder
+  GroupDiameter.strong_bound
+  GroupDiameter.sum_high_levels_le
+  GroupDiameter.sum_low_levels_le
+  GroupDiameter.weak_bound
+  GroupDiameter.adding_entries_repeatedly
+  GroupDiameter.PositiveDefinite.choose_mul_levelTrace_le
+  GroupDiameter.mul_choose_le_choose_sq
+  GroupDiameter.low_level
+  GroupDiameter.giving_entries_back
+  GroupDiameter.PositiveDefinite.doubling
+GroupDiameter.cayley_diameter_bound
+  GroupDiameter.diameter_bound
+  GroupDiameter.doubling_theorem
+  GroupDiameter.whole_group
+  GroupDiameter.WholeGroupFrom.words
+  GroupDiameter.WholeGroupFrom.words_of_large
+  GroupDiameter.WholeGroupFrom.words_of_mixes
+  GroupDiameter.WholeGroupFrom.uniform_pow
+  GroupDiameter.IsProductOfAtMost.card
+  GroupDiameter.IsProductOfAtMost.of_walk
+  GroupDiameter.UniformUpToSign.near_support
+  GroupDiameter.transitive_of_alternatingGroup_le
+  GroupDiameter.some_walk_mixes_few_points
+  GroupDiameter.mixes_pow_of_transitive
+  GroupDiameter.sum_pr_sq_le_two
+  GroupDiameter.sum_sq_afterStep_pow_le
+  GroupDiameter.edge_sq_le
+  GroupDiameter.sum_sq_le_of_edges
+  GroupDiameter.threshold_order
+  GroupDiameter.third_of_the_points
+  GroupDiameter.exists_doublings
+  GroupDiameter.exists_blocks
+  GroupDiameter.Mixes.doubling
+  GroupDiameter.collisions_mul_le_fixedTuples_sq
+  GroupDiameter.collisions_eq_fixedTuples
+  GroupDiameter.positiveDefinite_symmetrize
+  GroupDiameter.transform_symmetrize
+  GroupDiameter.holder
+  GroupDiameter.high_level
+  GroupDiameter.fixedTuples_eq_sum_levels
+  GroupDiameter.PositiveDefinite.levelTrace_sq_le
+  GroupDiameter.adding_entries
+  GroupDiameter.fixedTuples_sq_le_ex_twistedTrace_sq
+  GroupDiameter.twistedTrace_le_numCycles
+  GroupDiameter.trace_sq_le_ex_twisted_sq
+  GroupDiameter.third_to_whole_group
+  GroupDiameter.uniformUpToSign_remainder
+  GroupDiameter.strong_bound
+  GroupDiameter.sum_high_levels_le
+  GroupDiameter.sum_low_levels_le
+  GroupDiameter.weak_bound
+  GroupDiameter.adding_entries_repeatedly
+  GroupDiameter.PositiveDefinite.choose_mul_levelTrace_le
+  GroupDiameter.mul_choose_le_choose_sq
+  GroupDiameter.low_level
+  GroupDiameter.giving_entries_back
+  GroupDiameter.PositiveDefinite.doubling
+GroupDiameter.doubling_theorem
+  GroupDiameter.collisions_mul_le_fixedTuples_sq
+  GroupDiameter.collisions_eq_fixedTuples
+  GroupDiameter.positiveDefinite_symmetrize
+  GroupDiameter.transform_symmetrize
+  GroupDiameter.holder
+  GroupDiameter.high_level
+  GroupDiameter.fixedTuples_eq_sum_levels
+  GroupDiameter.PositiveDefinite.levelTrace_sq_le
+  GroupDiameter.adding_entries
+  GroupDiameter.fixedTuples_sq_le_ex_twistedTrace_sq
+  GroupDiameter.twistedTrace_le_numCycles
+  GroupDiameter.trace_sq_le_ex_twisted_sq
+  GroupDiameter.PositiveDefinite.choose_mul_levelTrace_le
+  GroupDiameter.mul_choose_le_choose_sq
+  GroupDiameter.low_level
+  GroupDiameter.giving_entries_back
+  GroupDiameter.PositiveDefinite.doubling
+GroupDiameter.whole_group
+  GroupDiameter.doubling_theorem
+  GroupDiameter.third_of_the_points
+  GroupDiameter.exists_doublings
+  GroupDiameter.exists_blocks
+  GroupDiameter.Mixes.doubling
+  GroupDiameter.collisions_mul_le_fixedTuples_sq
+  GroupDiameter.collisions_eq_fixedTuples
+  GroupDiameter.positiveDefinite_symmetrize
+  GroupDiameter.transform_symmetrize
+  GroupDiameter.holder
+  GroupDiameter.high_level
+  GroupDiameter.fixedTuples_eq_sum_levels
+  GroupDiameter.PositiveDefinite.levelTrace_sq_le
+  GroupDiameter.adding_entries
+  GroupDiameter.fixedTuples_sq_le_ex_twistedTrace_sq
+  GroupDiameter.twistedTrace_le_numCycles
+  GroupDiameter.trace_sq_le_ex_twisted_sq
+  GroupDiameter.third_to_whole_group
+  GroupDiameter.uniformUpToSign_remainder
+  GroupDiameter.strong_bound
+  GroupDiameter.sum_high_levels_le
+  GroupDiameter.sum_low_levels_le
+  GroupDiameter.weak_bound
+  GroupDiameter.adding_entries_repeatedly
+  GroupDiameter.PositiveDefinite.choose_mul_levelTrace_le
+  GroupDiameter.mul_choose_le_choose_sq
+  GroupDiameter.low_level
+  GroupDiameter.giving_entries_back
+  GroupDiameter.PositiveDefinite.doubling
+GroupDiameter.diameter_from_mixing
+  GroupDiameter.doubling_theorem
+  GroupDiameter.whole_group
+  GroupDiameter.WholeGroupFrom.words_of_mixes
+  GroupDiameter.WholeGroupFrom.uniform_pow
+  GroupDiameter.IsProductOfAtMost.of_walk
+  GroupDiameter.UniformUpToSign.near_support
+  GroupDiameter.third_of_the_points
+  GroupDiameter.exists_doublings
+  GroupDiameter.exists_blocks
+  GroupDiameter.Mixes.doubling
+  GroupDiameter.collisions_mul_le_fixedTuples_sq
+  GroupDiameter.collisions_eq_fixedTuples
+  GroupDiameter.positiveDefinite_symmetrize
+  GroupDiameter.transform_symmetrize
+  GroupDiameter.holder
+  GroupDiameter.high_level
+  GroupDiameter.fixedTuples_eq_sum_levels
+  GroupDiameter.PositiveDefinite.levelTrace_sq_le
+  GroupDiameter.adding_entries
+  GroupDiameter.fixedTuples_sq_le_ex_twistedTrace_sq
+  GroupDiameter.twistedTrace_le_numCycles
+  GroupDiameter.trace_sq_le_ex_twisted_sq
+  GroupDiameter.third_to_whole_group
+  GroupDiameter.uniformUpToSign_remainder
+  GroupDiameter.strong_bound
+  GroupDiameter.sum_high_levels_le
+  GroupDiameter.sum_low_levels_le
+  GroupDiameter.weak_bound
+  GroupDiameter.adding_entries_repeatedly
+  GroupDiameter.PositiveDefinite.choose_mul_levelTrace_le
+  GroupDiameter.mul_choose_le_choose_sq
+  GroupDiameter.low_level
+  GroupDiameter.giving_entries_back
+  GroupDiameter.PositiveDefinite.doubling
+GroupDiameter.jordan_bound
+  GroupDiameter.doubling_theorem
+  GroupDiameter.whole_group
+  GroupDiameter.WholeGroupFrom.uniform_pow
+  GroupDiameter.IsProductOfAtMost.of_walk
+  GroupDiameter.UniformUpToSign.near_support
+  GroupDiameter.third_of_the_points
+  GroupDiameter.exists_doublings
+  GroupDiameter.exists_blocks
+  GroupDiameter.Mixes.doubling
+  GroupDiameter.collisions_mul_le_fixedTuples_sq
+  GroupDiameter.collisions_eq_fixedTuples
+  GroupDiameter.positiveDefinite_symmetrize
+  GroupDiameter.transform_symmetrize
+  GroupDiameter.holder
+  GroupDiameter.high_level
+  GroupDiameter.fixedTuples_eq_sum_levels
+  GroupDiameter.PositiveDefinite.levelTrace_sq_le
+  GroupDiameter.adding_entries
+  GroupDiameter.fixedTuples_sq_le_ex_twistedTrace_sq
+  GroupDiameter.twistedTrace_le_numCycles
+  GroupDiameter.trace_sq_le_ex_twisted_sq
+  GroupDiameter.third_to_whole_group
+  GroupDiameter.uniformUpToSign_remainder
+  GroupDiameter.strong_bound
+  GroupDiameter.sum_high_levels_le
+  GroupDiameter.sum_low_levels_le
+  GroupDiameter.weak_bound
+  GroupDiameter.adding_entries_repeatedly
+  GroupDiameter.PositiveDefinite.choose_mul_levelTrace_le
+  GroupDiameter.mul_choose_le_choose_sq
+  GroupDiameter.low_level
+  GroupDiameter.giving_entries_back
+  GroupDiameter.PositiveDefinite.doubling
+GroupDiameter.diameter_if_logarithmic_threshold
+  GroupDiameter.WholeGroupFrom.words
+  GroupDiameter.WholeGroupFrom.words_of_large
+  GroupDiameter.WholeGroupFrom.words_of_mixes
+  GroupDiameter.WholeGroupFrom.uniform_pow
+  GroupDiameter.IsProductOfAtMost.card
+  GroupDiameter.IsProductOfAtMost.of_walk
+  GroupDiameter.UniformUpToSign.near_support
+  GroupDiameter.transitive_of_alternatingGroup_le
+  GroupDiameter.some_walk_mixes_few_points
+  GroupDiameter.mixes_pow_of_transitive
+  GroupDiameter.sum_pr_sq_le_two
+  GroupDiameter.sum_sq_afterStep_pow_le
+  GroupDiameter.edge_sq_le
+  GroupDiameter.sum_sq_le_of_edges
+GroupDiameter.diameter_bound : GroupDiameter.DiameterBound
+GroupDiameter.cayley_diameter_bound : GroupDiameter.CayleyDiameterBound
+GroupDiameter.doubling_theorem : GroupDiameter.DoublingTheorem
+GroupDiameter.whole_group : GroupDiameter.WholeGroup
+GroupDiameter.diameter_from_mixing : GroupDiameter.DiameterFromMixing
+GroupDiameter.jordan_bound : GroupDiameter.JordanBound
+GroupDiameter.diameter_if_logarithmic_threshold : GroupDiameter.DiameterIfLogarithmicThreshold
+def GroupDiameter.DiameterBound : Prop :=
+∃ C,
+  ∀ n ≥ 3,
+    ∀ (G : Subgroup (Equiv.Perm (Fin n))),
+      G = ⊤ ∨ G = alternatingGroup (Fin n) →
+        ∀ (S : Set (Equiv.Perm (Fin n))),
+          Subgroup.closure S = G →
+            ∀ g ∈ G, GroupDiameter.IsProductOfAtMost (Real.exp (C * Real.log ↑n ^ 3 / Real.log (Real.log ↑n))) S g
+def GroupDiameter.CayleyDiameterBound : Prop :=
+∃ C,
+  ∀ n ≥ 3,
+    (∀ (S : Set (Equiv.Perm (Fin n))),
+        Subgroup.closure S = ⊤ →
+          (SimpleGraph.mulCayley S).ediam ≤ ↑⌊Real.exp (C * Real.log ↑n ^ 3 / Real.log (Real.log ↑n))⌋₊) ∧
+      ∀ (S : Set ↥(alternatingGroup (Fin n))),
+        Subgroup.closure S = ⊤ →
+          (SimpleGraph.mulCayley S).ediam ≤ ↑⌊Real.exp (C * Real.log ↑n ^ 3 / Real.log (Real.log ↑n))⌋₊
+structure GroupDiameter.PastThreshold (n t : ℕ) : Prop
+number of parameters: 2
+fields:
+  GroupDiameter.PastThreshold.two_le : 2 ≤ t
+  GroupDiameter.PastThreshold.le : t ≤ n
+  GroupDiameter.PastThreshold.log_sq_le : 10 ^ 6 * Real.log ↑n ^ 2 ≤ ↑t * Real.log ↑t
+constructor:
+  GroupDiameter.PastThreshold.mk {n t : ℕ} (two_le : 2 ≤ t) (le : t ≤ n)
+    (log_sq_le : 10 ^ 6 * Real.log ↑n ^ 2 ≤ ↑t * Real.log ↑t) : GroupDiameter.PastThreshold n t
+def GroupDiameter.DoublingTheorem : Prop :=
+∀ (n t : ℕ) (μ₁ μ₂ : Law (Equiv.Perm (Fin n))),
+  GroupDiameter.PastThreshold n t →
+    3 * t ≤ n →
+      GroupDiameter.Mixes μ₁ t →
+        GroupDiameter.Mixes μ₂ t → GroupDiameter.collisions (GroupDiameter.afterDoubling n t) (μ₁ * μ₂) ≤ 1 + 3 / ↑t
+def GroupDiameter.WholeGroup : Prop :=
+∃ C,
+  ∀ (n t : ℕ) (μs : List (Law (Equiv.Perm (Fin n)))),
+    GroupDiameter.PastThreshold n t →
+      (∀ μ ∈ μs, GroupDiameter.Mixes μ t) →
+        C * (Real.log ↑n / Real.log ↑t) ^ (30 * Real.log ↑n) ≤ ↑μs.length →
+          GroupDiameter.UniformUpToSign (C / ↑n) μs.prod
+def GroupDiameter.LogarithmicThreshold : Prop :=
+∃ C' C,
+  ∀ (n t : ℕ) (μs : List (Law (Equiv.Perm (Fin n)))),
+    2 ≤ t ∧ C' * Real.log ↑n ≤ ↑t →
+      (∀ μ ∈ μs, GroupDiameter.Mixes μ t) →
+        C * (Real.log ↑n / Real.log ↑t) ^ (30 * Real.log ↑n) ≤ ↑μs.length →
+          GroupDiameter.UniformUpToSign (C / ↑n) μs.prod
+'GroupDiameter.diameter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.cayley_diameter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.doubling_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.whole_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.diameter_from_mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.jordan_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.diameter_if_logarithmic_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.WholeGroupFrom.words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.WholeGroupFrom.words_of_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.WholeGroupFrom.words_of_mixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.WholeGroupFrom.uniform_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.IsProductOfAtMost.card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.IsProductOfAtMost.of_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.UniformUpToSign.near_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.transitive_of_alternatingGroup_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.some_walk_mixes_few_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.mixes_pow_of_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.sum_pr_sq_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.sum_sq_afterStep_pow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.edge_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.sum_sq_le_of_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.threshold_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.third_of_the_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.exists_doublings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.exists_blocks' depends on axioms: [propext, Quot.sound]
+'GroupDiameter.Mixes.doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.collisions_mul_le_fixedTuples_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.collisions_eq_fixedTuples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.positiveDefinite_symmetrize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.transform_symmetrize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.holder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.high_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.fixedTuples_eq_sum_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.PositiveDefinite.levelTrace_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.adding_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.fixedTuples_sq_le_ex_twistedTrace_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.twistedTrace_le_numCycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.trace_sq_le_ex_twisted_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.third_to_whole_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.uniformUpToSign_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.strong_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.sum_high_levels_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.sum_low_levels_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.weak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupDiameter.adding_entries_repeatedly' depends on axioms: [propext, Classical.choice, Quot.sound]
+GroupDiameter.PositiveDefinite.choose_mul_levelTrace_le {n k t : ℕ} {ν : Law (Equiv.Perm (Fin n))}
+  (hν : GroupDiameter.PositiveDefinite ν) (ht : 2 * t ≤ n) (mixes : GroupDiameter.fixedTuples t ν ≤ 2)
+  (hk : k ∈ Finset.Icc 1 n) : ↑(t.choose k) * GroupDiameter.levelTrace k ν ≤ 1
+'GroupDiameter.PositiveDefinite.choose_mul_levelTrace_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+GroupDiameter.mul_choose_le_choose_sq {t t' k : ℕ} (hk : 1 ≤ k) (hkt : 4 * k ≤ t) (ht' : 2 * t' ≤ 3 * t) :
+  t * t'.choose k ≤ 2 * t.choose k ^ 2
+'GroupDiameter.mul_choose_le_choose_sq' depends on axioms: [propext, Quot.sound]
+GroupDiameter.low_level {n k t t' : ℕ} {ν : Law (Equiv.Perm (Fin n))} (hν : GroupDiameter.PositiveDefinite ν)
+  (ht : 2 * t ≤ n) (mixes : GroupDiameter.fixedTuples t ν ≤ 2) (ht' : 2 * t' ≤ 3 * t) (hk : 1 ≤ k) (low : 4 * k ≤ t) :
+  ↑(t'.choose k) * GroupDiameter.levelTrace k (ν ^ 2) ≤ 2 / ↑t * (↑(t.choose k) * GroupDiameter.levelTrace k ν)
+'GroupDiameter.low_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+GroupDiameter.giving_entries_back {n j t t' : ℕ} {ν : Law (Equiv.Perm (Fin n))} (hν : GroupDiameter.PositiveDefinite ν)
+  (mixes : GroupDiameter.fixedTuples t ν ≤ 2) (ht : 1 ≤ t) (hj : 16 * j ≤ t) (hn : 2 * (t + j) ≤ n)
+  (ht' : 2 * t' ≤ 2 * t + j) :
+  GroupDiameter.fixedTuples t' (ν ^ 2) ≤ 1 + 2 / ↑t + Real.exp (-↑j / 9) * GroupDiameter.fixedTuples (t + j) (ν ^ 2)
+'GroupDiameter.giving_entries_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+GroupDiameter.PositiveDefinite.doubling {n t : ℕ} {ν : Law (Equiv.Perm (Fin n))} (hν : GroupDiameter.PositiveDefinite ν)
+  (h : GroupDiameter.PastThreshold n t) (third : 3 * t ≤ n) (mixes : GroupDiameter.fixedTuples t ν ≤ 2) :
+  GroupDiameter.fixedTuples (GroupDiameter.afterDoubling n t) (ν ^ 2) ≤ 1 + 3 / ↑t
+'GroupDiameter.PositiveDefinite.doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
