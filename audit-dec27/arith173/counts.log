@@ -1,0 +1,4 @@
+a=1 first typed lift, six clause counts: 11 5148 43560 4356 3630 55 total 56760
+ordering bound: 6758 bits, 2035 digits, 131115861494432581482497...858393843098050442146869
+arithmetic triples: 6769 bits, 2038 digits, 386529559685587250210403...545049453052703449020676
+Exact excess and strict lower bound verified for first lift at inputs 1 through 32.
