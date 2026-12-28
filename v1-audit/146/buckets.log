@@ -1,0 +1,7 @@
+Nine bits: 133564 correct before, 133554 after, 10 changed out of 262144
+q=421, width=2, a correct answer is lost at x=1, y=511
+1073152 prefix size, bucket count and cutoff triples
+N=2: all 2 partitions, 1 attaining equality
+N=4: all 15 partitions, 1 attaining equality
+N=8: all 4140 partitions, 1 attaining equality
+Integer margins: 4024 feasible and 72 infeasible sign tables, largest coefficient 5

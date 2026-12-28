@@ -1,0 +1,6 @@
+'FourSphere.Grushko.Rigid.rank_add_rank_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourSphere.rank_add_rank_le_rank_coprod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourSphere.isEmpty_coprod_mulEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit142.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit142.no_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit142.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]

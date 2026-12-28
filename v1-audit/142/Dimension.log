@@ -1,0 +1,7 @@
+'Audit142.generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit142.no_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit142.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit142.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit142.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit142.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit142.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

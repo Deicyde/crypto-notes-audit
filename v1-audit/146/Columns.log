@@ -1,0 +1,8 @@
+'Columns.quantize' depends on axioms: [propext, Quot.sound]
+'Columns.width' depends on axioms: [propext, Quot.sound]
+'Columns.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Columns.correlation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Columns.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Columns.length_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Columns.entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Columns.budgets' depends on axioms: [propext, Classical.choice, Quot.sound]
