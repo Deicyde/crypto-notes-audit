@@ -1,0 +1,68 @@
+def SatTimeSpace.IsThreeCNF : ProofSystems.CNF ℕ → Prop :=
+fun φ => (∀ C ∈ φ, List.length C = 3 ∧ (List.map Prod.fst C).Nodup) ∧ SatTimeSpace.numVariables φ ≤ List.length φ
+def SatTimeSpace.ThreeSAT : SatTimeSpace.Format → SatTimeSpace.Problem :=
+fun F x b => ∃ φ, SatTimeSpace.IsThreeCNF φ ∧ x = F.write φ ∧ (b = true ↔ φ.Satisfiable)
+def SatTimeSpace.xSAT : SatTimeSpace.Format → SatTimeSpace.Problem :=
+fun F x b =>
+  ∃ φ ψ,
+    SatTimeSpace.IsThreeCNF φ ∧
+      SatTimeSpace.IsThreeCNF ψ ∧
+        x = F.write φ ++ F.betweenFormulas ++ F.write ψ ∧ (b = true ↔ φ.Satisfiable) ∧ (b = false ↔ ψ.Satisfiable)
+def SatTimeSpace.Audit.printed : ℕ → ℕ → (ℕ → SatTimeSpace.Clause) → ProofSystems.CNF ℕ :=
+fun a m φ =>
+  List.map (fun k => SatTimeSpace.Audit.row a m (φ k)) (List.range m) ++ SatTimeSpace.Audit.checks a m true ++
+    SatTimeSpace.Audit.checks a m false
+def SatTimeSpace.Audit.first : ℕ → ℕ → ℕ :=
+fun B m =>
+  have Q := B ^ Nat.log B (6 * m);
+  if Q * B ≤ 13 * m then Q * B else Q
+SatTimeSpace.Audit.corrected {la : ℕ} {φ : ℕ → SatTimeSpace.Clause} {B : ℕ} (hB : 2 ≤ B)
+  (below : ∀ (i : ℕ), SatTimeSpace.Clause.Below la (φ i)) :
+  have m := 2 ^ la;
+  have ψ := SatTimeSpace.Audit.printed (SatTimeSpace.Audit.first B m - 1) m φ;
+  SatTimeSpace.IsThreeCNF ψ ∧
+    (ψ.Satisfiable ↔ SatTimeSpace.Satisfiable φ la) ∧ ∃ j, ∀ C ∈ ψ, ∀ l ∈ C, Nat.log B (l.1 + 1) = j
+SatTimeSpace.Audit.sameHeader {r s : List Bool} {φ ψ : ProofSystems.CNF ℕ}
+  (h : SatTimeSpace.dimacs.write φ ++ r = SatTimeSpace.dimacs.write ψ ++ s) :
+  SatTimeSpace.numVariables φ = SatTimeSpace.numVariables ψ ∧ List.length φ = List.length ψ
+SatTimeSpace.Audit.targets {la : ℕ} {F : Bool → ℕ → SatTimeSpace.Clause} {b : Bool} (a : ℕ)
+  (h : SatTimeSpace.PairInstance la F b) :
+  SatTimeSpace.SAT SatTimeSpace.dimacs (SatTimeSpace.Audit.output a la F true) b ∧
+    (SatTimeSpace.ThreeSAT SatTimeSpace.dimacs (SatTimeSpace.Audit.output a la F true) b ↔ a + 1 ≤ 13 * 2 ^ la) ∧
+      (SatTimeSpace.xSAT SatTimeSpace.dimacs
+          (SatTimeSpace.Audit.output a la F true ++ SatTimeSpace.Audit.output a la F false) b ↔
+        a + 1 ≤ 13 * 2 ^ la)
+SatTimeSpace.Audit.smallest (b : Bool) :
+  have F := SatTimeSpace.Audit.examplePair b;
+  SatTimeSpace.xSAT₀ (SatTimeSpace.Audit.source 1 F) b ∧
+    SatTimeSpace.SAT SatTimeSpace.dimacs (SatTimeSpace.Audit.output 99 1 F true) b ∧
+      (∀ (ans : Bool),
+          ¬SatTimeSpace.ThreeSAT SatTimeSpace.dimacs (SatTimeSpace.Audit.output 99 1 F true) ans ∧
+            ¬SatTimeSpace.xSAT SatTimeSpace.dimacs
+                (SatTimeSpace.Audit.output 99 1 F true ++ SatTimeSpace.Audit.output 99 1 F false) ans) ∧
+        SatTimeSpace.ThreeSAT SatTimeSpace.dimacs (SatTimeSpace.Audit.output 9 1 F true) b ∧
+          SatTimeSpace.xSAT SatTimeSpace.dimacs
+            (SatTimeSpace.Audit.output 9 1 F true ++ SatTimeSpace.Audit.output 9 1 F false) b
+'SatTimeSpace.DistinctVariables.isThreeCNF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SatTimeSpace.DistinctVariables.satisfiable_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SatTimeSpace.DistinctVariables.of_satisfiable' depends on axioms: [propext, Quot.sound]
+'SatTimeSpace.PairInstance.answer_iff' depends on axioms: [propext]
+'SatTimeSpace.satisfiable_listClauses' depends on axioms: [propext, Quot.sound]
+'SatTimeSpace.isFixedSize_listClauses' depends on axioms: [propext, Quot.sound]
+'SatTimeSpace.Audit.allRows' depends on axioms: [propext, Quot.sound]
+'SatTimeSpace.Audit.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SatTimeSpace.Audit.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SatTimeSpace.Audit.move' depends on axioms: [propext, Quot.sound]
+'SatTimeSpace.Audit.equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SatTimeSpace.Audit.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SatTimeSpace.Audit.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SatTimeSpace.Audit.decimal_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SatTimeSpace.Audit.field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SatTimeSpace.Audit.numeral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SatTimeSpace.Audit.sameHeader' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SatTimeSpace.Audit.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SatTimeSpace.Audit.promised' depends on axioms: [propext, Quot.sound]
+'SatTimeSpace.Audit.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SatTimeSpace.Audit.targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SatTimeSpace.Audit.nonempty' depends on axioms: [propext]
+'SatTimeSpace.Audit.smallest' depends on axioms: [propext, Classical.choice, Quot.sound]

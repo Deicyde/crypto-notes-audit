@@ -1,0 +1,11 @@
+m=2 exhaustive: 4096 sources, 4092 SAT, 4 UNSAT, 8192 assignments to 13 used names per output
+m=2: printed maximum 112, revised 22, clauses 38
+m=4: printed maximum 124, revised 34, clauses 76
+m=8: printed maximum 148, revised 148, clauses 152
+m=16: printed maximum 196, revised 196, clauses 304
+m=32: printed maximum 1192, revised 292, clauses 608
+m=64: printed maximum 1384, revised 484, clauses 1216
+m=128: printed maximum 1768, revised 1768, clauses 2432
+m=256: printed maximum 11536, revised 2536, clauses 4864
+m=512: printed maximum 13072, revised 4072, clauses 9728
+both pair orders, original and revised layouts: 2929544 bytes checked

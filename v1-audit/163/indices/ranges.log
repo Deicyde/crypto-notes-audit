@@ -1,0 +1,17 @@
+base 2: 0 failures, first lambdas []
+base 3: 1213 failures, first lambdas [1, 4, 7, 12, 15, 20]
+base 4: 2048 failures, first lambdas [2, 4, 6, 8, 10, 12]
+base 5: 2128 failures, first lambdas [3, 5, 7, 10, 12, 14]
+base 10: 2720 failures, first lambdas [1, 2, 5, 6, 8, 9]
+Direct scan and closed interval counts agree for bases 2..64, lambda 1..4096.
+Constructed all 504 small formulas for bases 2..64, lambda 1..8.
+decimal lambda 1: largest 112, clauses 38, fits False
+decimal lambda 2: largest 124, clauses 76, fits False
+decimal lambda 3: largest 148, clauses 152, fits True
+decimal lambda 4: largest 196, clauses 304, fits True
+decimal lambda 5: largest 1192, clauses 608, fits False
+decimal lambda 6: largest 1384, clauses 1216, fits False
+decimal lambda 7: largest 1768, clauses 2432, fits True
+decimal lambda 8: largest 11536, clauses 4864, fits False
+First three-size decimal group: (9, [24, 25, 26])
+Equality control: base 26, lambda 1, largest 38, clauses 38.
