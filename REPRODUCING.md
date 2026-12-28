@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [verifier repair in note 165](audit-dec27/repair165/README.md) checks 50 Lean reports. In that directory run `sh replay.sh /absolute/path/to/crypto-notes`. It builds the original WordRAM and compares the two generated definition files before checking the compiler and the equivalence for arbitrary source predicates. The connection to the real-valued ceiling is a written argument.
+
 The [missing-period comparison in note 181](audit-dec27/residues181/README.md#replay-and-scope) uses 20 Lean reports, the pinned example code and all 59,049 orbit-count profiles through period ten. The proof upgrade to exact residues is a written argument.
 
 The [matrix dimension selection in note 157](audit-dec27/orders157/README.md#replay-and-scope) checks 12 reports on availability, growth and interval coverage. Oracle scheduling and the asymptotic counts are written arguments.

@@ -164,7 +164,7 @@ The [Lean proof for finding 37](levels-and-shifts/Levels.md) recovers the paperâ
 
 ## Does note 165 need the omitted input checks?
 
-[Seven Lean modules](note-165/README.md) show exactly how much the minimum verifier width can change. Both versions of Theorem 1.3 hold with full access restored. The automaton lower bound holds even if the solver only has to handle valid inputs with no repeated transition keys. These are follow-ups to findings 16 and 19.
+[Seven Lean modules](note-165/README.md) show exactly how much the minimum verifier width can change. Both versions of Theorem 1.3 hold with full access restored. [A compiler now repairs every qualifying verifier](audit-dec27/repair165/README.md), including when the time budget is too small to copy the input. The automaton lower bound holds even if the solver only has to handle valid inputs with no repeated transition keys. These are follow-ups to findings 16 and 19.
 
 ## Five branching edges and one variable matrix entry
 
