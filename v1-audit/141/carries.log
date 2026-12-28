@@ -1,0 +1,8 @@
+K4 over Z/4: 4096 complete assignments, 0 solutions
+Initial partial solutions by scope size: 1 24 240 1088
+F2: 1353 of 1353 targets fixed, 56826 supported marginals
+F3: 1353 of 1353 targets fixed, 56826 supported marginals
+F5: 1353 of 1353 targets fixed, 56826 supported marginals
+F2 level 3: 1353 columns, marginal rank 850, rank with normalization row 851, feasible True
+F2 level 4: 2889 columns, marginal rank 2638, rank with normalization row 2638, feasible False
+Zero demands, F2 level 4: 64 solutions, 2889 targets, 2313 fixable, 2313 extendable, identical sets

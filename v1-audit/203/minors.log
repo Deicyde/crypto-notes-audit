@@ -1,0 +1,3 @@
+D=1 K=4 e=7 patterns=64 binary=4/128 field=127/128
+D=2 K=4 e=13 patterns=4096 binary=48/8192 field=8191/8192
+D=1 K=8 e=17 patterns=16384 binary=16/131072 field=131071/131072

@@ -1,0 +1,3 @@
+'Carries.high_sum' depends on axioms: [propext, Quot.sound]
+'Carries.table_sum' depends on axioms: [propext, Quot.sound]
+'Carries.impossible' depends on axioms: [propext, Quot.sound]

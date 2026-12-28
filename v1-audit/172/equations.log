@@ -1,0 +1,5 @@
+n=1, s=4, attainable=4/4, descriptions=10497600 vs 19154880, zero table=3624312 vs 6926070
+n=2, s=3, attainable=14/16, descriptions=388800 vs 419688, zero table=100464 vs 110940
+n=4, s=3, attainable=318/65536, descriptions=3048192 vs 3132036, zero table=525792 vs 551514
+wide identity: 32766 assignments
+OR equation: 320 tests

@@ -1,0 +1,3 @@
+'GateCost.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GateCost.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GateCost.value' depends on axioms: [propext, Classical.choice, Quot.sound]
