@@ -1,0 +1,5 @@
+'ArrowAudit.step' depends on axioms: [propext, Quot.sound]
+'ArrowAudit.signed' depends on axioms: [propext, Quot.sound]
+'ArrowAudit.gap' depends on axioms: [propext, Quot.sound]
+'ArrowAudit.eleven' depends on axioms: [propext, Quot.sound]
+'ArrowAudit.one' depends on axioms: [propext, Classical.choice, Quot.sound]

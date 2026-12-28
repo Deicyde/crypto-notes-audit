@@ -1,0 +1,3 @@
+'InfluenceProfiles.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfluenceProfiles.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfluenceProfiles.loss' depends on axioms: [propext, Classical.choice, Quot.sound]

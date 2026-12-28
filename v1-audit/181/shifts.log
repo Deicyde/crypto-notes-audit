@@ -1,0 +1,4 @@
+4320 positive a,b cases {'extra corner step': 142, 'no integral solution': 950, 'other conjugate pair': 3148, 'radius exceeds word bound': 80}
+100 forks, lags 1..7 and radii 0..29
+(2, 3, 0, 1) extra corner step
+(2, 3, 0, 11) radius exceeds word bound

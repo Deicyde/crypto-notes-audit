@@ -1,0 +1,5 @@
+q,h 2 4 nonempty sets 16383 strict 2186 translated degrees 1
+q,h 3 2 nonempty sets 7 strict 6 translated degrees 2
+q,h 3 3 nonempty sets 4095 strict 2400 translated degrees 2
+q,h 5 2 nonempty sets 31 strict 30 translated degrees 4
+gate sequences 362880 projected outputs 16 maximum rank 2, target rank 6

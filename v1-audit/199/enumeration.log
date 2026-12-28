@@ -1,0 +1,8 @@
+direct (2, 2, 2) masks 256 input/mask pairs 65536
+direct (3, 2, 2) masks 4096 input/mask pairs 16777216
+occupancies (2, 6, 4) profiles 70 budgets 7
+occupancies (3, 18, 8) profiles 85299 budgets 19
+occupancies (1, 4, 11) profiles 12 budgets 5
+occupancies (2, 16, 69) profiles 11898 budgets 17
+printed t=8, m=1511, N=256, k=1228: maximum > 1/4
+formal t=8, m=4096, k=1228: maximum < 1/30000
