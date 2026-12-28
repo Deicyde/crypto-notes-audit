@@ -1,0 +1,19 @@
+Weighted nonempty lower sets checked at cap 8 : 12869
+m = 1 cutoffs (5, 6) tight True cost per coordinate x 10^6 rounded down 4125000
+  weights 31/32,1/32 cost 33/8 atoms 7
+m = 2 cutoffs (6,) tight True cost per coordinate x 10^6 rounded down 5055431
+  weights 1 cost 13589/1344 atoms 48
+m = 3 cutoffs (6, 7) tight True cost per coordinate x 10^6 rounded down 5698621
+  dual multiplier 308971/2667 independent cutoffs 68951/4032 excess 325/64008
+  weights 65/192,127/192 cost 2918059/170688 atoms 490
+m = 4 cutoffs (6, 7) tight True cost per coordinate x 10^6 rounded down 6023907
+  weights 1/128,127/128 cost 1370945/56896 atoms 3773
+m = 5 cutoffs (7, 8) tight True cost per coordinate x 10^6 rounded down 6409846
+m = 8 cutoffs (7, 8) tight True cost per coordinate x 10^6 rounded down 7005975
+m = 16 cutoffs (8, 9) tight True cost per coordinate x 10^6 rounded down 7995956
+m = 64 cutoffs (10, 11) tight True cost per coordinate x 10^6 rounded down 9987412
+m = 1024 cutoffs (14, 15) tight True cost per coordinate x 10^6 rounded down 13984170
+m = 4294967296 cutoffs (36, 37) tight True cost per coordinate x 10^6 rounded down 35983886
+m = 2305843009213693952 cutoffs (65, 66) tight True cost per coordinate x 10^6 rounded down 64983886
+m = 4611686018427387904 cutoffs (67,) tight False cost per coordinate x 10^6 rounded down 65983886
+m = 340282366920938463463374607431768211456 cutoffs (134,) tight False cost per coordinate x 10^6 rounded down 131944702

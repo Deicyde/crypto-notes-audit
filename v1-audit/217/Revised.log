@@ -1,0 +1,294 @@
+HypercubeSlicing.vertex_on_few_sliced_edges
+  HypercubeSlicing.admissible_exponents_find_vertex
+  HypercubeSlicing.admissible_exponents_exist
+  HypercubeSlicing.admissible_coinTosses
+  HypercubeSlicing.expectedDegree_coinTosses_le
+  HypercubeSlicing.exists_vertex_of_missesVertices
+  HypercubeSlicing.Hyperplane.exists_off_vertices
+  HypercubeSlicing.sum_pr_sliced_le
+  HypercubeSlicing.pr_sliced_le
+  HypercubeSlicing.sum_Inf_le
+  HypercubeSlicing.degreeLE_P
+  HypercubeSlicing.P_eq_mul_quotient
+  HypercubeSlicing.eq_of_sub_e_eq
+  HypercubeSlicing.exists_prefers
+  HypercubeSlicing.eq_of_same_partner
+  HypercubeSlicing.no_collision
+  HypercubeSlicing.normSq_midpoint
+  HypercubeSlicing.cut_energy
+  HypercubeSlicing.slab_energy
+  HypercubeSlicing.endpoint_energy
+  HypercubeSlicing.lower_cost
+  HypercubeSlicing.combine_energy
+  HypercubeSlicing.draw_energy
+  HypercubeSlicing.charge_edges
+HypercubeSlicing.many_hyperplanes_needed
+  HypercubeSlicing.vertex_on_few_sliced_edges
+  HypercubeSlicing.admissible_exponents_find_vertex
+  HypercubeSlicing.admissible_exponents_exist
+  HypercubeSlicing.admissible_coinTosses
+  HypercubeSlicing.expectedDegree_coinTosses_le
+  HypercubeSlicing.exists_vertex_of_missesVertices
+  HypercubeSlicing.Hyperplane.exists_off_vertices
+  HypercubeSlicing.sum_pr_sliced_le
+  HypercubeSlicing.pr_sliced_le
+  HypercubeSlicing.sum_Inf_le
+  HypercubeSlicing.degreeLE_P
+  HypercubeSlicing.P_eq_mul_quotient
+  HypercubeSlicing.eq_of_sub_e_eq
+  HypercubeSlicing.exists_prefers
+  HypercubeSlicing.eq_of_same_partner
+  HypercubeSlicing.no_collision
+  HypercubeSlicing.normSq_midpoint
+  HypercubeSlicing.cut_energy
+  HypercubeSlicing.slab_energy
+  HypercubeSlicing.endpoint_energy
+  HypercubeSlicing.lower_cost
+  HypercubeSlicing.combine_energy
+  HypercubeSlicing.draw_energy
+  HypercubeSlicing.charge_edges
+HypercubeSlicing.vertex_on_few_affinely_sliced_edges
+  HypercubeSlicing.vertex_on_few_sliced_edges
+  HypercubeSlicing.admissible_exponents_find_vertex
+  HypercubeSlicing.admissible_exponents_exist
+  HypercubeSlicing.admissible_coinTosses
+  HypercubeSlicing.expectedDegree_coinTosses_le
+  HypercubeSlicing.exists_vertex_of_missesVertices
+  HypercubeSlicing.Hyperplane.exists_off_vertices
+  HypercubeSlicing.sum_pr_sliced_le
+  HypercubeSlicing.pr_sliced_le
+  HypercubeSlicing.sum_Inf_le
+  HypercubeSlicing.degreeLE_P
+  HypercubeSlicing.P_eq_mul_quotient
+  HypercubeSlicing.eq_of_sub_e_eq
+  HypercubeSlicing.exists_prefers
+  HypercubeSlicing.eq_of_same_partner
+  HypercubeSlicing.no_collision
+  HypercubeSlicing.normSq_midpoint
+  HypercubeSlicing.exists_isEquationOf
+  HypercubeSlicing.slices_iff_sOppSide
+  HypercubeSlicing.cut_energy
+  HypercubeSlicing.slab_energy
+  HypercubeSlicing.endpoint_energy
+  HypercubeSlicing.lower_cost
+  HypercubeSlicing.combine_energy
+  HypercubeSlicing.draw_energy
+  HypercubeSlicing.charge_edges
+HypercubeSlicing.many_affine_hyperplanes_needed
+  HypercubeSlicing.vertex_on_few_sliced_edges
+  HypercubeSlicing.many_hyperplanes_needed
+  HypercubeSlicing.admissible_exponents_find_vertex
+  HypercubeSlicing.admissible_exponents_exist
+  HypercubeSlicing.admissible_coinTosses
+  HypercubeSlicing.expectedDegree_coinTosses_le
+  HypercubeSlicing.exists_vertex_of_missesVertices
+  HypercubeSlicing.Hyperplane.exists_off_vertices
+  HypercubeSlicing.sum_pr_sliced_le
+  HypercubeSlicing.pr_sliced_le
+  HypercubeSlicing.sum_Inf_le
+  HypercubeSlicing.degreeLE_P
+  HypercubeSlicing.P_eq_mul_quotient
+  HypercubeSlicing.eq_of_sub_e_eq
+  HypercubeSlicing.exists_prefers
+  HypercubeSlicing.eq_of_same_partner
+  HypercubeSlicing.no_collision
+  HypercubeSlicing.normSq_midpoint
+  HypercubeSlicing.exists_isEquationOf
+  HypercubeSlicing.slices_iff_sOppSide
+  HypercubeSlicing.slicesEveryEdge_iff
+  HypercubeSlicing.cut_energy
+  HypercubeSlicing.slab_energy
+  HypercubeSlicing.endpoint_energy
+  HypercubeSlicing.lower_cost
+  HypercubeSlicing.combine_energy
+  HypercubeSlicing.draw_energy
+  HypercubeSlicing.charge_edges
+HypercubeSlicing.every_bit_feeds_many_gates
+  HypercubeSlicing.vertex_on_few_sliced_edges
+  HypercubeSlicing.many_hyperplanes_needed
+  HypercubeSlicing.admissible_exponents_find_vertex
+  HypercubeSlicing.admissible_exponents_exist
+  HypercubeSlicing.admissible_coinTosses
+  HypercubeSlicing.expectedDegree_coinTosses_le
+  HypercubeSlicing.exists_vertex_of_missesVertices
+  HypercubeSlicing.Hyperplane.exists_off_vertices
+  HypercubeSlicing.sum_pr_sliced_le
+  HypercubeSlicing.pr_sliced_le
+  HypercubeSlicing.sum_Inf_le
+  HypercubeSlicing.degreeLE_P
+  HypercubeSlicing.P_eq_mul_quotient
+  HypercubeSlicing.eq_of_sub_e_eq
+  HypercubeSlicing.exists_prefers
+  HypercubeSlicing.eq_of_same_partner
+  HypercubeSlicing.no_collision
+  HypercubeSlicing.normSq_midpoint
+  HypercubeSlicing.exists_square
+  HypercubeSlicing.exists_constant_edge
+  HypercubeSlicing.IsThreshold.diagonals
+  HypercubeSlicing.cut_energy
+  HypercubeSlicing.slab_energy
+  HypercubeSlicing.endpoint_energy
+  HypercubeSlicing.lower_cost
+  HypercubeSlicing.combine_energy
+  HypercubeSlicing.draw_energy
+  HypercubeSlicing.charge_edges
+HypercubeSlicing.parity_needs_many_gates_and_wires
+  HypercubeSlicing.vertex_on_few_sliced_edges
+  HypercubeSlicing.many_hyperplanes_needed
+  HypercubeSlicing.every_bit_feeds_many_gates
+  HypercubeSlicing.admissible_exponents_find_vertex
+  HypercubeSlicing.admissible_exponents_exist
+  HypercubeSlicing.admissible_coinTosses
+  HypercubeSlicing.expectedDegree_coinTosses_le
+  HypercubeSlicing.exists_vertex_of_missesVertices
+  HypercubeSlicing.Hyperplane.exists_off_vertices
+  HypercubeSlicing.sum_pr_sliced_le
+  HypercubeSlicing.pr_sliced_le
+  HypercubeSlicing.sum_Inf_le
+  HypercubeSlicing.degreeLE_P
+  HypercubeSlicing.P_eq_mul_quotient
+  HypercubeSlicing.eq_of_sub_e_eq
+  HypercubeSlicing.exists_prefers
+  HypercubeSlicing.eq_of_same_partner
+  HypercubeSlicing.no_collision
+  HypercubeSlicing.normSq_midpoint
+  HypercubeSlicing.exists_square
+  HypercubeSlicing.exists_constant_edge
+  HypercubeSlicing.IsThreshold.diagonals
+  HypercubeSlicing.exists_wire_of_dependsOnBit
+  HypercubeSlicing.topLayer_firstLayer
+  HypercubeSlicing.cut_energy
+  HypercubeSlicing.slab_energy
+  HypercubeSlicing.endpoint_energy
+  HypercubeSlicing.lower_cost
+  HypercubeSlicing.combine_energy
+  HypercubeSlicing.draw_energy
+  HypercubeSlicing.charge_edges
+HypercubeSlicing.admissible_exponents_find_vertex
+  HypercubeSlicing.exists_vertex_of_missesVertices
+  HypercubeSlicing.Hyperplane.exists_off_vertices
+  HypercubeSlicing.sum_pr_sliced_le
+  HypercubeSlicing.pr_sliced_le
+  HypercubeSlicing.sum_Inf_le
+  HypercubeSlicing.degreeLE_P
+  HypercubeSlicing.P_eq_mul_quotient
+  HypercubeSlicing.eq_of_sub_e_eq
+  HypercubeSlicing.exists_prefers
+  HypercubeSlicing.eq_of_same_partner
+  HypercubeSlicing.no_collision
+  HypercubeSlicing.normSq_midpoint
+  HypercubeSlicing.cut_energy
+  HypercubeSlicing.slab_energy
+  HypercubeSlicing.endpoint_energy
+  HypercubeSlicing.lower_cost
+  HypercubeSlicing.combine_energy
+  HypercubeSlicing.draw_energy
+  HypercubeSlicing.charge_edges
+HypercubeSlicing.admissible_exponents_are_large
+  HypercubeSlicing.eq_of_sub_e_eq
+  HypercubeSlicing.le_sum_pr_large_exponent
+  HypercubeSlicing.sum_pr_onlyZeroAt_le
+  HypercubeSlicing.pr_small_exponent_le
+  HypercubeSlicing.pr_le_of_partners
+HypercubeSlicing.vertex_on_few_sliced_edges : HypercubeSlicing.VertexOnFewSlicedEdgesImproved
+HypercubeSlicing.many_hyperplanes_needed : HypercubeSlicing.ManyHyperplanesNeededImproved
+HypercubeSlicing.vertex_on_few_affinely_sliced_edges : HypercubeSlicing.VertexOnFewAffinelySlicedEdgesImproved
+HypercubeSlicing.many_affine_hyperplanes_needed : HypercubeSlicing.ManyAffineHyperplanesNeededImproved
+HypercubeSlicing.every_bit_feeds_many_gates : HypercubeSlicing.EveryBitFeedsManyGatesImproved
+HypercubeSlicing.parity_needs_many_gates_and_wires : HypercubeSlicing.ParityNeedsManyGatesAndWiresImproved
+HypercubeSlicing.admissible_exponents_find_vertex : HypercubeSlicing.AdmissibleExponentsFindVertexImproved
+HypercubeSlicing.admissible_exponents_are_large : HypercubeSlicing.AdmissibleExponentsAreLarge
+HypercubeSlicing.pr_sliced_le {ι : Type} [Fintype ι] [DecidableEq ι] {m : ℕ} {ℓ : Fin m → HypercubeSlicing.Hyperplane ι}
+  {ν : Law (Fin m → ℕ)} (hℓ : HypercubeSlicing.MissesVertices ℓ) (hν : HypercubeSlicing.Admissible ν) (i : ι) :
+  ((HypercubeSlicing.experiment ℓ ν).pr fun x =>
+      match x with
+      | (k, x) => HypercubeSlicing.AllPositive k ∧ HypercubeSlicing.Sliced ℓ x i) ≤
+    5 / 2 * ν.ex fun k => HypercubeSlicing.Inf i (HypercubeSlicing.P ℓ k)
+HypercubeSlicing.sum_pr_sliced_le {ι : Type} [Fintype ι] [DecidableEq ι] {m : ℕ}
+  {ℓ : Fin m → HypercubeSlicing.Hyperplane ι} {ν : Law (Fin m → ℕ)} (hℓ : HypercubeSlicing.MissesVertices ℓ)
+  (hν : HypercubeSlicing.Admissible ν) :
+  (∑ i,
+      (HypercubeSlicing.experiment ℓ ν).pr fun x =>
+        match x with
+        | (k, x) => HypercubeSlicing.AllPositive k ∧ HypercubeSlicing.Sliced ℓ x i) ≤
+    10 * HypercubeSlicing.expectedDegree ν
+'HypercubeSlicing.vertex_on_few_sliced_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.many_hyperplanes_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.vertex_on_few_affinely_sliced_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.many_affine_hyperplanes_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.every_bit_feeds_many_gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.parity_needs_many_gates_and_wires' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.admissible_exponents_find_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.admissible_exponents_are_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.admissible_exponents_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.admissible_coinTosses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.expectedDegree_coinTosses_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.exists_vertex_of_missesVertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.Hyperplane.exists_off_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.sum_pr_sliced_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.pr_sliced_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.sum_Inf_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.degreeLE_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.P_eq_mul_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.eq_of_sub_e_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.exists_prefers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.eq_of_same_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.normSq_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.exists_isEquationOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.slices_iff_sOppSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.slicesEveryEdge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.exists_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.exists_constant_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.IsThreshold.diagonals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.every_bit_is_wired_to_many_gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.exists_wire_of_dependsOnBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.topLayer_firstLayer' depends on axioms: [propext, Quot.sound]
+'HypercubeSlicing.le_sum_pr_large_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.sum_pr_onlyZeroAt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.pr_small_exponent_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.pr_le_of_partners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.pr_changesSign_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HypercubeSlicing.VertexOnFewSlicedEdgesImproved : Prop :=
+∀ (n m : ℕ) (ℓ : Fin m → HypercubeSlicing.Hyperplane (Fin n)),
+  ∃ x, HypercubeSlicing.slicedEdgesAt ℓ x ≤ 11 * m * ⌈Real.logb 2 (64 * ↑m)⌉₊
+def HypercubeSlicing.ManyHyperplanesNeededImproved : Prop :=
+∀ (n m : ℕ) (ℓ : Fin m → HypercubeSlicing.Hyperplane (Fin n)),
+  3 ≤ n → HypercubeSlicing.SlicesEveryEdge ℓ → ↑n / (11 * ↑⌈Real.logb 2 ↑n⌉₊) ≤ ↑m
+def HypercubeSlicing.VertexOnFewAffinelySlicedEdgesImproved : Prop :=
+∀ (n m : ℕ) (H : Fin m → AffineSubspace ℝ (Fin n → ℝ)),
+  (∀ (g : Fin m), Module.finrank ℝ ↥(H g).direction + 1 = n) →
+    ∃ u,
+      Set.range u ⊆ {0, 1} ∧
+        {v | Set.range v ⊆ {0, 1} ∧ hammingDist u v = 1 ∧ ∃ g, (H g).SOppSide u v}.encard ≤
+          11 * ↑m * ↑⌈Real.logb 2 (64 * ↑m)⌉₊
+def HypercubeSlicing.ManyAffineHyperplanesNeededImproved : Prop :=
+∀ (n m : ℕ) (H : Fin m → AffineSubspace ℝ (Fin n → ℝ)),
+  3 ≤ n →
+    (∀ (g : Fin m), Module.finrank ℝ ↥(H g).direction = n - 1) →
+      (∀ (u v : Fin n → ℝ),
+          Set.range u ⊆ {0, 1} → Set.range v ⊆ {0, 1} → hammingDist u v = 1 → ∃ g, (H g).SOppSide u v) →
+        ↑n / (11 * ↑⌈Real.logb 2 ↑n⌉₊) ≤ ↑m
+def HypercubeSlicing.EveryBitFeedsManyGatesImproved : Prop :=
+∀ (n m : ℕ) (f : Fin m → HypercubeSlicing.Vertex (Fin n) → Bool) (top : HypercubeSlicing.Vertex (Fin n ⊕ Fin m) → Bool)
+  (negated : Bool),
+  4 ≤ n →
+    (∀ (g : Fin m), HypercubeSlicing.IsThreshold (f g)) →
+      HypercubeSlicing.IsThreshold top →
+        (∀ (x : Fin n → Bool), top (Sum.elim x fun g => f g x) = (negated ^^ Complexity.parityOf x)) →
+          ∀ (i : Fin n), (↑n - 1) / (22 * ↑⌈Real.logb 2 ↑n⌉₊) ≤ ↑{g | HypercubeSlicing.DependsOnBit (f g) i}.card
+def HypercubeSlicing.ParityNeedsManyGatesAndWiresImproved : Prop :=
+∀ (n : ℕ) (C : Complexity.Circuit (Fin n) Unit),
+  4 ≤ n →
+    HypercubeSlicing.IsDepthTwoParityCircuit C →
+      (↑n - 1) / (22 * ↑⌈Real.logb 2 ↑n⌉₊) ≤ ↑C.size ∧ ↑n * (↑n - 1) / (22 * ↑⌈Real.logb 2 ↑n⌉₊) ≤ ↑C.wires
+def HypercubeSlicing.AdmissibleExponentsFindVertexImproved : Prop :=
+∀ (n m : ℕ) (ℓ : Fin m → HypercubeSlicing.Hyperplane (Fin n)) (ν : Law (Fin m → ℕ)),
+  HypercubeSlicing.Admissible ν → ∃ x, ↑(HypercubeSlicing.slicedEdgesAt ℓ x) ≤ 11 * HypercubeSlicing.expectedDegree ν
+'HypercubeSlicing.cut_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.slab_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.endpoint_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.lower_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.combine_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.draw_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HypercubeSlicing.charge_edges' depends on axioms: [propext, Classical.choice, Quot.sound]

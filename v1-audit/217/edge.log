@@ -1,0 +1,7 @@
+H positive on the closed unit square: 7 boxes, depth 2
+G positive on the closed unit square: 25 boxes, depth 5
+Scalar lower test for the ratio: 15941/7782
+Noncutting maximizer: squared score 51010000/10201 source influence 0 partner influence 10000/5101
+Edge equality: squared score 4 source influence 0 partner influence 4
+Tangent test at ratio 933/250 with exact slack 121/1740936948242
+Tangent test at ratio 9330127/2500000 with exact slack 26853704641/17410253906068310389027409282

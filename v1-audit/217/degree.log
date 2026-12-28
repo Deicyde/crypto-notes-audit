@@ -1,0 +1,11 @@
+coordinate cuts [(1, 12)] vectors 729 mean 255/256 conditional 1
+odd cuts [(1, 11), (3, 1)] vectors 6561 mean 12884858165/4294967296 conditional 3
+mixed cuts [(1, 8), (2, 4)] vectors 6561 mean 12884880019/4294967296 conditional 3
+couplings 9826 with clipping 8368
+coordinate optimum with paper cap 84/85 support 705
+n 3 cap 8 best even cap 8 minimum 84/85
+n 5 cap 9 best even cap 8 minimum 1799/1088
+n 9 cap 10 best even cap 10 minimum 64701/21824
+n 17 cap 11 best even cap 10 minimum 122689/21824
+n 1024 cap 16 best even cap 16 minimum 7397208/21845
+checked all prefix minima for n=3 through 1024
