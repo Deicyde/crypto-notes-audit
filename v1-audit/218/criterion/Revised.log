@@ -1,0 +1,292 @@
+EssentialCovers.smallest_cover
+  EssentialCovers.characteristic_zero
+  EssentialCovers.isEssentialCover_pairing
+  EssentialCovers.card_pairing
+  EssentialCovers.IsEssentialCover.le_card
+  EssentialCovers.IsCover.crowded
+  EssentialCovers.IsCover.exists_crowded
+  EssentialCovers.staircase
+  EssentialCovers.IsCover.freeze
+  EssentialCovers.exists_unfrozen
+  List123.exists_refined_split
+  List123.exists_basis_kept_without
+  List123.exists_basis_kept
+  EssentialCovers.exists_survives_of_two_each
+  EssentialCovers.exists_multiple_matching
+  EssentialCovers.exists_permanent_submatrix_ne_zero
+  EssentialCovers.Survives.not_isCover
+  EssentialCovers.survives_iff_permanent
+  EssentialCovers.coeff_product
+  List123.splitting_theorem
+  List123.HasNonzeroDiagonal.splits
+  List123.exists_split_of_hall
+  EssentialCovers.Bridge.upgrade
+  EssentialCovers.Bridge.proper_count
+  EssentialCovers.Bridge.covers_splice
+  EssentialCovers.Bridge.splice_count
+  EssentialCovers.Bridge.sum_support
+  EssentialCovers.Bridge.weak_of_splitting
+EssentialCovers.characteristic_zero
+  EssentialCovers.isEssentialCover_pairing
+  EssentialCovers.card_pairing
+  EssentialCovers.IsEssentialCover.le_card
+  EssentialCovers.IsCover.crowded
+  EssentialCovers.IsCover.exists_crowded
+  EssentialCovers.staircase
+  EssentialCovers.IsCover.freeze
+  EssentialCovers.exists_unfrozen
+  List123.exists_refined_split
+  List123.exists_basis_kept_without
+  List123.exists_basis_kept
+  EssentialCovers.exists_survives_of_two_each
+  EssentialCovers.exists_multiple_matching
+  EssentialCovers.exists_permanent_submatrix_ne_zero
+  EssentialCovers.Survives.not_isCover
+  EssentialCovers.survives_iff_permanent
+  EssentialCovers.coeff_product
+  List123.splitting_theorem
+  List123.HasNonzeroDiagonal.splits
+  List123.exists_split_of_hall
+  EssentialCovers.Bridge.upgrade
+  EssentialCovers.Bridge.proper_count
+  EssentialCovers.Bridge.covers_splice
+  EssentialCovers.Bridge.splice_count
+  EssentialCovers.Bridge.sum_support
+  EssentialCovers.Bridge.weak_of_splitting
+EssentialCovers.smallest_arrangement
+  EssentialCovers.smallest_cover
+  EssentialCovers.characteristic_zero
+  EssentialCovers.isEssentialCover_pairing
+  EssentialCovers.card_pairing
+  EssentialCovers.exists_arrangement_iff
+  EssentialCovers.IsEssentialCover.le_card
+  EssentialCovers.IsCover.crowded
+  EssentialCovers.IsCover.exists_crowded
+  EssentialCovers.staircase
+  EssentialCovers.IsCover.freeze
+  EssentialCovers.exists_unfrozen
+  List123.exists_refined_split
+  List123.exists_basis_kept_without
+  List123.exists_basis_kept
+  EssentialCovers.exists_survives_of_two_each
+  EssentialCovers.exists_multiple_matching
+  EssentialCovers.exists_permanent_submatrix_ne_zero
+  EssentialCovers.Survives.not_isCover
+  EssentialCovers.survives_iff_permanent
+  EssentialCovers.coeff_product
+  List123.splitting_theorem
+  List123.HasNonzeroDiagonal.splits
+  List123.exists_split_of_hall
+  EssentialCovers.Bridge.upgrade
+  EssentialCovers.Bridge.proper_count
+  EssentialCovers.Bridge.covers_splice
+  EssentialCovers.Bridge.splice_count
+  EssentialCovers.Bridge.sum_support
+  EssentialCovers.Bridge.weak_of_splitting
+EssentialCovers.smallest_system
+  EssentialCovers.smallest_cover
+  EssentialCovers.characteristic_zero
+  EssentialCovers.isEssentialCover_pairing
+  EssentialCovers.card_pairing
+  EssentialCovers.exists_system_iff
+  EssentialCovers.IsEssentialCover.le_card
+  EssentialCovers.IsCover.crowded
+  EssentialCovers.IsCover.exists_crowded
+  EssentialCovers.staircase
+  EssentialCovers.IsCover.freeze
+  EssentialCovers.exists_unfrozen
+  List123.exists_refined_split
+  List123.exists_basis_kept_without
+  List123.exists_basis_kept
+  EssentialCovers.exists_survives_of_two_each
+  EssentialCovers.exists_multiple_matching
+  EssentialCovers.exists_permanent_submatrix_ne_zero
+  EssentialCovers.Survives.not_isCover
+  EssentialCovers.survives_iff_permanent
+  EssentialCovers.coeff_product
+  List123.splitting_theorem
+  List123.HasNonzeroDiagonal.splits
+  List123.exists_split_of_hall
+  EssentialCovers.Bridge.upgrade
+  EssentialCovers.Bridge.proper_count
+  EssentialCovers.Bridge.covers_splice
+  EssentialCovers.Bridge.splice_count
+  EssentialCovers.Bridge.sum_support
+  EssentialCovers.Bridge.weak_of_splitting
+EssentialCovers.cover_has_crowded_set
+  EssentialCovers.IsCover.exists_crowded
+  EssentialCovers.IsCover.freeze
+  List123.exists_refined_split
+  List123.exists_basis_kept_without
+  List123.exists_basis_kept
+  EssentialCovers.exists_survives_of_two_each
+  EssentialCovers.exists_multiple_matching
+  EssentialCovers.exists_permanent_submatrix_ne_zero
+  EssentialCovers.Survives.not_isCover
+  EssentialCovers.survives_iff_permanent
+  EssentialCovers.coeff_product
+  List123.splitting_theorem
+  List123.HasNonzeroDiagonal.splits
+  List123.exists_split_of_hall
+  EssentialCovers.Bridge.upgrade
+  EssentialCovers.Bridge.proper_count
+  EssentialCovers.Bridge.covers_splice
+  EssentialCovers.Bridge.splice_count
+  EssentialCovers.Bridge.sum_support
+  EssentialCovers.Bridge.weak_of_splitting
+EssentialCovers.irredundant_cover_is_crowded
+  EssentialCovers.IsCover.crowded
+  EssentialCovers.IsCover.exists_crowded
+  EssentialCovers.staircase
+  EssentialCovers.IsCover.freeze
+  EssentialCovers.exists_unfrozen
+  List123.exists_refined_split
+  List123.exists_basis_kept_without
+  List123.exists_basis_kept
+  EssentialCovers.exists_survives_of_two_each
+  EssentialCovers.exists_multiple_matching
+  EssentialCovers.exists_permanent_submatrix_ne_zero
+  EssentialCovers.Survives.not_isCover
+  EssentialCovers.survives_iff_permanent
+  EssentialCovers.coeff_product
+  List123.splitting_theorem
+  List123.HasNonzeroDiagonal.splits
+  List123.exists_split_of_hall
+  EssentialCovers.Bridge.upgrade
+  EssentialCovers.Bridge.proper_count
+  EssentialCovers.Bridge.covers_splice
+  EssentialCovers.Bridge.splice_count
+  EssentialCovers.Bridge.sum_support
+  EssentialCovers.Bridge.weak_of_splitting
+EssentialCovers.nondegenerate_cover
+  EssentialCovers.IsCover.exists_crowded
+  EssentialCovers.staircase
+  EssentialCovers.IsCover.freeze
+  EssentialCovers.IsCover.image_freeze
+  EssentialCovers.exists_unfrozen
+  EssentialCovers.le_card_of_nondegenerate
+  List123.exists_refined_split
+  List123.exists_basis_kept_without
+  List123.exists_basis_kept
+  EssentialCovers.exists_survives_of_two_each
+  EssentialCovers.exists_multiple_matching
+  EssentialCovers.exists_permanent_submatrix_ne_zero
+  EssentialCovers.Survives.not_isCover
+  EssentialCovers.survives_iff_permanent
+  EssentialCovers.coeff_product
+  List123.splitting_theorem
+  List123.HasNonzeroDiagonal.splits
+  List123.exists_split_of_hall
+  EssentialCovers.Bridge.upgrade
+  EssentialCovers.Bridge.proper_count
+  EssentialCovers.Bridge.covers_splice
+  EssentialCovers.Bridge.splice_count
+  EssentialCovers.Bridge.sum_support
+  EssentialCovers.Bridge.weak_of_splitting
+EssentialCovers.smallest_cover : EssentialCovers.SmallestCover
+EssentialCovers.characteristic_zero : EssentialCovers.CharacteristicZero
+EssentialCovers.smallest_arrangement : EssentialCovers.SmallestArrangement
+EssentialCovers.smallest_system : EssentialCovers.SmallestSystem
+EssentialCovers.cover_has_crowded_set : EssentialCovers.CoverHasCrowdedSet
+EssentialCovers.irredundant_cover_is_crowded : EssentialCovers.IrredundantCoverIsCrowded
+EssentialCovers.nondegenerate_cover : EssentialCovers.NondegenerateCover
+def EssentialCovers.SmallestCover : Prop :=
+∀ n ≥ 1, IsLeast {m | ∃ C, EssentialCovers.IsEssentialCover C ∧ #C = m} (⌈↑n / 2⌉₊ + 1)
+def EssentialCovers.CharacteristicZero : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K],
+  ∀ n ≥ 1, IsLeast {m | ∃ C, EssentialCovers.IsEssentialCover C ∧ #C = m} (⌈↑n / 2⌉₊ + 1)
+def EssentialCovers.SmallestArrangement : Prop :=
+∀ n ≥ 1, IsLeast {m | ∃ 𝓗, EssentialCovers.IsEssentialArrangement 𝓗 ∧ #𝓗 = m} (⌈↑n / 2⌉₊ + 1)
+def EssentialCovers.SmallestSystem : Prop :=
+∀ n ≥ 1,
+  IsLeast
+    {m |
+      ∃ a b,
+        (∀ y ∈ EssentialCovers.cube ℝ n, ∃ j, a j ⬝ᵥ y = b j) ∧
+          (∀ (j : Fin m), ∃ y ∈ EssentialCovers.cube ℝ n, ∀ (l : Fin m), a l ⬝ᵥ y = b l ↔ l = j) ∧
+            ∀ (i : Fin n), ∃ j, a j i ≠ 0}
+    (⌈↑n / 2⌉₊ + 1)
+def EssentialCovers.CoverHasCrowdedSet : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K] (n : ℕ) (C : Finset (EssentialCovers.Equation K n)),
+  EssentialCovers.IsCover C → ∃ J ⊆ C, J.Nonempty ∧ EssentialCovers.Crowded J
+def EssentialCovers.IrredundantCoverIsCrowded : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K] (n : ℕ) (C : Finset (EssentialCovers.Equation K n)),
+  EssentialCovers.IsCover C → (∀ D ⊂ C, ¬EssentialCovers.IsCover D) → EssentialCovers.Crowded C
+def EssentialCovers.NondegenerateCover : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K],
+  ∀ n ≥ 1,
+    ∀ (C : Finset (EssentialCovers.Equation K n)),
+      (∀ y ∈ EssentialCovers.cube K n, ∀ (i : Fin n), ∃ e ∈ C, e.Holds y ∧ e.coeff i ≠ 0) → ⌈↑n / 2⌉₊ + 1 ≤ #C
+def EssentialCovers.Crowded.{u_1} : {K : Type u_1} →
+  [Field K] → {n : ℕ} → Finset (EssentialCovers.Equation K n) → Prop :=
+fun {K} [Field K] {n} J => #(EssentialCovers.involved J) + 2 ≤ 2 * #J
+'EssentialCovers.smallest_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.characteristic_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.smallest_arrangement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.smallest_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.cover_has_crowded_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.irredundant_cover_is_crowded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.nondegenerate_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.isEssentialCover_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.card_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.exists_arrangement_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.exists_system_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.IsEssentialCover.le_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.IsCover.crowded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.IsCover.exists_crowded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.staircase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.IsCover.freeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.IsCover.image_freeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.exists_unfrozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.le_card_of_nondegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'List123.exists_refined_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'List123.exists_basis_kept_without' depends on axioms: [propext, Classical.choice, Quot.sound]
+'List123.exists_basis_kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.exists_survives_of_two_each' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.exists_multiple_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.exists_permanent_submatrix_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.Survives.not_isCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.survives_iff_permanent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.coeff_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'List123.splitting_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'List123.HasNonzeroDiagonal.splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'List123.exists_split_of_hall' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EssentialCovers.Bridge.Weak : (K : Type) → [Field K] → ℕ → Prop :=
+fun K [Field K] n =>
+  ∀ (U : Finset (EssentialCovers.Equation K n)),
+    (∀ J ⊆ U, 2 * #J ≤ #(EssentialCovers.involved J)) → ¬EssentialCovers.IsCover U
+EssentialCovers.Bridge.upgrade {K : Type} [Field K] {n : ℕ} {C : Finset (EssentialCovers.Equation K n)}
+  (weak : EssentialCovers.Bridge.Weak K n) (twice : EssentialCovers.Bridge.Weak K (n + n))
+  (cover : EssentialCovers.IsCover C) : ∃ J ⊆ C, EssentialCovers.Crowded J
+'EssentialCovers.Bridge.upgrade' depends on axioms: [propext, Classical.choice, Quot.sound]
+EssentialCovers.Bridge.proper_count {K : Type} [Field K] {n : ℕ} {C : Finset (EssentialCovers.Equation K n)}
+  (weak : EssentialCovers.Bridge.Weak K n) (h : EssentialCovers.IsCover C) (min : ∀ D ⊂ C, ¬EssentialCovers.IsCover D)
+  (room : ∀ J ⊆ C, 2 * #J ≤ #(EssentialCovers.involved J) + 1) (D : Finset (EssentialCovers.Equation K n))
+  (hd : D ⊂ C) : 2 * #D ≤ #(EssentialCovers.involved D)
+'EssentialCovers.Bridge.proper_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+EssentialCovers.Bridge.covers_splice {K : Type} [Field K] {n : ℕ} {C : Finset (EssentialCovers.Equation K n)}
+  {e : EssentialCovers.Equation K n} (h : EssentialCovers.IsCover C) :
+  EssentialCovers.IsCover (EssentialCovers.Bridge.splice C e)
+'EssentialCovers.Bridge.covers_splice' depends on axioms: [propext, Classical.choice, Quot.sound]
+EssentialCovers.Bridge.splice_count {K : Type} [Field K] {n : ℕ} {C : Finset (EssentialCovers.Equation K n)}
+  {e : EssentialCovers.Equation K n} (he : e ∈ C) (all : 2 * #C ≤ #(EssentialCovers.involved C) + 1)
+  (proper : ∀ U ⊂ C, 2 * #U ≤ #(EssentialCovers.involved U)) (J : Finset (EssentialCovers.Equation K (n + n))) :
+  J ⊆ EssentialCovers.Bridge.splice C e → 2 * #J ≤ #(EssentialCovers.involved J)
+'EssentialCovers.Bridge.splice_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+EssentialCovers.Bridge.sum_support {K : Type} [Field K] {n : ℕ} {L R : Finset (EssentialCovers.Equation K n)}
+  {J : Finset (EssentialCovers.Equation K (n + n))}
+  (hl : ∀ q ∈ L, EssentialCovers.Bridge.west q ∈ J ∨ EssentialCovers.Bridge.both q ∈ J)
+  (hr : ∀ q ∈ R, EssentialCovers.Bridge.east q ∈ J ∨ EssentialCovers.Bridge.both q ∈ J) :
+  #(EssentialCovers.involved L) + #(EssentialCovers.involved R) ≤ #(EssentialCovers.involved J)
+'EssentialCovers.Bridge.sum_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+EssentialCovers.Bridge.weak_of_splitting {K : Type} [Field K] [CharZero K] {n : ℕ} : EssentialCovers.Bridge.Weak K n
+'EssentialCovers.Bridge.weak_of_splitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+EssentialCovers.Bridge.extra_row {K : Type} [Field K] [CharZero K] {n : ℕ} {C : Finset (EssentialCovers.Equation K n)}
+  (h : ∀ y ∈ EssentialCovers.cube K n, ∀ (i : Fin n), ∃ e ∈ C, e.Holds y ∧ e.coeff i ≠ 0)
+  {U : Finset (EssentialCovers.Equation K n)} (sub : U ⊂ C) (hu : EssentialCovers.IsCover U) : ⌈↑n / 2⌉₊ + 2 ≤ #C
+'EssentialCovers.Bridge.extra_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+EssentialCovers.Bridge.full_support {K : Type} [Field K] [CharZero K] {n : ℕ}
+  {C : Finset (EssentialCovers.Equation K n)}
+  (h : ∀ y ∈ EssentialCovers.cube K n, ∀ (i : Fin n), ∃ e ∈ C, e.Holds y ∧ e.coeff i ≠ 0) (size : #C = ⌈↑n / 2⌉₊ + 1)
+  (e : EssentialCovers.Equation K n) (he : e ∈ C) (i : Fin n) : e.coeff i ≠ 0
+'EssentialCovers.Bridge.full_support' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,219 @@
+EssentialCovers.smallest_cover
+  EssentialCovers.characteristic_zero
+  EssentialCovers.isEssentialCover_pairing
+  EssentialCovers.card_pairing
+  EssentialCovers.IsEssentialCover.le_card
+  EssentialCovers.IsCover.crowded
+  EssentialCovers.IsCover.exists_crowded
+  EssentialCovers.staircase
+  EssentialCovers.IsCover.freeze
+  EssentialCovers.exists_unfrozen
+  List123.exists_refined_split
+  List123.exists_basis_kept_without
+  List123.exists_basis_kept
+  EssentialCovers.enough_columns
+  List123.counting_criterion
+  List123.canBeMet_of_count
+  List123.hasMonomialDividing_of_count
+  List123.exists_mem_of_surplus_neg
+  List123.sum_occurring_submodular
+EssentialCovers.characteristic_zero
+  EssentialCovers.isEssentialCover_pairing
+  EssentialCovers.card_pairing
+  EssentialCovers.IsEssentialCover.le_card
+  EssentialCovers.IsCover.crowded
+  EssentialCovers.IsCover.exists_crowded
+  EssentialCovers.staircase
+  EssentialCovers.IsCover.freeze
+  EssentialCovers.exists_unfrozen
+  List123.exists_refined_split
+  List123.exists_basis_kept_without
+  List123.exists_basis_kept
+  EssentialCovers.enough_columns
+  List123.counting_criterion
+  List123.canBeMet_of_count
+  List123.hasMonomialDividing_of_count
+  List123.exists_mem_of_surplus_neg
+  List123.sum_occurring_submodular
+EssentialCovers.smallest_arrangement
+  EssentialCovers.smallest_cover
+  EssentialCovers.characteristic_zero
+  EssentialCovers.isEssentialCover_pairing
+  EssentialCovers.card_pairing
+  EssentialCovers.exists_arrangement_iff
+  EssentialCovers.IsEssentialCover.le_card
+  EssentialCovers.IsCover.crowded
+  EssentialCovers.IsCover.exists_crowded
+  EssentialCovers.staircase
+  EssentialCovers.IsCover.freeze
+  EssentialCovers.exists_unfrozen
+  List123.exists_refined_split
+  List123.exists_basis_kept_without
+  List123.exists_basis_kept
+  EssentialCovers.enough_columns
+  List123.counting_criterion
+  List123.canBeMet_of_count
+  List123.hasMonomialDividing_of_count
+  List123.exists_mem_of_surplus_neg
+  List123.sum_occurring_submodular
+EssentialCovers.smallest_system
+  EssentialCovers.smallest_cover
+  EssentialCovers.characteristic_zero
+  EssentialCovers.isEssentialCover_pairing
+  EssentialCovers.card_pairing
+  EssentialCovers.exists_system_iff
+  EssentialCovers.IsEssentialCover.le_card
+  EssentialCovers.IsCover.crowded
+  EssentialCovers.IsCover.exists_crowded
+  EssentialCovers.staircase
+  EssentialCovers.IsCover.freeze
+  EssentialCovers.exists_unfrozen
+  List123.exists_refined_split
+  List123.exists_basis_kept_without
+  List123.exists_basis_kept
+  EssentialCovers.enough_columns
+  List123.counting_criterion
+  List123.canBeMet_of_count
+  List123.hasMonomialDividing_of_count
+  List123.exists_mem_of_surplus_neg
+  List123.sum_occurring_submodular
+EssentialCovers.cover_has_crowded_set
+  EssentialCovers.IsCover.exists_crowded
+  List123.exists_refined_split
+  List123.exists_basis_kept_without
+  List123.exists_basis_kept
+  EssentialCovers.enough_columns
+  List123.counting_criterion
+  List123.canBeMet_of_count
+  List123.hasMonomialDividing_of_count
+  List123.exists_mem_of_surplus_neg
+  List123.sum_occurring_submodular
+EssentialCovers.irredundant_cover_is_crowded
+  EssentialCovers.IsCover.crowded
+  EssentialCovers.IsCover.exists_crowded
+  EssentialCovers.staircase
+  EssentialCovers.IsCover.freeze
+  EssentialCovers.exists_unfrozen
+  List123.exists_refined_split
+  List123.exists_basis_kept_without
+  List123.exists_basis_kept
+  EssentialCovers.enough_columns
+  List123.counting_criterion
+  List123.canBeMet_of_count
+  List123.hasMonomialDividing_of_count
+  List123.exists_mem_of_surplus_neg
+  List123.sum_occurring_submodular
+EssentialCovers.nondegenerate_cover
+  EssentialCovers.IsCover.exists_crowded
+  EssentialCovers.staircase
+  EssentialCovers.IsCover.image_freeze
+  EssentialCovers.exists_unfrozen
+  EssentialCovers.le_card_of_nondegenerate
+  List123.exists_refined_split
+  List123.exists_basis_kept_without
+  List123.exists_basis_kept
+  EssentialCovers.enough_columns
+  List123.counting_criterion
+  List123.canBeMet_of_count
+  List123.hasMonomialDividing_of_count
+  List123.exists_mem_of_surplus_neg
+  List123.sum_occurring_submodular
+EssentialCovers.smallest_cover : EssentialCovers.SmallestCover
+EssentialCovers.characteristic_zero : EssentialCovers.CharacteristicZero
+EssentialCovers.smallest_arrangement : EssentialCovers.SmallestArrangement
+EssentialCovers.smallest_system : EssentialCovers.SmallestSystem
+EssentialCovers.cover_has_crowded_set : EssentialCovers.CoverHasCrowdedSet
+EssentialCovers.irredundant_cover_is_crowded : EssentialCovers.IrredundantCoverIsCrowded
+EssentialCovers.nondegenerate_cover : EssentialCovers.NondegenerateCover
+def EssentialCovers.SmallestCover : Prop :=
+∀ n ≥ 1, IsLeast {m | ∃ C, EssentialCovers.IsEssentialCover C ∧ C.card = m} (⌈↑n / 2⌉₊ + 1)
+def EssentialCovers.CharacteristicZero : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K],
+  ∀ n ≥ 1, IsLeast {m | ∃ C, EssentialCovers.IsEssentialCover C ∧ C.card = m} (⌈↑n / 2⌉₊ + 1)
+def EssentialCovers.SmallestArrangement : Prop :=
+∀ n ≥ 1, IsLeast {m | ∃ 𝓗, EssentialCovers.IsEssentialArrangement 𝓗 ∧ 𝓗.card = m} (⌈↑n / 2⌉₊ + 1)
+def EssentialCovers.SmallestSystem : Prop :=
+∀ n ≥ 1,
+  IsLeast
+    {m |
+      ∃ a b,
+        (∀ y ∈ EssentialCovers.cube ℝ n, ∃ j, a j ⬝ᵥ y = b j) ∧
+          (∀ (j : Fin m), ∃ y ∈ EssentialCovers.cube ℝ n, ∀ (l : Fin m), a l ⬝ᵥ y = b l ↔ l = j) ∧
+            ∀ (i : Fin n), ∃ j, a j i ≠ 0}
+    (⌈↑n / 2⌉₊ + 1)
+def EssentialCovers.CoverHasCrowdedSet : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K] (n : ℕ) (C : Finset (EssentialCovers.Equation K n)),
+  EssentialCovers.IsCover C → ∃ J ⊆ C, J.Nonempty ∧ EssentialCovers.Crowded J
+def EssentialCovers.IrredundantCoverIsCrowded : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K] (n : ℕ) (C : Finset (EssentialCovers.Equation K n)),
+  EssentialCovers.IsCover C → (∀ D ⊂ C, ¬EssentialCovers.IsCover D) → EssentialCovers.Crowded C
+def EssentialCovers.NondegenerateCover : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K],
+  ∀ n ≥ 1,
+    ∀ (C : Finset (EssentialCovers.Equation K n)),
+      (∀ y ∈ EssentialCovers.cube K n, ∀ (i : Fin n), ∃ e ∈ C, e.Holds y ∧ e.coeff i ≠ 0) → ⌈↑n / 2⌉₊ + 1 ≤ C.card
+def EssentialCovers.Crowded.{u_1} : {K : Type u_1} →
+  [Field K] → {n : ℕ} → Finset (EssentialCovers.Equation K n) → Prop :=
+fun {K} [Field K] {n} J => (EssentialCovers.involved J).card + 2 ≤ 2 * J.card
+'EssentialCovers.smallest_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.characteristic_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.smallest_arrangement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.smallest_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.cover_has_crowded_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.irredundant_cover_is_crowded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.nondegenerate_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.isEssentialCover_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.card_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.exists_arrangement_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.exists_system_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.IsEssentialCover.le_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.IsCover.crowded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.IsCover.exists_crowded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.staircase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.IsCover.freeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.IsCover.image_freeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.exists_unfrozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.le_card_of_nondegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'List123.exists_refined_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'List123.exists_basis_kept_without' depends on axioms: [propext, Classical.choice, Quot.sound]
+'List123.exists_basis_kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.exists_survives_of_two_each' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.exists_multiple_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.exists_permanent_submatrix_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.Survives.not_isCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.survives_iff_permanent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.coeff_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'List123.splitting_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'List123.HasNonzeroDiagonal.splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'List123.exists_split_of_hall' depends on axioms: [propext, Classical.choice, Quot.sound]
+EssentialCovers.enough_columns {K : Type} [Field K] {n : ℕ} {C : Finset (EssentialCovers.Equation K n)}
+  (uncrowded : ∀ J ⊆ C, ¬EssentialCovers.Crowded J) (rows : Finset ↥C) :
+  2 * rows.card - 1 ≤ (List123.occurring (EssentialCovers.matrix C) rows).card
+'EssentialCovers.enough_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+EssentialCovers.exists_survives {K : Type} [Field K] [CharZero K] {n : ℕ} {C : Finset (EssentialCovers.Equation K n)}
+  (uncrowded : ∀ J ⊆ C, ¬EssentialCovers.Crowded J) : ∃ v, EssentialCovers.Survives C v
+'EssentialCovers.exists_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+List123.counting_criterion : List123.CountingCriterion
+'List123.counting_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+List123.canBeMet_of_count.{u_1, u_2, u_3} {K : Type u_1} {ι : Type u_2} {σ : Type u_3} [Field K] [Fintype σ]
+  [CharZero K] [Fintype ι] (A : Matrix ι σ K) (α : ι → K) (L : σ → Finset K) (hL : ∀ (i : σ), (L i).Nonempty)
+  (h : ∀ (J : Finset ι), J.Nonempty → 2 * J.card - 1 ≤ List123.spareValues A L J) : List123.CanBeMet A α L
+'List123.canBeMet_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+List123.hasMonomialDividing_of_count.{u_1, u_2, u_3} {K : Type u_1} {ι : Type u_2} {σ : Type u_3} [Field K] [Fintype σ]
+  [CharZero K] [Fintype ι] (A : Matrix ι σ K) (t : ι → ℕ) (c : σ → ℕ) (ht : ∀ (j : ι), 1 ≤ t j)
+  (h : ∀ (J : Finset ι), J.Nonempty → ∑ j ∈ J, t j + J.card - 1 ≤ ∑ i ∈ List123.occurring A J, c i) :
+  List123.HasMonomialDividing (∏ j, List123.rowForm A j ^ t j) c
+'List123.hasMonomialDividing_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+List123.hasFullPermanentRank_of_count.{u_1, u_2, u_3} {K : Type u_1} {ι : Type u_2} {σ : Type u_3} [Field K] [Fintype σ]
+  [CharZero K] [Fintype ι] [DecidableEq ι] (A : Matrix ι σ K)
+  (h : ∀ (J : Finset ι), J.Nonempty → 2 * J.card - 1 ≤ (List123.occurring A J).card) : List123.HasFullPermanentRank A
+'List123.hasFullPermanentRank_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+List123.exists_mem_of_surplus_neg.{u_2} {ι : Type u_2} [Fintype ι] [DecidableEq ι] [Nonempty ι] (h : Finset ι → ℤ)
+  (h_empty : h ∅ = 0) (h_ge : ∀ (J : Finset ι), -1 ≤ h J)
+  (h_sub : ∀ (J J' : Finset ι), h (J ∪ J') + h (J ∩ J') ≤ h J + h J') : ∃ j₀, ∀ (J : Finset ι), h J < 0 → j₀ ∈ J
+'List123.exists_mem_of_surplus_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+List123.sum_occurring_submodular.{u_1, u_2, u_3} {K : Type u_1} {ι : Type u_2} {σ : Type u_3} [Field K] [Fintype σ]
+  [DecidableEq ι] (A : Matrix ι σ K) (c : σ → ℕ) (J J' : Finset ι) :
+  ∑ i ∈ List123.occurring A (J ∪ J'), c i + ∑ i ∈ List123.occurring A (J ∩ J'), c i ≤
+    ∑ i ∈ List123.occurring A J, c i + ∑ i ∈ List123.occurring A J', c i
+'List123.sum_occurring_submodular' depends on axioms: [propext, Classical.choice, Quot.sound]

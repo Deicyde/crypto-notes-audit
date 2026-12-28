@@ -1,0 +1,18 @@
+F2 n=1 all marks=2 sparse=2 private={1: 2}
+F2 n=2 all marks=2 sparse=2 private={2: 2}
+F2 n=3 all marks=48 sparse=24 private={2: 48}
+F2 n=4 all marks=156 sparse=12 private={4: 156}
+F2 n=5 all marks=20160 sparse=360 private={4: 20160}
+F2 n=6 sparse marks=120 sparse=120 private={8: 120}
+F3 n=1 all marks=2 sparse=2 private={1: 2}
+F3 n=2 all marks=2 sparse=2 private={2: 2}
+F3 n=3 all marks=330 sparse=48 private={2: 292, 3: 32, 4: 6}
+F3 n=4 all marks=384 sparse=24 private={4: 232, 5: 80, 6: 72}
+F3 n=5 sparse marks=1440 sparse=1440 private={4: 1440}
+F3 n=6 sparse marks=480 sparse=480 private={8: 480}
+F5 n=1 all marks=2 sparse=2 private={1: 2}
+F5 n=2 all marks=2 sparse=2 private={2: 2}
+F5 n=3 all marks=1146 sparse=96 private={2: 852, 3: 192, 4: 102}
+F5 n=4 all marks=864 sparse=48 private={4: 624, 6: 192, 8: 48}
+F5 n=5 sparse marks=5760 sparse=5760 private={4: 5760}
+real n=4 denser cover, private counts [8, 4, 4]

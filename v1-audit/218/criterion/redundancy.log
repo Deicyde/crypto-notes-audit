@@ -1,0 +1,7 @@
+n  traces-through-0  orbits  max-size  equality  minimum  redundant-in-witness
+1 1 1 1 True 2 0
+2 2 2 2 True 2 0
+3 8 4 3 True 3 0
+4 68 12 6 False 4 4
+5 1342 49 10 True 4 0
+6 67992 358 20 False 5 0

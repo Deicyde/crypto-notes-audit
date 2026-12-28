@@ -1,0 +1,3 @@
+n=3 eligible=0 first=0 pairs=0 affine ranks before final row={}
+n=5 eligible=472 first=1 pairs=0 affine ranks before final row={}
+n=7 eligible=65672 first=5 pairs=152 affine ranks before final row={7: 152}

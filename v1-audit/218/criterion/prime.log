@@ -1,0 +1,7 @@
+n=3 m=2 projected rows=0 first=0 pairs=0 triples=0 covers=0
+n=5 m=3 projected rows=472 first=1 pairs=0 triples=0 covers=0
+n=7 m=4 projected rows=65672 first=8 pairs=272 triples=248 covers=0
+F2 n=3 essential residue layers=[4, 4]
+F3 n=5 essential residue layers=[11, 10, 11]
+F5 n=9 essential residue layers=[127, 93, 72, 93, 127]
+F5 all ones: 7x7 and 6x6 permanents vanish, 4x4 permanent = 4
