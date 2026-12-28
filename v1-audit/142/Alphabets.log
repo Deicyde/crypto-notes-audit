@@ -1,0 +1,26 @@
+FourSphere.audit_original
+  FourSphere.audit_all
+  FourSphere.audit_tuple_iff
+  FourSphere.audit_domino_fg
+  FourSphere.audit_fixed
+  FourSphere.audit_bracket
+  FourSphere.audit_spelling
+  FourSphere.exists_embedding_involutions
+  FourSphere.exists_parameters
+  FourSphere.KnotGroup.dominoes
+  FourSphere.main_proposition
+  FourSphere.starWord_mem_iff
+  FourSphere.exists_free_model
+  FourSphere.exists_encodes
+  FourSphere.Marking.equiv
+  FourSphere.HasUnsolvableWordProblem.of_mulEquiv
+'FourSphere.main_proposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourSphere.KnotGroup.dominoes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourSphere.Marking.equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourSphere.audit_spelling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourSphere.audit_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourSphere.audit_domino_fg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourSphere.audit_tuple_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourSphere.audit_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourSphere.audit_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourSphere.audit_original' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+generators 0 all signed strings through length 5 1
+generators 1 all signed strings through length 5 63
+generators 2 all signed strings through length 5 1365
+generators 3 all signed strings through length 5 9331
+permutations moving basepoint, inverse-product test 18
+ordered triples by number moving basepoint 216 1944 5832 5832 total 13824
