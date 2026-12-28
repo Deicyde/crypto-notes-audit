@@ -1,0 +1,6 @@
+11-bit model masks=16 inputs per mask=2048 simultaneous changes=4358144
+risk identities=768 outcomes per identity=16
+parameter inequalities input length bits=524901 square=True
+parameter inequalities input length bits=524901 square=False
+parameter inequalities input length bits=524901 square=False
+parameter inequalities input length bits=600001 square=True

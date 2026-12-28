@@ -1,0 +1,9 @@
+q=2 N=5 subsets=16 inputs=35 distinct-lines=143 board=3x2 restricted-lines=71 partial-matchings=6
+q=2 N=7 subsets=64 inputs=112 distinct-lines=1130 board=4x3 restricted-lines=501 partial-matchings=12
+q=2 N=9 subsets=256 inputs=261 distinct-lines=7677 board=5x4 restricted-lines=3162 partial-matchings=120
+q=2 N=11 subsets=1024 inputs=506 distinct-lines=47600 board=6x5 restricted-lines=18328 partial-matchings=300
+q=3 N=7 subsets=85 inputs=532 distinct-lines=2863 board=3x2 restricted-lines=102 partial-matchings=6
+q=3 N=8 subsets=171 inputs=1268 distinct-lines=10700 board=4x2 restricted-lines=251 partial-matchings=8
+q=3 N=10 subsets=683 inputs=5050 distinct-lines=129025 board=4x3 restricted-lines=1191 partial-matchings=12
+q=4 N=9 subsets=376 inputs=7569 distinct-lines=56040 board=3x2 restricted-lines=102 partial-matchings=6
+q=6 N=8 subsets=227 inputs=386 distinct-lines=1345 board=3x1 restricted-lines=18 partial-matchings=1

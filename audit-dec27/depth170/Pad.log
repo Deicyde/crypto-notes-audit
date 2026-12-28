@@ -1,0 +1,6 @@
+'Depth170.absent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Depth170.stillEarly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Depth170.post' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Depth170.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Depth170.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Depth170.later' depends on axioms: [propext, Classical.choice, Quot.sound]

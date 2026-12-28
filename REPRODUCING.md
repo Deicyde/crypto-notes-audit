@@ -4,6 +4,14 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [sphere construction in note 189](audit-dec27/discs189/README.md#verification-boundary) has 15 standalone Lean reports on words, the group calculation and paired chains. The topological and computability arguments are by hand.
+
+The [proof-system comparison for note 170](audit-dec27/depth170/README.md#replay) checks 17 Lean reports under the indicated rule conditions and nine finite cases. The matching bound, choice of schemes and exact simulation cost are written proofs.
+
+The [actual probe counts in note 145](audit-dec27/probes145/README.md#replay-and-scope) include 12 Lean reports on path truncation and the budget estimates. The distributional deduction uses the original rare circuit bound by hand.
+
+The [agreement estimates for note 143](audit-dec27/bias143/README.md#replay-and-limits) include 21 Lean reports, 4,358,144 simultaneous changes of the two views and 768 risk calculations. The simultaneous probability bound and transfer through the circuit proof are written arguments.
+
 The [cyclic coverage comparison for note 213](audit-dec27/weights213/README.md#recheck-and-replay) has 23 Lean reports for packing, shared positions, normalized lists and finite coefficient tests. The group-ring and main-theorem comparisons are written.
 
 The [threshold check for note 174](audit-dec27/sharp174/README.md#replay-and-limits) has 19 Lean reports on the deterministic tree construction and support invariant, plus 2,761,008 proper-subfamily checks. The probabilistic proof and asymptotic comparison are written.

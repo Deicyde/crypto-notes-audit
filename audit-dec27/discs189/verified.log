@@ -1,0 +1,15 @@
+'Discs189.Rose.starts' does not depend on any axioms
+'Discs189.Rose.length' depends on axioms: [propext, Quot.sound]
+'Discs189.Rose.fixed' depends on axioms: [propext, Quot.sound]
+'Discs189.Rose.letter' depends on axioms: [propext, Quot.sound]
+'Discs189.Rose.concat' depends on axioms: [propext, Quot.sound]
+'Discs189.Rose.backwards' depends on axioms: [propext, Quot.sound]
+'Discs189.Rose.twice_comm' depends on axioms: [propext, Quot.sound]
+'Discs189.Upper.witness' does not depend on any axioms
+'Discs189.move_pair' does not depend on any axioms
+'Discs189.commutes' does not depend on any axioms
+'Discs189.square' does not depend on any axioms
+'Discs189.transfer_half' depends on axioms: [propext, Quot.sound]
+'Discs189.transfer_diff' depends on axioms: [propext, Quot.sound]
+'Discs189.Compatible.tr' does not depend on any axioms
+'Discs189.detection' depends on axioms: [propext, Quot.sound]

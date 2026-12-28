@@ -1,0 +1,145 @@
+namespace Probes145
+open Complexity
+
+variable {I J O Y : Type}
+
+def reads : DecisionTree I Bool → (I → Bool) → Nat
+  | .leaf _, _ => 0
+  | .query i k, x => reads (k (x i)) x + 1
+
+/-- Simultaneously cap a path, flip its final answer if requested, and
+    specialize positions that are fixed by the header. -/
+def limited (src : I → J ⊕ Bool) (flip : Bool) : Nat → DecisionTree I Bool → DecisionTree J Bool
+  | _, .leaf b => .leaf (b ^^ flip)
+  | 0, .query _ _ => .leaf flip
+  | d+1, .query i k =>
+    match src i with
+    | .inl j => .query j (fun b => limited src flip d (k b))
+    | .inr b => limited src flip d (k b)
+
+def raw (src : I → J ⊕ Bool) (x : J → Bool) (i : I) := (src i).elim x id
+
+theorem capped (src : I → J ⊕ Bool) (f : Bool) (t : DecisionTree I Bool) (d : Nat) :
+    (limited src f d t).depth ≤ d := by
+  induction d generalizing t with
+  | zero => cases t <;> simp [limited, DecisionTree.depth]
+  | succ d ih =>
+    cases t with
+    | leaf => simp [limited, DecisionTree.depth]
+    | query i k =>
+      cases h : src i with
+      | inl j =>
+        simp only [limited,h,DecisionTree.depth]
+        have := ih (k false)
+        have := ih (k true)
+        omega
+      | inr b =>
+        simp only [limited,h]
+        exact Nat.le.step (ih _)
+
+theorem value (src : I → J ⊕ Bool) (f : Bool) (t : DecisionTree I Bool)
+    (d : Nat) (x : J → Bool) :
+    (limited src f d t).eval x =
+      ((if reads t (raw src x) ≤ d then t.eval (raw src x) else false) ^^ f) := by
+  induction d generalizing t with
+  | zero =>
+    cases t <;> simp [limited,DecisionTree.eval,reads]
+  | succ d ih =>
+    cases t with
+    | leaf => simp [limited,DecisionTree.eval,reads]
+    | query i k =>
+      cases h : src i with
+      | inl j =>
+        have q : raw src x i = x j := by simp [raw,h]
+        simp only [limited,h,DecisionTree.eval,reads,q,Nat.succ_le_succ_iff]
+        exact ih _
+      | inr b =>
+        have q : raw src x i = b := by simp [raw,h]
+        simp only [limited,h,DecisionTree.eval,reads,q,Nat.succ_le_succ_iff]
+        exact ih _
+
+theorem reads_le (t : DecisionTree I Bool) (x : I → Bool) : reads t x ≤ t.depth := by
+  induction t with
+  | leaf => exact Nat.le_refl _
+  | query i k ih =>
+    simp only [reads,DecisionTree.depth]
+    have := ih false
+    have := ih true
+    cases x i <;> omega
+
+theorem corrected (src : I → J ⊕ Bool) (t : DecisionTree I Bool) (d : Nat)
+    (x : J → Bool) (b : Bool) :
+    (limited src ((limited src false d t).eval x ^^ b) d t).eval x = b := by
+  simp only [value]
+  generalize (if reads t (raw src x) ≤ d then t.eval (raw src x) else false) = a
+  cases a <;> cases b <;> rfl
+
+/-- A position where clipping actually needs correction either cost more
+    than d probes on that input or originally answered incorrectly. -/
+def bad (d : Nat) (t : DecisionTree I Bool) (x : I → Bool) (b : Bool) :=
+  decide (d < reads t x) || (t.eval x != b)
+
+theorem correction_bad (src : I → J ⊕ Bool) (t : DecisionTree I Bool) (d : Nat)
+    (x : J → Bool) (b : Bool) (flip : ((limited src false d t).eval x ^^ b) = true) :
+    bad d t (raw src x) b = true := by
+  by_cases h : reads t (raw src x) ≤ d
+  · simp only [value,ite_eq_left h] at flip
+    unfold bad
+    cases e : t.eval (raw src x) <;> cases b <;> simp [e] at flip ⊢
+  · simp [bad,Nat.lt_of_not_ge h]
+
+/-- Every successful shallow tree tuple is tested simultaneously.
+    This hypothesis is supplied by the separate batching argument. -/
+def rare (xs : List (J → Bool)) (out : List O) (f : (J → Bool) → O → Bool)
+    (d factor : Nat) :=
+  ∀ t : O → DecisionTree J Bool, (∀ i, (t i).depth ≤ d) →
+    (xs.countP fun x => out.all fun i => (t i).eval x == f x i) * factor ≤ xs.length
+
+theorem union_count {X Z : Type} (xs : List X) (zs : List Z) (p : Z → X → Bool)
+    (factor bound : Nat) (h : ∀ z ∈ zs, (xs.countP (p z))*factor ≤ bound) :
+    (xs.countP fun x => zs.any fun z => p z x)*factor ≤ zs.length*bound := by
+  induction zs with
+  | nil => simp
+  | cons z zs ih =>
+    have left := h z (List.mem_cons_self ..)
+    have right := ih (fun w hw => h w (List.mem_cons_of_mem _ hw))
+    have add (a b : X → Bool) :
+        (xs.countP fun x => a x || b x) ≤ xs.countP a + xs.countP b := by
+      clear left right h ih
+      induction xs with
+      | nil => simp
+      | cons x xs step =>
+        simp only [List.countP_cons]
+        cases a x <;> cases b x <;> simp <;> omega
+    simp only [List.length_cons,List.any_cons,Nat.succ_mul]
+    refine Nat.le_trans (Nat.mul_le_mul_right _ (add _ _)) ?_
+    rw [Nat.add_mul]
+    omega
+
+theorem cover (src : I → J ⊕ Bool) (xs : List (J → Bool)) (out : List O)
+    (f : (J → Bool) → O → Bool) (menu : List Y) (t : Y → O → DecisionTree I Bool)
+    (masks : List (O → Bool)) (k d factor : Nat)
+    (full : ∀ mask, out.countP mask ≤ k → mask ∈ masks) (hard : rare xs out f d factor) :
+    (xs.countP fun x => menu.any fun y =>
+      decide ((out.countP fun i => bad d (t y i) (raw src x) (f x i)) ≤ k)) * factor ≤
+       menu.length * (masks.length * xs.length) := by
+  refine union_count xs menu _ _ _ (fun y _ => ?_)
+  let wins (mask : O → Bool) (x : J → Bool) :=
+    out.all fun i => (limited src (mask i) d (t y i)).eval x == f x i
+  refine Nat.le_trans (Nat.mul_le_mul_right _ (List.countP_mono_left ?_))
+    (union_count xs masks wins _ _ (fun mask _ => hard _ (fun i => capped src (mask i) (t y i) d)))
+  intro x _ few
+  let mask := fun i => (limited src false d (t y i)).eval x ^^ f x i
+  refine List.any_eq_true.mpr ⟨mask,full mask ?_,List.all_eq_true.mpr (fun i _ => ?_)⟩
+  · exact Nat.le_trans (List.countP_mono_left (fun i _ h => correction_bad src (t y i) d x (f x i) h))
+      (of_decide_eq_true few)
+  · exact beq_iff_eq.mpr (corrected src (t y i) d x (f x i))
+
+end Probes145
+#print axioms Probes145.capped
+#print axioms Probes145.value
+#print axioms Probes145.reads_le
+#print axioms Probes145.corrected
+#print axioms Probes145.correction_bad
+#print axioms Probes145.union_count
+#print axioms Probes145.cover
