@@ -1,0 +1,9 @@
+p=3: 27 maps, 3 odd candidates per objective, largest ratio 2, largest with unique fit to odd part 2
+p=5: 3125 maps, 25 odd candidates per objective, largest ratio 4, largest with unique fit to odd part 2
+input (0, 2, 0, 0, 0): 10/25 violations, error counts by slope [1, 4, 3, 4, 4]
+odd part (0, 1, 0, 0, 4): 12/25 violations, error counts by slope [2, 2, 4, 4, 4]
+p=7, affected pairs=2/3, unique slopes 0 and 1, ratio=3
+p=11, affected pairs=3/5, unique slopes 0 and 1, ratio=10/3
+p=13, affected pairs=4/6, unique slopes 0 and 1, ratio=3
+p=101, affected pairs=26/50, unique slopes 0 and 1, ratio=50/13
+p=1009, affected pairs=253/504, unique slopes 0 and 1, ratio=1008/253

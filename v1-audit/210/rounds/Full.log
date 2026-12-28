@@ -1,0 +1,228 @@
+GowersFour.rankLinearityTest
+  GowersFour.linearity_test
+  GowersFour.linearOfAdd
+  GowersFour.exists_additive
+  GowersFour.exists_odd_part
+  GowersFour.defect_eq
+  GowersFour.exists_correction
+  GowersFour.cross_nearly_empty
+  GowersFour.exists_blocks
+  GowersFour.exists_odd_choice
+  GowersFour.estimate_close
+  GowersFour.rankMod_sub_estimate
+  GowersFour.cocycle
+  GowersFour.exists_side
+  GowersFour.exists_glue
+  GowersFour.exists_recurring
+  GowersFour.exists_popular
+GowersFour.worstCaseLinearityTest
+  GowersFour.linearity_test_worst_case
+  GowersFour.linearity_test
+  GowersFour.linearOfAdd
+  GowersFour.exists_additive
+  GowersFour.exists_odd_part
+  GowersFour.defect_eq
+  GowersFour.exists_correction
+  GowersFour.cross_nearly_empty
+  GowersFour.exists_blocks
+  GowersFour.exists_odd_choice
+  GowersFour.estimate_close
+  GowersFour.rankMod_sub_estimate
+  GowersFour.cocycle
+  GowersFour.exists_side
+  GowersFour.exists_glue
+  GowersFour.exists_recurring
+  GowersFour.exists_popular
+GowersFour.linearity_test_hom
+  GowersFour.linearity_test
+  GowersFour.linearOfAdd
+  GowersFour.exists_additive
+  GowersFour.exists_odd_part
+  GowersFour.defect_eq
+  GowersFour.exists_correction
+  GowersFour.cross_nearly_empty
+  GowersFour.exists_blocks
+  GowersFour.exists_odd_choice
+  GowersFour.estimate_close
+  GowersFour.rankMod_sub_estimate
+  GowersFour.cocycle
+  GowersFour.exists_side
+  GowersFour.exists_glue
+  GowersFour.exists_recurring
+  GowersFour.exists_popular
+GowersFour.round_average
+  GowersFour.via_rounds
+  GowersFour.Rounds.terminate
+  GowersFour.Rounds.cost
+  GowersFour.Rounds.stop
+  GowersFour.Rounds.halving
+  GowersFour.Rounds.smaller
+  GowersFour.Rounds.scaled
+  GowersFour.Rounds.trajectory
+  GowersFour.Rounds.additive
+  GowersFour.linearOfAdd
+  GowersFour.exists_odd_part
+  GowersFour.defect_eq
+  GowersFour.exists_correction
+  GowersFour.cross_nearly_empty
+  GowersFour.exists_blocks
+  GowersFour.exists_odd_choice
+  GowersFour.estimate_close
+  GowersFour.rankMod_sub_estimate
+  GowersFour.cocycle
+  GowersFour.exists_side
+  GowersFour.exists_glue
+  GowersFour.exists_recurring
+  GowersFour.exists_popular
+GowersFour.round_pointwise
+  GowersFour.via_rounds_worst_case
+  GowersFour.via_rounds
+  GowersFour.Rounds.terminate
+  GowersFour.Rounds.cost
+  GowersFour.Rounds.stop
+  GowersFour.Rounds.halving
+  GowersFour.Rounds.smaller
+  GowersFour.Rounds.scaled
+  GowersFour.Rounds.trajectory
+  GowersFour.Rounds.additive
+  GowersFour.linearOfAdd
+  GowersFour.exists_odd_part
+  GowersFour.defect_eq
+  GowersFour.exists_correction
+  GowersFour.cross_nearly_empty
+  GowersFour.exists_blocks
+  GowersFour.exists_odd_choice
+  GowersFour.estimate_close
+  GowersFour.rankMod_sub_estimate
+  GowersFour.cocycle
+  GowersFour.exists_side
+  GowersFour.exists_glue
+  GowersFour.exists_recurring
+  GowersFour.exists_popular
+GowersFour.via_rounds_hom
+  GowersFour.via_rounds
+  GowersFour.Rounds.terminate
+  GowersFour.Rounds.cost
+  GowersFour.Rounds.stop
+  GowersFour.Rounds.halving
+  GowersFour.Rounds.smaller
+  GowersFour.Rounds.scaled
+  GowersFour.Rounds.trajectory
+  GowersFour.Rounds.additive
+  GowersFour.linearOfAdd
+  GowersFour.exists_odd_part
+  GowersFour.defect_eq
+  GowersFour.exists_correction
+  GowersFour.cross_nearly_empty
+  GowersFour.exists_blocks
+  GowersFour.exists_odd_choice
+  GowersFour.estimate_close
+  GowersFour.rankMod_sub_estimate
+  GowersFour.cocycle
+  GowersFour.exists_side
+  GowersFour.exists_glue
+  GowersFour.exists_recurring
+  GowersFour.exists_popular
+GowersFour.Rounds.tiedMinimum
+  GowersFour.Rounds.noLastTie
+  GowersFour.Rounds.cost
+  GowersFour.Rounds.stop
+  GowersFour.Rounds.halving
+  GowersFour.Rounds.smaller
+  GowersFour.Rounds.scaled
+  GowersFour.Rounds.trajectory
+  GowersFour.Rounds.additive
+  GowersFour.defect_eq
+  GowersFour.exists_correction
+  GowersFour.cross_nearly_empty
+  GowersFour.exists_blocks
+  GowersFour.exists_odd_choice
+  GowersFour.estimate_close
+  GowersFour.rankMod_sub_estimate
+  GowersFour.cocycle
+  GowersFour.exists_side
+  GowersFour.exists_glue
+  GowersFour.exists_recurring
+  GowersFour.exists_popular
+GowersFour.precise_round
+  GowersFour.cross_nearly_empty
+  GowersFour.exists_blocks
+  GowersFour.exists_odd_choice
+  GowersFour.estimate_close
+  GowersFour.rankMod_sub_estimate
+  GowersFour.cocycle
+  GowersFour.exists_side
+  GowersFour.exists_glue
+  GowersFour.exists_recurring
+  GowersFour.exists_popular
+def GowersFour.RankLinearityTest : Prop :=
+∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (n l m : ℕ) (φ : (Fin n → ZMod p) → Matrix (Fin l) (Fin m) (ZMod p)),
+  ∃ L,
+    (Finset.univ.expect fun a => ↑(φ a - L a).rank) ≤
+      10 ^ 7 * Finset.univ.expect fun a => Finset.univ.expect fun b => ↑(φ a + φ b - φ (a + b)).rank
+def GowersFour.WorstCaseLinearityTest : Prop :=
+∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (n l m r : ℕ) (φ : (Fin n → ZMod p) → Matrix (Fin l) (Fin m) (ZMod p)),
+  (∀ (a b : Fin n → ZMod p), (φ a + φ b - φ (a + b)).rank ≤ r) →
+    ∃ L, ∀ (a : Fin n → ZMod p), (φ a - L a).rank ≤ (2 * 10 ^ 7 + 1) * r
+def GowersFour.Rounds.Step : {F G ι κ : Type} →
+  [Field F] → [AddCommGroup G] → [Fintype G] → [Fintype κ] → (G → Matrix ι κ F) → (G → Matrix ι κ F) → Prop :=
+fun {F G ι κ} [Field F] [AddCommGroup G] [Fintype G] [Fintype κ] φ ψ =>
+  Function.Odd ψ ∧
+    GowersFour.defect ψ ≤ 3 / 4 * GowersFour.defect φ ∧ GowersFour.rankDist φ ψ ≤ 10 ^ 6 * GowersFour.defect φ
+GowersFour.Rounds.stop {F G ι κ : Type} [Field F] [AddCommGroup G] [Fintype G] [Fintype κ] {f : ℕ → G → Matrix ι κ F}
+  (h : GowersFour.Rounds.Run f) (k : ℕ) (enough : GowersFour.Rounds.mass (f 0) < 2 ^ k) :
+  GowersFour.defect (f (3 * k)) = 0
+GowersFour.Rounds.terminate {F G ι κ : Type} [Field F] [AddCommGroup G] [Fintype G] [Fintype κ] {φ : G → Matrix ι κ F}
+  [Fintype ι] [Finite F] [Module F G] (odd : Function.Odd φ) :
+  ∃ L, (∀ (a b : G), L (a + b) = L a + L b) ∧ GowersFour.rankDist φ L ≤ 4000000 * GowersFour.defect φ
+GowersFour.Rounds.tiedMinimum {F G ι κ : Type} [Field F] [AddCommGroup G] [Fintype G] [Fintype κ] {φ : G → Matrix ι κ F}
+  [Fintype ι] [Finite F] [Module F G] (u : G → Matrix ι κ F) (odd : Function.Odd φ)
+  (best : ∀ (v : G → Matrix ι κ F), Function.Odd v → GowersFour.Rounds.objective u φ ≤ GowersFour.Rounds.objective u v)
+  (a b : G) : φ (a + b) = φ a + φ b
+GowersFour.precise_round {F G ι κ : Type} [Field F] [AddCommGroup G] [Fintype G] [Fintype ι] [Fintype κ]
+  {φ : G → Matrix ι κ F} [Module F G] [Finite F] (odd : Function.Odd φ) :
+  ∃ φ',
+    Function.Odd φ' ∧
+      GowersFour.defect φ' ≤ 43 / 60 * GowersFour.defect φ ∧ GowersFour.rankDist φ φ' ≤ 871260 * GowersFour.defect φ
+GowersFour.via_rounds_hom {p : ℕ} [Fact (Nat.Prime p)] {G : Type} [AddCommGroup G] [Module (ZMod p) G] [Fintype G]
+  {X Y : Type} [AddCommGroup X] [Module (ZMod p) X] [Finite X] [AddCommGroup Y] [Module (ZMod p) Y] [Finite Y]
+  (N : G → X →ₗ[ZMod p] Y) :
+  ∃ Λ,
+    (Finset.univ.expect fun a => GowersFour.rank (N a - Λ a)) ≤
+      10 ^ 7 * Finset.univ.expect fun a => Finset.univ.expect fun b => GowersFour.rank (N a + N b - N (a + b))
+'GowersFour.rankLinearityTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.worstCaseLinearityTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.linearity_test_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.round_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.round_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.via_rounds_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.Rounds.tiedMinimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.precise_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.linearity_test_worst_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.linearity_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.via_rounds_worst_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.via_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.Rounds.terminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.Rounds.noLastTie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.Rounds.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.Rounds.stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.Rounds.halving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.Rounds.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.Rounds.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.Rounds.trajectory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.Rounds.additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.linearOfAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.exists_additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.exists_odd_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.defect_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.exists_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.cross_nearly_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.exists_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.exists_odd_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.estimate_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.rankMod_sub_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.cocycle' depends on axioms: [propext]
+'GowersFour.exists_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.exists_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.exists_recurring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersFour.exists_popular' depends on axioms: [propext, Classical.choice, Quot.sound]
