@@ -1,0 +1,43 @@
+# Note 170 · Are the shallow pigeonhole bounds vacuous?
+
+**Depth one is enough for a real test.** For both [pigeonhole formulas][formula], with $n<m\le2n$, every depth-one refutation in a fixed system requires $2^{\Omega(n)}$ symbols. This holds even with composite moduli. One fixed complete system achieves $2^{O(n)}$ at that depth. The proof below is independent of Note 170's rank argument. At $m=2n$ the [published estimate][many] gives only a constant. The [much shorter proofs discussed in the paper][limits] therefore require more depth.
+
+## From the actual depth-one syntax to resolution
+
+Let $S$ be the number of symbols. Erase counting gates too wide for the fixed rules as in [the depth calculation](Threshold.md). This leaves bounded-arity MOD gates. By [the depth definition][syntax], after removing outer negations, each line is an atom, a single bounded MOD of possibly negated atoms, or one run of like binary gates over possibly negated atoms. Here an atom is a variable or constant.
+
+Translate a line to a conjunction of unit clauses, one clause of arbitrary width, or a bounded list of bounded-width clauses by a truth table. Push outer negations through the gate if necessary. Drop tautologies and false literals, allowing the empty clause. The total number of translated clauses is $O(S)$. In each inference, all translated premises together contain only a constant number $b$ of nonunit clauses because the system has finitely many rules.
+
+To derive one non-tautological conclusion clause $C$, fix the premise units and falsify $C$. Inconsistent units already give the empty clause, and a premise unit in $C$ gives $C$ by weakening. Otherwise the residual formula from the nonunit premises is unsatisfiable by soundness. A minimal unsatisfiable subset uses fewer than $b$ variables. Indeed if all subfamilies had at least as many variables as clauses, Hall's theorem would match each clause to its own variable and satisfy them all. Take a subfamily maximizing the excess of clauses over variables. Each subfamily of the remaining clauses has enough variables outside this maximizer, by maximality. Thus a satisfying assignment on a proper maximizer would extend, contradicting minimality.
+
+Branch on those fewer than $b$ free variables. For each assignment take a falsified residual clause, return to its original premise and resolve away false literals supplied by the units. The remaining literals belong to $C$ or are false under this branch. Weaken to $C$ joined with all literals negating the branch, then resolve up the tree to get $C$. This uses $O(S)$ [resolution lines][rules] per translated conclusion clause and $O(S^2)$ in total. The final false constant produces the empty clause.
+
+## A direct lower bound on the number of resolution lines
+
+On a board with $r$ holes let $u=\lceil r/2\rceil$. Call a pigeon busy in a clause if it occurs negatively or appears positively in at least $u$ distinct cells. Every refutation contains a clause with at least $u$ busy pigeons.
+
+Otherwise walk backwards from the empty clause, keeping an injection of the current busy pigeons into holes which makes every literal in those rows false. At a resolution step add the pivot pigeon if missing. Fewer than $u$ holes are occupied and fewer than $u$ holes are forbidden by its positive literals. At least one hole remains. Follow the premise whose pivot literal is false and forget rows no longer busy. Only the pivot row could have become newly busy. A weakening just discards rows. No input clause can be reached, since a matched pigeon satisfies its row clause and a partial injection satisfies each collision or functionality clause whose rows it covers.
+
+Now leave $r=\lceil n/2\rceil$ holes by taking a uniform partial matching of $n-r$ pigeons to $n-r$ holes. Set selected cells true and all other cells on their rows or columns false. The remaining board still has more pigeons than holes. Discard satisfied lines and delete false literals. A resolution with a fixed pivot becomes a weakening of the surviving premise whenever the conclusion survives. Other resolutions still work. Thus some original line with at least $u$ busy rows at threshold $u$ must survive.
+
+Expose the matching status of $\lfloor n/8\rfloor$ of those rows in a fixed order. Conditional on any previous exposures the next row is matched with probability at least $3/16$, since $m\le2n$. Given that it is matched, its hole is uniform among unused holes. A negative literal is satisfied except at one hole. A row with at least $u$ positive cells has at least $n/8$ of those holes still available. Either way, for large $n$ the probability that this row alone satisfies the line is at least $3/128$. By a union bound the number of lines is at least $(128/125)^{\lfloor n/8\rfloor}$. The quadratic simulation preserves an exponential bound.
+
+## An actual refutation and a vacuity check
+
+Use the first $n+1$ pigeons. For each $|I|=|J|+1$ derive the disjunction of cells of $I$ outside $J$. For empty $J$ these are inputs. Otherwise choose $j\in J$. For each $i\in I$ take the earlier disjunction for $I\setminus\{i\},J\setminus\{j\}$. Resolve out each cell $(k,j)$ against its collision clause with $(i,j)$. This gives a subclause of the target joined with $\neg X_{ij}$. Take one earlier disjunction again and resolve out all its cells in column $j$ using these new lines, then weaken to the target. The last target is empty. There are $\binom{2n+1}{n}$ pairs of sets by summing over sizes, with polynomial work at each pair.
+
+Add to [a complete system][complete] the ordinary binary resolution scheme, its unit and empty-result cases, weakening, and the two directions of associativity, exchange and contraction for OR. Include also a version of each structural rule with an extra common disjunct. These are finitely many sound schemes. They permit polynomial-cost rearrangement at depth one. Expose a chosen subtree as a root child by rotating its ancestors, collecting siblings in the other child. Apply the structural rule with that other child as context, then undo the rotations. This allows local rebracketing and adjacent swaps, hence grouping literals and removing duplicates. The resolution derivation above therefore costs $2^{O(n)}$ symbols in this fixed system.
+
+Completeness alone does not force shallow proofs. For any prescribed $D\ge1$, add to **every** ordinary rule of this last system a premise that is a fixed closed tautology of depth $D$, for example an alternating chain of AND and OR gates on true constants. Supply that tautology as an axiom with no premises. Completeness in [Lean's sense][complete_def] survives. Below depth $D$ no ordinary rule can fire, and neither the nonempty input clauses nor the automatic MOD axioms are the false constant. At depth $D$ the same refutation works. This explains why an empty class of proofs at a particular depth need not invalidate the main comparison.
+
+## Check
+
+Run **python3 -B rectangles.py** and compare [the transcript](rectangles.log). The [script](rectangles.py) verifies ordinary resolution derivations through seven holes and checks that a sufficiently busy clause survives each of 32,256 restrictions for four through six holes with $n+1$ and $2n$ pigeons. The translation, asymptotics and Frege schemes are written arguments. No upstream rebuild was needed for the script.
+
+[formula]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000170-frege-mod-p-pigeonhole/lean/FregeModP/Definitions/Principles.lean#L20-L30
+[many]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000170-frege-mod-p-pigeonhole/lean/FregeModP/Statements.lean#L127-L130
+[limits]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000170-frege-mod-p-pigeonhole/tex/limits.tex#L21-L27
+[syntax]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000170-frege-mod-p-pigeonhole/lean/FregeModP/Definitions/ProofSystem.lean#L49-L64
+[rules]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000017-index-of-encryption-and-complexity-notes/lean/shared/Shared/ProofSystems/Resolution.lean#L11-L19
+[complete]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000170-frege-mod-p-pigeonhole/lean/FregeModP/Background/OrdinaryFrege.lean#L121-L124
+[complete_def]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000170-frege-mod-p-pigeonhole/lean/FregeModP/Definitions/ProofSystem.lean#L115-L141

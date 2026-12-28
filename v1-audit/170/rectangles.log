@@ -1,0 +1,13 @@
+n=1 rectangles=3 distinct lines=6
+n=2 rectangles=10 distinct lines=35
+n=3 rectangles=35 distinct lines=187
+n=4 rectangles=126 distinct lines=969
+m=5 n=4 restrictions=120 surviving busy threshold=1
+m=8 n=4 restrictions=336 surviving busy threshold=1
+n=5 rectangles=462 distinct lines=4911
+m=6 n=5 restrictions=300 surviving busy threshold=2
+m=10 n=5 restrictions=900 surviving busy threshold=2
+n=6 rectangles=1716 distinct lines=24289
+m=7 n=6 restrictions=4200 surviving busy threshold=2
+m=12 n=6 restrictions=26400 surviving busy threshold=2
+n=7 rectangles=6435 distinct lines=117321

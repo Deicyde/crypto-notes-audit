@@ -1,0 +1,21 @@
+blocks 1 bits per word 2 best 12 of 24 surviving counts [2, 0]
+blocks 1 bits per word 3 best 56 of 112 surviving counts [2, 2, 0]
+blocks 2 bits per word 2 best 144 of 576 surviving counts [32, 128, 64, 8, 4, 0]
+blocks 2 bits per word 3 best 3136 of 12544 surviving counts [40, 160, 242, 162, 86, 14, 4, 4, 0]
+rows 2 width 18 preferences 4 marked maximum below distinctness cutoff
+rows 3 width 18 preferences 27 marked maximum below distinctness cutoff
+rows 4 width 18 preferences 256 marked maximum below distinctness cutoff
+rows 5 width 18 preferences 3125 marked maximum below distinctness cutoff
+stable orders 2 max multiplicity 6 of 9
+stable orders 6 max multiplicity 35 of 125
+stable orders 24 max multiplicity 330 of 4096
+stable orders 120 max multiplicity 462 of 16807
+q 16 valid 1 headers below a = 4 : 1
+q 32 valid 18 headers below a = 5 : 18
+q 64 valid 73 headers below a = 6 : 73
+q 128 valid 226 headers below a = 7 : 222
+q 256 valid 621 headers below a = 8 : 557
+q 512 valid 1586 headers below a = 9 : 1270
+q 1024 valid 3869 headers below a = 10 : 2759
+q 4096 valid 21132 headers below a = 12 : 12202
+q 16384 valid 107191 headers below a = 14 : 51904

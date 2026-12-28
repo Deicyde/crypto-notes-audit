@@ -1,0 +1,5 @@
+all R,w at k=2 and two relators, second relator bounds: ((1, -611, 613), (0, -1008, 249))
+first relator bounds: ((0, -2, 0), (-1, -1, 182))
+free group input [] raw length 35551175 reduced 2157709 bounds ((1, -611, 613), (0, -399, 249)) triangle count 19422702
+free group input [0] raw length 59295623 reduced 16398109 bounds ((1, -611, 613), (0, -1008, 249)) triangle count 147586302
+oriented sectors, incidence, connectivity and two cochains verified on 3 discs

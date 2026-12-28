@@ -1,0 +1,6 @@
+modulus 2 initial vectors 4 ordered pairs 16
+q=2 N=5 incidences=20 swaps=35 depth=5 lines=2551 symbols=194361
+modulus 3 initial vectors 8 ordered pairs 64
+q=3 N=7 incidences=105 swaps=1519 depth=5 lines=737542 symbols=263649020
+modulus 6 initial vectors 64 ordered pairs 4096
+q=6 N=7 incidences=42 swaps=280 depth=5 lines=115083 symbols=17351856

@@ -1,0 +1,3 @@
+'LoopOrder.power_commutator' depends on axioms: [propext, Quot.sound]
+'LoopOrder.finite_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LoopOrder.finite_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]

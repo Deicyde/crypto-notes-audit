@@ -1,0 +1,6 @@
+n=13 cells=806 combinations=121664 bad=[336, 336] agreement=4432/8192 distance to zero=336
+n=16 cells=1248 combinations=7888896 bad=[2048, 2048] agreement=34816/65536 distance to zero=2048
+checked 524901 bit input length, square: True
+checked 524901 bit input length, square: False
+checked 524901 bit input length, square: False
+checked 600001 bit input length, square: True
