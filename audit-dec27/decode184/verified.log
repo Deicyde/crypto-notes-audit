@@ -1,0 +1,28 @@
+'Decode184.bestScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Decode184.disjointCount' depends on axioms: [propext, Quot.sound]
+'Decode184.wrongVote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Decode184.initial' depends on axioms: [propext, Quot.sound]
+'Decode184.rowCharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Decode184.sumCharges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Decode184.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Decode184.recovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Decode184.allSame' depends on axioms: [propext]
+'Decode184.planted' depends on axioms: [propext, Quot.sound]
+'Decode184.hiddenBall' depends on axioms: [propext, Quot.sound]
+'Decode184.bisectionMargin' depends on axioms: [propext, Quot.sound]
+'Decode184.sparsityMargin' does not depend on any axioms
+'Decode184.mixTests' depends on axioms: [propext, Quot.sound]
+'Decode184.orientation' depends on axioms: [propext, Quot.sound]
+'Decode184.triangle' depends on axioms: [propext, Quot.sound]
+'Decode184.wrongNearest' depends on axioms: [propext, Quot.sound]
+'Decode184.directRejection' depends on axioms: [propext, Quot.sound]
+'Decode184.belowHalfGap' depends on axioms: [propext, Quot.sound]
+'Ordering184.clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ordering184.preserves_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ordering184.preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ordering184.different' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ordering184.outcomes' depends on axioms: [propext, Classical.choice, Quot.sound]
+GF(16): 3003 degree-9 rules, 240 single-symbol corruptions fully corrected
+GF(16): two degree-at-most-9 certificates on one diagonal line, 14/16 equations disagree
+Nearest signed evaluation: 65536 observations against all 4 symbols, first ambiguous distance 4/16
+Exact bounds: 4 exponents, 16 generator-ball sizes, both cut margins, rejection < 2^-53

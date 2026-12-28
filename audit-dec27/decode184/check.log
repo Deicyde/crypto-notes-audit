@@ -1,0 +1,4 @@
+GF(16): 3003 degree-9 rules, 240 single-symbol corruptions fully corrected
+GF(16): two degree-at-most-9 certificates on one diagonal line, 14/16 equations disagree
+Nearest signed evaluation: 65536 observations against all 4 symbols, first ambiguous distance 4/16
+Exact bounds: 4 exponents, 16 generator-ball sizes, both cut margins, rejection < 2^-53

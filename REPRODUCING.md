@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [witness transfer for Notes 184 and 185](audit-dec27/decode184/README.md#checks) has 24 Lean reports, including opposite CircuitSAT answers for two orderings of a three-gate graph. The full probability, graph and complexity arguments are written proofs.
+
 The [Note 216 probability comparison](audit-dec27/smooth216/README.md#reproduction-and-limits) has 17 Lean reports and independent checks of 4,356 covariances and 780,333 ordered pairs. The Gaussian comparison and bisection argument are written proofs.
 
 The [direct cubic test for Note 210](audit-dec27/test210/README.md#replay) uses 51 Lean reports with independent integer counts. The identification with polynomial functions and the cube moment identities in the refined estimate are written arguments.
