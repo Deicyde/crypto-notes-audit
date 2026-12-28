@@ -1,0 +1,25 @@
+Expansion p=2, checks=680, nonzero order-four checks=0
+Expansion p=3, checks=22140, nonzero order-four checks=0
+Expansion p=5, checks=7800, nonzero order-four checks=2560
+Mixed p=3, n=2, errors=[1, 2, 1], cancel pairs=396576, rejections=25920/59049
+Mixed p=5, n=1, errors=[1, 1], cancel pairs=32000, rejections=1280/3125
+Mixed p=7, n=1, errors=[1, 2, 6, 5], cancel pairs=164640, rejections=7776/16807
+Maximal binary determinant magnitudes, k=1…4 [1, 1, 2, 3]
+p=2  flats=308  absolute signed totals=[(0, 206), (1, 16), (2, 56), (4, 28), (8, 2)]
+  reject counts by powers N^0…N^5 = [1024, -1920, 1120, -240, 16, 0]
+  direct p=2, n=0  rejections=0/1  realized kernels=1
+  direct p=2, n=3  rejections=0/32768  realized kernels=292
+  direct p=2, n=4  rejections=322560/1048576  realized kernels=308
+  high acceptance p=2, n=11  rejections=279418086097920/36028797018963968, distance=1/2048
+p=3  flats=474  absolute signed totals=[(0, 206), (1, 112), (2, 56), (3, 80), (4, 12), (6, 8)]
+  reject counts by powers N^0…N^5 = [972, -1656, 852, -184, 16, 0]
+  direct p=3, n=2  rejections=25920/59049  realized kernels=474
+  high acceptance p=3, n=7  rejections=364108045758912/50031545098999707, distance=1/2187
+p=5  flats=538  absolute signed totals=[(0, 206), (1, 112), (2, 120), (3, 64), (4, 28), (6, 8)]
+  reject counts by powers N^0…N^5 = [1220, -1968, 916, -184, 16, 0]
+  direct p=5, n=1  rejections=1280/3125  realized kernels=458
+  high acceptance p=5, n=5  rejections=1520272611038720/298023223876953125, distance=1/3125
+p=7  flats=538  absolute signed totals=[(0, 206), (1, 112), (2, 120), (3, 64), (4, 28), (6, 8)]
+  reject counts by powers N^0…N^5 = [1220, -1968, 916, -184, 16, 0]
+  direct p=7, n=1  rejections=7632/16807  realized kernels=538
+  high acceptance p=7, n=4  rejections=529185368102400/79792266297612001, distance=1/2401

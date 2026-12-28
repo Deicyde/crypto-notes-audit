@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [direct cubic test for Note 210](audit-dec27/test210/README.md#replay) uses 51 Lean reports with independent integer counts. The identification with polynomial functions and the cube moment identities in the refined estimate are written arguments.
+
 The [near-one analysis for Note 210](audit-dec27/near210/README.md#replay-and-scope) has 27 Lean reports including simultaneous correction of multilinear phases and exponent transfer using the original statements. The norm estimates and integration in arbitrary dimension are written arguments, with separate exact finite tests.
 
 The [two-query completion for Note 156](audit-dec27/refine156/README.md#evidence-and-limits) has 12 Lean reports and 332,016 finite table and sample comparisons, plus exact counts at 576 blocks. The probability estimates and the link to the source trial are written arguments.
