@@ -1,0 +1,19 @@
+'Fallback156.goodThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fallback156.shortCertificate' depends on axioms: [propext]
+'Fallback156.alwaysCorrect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fallback156.fullOnYes' depends on axioms: [propext, Quot.sound]
+'Fallback156.splitFlag' depends on axioms: [propext, Quot.sound]
+'Fallback156.constants' does not depend on any axioms
+'Fallback156.noMoment' depends on axioms: [propext, Quot.sound]
+'Fallback156.sampleCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fallback156.flagBudget' depends on axioms: [propext, Quot.sound]
+'Fallback156.fullBudget' depends on axioms: [propext, Quot.sound]
+'Fallback156.geometric' depends on axioms: [propext, Quot.sound]
+'Fallback156.expectedCalls' depends on axioms: [propext, Quot.sound]
+ell=0, m=288, active=1, valid tables=2, histograms=1, pairs=2, branches=1
+ell=1, m=432, active=3, valid tables=38, histograms=433, pairs=16454, branches=3
+ell=2, m=6, active=3, valid tables=2890, histograms=84, pairs=242760, branches=4
+ell=2, m=12, active=2, valid tables=160, histograms=455, pairs=72800, branches=4
+prefix=00, exact count over 4^576 samples, 0 < full probability < 2^-24, 0 < expected extra calls < 2^-19
+prefix=10, exact count over 4^576 samples, 0 < full probability < 2^-123, 0 < expected extra calls < 2^-15
+576 blocks: first selected witness with p=1/2 accepted; p=1/4 triggers full search on a yes input

@@ -1,0 +1,12 @@
+'Fallback156.goodThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fallback156.shortCertificate' depends on axioms: [propext]
+'Fallback156.alwaysCorrect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fallback156.fullOnYes' depends on axioms: [propext, Quot.sound]
+'Fallback156.splitFlag' depends on axioms: [propext, Quot.sound]
+'Fallback156.constants' does not depend on any axioms
+'Fallback156.noMoment' depends on axioms: [propext, Quot.sound]
+'Fallback156.sampleCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fallback156.flagBudget' depends on axioms: [propext, Quot.sound]
+'Fallback156.fullBudget' depends on axioms: [propext, Quot.sound]
+'Fallback156.geometric' depends on axioms: [propext, Quot.sound]
+'Fallback156.expectedCalls' depends on axioms: [propext, Quot.sound]

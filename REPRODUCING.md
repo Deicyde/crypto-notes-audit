@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [two-query completion for Note 156](audit-dec27/refine156/README.md#evidence-and-limits) has 12 Lean reports and 332,016 finite table and sample comparisons, plus exact counts at 576 blocks. The probability estimates and the link to the source trial are written arguments.
+
 The [advice comparison for note 148](audit-dec27/witness148/README.md#replay-and-limits) gives 44 Lean reports including the actual predicate for shallow machines, the test on a free table, a finite probability comparison and a count of admissible target vectors. Exact finite tests cover the tables at widths two and three.
 
 The [exact depth test for note 171](audit-dec27/bare171/README.md#replay-and-scope) compiles the original Shoenfield system, rechecks the two modified systems and adds 33 reports for the lower and upper bounds and the finite sample comparison.
