@@ -1,0 +1,13 @@
+n=0: 2 tables, degree <= d over some field for d=0..n: [2]
+n=1: 4 tables, degree <= d over some field for d=0..n: [2, 4]
+n=2: 16 tables, degree <= d over some field for d=0..n: [2, 8, 16]
+  degree <= 0 over some field on each facet but no field globally: 0
+n=3: 256 tables, degree <= d over some field for d=0..n: [2, 16, 144, 256]
+  degree <= 1 over some field on each facet but no field globally: 0
+n=4: 65536 tables, degree <= d over some field for d=0..n: [2, 32, 2160, 42656, 65536]
+  degree <= 2 over some field on each facet but no field globally: 672
+n=4: full coefficient, bit=5/16, sign=-5/8
+n=5: full coefficient, bit=5/32, sign=-5/16
+Facets and global degree checked for the five-row family through n=12.
+n=34849: exact level-one sign masses, lower endpoints in millionths:
+   [49648801, 49648801, 49651651] (each interval has width one millionth)

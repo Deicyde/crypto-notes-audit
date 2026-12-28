@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [fixed-field check for note 208](audit-dec27/new208/README.md#what-was-verified) has 42 Lean reports, an exhaustive scan through four bits and exact first-level sums on 34,849 bits.
+
+The [two witnesses to Theorem 1.2 in note 162](audit-dec27/hard162/README.md#reproduction-and-limits) have 29 Lean reports, seven source comparisons and finite checks of first halts, suffixes and balancing. The uniform simulation and asymptotic strengthening are written arguments.
+
 The [hypercube slicing check for note 217](audit-dec27/planes217/README.md#checks) gives 12 Lean reports and exact degree averages over 100,000 exponent vectors.
 
 The [rank stability check for note 210](audit-dec27/rank210/README.md#verification-boundary) gives 22 Lean reports and finite checks of the small orders, minimizers and exceptional sets. The matrix arguments are written proofs.
