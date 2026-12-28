@@ -1,0 +1,12 @@
+one loop [1, 1, 1, 0, 0, 0, 0, 0] original=1 strict=1
+repeated loop [1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0] original=1 strict=0
+nonexistent final [1, 1, 1, 0, 1, 1] original=1 strict=0
+repeated final [1, 1, 1, 0, 2, 0, 0] original=1 strict=0
+empty alphabet [1, 1, 0, 0, 0] original=1 strict=0
+extra target state [2, 1, 1, 0, 0] original=1 strict=0
+conflicting transitions [2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 1] original=0 strict=0
+incomplete triple [1, 1, 1, 0, 0, 0, 0] original=0 strict=0
+Loop counts 0 through 512 matched.
+300972 paired inputs matched. Original yes 235884, no 65088.
+Every modified input failed the accepting-state range check.
+Increasing the state count alone restored validity and preserved all original answers.

@@ -1,0 +1,11 @@
+Equal visible layouts for all 65 constants C from 0 to 64.
+t=2 log*=1 budget=8 output=[]
+t=16 log*=3 budget=22 output=[]
+t=17 log*=4 budget=17 output=[]
+t=128 log*=4 budget=128 output=[]
+t=255 log*=4 budget=255 output=[]
+t=256 log*=4 budget=256 output=[1]
+t=65536 log*=4 budget=65536 output=[1]
+t=65537 log*=5 budget=52430 output=[1]
+Checked every deadline 2 through 100000 and both sides of the next tower jump.
+87423 legal length and deadline pairs through n=64, 75705 accepting.

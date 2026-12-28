@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [automata comparison for Note 165](audit-dec27/format165/README.md#replay) checks the set of changed answers, two repaired languages and the full format test with 40 Lean reports, including ten from the earlier reduction. Independent calculations cover 300,972 pairs of small inputs, eight short examples and 513 loop counts.
+
+The [verdict comparison for Note 165](audit-dec27/budget165/README.md#replay) gives 10 Lean reports including the earlier two-deadline lemma. It checks 87,423 length and deadline pairs independently.
+
 The [direct recheck of Note 165](audit-dec27/native165/README.md#replay) gives 100 Lean reports. One module imports both speedup proofs. Separate modules rebuild Theorem 1.1, Corollary 1.2 and the automata result from weaker hypotheses without importing the proofs of those theorems.
 
 The [local test in Note 142](audit-dec27/pole142/README.md#replay) checks 67 pinned source files in six groups and then 27 Lean reports, including the application of the proof of Theorem 1.1.

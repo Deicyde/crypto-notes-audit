@@ -1,0 +1,52 @@
+'RamLinearTime.proper_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Equations.same_entries' depends on axioms: [propext, Quot.sound]
+'RamLinearTime.Equations.unique_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Equations.redundant_fraction' depends on axioms: [propext, Quot.sound]
+'RamLinearTime.Equations.same_requirements' depends on axioms: [propext, Quot.sound]
+'RamLinearTime.constructed_savings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Equations.unique_reduces' depends on axioms: [propext, Quot.sound]
+'RamLinearTime.Equations.strict_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.reduces_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.strengthened_natural_problem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.decided_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Clean.unique' depends on axioms: [propext]
+'RamLinearTime.Clean.fields_iff' depends on axioms: [propext]
+'RamLinearTime.Clean.exact_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Clean.decided_finals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Clean.decided_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Clean.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Clean.valid_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Clean.strict_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Clean.strict_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Clean.repaired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Clean.invalid_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Clean.original_yes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Clean.changed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Missing.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Missing.fixed_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Missing.only_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Missing.unchanged' depends on axioms: [propext]
+'RamLinearTime.Missing.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Missing.on_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Missing.encoded' depends on axioms: [propext]
+'RamLinearTime.Missing.insert_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Missing.one_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Missing.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Missing.writer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Missing.on_error_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Missing.separates_on_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Missing.delta_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Missing.main_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.Missing.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+one loop [1, 1, 1, 0, 0, 0, 0, 0] original=1 strict=1
+repeated loop [1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0] original=1 strict=0
+nonexistent final [1, 1, 1, 0, 1, 1] original=1 strict=0
+repeated final [1, 1, 1, 0, 2, 0, 0] original=1 strict=0
+empty alphabet [1, 1, 0, 0, 0] original=1 strict=0
+extra target state [2, 1, 1, 0, 0] original=1 strict=0
+conflicting transitions [2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 1] original=0 strict=0
+incomplete triple [1, 1, 1, 0, 0, 0, 0] original=0 strict=0
+Loop counts 0 through 512 matched.
+300972 paired inputs matched. Original yes 235884, no 65088.
+Every modified input failed the accepting-state range check.
+Increasing the state count alone restored validity and preserved all original answers.
