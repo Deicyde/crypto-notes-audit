@@ -1,0 +1,3 @@
+w,n,h 3 3 2 rooted states 1633 all free edge choices 7299
+w,n,h 4 4 3 rooted states 300469 all free edge choices 2607152
+w,h 65536 24 s,H 40 2943 log2(R*) >= 8387259 frontier >= 32013510490208571 component >= 16006755245104285

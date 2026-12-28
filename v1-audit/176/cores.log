@@ -1,0 +1,8 @@
+all connected labelled simple graphs on 2-5 vertices {'graphs': 771, 'charges': 11970, 'assignments': 889044}
+multigraphs [{'graphs': 1, 'charges': 2, 'assignments': 16}, {'graphs': 1, 'charges': 4, 'assignments': 64}]
+lift (2, ((0, 1), (0, 1), (1, 1)), 1, 1) points 4096 products 64 mandatory clauses 64 affine lines 65
+lift (3, ((0, 1), (1, 2)), 2, 7) points 16384 products 256 mandatory clauses 80 affine lines 81
+lift (3, ((0, 1), (1, 2), (2, 0)), 1, 1) points 4096 products 512 mandatory clauses 96 affine lines 97
+lift (4, ((0, 1), (0, 2), (0, 3)), 1, 1) points 4096 products 512 mandatory clauses 76 affine lines 77
+exact integer dimension comparisons 2600
+quadratic dimension at maximal small-axiom address length 873

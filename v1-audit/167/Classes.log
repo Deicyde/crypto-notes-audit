@@ -1,0 +1,5 @@
+'ClassCheck.rectangle' depends on axioms: [propext]
+'ClassCheck.first' depends on axioms: [propext]
+'ClassCheck.second' does not depend on any axioms
+'ClassCheck.oddFirst' depends on axioms: [propext]
+'ClassCheck.oddSecond' depends on axioms: [propext]

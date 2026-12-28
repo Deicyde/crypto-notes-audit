@@ -1,0 +1,4 @@
+eight points: 40320 permutations, orbit tests [64, 64, 32] padded listings 32 recovered relations 32
+cube p 2 equations 512 shift dimension 11 automorphisms before/after listing 131072 131072
+cube p 3 equations 5832 shift dimension 17 automorphisms before/after listing 6025163444928 129140163
+cube p 5 equations 125000 shift dimension 29 automorphisms before/after listing 556182861328125000000000000000000 762939453125
