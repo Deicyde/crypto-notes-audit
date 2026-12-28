@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [parity comparison in note 147](audit-dec27/agreement147/README.md#reproduction-and-scope) includes 40 Lean reports and a separate two-report test on six bits. The nine-gate probability and 22-gate exact construction use the upstream definitions. Python checks the gates at every weight and on 765 small truth tables.
+
 The [subset-sum comparison for note 213](audit-dec27/new213/README.md#verification-boundary) includes 14 Lean reports and a check of all 65,536 assignments and 800 single-bit restrictions of the target indicators.
 
 The [fixed-list check for note 212](audit-dec27/new212/README.md#what-was-checked) contains 11 Lean reports and a rank calculation over all 256 two-by-two matrix pencils with two operators fixed. The field transfers and module argument are written out.

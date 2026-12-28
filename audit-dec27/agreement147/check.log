@@ -1,0 +1,12 @@
+Balanced capacity matched all width partitions for budgets 1..23 and depths 1..9.
+Exhaustive truth tables matched the formula for 765 circuits on 2..10 bits.
+n = 999. First size at 99% with shared signs, previous and attained accuracy, unrestricted necessary size
+d=2  s=38  98.9600502020%  99.1225627542%  unrestricted s>=20
+d=3  s=12  98.7719147205%  99.5713359088%  unrestricted s>=8
+d=4  s=9  98.7719147205%  99.8690310784%  unrestricted s>=7
+d=5  s=8  98.7719147205%  99.9650536552%  unrestricted s>=6
+d=6  s=7  97.6963637263%  99.8690310784%  unrestricted s>=6
+d=7  s=7  97.6963637263%  99.9971540668%  unrestricted s>=6
+Depth four exact construction matched at every weight. Capacities with 21 and 22 gates: 896 1024
+Six gates at depth four, unrestricted upper bound 94.1879697819%.
+Nine gates, strict band alone 99.7629472859%.

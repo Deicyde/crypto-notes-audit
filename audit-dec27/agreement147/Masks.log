@@ -1,0 +1,2 @@
+'Masks147.every_mask' depends on axioms: [propext, Quot.sound]
+'Masks147.agreement' depends on axioms: [propext]
