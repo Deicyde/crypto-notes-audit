@@ -242,7 +242,7 @@ The [optimal test comparison in note 176](audit-dec27/full176/README.md#reproduc
 
 The [depth-two preprocessing check for note 146](audit-dec27/bridge146/README.md#reproduction-and-limits) uses 29 Lean reports including a 51-gate circuit in the original model. Python reconstructs the 50 subspaces and checks all 4,096 input pairs.
 
-The [graph isomorphism comparison in note 178](audit-dec27/guess178/README.md#reproduction-and-scope) checks ten reports using the original oracle and Turing machine predicates. The changes to the group recursion are a written argument.
+The [graph isomorphism comparison in note 178](audit-dec27/guess178/README.md#reproduction-and-scope) checks ten reports using the original oracle and Turing machine predicates. The [full Lean proof](audit-dec27/joint178/README.md#replay) rebuilds the earlier ten reports and checks 22 more, through the modified group recursion and the final machine. Use a full audit checkout.
 
 The [circuit check in note 176](audit-dec27/max176/README.md#reproduction-and-scope) uses the original gate and node definitions, 11 reports and five finite graph counts. Instantiation of the node bound and the general counting proof are written out.
 

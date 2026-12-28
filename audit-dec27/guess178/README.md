@@ -1,5 +1,7 @@
 # Note 178 · Can the restricted solver discover a sufficient budget?
 
+**Follow-up.** The [complete Lean proof](../joint178/README.md) now supplies the guarded computation assumed in this first comparison. It keeps the original query limit and uses a shorter fallback question. The descriptions of what was checked below refer to the files in this folder.
+
 **Yes, after modifying the recursion.** Under the same two group-theoretic assumptions as [Theorem 1.3][restricted], a single deterministic machine on the original string input can meet the faster bound whenever the group belongs to $\Gamma_d$. The machine need not receive $d$, compute composition factors or decide membership in $\Gamma_d$. It can try a budget, check the step it actually needs and decline to answer if that check fails.
 
 This narrows [finding 13](../../theorem-examples/README.md#note-178--a-general-solver-can-print-an-unnecessarily-long-answer). The [paper][paper] describes one algorithm. The Lean statements allow separate machines, and the paper explicitly says the formal restricted machine receives $d$. In fact the [general proof][general] and [restricted proof][formal] return the same mathematical function on the underlying instance, but the second machine input includes the parameter. [Computing the least parameter](../../v1-audit/178/README.md) is another solution using additional published group algorithms. The argument below uses the machinery in the note itself.
