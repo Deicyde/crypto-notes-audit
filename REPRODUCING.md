@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [prime tests for note 141](audit-dec27/primes141/README.md#reproduction-and-limits) give 14 Lean reports, two independent calculations on 16 finite instances and 12 inversion checks. The general reconstruction and the application to the main theorem are written arguments.
+
 The [automata check for note 166](audit-dec27/live166/README.md#reproduction-and-limits) has 31 Lean reports, exact state counts through nine lanes and 58,296 finite subspace checks. The conversion of accepting paths, duality and the general state counts use written arguments.
 
 The [group construction check for note 193](audit-dec27/sofic193/README.md#reproduction-and-scope) gives 27 Lean reports on cancellation, the motion estimates and the cyclic construction. The group and hyperbolicity arguments use the upstream results in writing.

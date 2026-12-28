@@ -1,0 +1,28 @@
+cycle p 2 k 2 solutions 0 other fields [3, 5] counts [13, 1, 0]
+path p 2 k 2 solutions 2 other fields [3, 5] counts [15, 13]
+pinned path p 2 k 2 solutions 1 other fields [3, 5] counts [12, 7]
+repeated name p 2 k 2 solutions 0 other fields [3, 5] counts [9, 0]
+K4 flow p 2 k 3 solutions 0 other fields [3, 5] counts [217]
+K4 flow p 2 k 4 solutions 0 other fields [3, 5] counts [361, 1, 0]
+cycle p 3 k 2 solutions 0 other fields [2, 5] counts [19, 1, 0]
+path p 3 k 2 solutions 3 other fields [2, 5] counts [25, 19]
+pinned path p 3 k 2 solutions 1 other fields [2, 5] counts [19, 7]
+repeated name p 3 k 2 solutions 0 other fields [2, 5] counts [16, 0]
+K4 flow p 3 k 3 solutions 0 other fields [2, 5] counts [622]
+K4 flow p 3 k 4 solutions 0 other fields [2, 5] counts [1189, 1, 0]
+cycle p 5 k 2 solutions 0 other fields [2, 3] counts [31, 1, 0]
+path p 5 k 2 solutions 5 other fields [2, 3] counts [51, 31]
+pinned path p 5 k 2 solutions 1 other fields [2, 3] counts [39, 7]
+repeated name p 5 k 2 solutions 0 other fields [2, 3] counts [36, 0]
+inversion p 2 dim 0 directions 0 four mass patterns and all pairs
+inversion p 2 dim 1 directions 1 four mass patterns and all pairs
+inversion p 2 dim 2 directions 3 four mass patterns and all pairs
+inversion p 2 dim 3 directions 7 four mass patterns and all pairs
+inversion p 3 dim 0 directions 0 four mass patterns and all pairs
+inversion p 3 dim 1 directions 1 four mass patterns and all pairs
+inversion p 3 dim 2 directions 4 four mass patterns and all pairs
+inversion p 3 dim 3 directions 13 four mass patterns and all pairs
+inversion p 5 dim 0 directions 0 four mass patterns and all pairs
+inversion p 5 dim 1 directions 1 four mass patterns and all pairs
+inversion p 5 dim 2 directions 6 four mass patterns and all pairs
+inversion p 5 dim 3 directions 31 four mass patterns and all pairs
