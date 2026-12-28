@@ -1,0 +1,6 @@
+(1, 1, 2) prediction [1, 0, 0, 0, 0, 0, 0] rank-two dimensions [2, 0, 0, 0, 0, 0, 0]
+(1, 2, 1) prediction [1, 0, 0, 0, 0, 0, 0] rank-two dimensions [2, 0, 0, 0, 0, 0, 0]
+(2, 2, 2) prediction [1, 2, 0, 0, 0, 0, 0] rank-two dimensions [2, 4, 0, 0, 0, 0, 0]
+(2, 4, 4) prediction [1, 2, 2, 2, 0, 0, 0] rank-two dimensions [2, 4, 4, 4, 2, 0, 0]
+Ordinary forms x^2, y^4, xy^3 [1, 2, 2, 2, 0, 0, 0]
+All 256 pencils with fixed first two matrices [('d=2', 16), ('d=4', 48), ('d=6', 32), ('singular B', 160)]

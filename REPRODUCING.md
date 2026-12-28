@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [subset-sum comparison for note 213](audit-dec27/new213/README.md#verification-boundary) includes 14 Lean reports and a check of all 65,536 assignments and 800 single-bit restrictions of the target indicators.
+
+The [fixed-list check for note 212](audit-dec27/new212/README.md#what-was-checked) contains 11 Lean reports and a rank calculation over all 256 two-by-two matrix pencils with two operators fixed. The field transfers and module argument are written out.
+
 The [optimal test comparison in note 176](audit-dec27/full176/README.md#reproduction) uses 20 Lean reports and finite enumeration. The general rank arguments and transfer to the original circuit theorem are given in writing.
 
 The [depth-two preprocessing check for note 146](audit-dec27/bridge146/README.md#reproduction-and-limits) uses 29 Lean reports including a 51-gate circuit in the original model. Python reconstructs the 50 subspaces and checks all 4,096 input pairs.

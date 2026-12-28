@@ -1,0 +1,6 @@
+A1: positions=8, masks=256, targets=24, missing=[(0, 4)], signed per target mod 5=0, least count=0
+A2: positions=8, masks=256, targets=25, missing=[], signed per target mod 5=0, least count=2
+combined: positions=16, masks=65536, targets=25, missing=[], signed per target mod 5=0, least count=2076
+selected: positions=8, masks=256, targets=25, missing=[], signed per target mod 5=1, least count=1
+All 25 indicators have degree 8 and share 9500 nonzero top coefficients.
+All 800 one-bit restrictions have degree 8, least count=616.
