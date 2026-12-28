@@ -1,0 +1,22 @@
+'Dense163.guard_iff' does not depend on any axioms
+'Dense163.choose_last' does not depend on any axioms
+'Dense163.read_clause' does not depend on any axioms
+'Dense163.encode' depends on axioms: [propext, Quot.sound]
+'Dense163.decode' depends on axioms: [propext, Quot.sound]
+'Dense163.exact_core' depends on axioms: [propext, Quot.sound]
+'Dense163.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dense163.byte_count' depends on axioms: [propext, Quot.sound]
+'Dense163.matching_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dense163.three_implies_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dense163.rows_sat' depends on axioms: [propext]
+'Dense163.regular_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dense163.single_yes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dense163.paired_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dense163.always_yes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dense163.both_easy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dense163.size_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dense163.value_example' depends on axioms: [propext, Quot.sound]
+'Dense163.long_example' depends on axioms: [propext, Quot.sound]
+'Dense163.negatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dense163.no_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dense163.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -104,7 +104,7 @@ The [model and size rechecks for findings 80 and 81](audit-dec27/sizes167/README
 
 The [conditioning check for finding 79](audit-dec27/sink168/README.md#reproduction) uses the original law and parameter definitions in four Lean reports. The [common multiplication rule for finding 88](audit-dec27/fixed183/README.md#reproduction) uses five standalone Lean checks.
 
-The [restricted SAT construction for note 163](audit-dec27/dense163/README.md#reproduction) uses Lean 4.34.1 with Std and Python for the independent encoding check.
+The [restricted SAT construction for note 163](audit-dec27/dense163/README.md#reproduction) uses Lean 4.34.1 with Std and Python for the independent encoding check. Two further replays use the original definitions to check the occurrence threshold and the shape of the published construction in 27 reports, including the nine Std results.
 
 The [finite-length check for note 202](audit-dec27/rounding202/README.md#reproduction) uses only Lean 4.34.1 and Std. The [note 160 replay](note-160-strict/README.md#reproduction) rechecks 21 modules against the pinned source. The [extension](audit-dec27/strict160/Recheck.md#reproduction) checks the two numbered conclusion types. The [orientation and packing checks](audit-dec27/tight215/README.md#reproduction-and-scope) use Std and Python exact arithmetic.
 

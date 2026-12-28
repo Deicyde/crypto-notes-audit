@@ -1,0 +1,5 @@
+'SatTimeSpace.Audit163.missing_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SatTimeSpace.Audit163.different_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SatTimeSpace.Audit163.same_block' depends on axioms: [propext, Quot.sound]
+'SatTimeSpace.Audit163.correct_on_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SatTimeSpace.Audit163.opposite_everywhere' depends on axioms: [propext, Classical.choice, Quot.sound]
