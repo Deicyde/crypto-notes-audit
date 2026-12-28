@@ -1,0 +1,6 @@
+2 bits, 2 work states, 2 distinct continuations, 4 inputs
+4 bits, 2 work states, 4 distinct continuations, 16 inputs
+6 bits, 2 work states, 8 distinct continuations, 64 inputs
+8 bits, 2 work states, 16 distinct continuations, 256 inputs
+10 bits, 2 work states, 32 distinct continuations, 1024 inputs
+12 bits, 2 work states, 64 distinct continuations, 4096 inputs

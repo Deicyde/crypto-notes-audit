@@ -1,0 +1,4 @@
+'SparseLengths.on_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseLengths.stable' does not depend on any axioms
+'SparseLengths.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseLengths.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
