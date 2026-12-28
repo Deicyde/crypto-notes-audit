@@ -1,5 +1,7 @@
 # Crypto Notes specification audit
 
+**[Read the seven main findings on GitHub Pages](https://deicyde.github.io/crypto-notes-audit/)**
+
 An independent, AI-assisted review of the Lean specifications in [anthropics/crypto-notes at `a9d52cd`](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9), dated December 22, 2026. The review asks whether the formal statements capture what the papers and standards say.
 
 **[Read the v1.0 main-theorem report · 28 December 2026](REPORT-v1.0.md)** · [Impact of all 111 observations](v1-audit/IMPACT.md) · [Investigation log](v1-audit/README.md)

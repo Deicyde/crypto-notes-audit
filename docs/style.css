@@ -1,0 +1,184 @@
+/* The same type, measure and ink colors as jackmccarthy.org. */
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("fonts/source-serif-4-roman.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("fonts/source-serif-4-italic.woff2") format("woff2");
+}
+:root {
+  color-scheme: light;
+  --paper: #fdfdfc;
+  --ink: #211d1a;
+  --soft: #55504a;
+  --muted: #746d64;
+  --rule: #ddd8d0;
+  --dark-rule: #b8b1a7;
+  --accent: #6d1a2a;
+  --underline: rgba(109,26,42,.45);
+}
+* { box-sizing: border-box }
+html { background: var(--paper); scroll-padding-top: 5.5rem }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font: 1.0625rem/1.72 "Source Serif 4", Georgia, "Times New Roman", serif;
+  font-variant-numeric: oldstyle-nums;
+  font-kerning: normal;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--accent); color: var(--paper) }
+a {
+  color: var(--accent);
+  text-decoration: underline 1px var(--underline);
+  text-underline-offset: .18em;
+  transition: color .15s, text-decoration-color .15s;
+}
+a:hover { text-decoration-color: currentColor }
+:focus-visible, .experiment input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 3px }
+.skip, .visually-hidden, .experiment input {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+.skip:focus {
+  z-index: 10; inset: 1rem auto auto 1rem; clip-path: none; width: auto; height: auto;
+  padding: .4rem .9rem; background: var(--paper);
+}
+.shell { max-width: 42.5rem; margin-inline: auto; padding-inline: clamp(1.1rem,5vw,2rem) }
+.masthead, footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .6rem 1.5rem;
+}
+.masthead {
+  position: sticky;
+  z-index: 2;
+  top: 0;
+  padding: 1.4rem 0 .85rem;
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule);
+}
+.masthead a, .kicker, footer a {
+  text-transform: uppercase; letter-spacing: .14em; font-size: .72rem;
+  font-variant-numeric: lining-nums; white-space: nowrap; text-decoration: none; color: var(--soft);
+}
+.masthead .author { color: var(--ink); font-weight: 600; letter-spacing: .18em; font-size: .8rem }
+.masthead nav { display: flex; gap: clamp(.95rem, 2vw, 1.35rem) }
+.masthead a { padding: .65rem .25rem; margin: -.65rem -.25rem }
+.masthead a:hover, footer a:hover { color: var(--accent) }
+.masthead a[aria-current] { color: var(--accent); text-decoration: underline; text-underline-offset: .45em }
+.titleblock { padding-top: clamp(2.6rem, 8vw, 4.4rem); text-align: center }
+.titleblock::after {
+  content: ""; display: block; width: 5.5rem; height: 1px;
+  background: var(--dark-rule); margin: 2.5rem auto 0;
+}
+.kicker { margin: 0 0 1.5rem; letter-spacing: .19em; color: var(--muted) }
+.kicker span, .sources span { margin-inline: .72em }
+h1, h2, p { margin: 0 }
+h1 {
+  font-size: clamp(2.12rem, 7.9vw, 3.15rem); font-weight: 600;
+  line-height: 1.12; letter-spacing: -.012em;
+}
+.subtitle { color: var(--soft); font-size: 1.03rem; margin: 1.05rem auto 0; font-style: italic; text-wrap: balance }
+p { text-wrap: pretty }
+p + p { margin-top: 1.05em }
+strong { font-weight: 600 }
+.intro { margin-top: 2.9rem }
+.contents { margin: 1.9rem 0 2.45rem; border-block: 1px solid var(--rule) }
+summary {
+  display: flex; align-items: center; justify-content: space-between;
+  padding-block: .82rem; list-style: none; cursor: pointer; color: var(--accent);
+  text-transform: uppercase; font-size: .78rem; letter-spacing: .16em; font-weight: 600;
+}
+summary::-webkit-details-marker { display: none }
+summary::after { content: "+"; font-size: 1.4rem; font-weight: 400; line-height: 1; letter-spacing: 0 }
+details[open] summary::after { content: "−" }
+summary:hover { text-decoration: underline 1px; text-underline-offset: .25rem }
+.contents nav { padding: .2rem 0 1.2rem; font-size: .99rem }
+.contents ol { padding-left: 1.45rem; margin: 0; font-variant-numeric: lining-nums }
+.contents li { margin-bottom: .4rem; padding-left: .25rem }
+.contents li::marker { color: var(--soft) }
+.method-link { display: inline-block; margin-left: 1.7rem }
+section + section, #method { margin-top: 2.55rem; padding-top: 2.3rem; border-top: 1px solid var(--rule) }
+h2 { font-size: 1.36rem; font-weight: 600; line-height: 1.3; margin-bottom: 1.05rem; text-wrap: balance }
+h2 span { color: var(--accent); font-variant-numeric: lining-nums; margin-right: .28em }
+.sources { font-size: .94rem; font-variant-numeric: lining-nums; color: var(--muted) }
+sup { font-size: .69em; line-height: 0 }
+.equation { font-size: 1.32rem; text-align: center; margin: 1.42rem 0; font-variant-numeric: lining-nums }
+.equation span { margin-left: .06em }
+.experiment {
+  margin: 1.65rem 0;
+  border: 1px solid var(--rule);
+  text-align: center;
+  padding: 1.15rem clamp(.6rem, 3vw, 1.5rem);
+  font-variant-numeric: lining-nums;
+}
+figcaption, caption { font-size: .96rem; letter-spacing: .035em; font-weight: 600; text-align: center }
+fieldset { display: flex; justify-content: center; border: 0; padding: 0; margin: .75rem 0 1.1rem }
+.experiment label { cursor: pointer }
+.experiment label span {
+  display: block; border: 1px solid var(--dark-rule); padding: .25rem .9rem;
+  font-size: .93rem; line-height: 1.7; color: var(--soft);
+}
+.experiment label + label { margin-left: -1px }
+.experiment label:hover span { color: var(--accent) }
+.experiment input:checked + span { background: var(--accent); border-color: var(--accent); color: var(--paper); position: relative }
+.numbers { display: grid; grid-template-columns: repeat(3,1fr); margin: 0 0 .9rem; border-block: 1px solid var(--rule) }
+.numbers div { padding: .6rem 0 .55rem }
+.numbers div + div { border-left: 1px solid var(--rule) }
+dt { color: var(--soft); font-size: .87rem }
+dd { margin: 0; font-size: 1.24rem; font-variant-numeric: tabular-nums lining-nums }
+#explanation { color: var(--soft); font-size: .94rem; font-style: italic; text-wrap: balance }
+table { margin: 1.6rem 0; width: 100%; border-collapse: collapse; font-size: .99rem; font-variant-numeric: lining-nums tabular-nums }
+caption { padding-bottom: .7rem }
+td, th { padding: .4rem .2rem; text-align: right; border-bottom: 1px solid var(--rule); font-weight: 400 }
+th:first-child { text-align: left }
+thead th { color: var(--soft); font-size: .9rem; border-block: 1px solid var(--dark-rule) }
+tfoot :is(th,td) { font-weight: 600; border-color: var(--dark-rule) }
+footer { margin-top: 3.3rem; padding: 1.3rem 0 2.6rem; border-top: 1px solid var(--rule) }
+
+@media (max-width: 540px) {
+  html { scroll-padding-top: 6.65rem }
+  .masthead { padding: 1.1rem 0 .9rem; flex-direction: column; align-items: center; row-gap: .9rem }
+  .masthead nav { gap: clamp(.86rem, 5vw, 1.4rem) }
+  .masthead nav a { font-size: .69rem; letter-spacing: .12em }
+  .kicker { font-size: clamp(.62rem, 2.75vw, .71rem); letter-spacing: .12em }
+  .kicker span { margin-inline: .5em }
+  h1 { font-size: clamp(1.87rem, 8.6vw, 2.65rem) }
+  .titleblock::after { margin-top: 1.9rem }
+  .intro { margin-top: 2.15rem }
+  .subtitle { max-width: 21rem }
+  h2 { font-size: 1.27rem }
+  dt { font-size: .81rem; line-height: 1.4; padding-inline: .14rem }
+  .numbers div { display: grid; grid-template-rows: 1fr auto; align-items: center }
+  .sources { line-height: 1.9 }
+  th, td { line-height: 1.45 }
+}
+@media (pointer: coarse) {
+  .experiment label span { padding-block: .55rem }
+  .contents li { padding-block: .23rem }
+}
+@media (prefers-reduced-motion: reduce) {
+  a { transition: none }
+}
+@media print {
+  body { font-size: 11pt; line-height: 1.48 }
+  .shell { max-width: none; padding: 0 }
+  .masthead, footer, .contents, .experiment { display: none }
+  .titleblock { padding-top: 0 }
+  h1 { font-size: 26pt }
+  h2, caption { break-after: avoid }
+  .sources, table, .equation { break-inside: avoid }
+  p { orphans: 3; widows: 3 }
+}
