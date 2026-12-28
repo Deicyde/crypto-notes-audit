@@ -1,0 +1,12 @@
+distinct rational margins = 324 exact upper factors = 73
+grid sizes = 2592 distance tests = 167797 kept ties = 1366
+g, d, q, delta, s*ln(2) = 1 8 256 1/2 1/2199023255552
+g, d, q, delta, s*ln(2) = 9/10 9 512 4/9 1/55662776156160
+g, d, q, delta, s*ln(2) = 3/8 22 4194304 2/11 3/26363171076621458334251749474304
+g, d, q, delta, s*ln(2) = 1/4 32 4294967296 1/8 1/44601490397061246283071436545296723011960832
+point, distance, near, kept = (0, 0, 0, 0, 0, 0, 0, 0) 0 False True
+point, distance, near, kept = (0, 0, 0, 1, 0, 0, 0, 0) 1 True True
+point, distance, near, kept = (0, 0, 1, 1, 0, 0, 0, 0) 2 False True
+point, distance, near, kept = (0, 3, 207, 211, 0, 0, 0, 0) 87379 False True
+point, distance, near, kept = (0, 0, 206, 212, 0, 0, 0, 0) 87380 False False
+point, distance, near, kept = (0, 1, 206, 212, 0, 0, 0, 0) 87381 False True

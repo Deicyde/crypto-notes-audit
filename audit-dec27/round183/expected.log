@@ -1,0 +1,10 @@
+'Round183.index' does not depend on any axioms
+'Round183.ceiling' depends on axioms: [propext, Quot.sound]
+'Round183.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round183.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round183.two_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round183.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round183.comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round183.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round183.cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round183.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

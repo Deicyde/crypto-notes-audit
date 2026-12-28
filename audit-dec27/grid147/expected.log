@@ -1,0 +1,8 @@
+'Grid147.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid147.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid147.ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid147.at_most_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid147.exchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid147.three_blocks' depends on axioms: [propext, Quot.sound]
+'Grid147.swap_bit' depends on axioms: [propext, Quot.sound]
+'Grid147.square' depends on axioms: [propext, Quot.sound]

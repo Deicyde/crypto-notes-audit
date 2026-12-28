@@ -1,0 +1,9 @@
+5 bits, b 0 ordered pairs 57471561 no common 2-face 2
+5 bits, b 1 ordered pairs 57471561 no common 2-face 2
+5 bits, b 2 ordered pairs 57471561 no common 2-face 0
+prefix bits 0 truth tables 2 passing every square 2
+prefix bits 1 truth tables 4 passing every square 4
+prefix bits 2 truth tables 16 passing every square 6
+prefix bits 3 truth tables 256 passing every square 8
+prefix bits 4 truth tables 65536 passing every square 10
+prefix lengths 0..4, tail lengths 1..5, count and order cases 59470
