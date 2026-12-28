@@ -1,0 +1,225 @@
+SizeDepth.LegalCalls.fixed_exponent
+  SizeDepth.ram_speedup
+  SizeDepth.RAM.IsUniform.definable_job
+  SizeDepth.RAM.Job.bigO_size
+  SizeDepth.inTime_toUnary
+  SizeDepth.Definable.mem_ATIME
+  SizeDepth.RAM.IsUniform.definable
+  SizeDepth.RAM.IsUniform.checkableMaps
+  SizeDepth.RAM.CheckableMaps.isShallow
+  SizeDepth.RAM.checkable_initialMemory
+  SizeDepth.RAM.leading_bits
+  SizeDepth.InPolySpace.definable
+  SizeDepth.LegalCalls.clean_ptime
+  SizeDepth.LegalCalls.admissible_clean
+  SizeDepth.LegalCalls.answers_extend
+  SizeDepth.LegalCalls.extend_run
+  SizeDepth.LegalCalls.Implements.five
+  SizeDepth.LegalCalls.Implements.uniform
+  SizeDepth.LegalCalls.Call.agree
+  SizeDepth.LegalCalls.same_run
+  SizeDepth.LegalCalls.one_processor
+  SizeDepth.LegalCalls.transport
+SizeDepth.LegalCalls.lower_bound
+  SizeDepth.Definable.mem_ATIME
+  SizeDepth.ram_lower_bound
+  SizeDepth.AgreesWithQBF.not_decides
+  SizeDepth.atime_of_reduction
+  SizeDepth.quick_of_reduction
+  SizeDepth.RAM.IsUniform.quick_after
+  SizeDepth.RAM.IsUniform.definable
+  SizeDepth.RAM.IsUniform.checkableMaps
+  SizeDepth.RAM.CheckableMaps.isShallow
+  SizeDepth.RAM.checkable_initialMemory
+  SizeDepth.RAM.leading_bits
+  SizeDepth.InPolySpace.definable
+  SizeDepth.LegalCalls.clean_ptime
+  SizeDepth.LegalCalls.admissible_clean
+  SizeDepth.LegalCalls.answers_extend
+  SizeDepth.LegalCalls.extend_run
+  SizeDepth.LegalCalls.Implements.five
+  SizeDepth.LegalCalls.Implements.uniform
+  SizeDepth.LegalCalls.Call.agree
+  SizeDepth.LegalCalls.same_run
+  SizeDepth.LegalCalls.one_processor
+  SizeDepth.LegalCalls.transport
+SizeDepth.LegalCalls.Generator.representative
+  SizeDepth.LegalCalls.clean_ptime
+  SizeDepth.LegalCalls.admissible_clean
+  SizeDepth.LegalCalls.answers_extend
+  SizeDepth.LegalCalls.extend_run
+  SizeDepth.LegalCalls.Implements.five
+  SizeDepth.LegalCalls.Implements.uniform
+  SizeDepth.LegalCalls.Call.agree
+  SizeDepth.LegalCalls.same_run
+  SizeDepth.LegalCalls.one_processor
+  SizeDepth.LegalCalls.generator_iff
+SizeDepth.LegalCalls.strict_single
+  SizeDepth.LegalCalls.clean_ptime
+  SizeDepth.LegalCalls.admissible_clean
+  SizeDepth.LegalCalls.answers_extend
+  SizeDepth.LegalCalls.Implements.five
+  SizeDepth.LegalCalls.Implements.uniform
+  SizeDepth.LegalCalls.null_code
+  SizeDepth.LegalCalls.emits
+  SizeDepth.LegalCalls.const_call
+  SizeDepth.LegalCalls.actual
+SizeDepth.LegalCalls.different
+  SizeDepth.LegalCalls.Call.agree
+  SizeDepth.LegalCalls.same_run
+  SizeDepth.LegalCalls.null_code
+  SizeDepth.LegalCalls.emits
+  SizeDepth.LegalCalls.const_call
+  SizeDepth.LegalCalls.actual
+def SizeDepth.RAMSpeedup : Prop :=
+∀ (R : SizeDepth.RAM),
+  R.IsUniform →
+    ∃ a,
+      ∀ (w k t : ℕ → ℕ) (L : Complexity.Lang),
+        SizeDepth.RAM.InputFits w k →
+          (∀ (n : ℕ), 2 ≤ t n) →
+            (∀ g ∈ [w, k, t], SizeDepth.ConstructibleIn g fun n => n + ⌈↑(t n) ^ (3 / 4)⌉₊) →
+              R.Decides w k L t →
+                L ∈ SizeDepth.ATIME fun n => n + ⌈↑(t n) ^ (3 / 4) * (↑(w n) + Real.logb 2 ↑(t n)) ^ a⌉₊
+def SizeDepth.RAMLowerBound : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ε < 1 / 3 →
+      ∀ (R : SizeDepth.RAM),
+        R.IsUniform →
+          ∀ (w k : ℕ → ℕ),
+            SizeDepth.RAM.InputFits w k →
+              Shared.ExponentAtMost w 0 →
+                (∀ g ∈ [w, k], SizeDepth.ConstructibleIn g fun n => n) →
+                  ¬R.Decides w k SizeDepth.QBF (SizeDepth.power (4 / 3 - ε))
+def SizeDepth.RAM.IsUniform : SizeDepth.RAM → Prop :=
+fun R =>
+  SizeDepth.InPolySpace fun a =>
+    match a.snd with
+    | (s, d, length, bitsPerCell) =>
+      (R.start a.fst length.val bitsPerCell.val, R.readAddress s, R.next s d, R.writeAddress s, R.writeData s)
+def SizeDepth.RAM.Decides : SizeDepth.RAM → (ℕ → ℕ) → (ℕ → ℕ) → Complexity.Lang → (ℕ → ℕ) → Prop :=
+fun R w k L T =>
+  ∃ c, ∀ (x : List Bool), ∀ t ≥ c * T x.length + c, ↑(R.run (w x.length) (k x.length) x t).1.val % 2 = 1 ↔ x ∈ L
+def SizeDepth.LegalCalls.Call : Complexity.TuringMachine →
+  ℕ → (w : ℕ) → ℕ → {α : Type} → [Complexity.Coded α] → α → SizeDepth.Word w → Prop :=
+fun M c w tag {α} [Complexity.Coded α] input y =>
+  (∃ t, M.Outputs (Complexity.encode (w, tag, input)) (Complexity.encode y) t) ∧
+    M.UsesSpace (Complexity.encode (w, tag, input)) ((w + 1) ^ c)
+structure SizeDepth.LegalCalls.Implements (M : Complexity.TuringMachine) (c : ℕ) (R : SizeDepth.RAM) : Prop
+number of parameters: 3
+fields:
+  SizeDepth.LegalCalls.Implements.start : ∀ (w n k : ℕ),
+      SizeDepth.LegalCalls.Legal w n k → SizeDepth.LegalCalls.Call M c w 0 ({ val := n }, { val := k }) (R.start w n k)
+  SizeDepth.LegalCalls.Implements.read : ∀ (w : ℕ),
+      0 < w → ∀ (s : SizeDepth.Word w), SizeDepth.LegalCalls.Call M c w 1 s (R.readAddress s)
+  SizeDepth.LegalCalls.Implements.next : ∀ (w : ℕ),
+      0 < w → ∀ (s d : SizeDepth.Word w), SizeDepth.LegalCalls.Call M c w 2 (s, d) (R.next s d)
+  SizeDepth.LegalCalls.Implements.write : ∀ (w : ℕ),
+      0 < w → ∀ (s : SizeDepth.Word w), SizeDepth.LegalCalls.Call M c w 3 s (R.writeAddress s)
+  SizeDepth.LegalCalls.Implements.data : ∀ (w : ℕ),
+      0 < w → ∀ (s : SizeDepth.Word w), SizeDepth.LegalCalls.Call M c w 4 s (R.writeData s)
+constructor:
+  SizeDepth.LegalCalls.Implements.mk {M : Complexity.TuringMachine} {c : ℕ} {R : SizeDepth.RAM}
+    (start :
+      ∀ (w n k : ℕ),
+        SizeDepth.LegalCalls.Legal w n k →
+          SizeDepth.LegalCalls.Call M c w 0 ({ val := n }, { val := k }) (R.start w n k))
+    (read : ∀ (w : ℕ), 0 < w → ∀ (s : SizeDepth.Word w), SizeDepth.LegalCalls.Call M c w 1 s (R.readAddress s))
+    (next : ∀ (w : ℕ), 0 < w → ∀ (s d : SizeDepth.Word w), SizeDepth.LegalCalls.Call M c w 2 (s, d) (R.next s d))
+    (write : ∀ (w : ℕ), 0 < w → ∀ (s : SizeDepth.Word w), SizeDepth.LegalCalls.Call M c w 3 s (R.writeAddress s))
+    (data : ∀ (w : ℕ), 0 < w → ∀ (s : SizeDepth.Word w), SizeDepth.LegalCalls.Call M c w 4 s (R.writeData s)) :
+    SizeDepth.LegalCalls.Implements M c R
+structure SizeDepth.LegalCalls.Generator (M : Complexity.TuringMachine) (c : ℕ) : Prop
+number of parameters: 2
+fields:
+  SizeDepth.LegalCalls.Generator.start : ∀ (w n k : ℕ),
+      SizeDepth.LegalCalls.Legal w n k → ∃ y, SizeDepth.LegalCalls.Call M c w 0 ({ val := n }, { val := k }) y
+  SizeDepth.LegalCalls.Generator.read : ∀ (w : ℕ),
+      0 < w → ∀ (s : SizeDepth.Word w), ∃ y, SizeDepth.LegalCalls.Call M c w 1 s y
+  SizeDepth.LegalCalls.Generator.next : ∀ (w : ℕ),
+      0 < w → ∀ (s d : SizeDepth.Word w), ∃ y, SizeDepth.LegalCalls.Call M c w 2 (s, d) y
+  SizeDepth.LegalCalls.Generator.write : ∀ (w : ℕ),
+      0 < w → ∀ (s : SizeDepth.Word w), ∃ y, SizeDepth.LegalCalls.Call M c w 3 s y
+  SizeDepth.LegalCalls.Generator.data : ∀ (w : ℕ),
+      0 < w → ∀ (s : SizeDepth.Word w), ∃ y, SizeDepth.LegalCalls.Call M c w 4 s y
+constructor:
+  SizeDepth.LegalCalls.Generator.mk {M : Complexity.TuringMachine} {c : ℕ}
+    (start :
+      ∀ (w n k : ℕ),
+        SizeDepth.LegalCalls.Legal w n k → ∃ y, SizeDepth.LegalCalls.Call M c w 0 ({ val := n }, { val := k }) y)
+    (read : ∀ (w : ℕ), 0 < w → ∀ (s : SizeDepth.Word w), ∃ y, SizeDepth.LegalCalls.Call M c w 1 s y)
+    (next : ∀ (w : ℕ), 0 < w → ∀ (s d : SizeDepth.Word w), ∃ y, SizeDepth.LegalCalls.Call M c w 2 (s, d) y)
+    (write : ∀ (w : ℕ), 0 < w → ∀ (s : SizeDepth.Word w), ∃ y, SizeDepth.LegalCalls.Call M c w 3 s y)
+    (data : ∀ (w : ℕ), 0 < w → ∀ (s : SizeDepth.Word w), ∃ y, SizeDepth.LegalCalls.Call M c w 4 s y) :
+    SizeDepth.LegalCalls.Generator M c
+SizeDepth.LegalCalls.fixed_exponent (P : Complexity.TuringMachine) :
+  ∃ a,
+    ∀ (R : SizeDepth.RAM) (c : ℕ),
+      SizeDepth.LegalCalls.Implements P c R →
+        ∀ (w k t : ℕ → ℕ) (L : Complexity.Lang),
+          SizeDepth.RAM.InputFits w k →
+            (∀ (n : ℕ), 2 ≤ t n) →
+              (∀ g ∈ [w, k, t], SizeDepth.ConstructibleIn g fun n => n + ⌈↑(t n) ^ (3 / 4)⌉₊) →
+                R.Decides w k L t →
+                  L ∈ SizeDepth.ATIME fun n => n + ⌈↑(t n) ^ (3 / 4) * (↑(w n) + Real.logb 2 ↑(t n)) ^ a⌉₊
+SizeDepth.LegalCalls.lower_bound {M : Complexity.TuringMachine} {c : ℕ} {R : SizeDepth.RAM} {ε : ℝ} (pos : 0 < ε)
+  (small : ε < 1 / 3) (h : SizeDepth.LegalCalls.Implements M c R) (w k : ℕ → ℕ) (fit : SizeDepth.RAM.InputFits w k)
+  (short : Shared.ExponentAtMost w 0) (make : ∀ g ∈ [w, k], SizeDepth.ConstructibleIn g fun n => n) :
+  ¬R.Decides w k SizeDepth.QBF (SizeDepth.power (4 / 3 - ε))
+SizeDepth.LegalCalls.Generator.representative {M : Complexity.TuringMachine} {c : ℕ}
+  (g : SizeDepth.LegalCalls.Generator M c) :
+  ∃ U,
+    U.IsUniform ∧
+      ∀ (S : SizeDepth.RAM) (e : ℕ),
+        SizeDepth.LegalCalls.Implements M e S →
+          ∀ (w k : ℕ) (x : List Bool),
+            SizeDepth.LegalCalls.Legal w x.length k → ∀ (t : ℕ), U.run w k x t = S.run w k x t
+SizeDepth.LegalCalls.strict_single :
+  ∃ R,
+    SizeDepth.LegalCalls.Implements SizeDepth.LegalCalls.constantMachine 0 R ∧
+      ¬R.IsUniform ∧ (SizeDepth.LegalCalls.extend R).IsUniform
+SizeDepth.LegalCalls.different :
+  ∃ R S,
+    SizeDepth.LegalCalls.Implements SizeDepth.LegalCalls.constantMachine 0 R ∧
+      SizeDepth.LegalCalls.Implements SizeDepth.LegalCalls.constantMachine 0 S ∧
+        R.start 1 2 1 ≠ S.start 1 2 1 ∧
+          ∀ (w k : ℕ) (x : List Bool),
+            SizeDepth.LegalCalls.Legal w x.length k → ∀ (t : ℕ), R.run w k x t = S.run w k x t
+'SizeDepth.LegalCalls.fixed_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.LegalCalls.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.LegalCalls.Generator.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.LegalCalls.strict_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.LegalCalls.different' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.ram_speedup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.RAM.IsUniform.definable_job' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.RAM.Job.bigO_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.inTime_toUnary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.Definable.mem_ATIME' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.ram_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.AgreesWithQBF.not_decides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.atime_of_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.quick_of_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.RAM.IsUniform.quick_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.RAM.IsUniform.definable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.RAM.IsUniform.checkableMaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.RAM.CheckableMaps.isShallow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.RAM.checkable_initialMemory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.RAM.leading_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.InPolySpace.definable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.LegalCalls.ceil_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.LegalCalls.clean_ptime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.LegalCalls.admissible_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.LegalCalls.answers_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.LegalCalls.extend_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.LegalCalls.Implements.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.LegalCalls.Implements.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.LegalCalls.Call.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.LegalCalls.same_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.LegalCalls.one_processor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.LegalCalls.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.LegalCalls.generator_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.LegalCalls.null_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.LegalCalls.emits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.LegalCalls.const_call' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.LegalCalls.actual' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+t=2 n=w=1 h=4 u=27 L=6
+t=2 n=w=2 h=4 u=27 L=6
+t=2 n=w=16 h=4 u=81 L=8
+t=2 n=w=256 h=4 u=81 L=8
+t=2 n=w=65536 h=4 u=243 L=9
+n=16 w=5 u=81 phases=2 mu-bits=648 output=1 leaf=0
+n=256 w=9 u=243 phases=4 mu-bits=7776 output=1 leaf=0
+n=4096 w=13 u=729 phases=8 mu-bits=93312 output=1 leaf=0
+n=65536 w=17 u=2187 phases=16 mu-bits=1119744 output=1 leaf=0
+n=1048576 w=21 u=6561 phases=32 mu-bits=13436928 output=1 leaf=0
