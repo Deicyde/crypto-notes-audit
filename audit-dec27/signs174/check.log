@@ -1,0 +1,5 @@
+pins d=0..5 assignments=149796 unordered pairs=651 sign distance=4h tape distance=12h
+schema n=3 ell=2 s=4 copies=4 pointers=9216 guarded and fixed leaves=144
+local guard assignments=3072 table SAT=7/8 exact restrictions=16 full formula pairs=28
+old literals=74208 new literals=74578 rows=9374 tape bits=28499277
+PASS ordered incidence, signed row and column counts, distinct rows and variables per row, resolution steps, projections and tape distances

@@ -1,0 +1,12 @@
+'Signs174.distance' does not depend on any axioms
+'Signs174.identical' depends on axioms: [propext]
+'Signs174.common' depends on axioms: [propext]
+'Signs174.pairs' does not depend on any axioms
+'Signs174.last_pair' does not depend on any axioms
+'Signs174.unary' depends on axioms: [propext]
+'Signs174.block' depends on axioms: [propext]
+'Signs174.inner' depends on axioms: [propext]
+'Signs174.literal' depends on axioms: [propext]
+'Signs174.swapped' depends on axioms: [propext, Quot.sound]
+'Signs174.split' depends on axioms: [propext]
+'Signs174.cnf' depends on axioms: [propext, Quot.sound]
