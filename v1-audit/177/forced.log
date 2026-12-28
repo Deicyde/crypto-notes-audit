@@ -1,0 +1,5 @@
+checked start, move and finish identities for k=1..8, move pairs 87380
+8192 Boolean assignments, candidates for J and first H [('A2', 'G')] [('D00', 'J')]
+each H needs its filter even with new premise choices, only S and K are disjoint
+two-bit threshold predicates 14 legal guarded steps checked 1651
+w=256, conservative length below 2^158 vs cutoff 2^253

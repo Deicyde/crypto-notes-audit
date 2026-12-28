@@ -1,0 +1,295 @@
+LargeCoefficients.many_values
+  LargeCoefficients.exists_spread
+  LargeCoefficients.spread_rows
+  LargeCoefficients.pr_lowest_le
+  LargeCoefficients.pr_exists_lowest_le
+  LargeCoefficients.shifting_lemma
+  LargeCoefficients.pr_le_of_density_le
+  LargeCoefficients.pr_sparse_le
+  LargeCoefficients.dense_columns
+  LargeCoefficients.ex_hit
+  LargeCoefficients.ex_hit_mul_hit_le
+  LargeCoefficients.SpreadWishes.le_pr_grants
+  LargeCoefficients.spread_lemma
+  LargeCoefficients.Game.Safe.mono
+  LargeCoefficients.Game.Safe.bits_le
+  LargeCoefficients.Game.Reached.layer_lt
+  LargeCoefficients.Game.Safe.cutOff_iff
+  LargeCoefficients.Game.Safe.shift
+  LargeCoefficients.Game.exists_newGaps
+  LargeCoefficients.Game.exists_fresh_numbers
+  LargeCoefficients.Game.NewGaps.exists_answers
+  LargeCoefficients.Game.spreadWishes_answers
+  LargeCoefficients.Game.Admissible.pr_not_grants_le
+  LargeCoefficients.Game.extension_lemma
+  LargeCoefficients.Game.Harmless.no_state
+  LargeCoefficients.Game.DagStep.harmless
+  LargeCoefficients.Game.forgetting
+  LargeCoefficients.Game.exists_all_harmless
+  LargeCoefficients.Game.hasState_of_large
+  LargeCoefficients.uniform_part
+  LargeCoefficients.Game.extend_fixed
+LargeCoefficients.standard_separates
+  LargeCoefficients.many_values
+  LargeCoefficients.exists_spread
+  LargeCoefficients.spread_rows
+  LargeCoefficients.pr_lowest_le
+  LargeCoefficients.pr_exists_lowest_le
+  LargeCoefficients.shifting_lemma
+  LargeCoefficients.pr_le_of_density_le
+  LargeCoefficients.pr_sparse_le
+  LargeCoefficients.dense_columns
+  LargeCoefficients.ex_hit
+  LargeCoefficients.ex_hit_mul_hit_le
+  LargeCoefficients.SpreadWishes.le_pr_grants
+  LargeCoefficients.spread_lemma
+  LargeCoefficients.Game.Safe.mono
+  LargeCoefficients.Game.Safe.bits_le
+  LargeCoefficients.Game.Reached.layer_lt
+  LargeCoefficients.Game.Safe.cutOff_iff
+  LargeCoefficients.Game.Safe.shift
+  LargeCoefficients.Game.exists_newGaps
+  LargeCoefficients.Game.exists_fresh_numbers
+  LargeCoefficients.Game.NewGaps.exists_answers
+  LargeCoefficients.Game.spreadWishes_answers
+  LargeCoefficients.Game.Admissible.pr_not_grants_le
+  LargeCoefficients.Game.extension_lemma
+  LargeCoefficients.Game.Harmless.no_state
+  LargeCoefficients.Game.DagStep.harmless
+  LargeCoefficients.Game.forgetting
+  LargeCoefficients.Game.exists_all_harmless
+  LargeCoefficients.Game.hasState_of_large
+  LargeCoefficients.Game.nodeOf_contains
+  LargeCoefficients.Game.leaf_of_axiom
+  LargeCoefficients.Game.triangleDag_of_refutation
+  LargeCoefficients.Game.few_values
+  LargeCoefficients.Game.long_refutation
+  LargeCoefficients.NumberCircuit.short_refutation
+  LargeCoefficients.NumberCircuit.exhaustive_refutation
+  LargeCoefficients.Game.standard_admissible
+  LargeCoefficients.Game.standard_le_R
+  LargeCoefficients.Game.standard_m_le
+  LargeCoefficients.aboutTenthPower
+  LargeCoefficients.poly_le_two_pow
+  LargeCoefficients.uniform_part
+  LargeCoefficients.Game.extend_fixed
+LargeCoefficients.game_circuits
+  LargeCoefficients.many_values
+  LargeCoefficients.exists_spread
+  LargeCoefficients.spread_rows
+  LargeCoefficients.pr_lowest_le
+  LargeCoefficients.pr_exists_lowest_le
+  LargeCoefficients.shifting_lemma
+  LargeCoefficients.pr_le_of_density_le
+  LargeCoefficients.pr_sparse_le
+  LargeCoefficients.dense_columns
+  LargeCoefficients.ex_hit
+  LargeCoefficients.ex_hit_mul_hit_le
+  LargeCoefficients.SpreadWishes.le_pr_grants
+  LargeCoefficients.spread_lemma
+  LargeCoefficients.Game.Safe.mono
+  LargeCoefficients.Game.Safe.bits_le
+  LargeCoefficients.Game.Reached.layer_lt
+  LargeCoefficients.Game.Safe.cutOff_iff
+  LargeCoefficients.Game.Safe.shift
+  LargeCoefficients.Game.exists_newGaps
+  LargeCoefficients.Game.exists_fresh_numbers
+  LargeCoefficients.Game.NewGaps.exists_answers
+  LargeCoefficients.Game.spreadWishes_answers
+  LargeCoefficients.Game.Admissible.pr_not_grants_le
+  LargeCoefficients.Game.extension_lemma
+  LargeCoefficients.Game.Harmless.no_state
+  LargeCoefficients.Game.DagStep.harmless
+  LargeCoefficients.Game.forgetting
+  LargeCoefficients.Game.exists_all_harmless
+  LargeCoefficients.Game.hasState_of_large
+  LargeCoefficients.Game.exists_minMaxPlusCircuit
+  LargeCoefficients.Game.triangleDag_of_circuit
+  LargeCoefficients.Game.large_circuit
+  LargeCoefficients.Game.large_boolean_circuit
+  LargeCoefficients.Game.standard_admissible
+  LargeCoefficients.Game.standard_le_R
+  LargeCoefficients.Game.standard_m_le
+  LargeCoefficients.aboutTenthPower
+  LargeCoefficients.aboutTenthPower_m
+  LargeCoefficients.rpow_le_sub
+  LargeCoefficients.poly_le_two_pow
+  LargeCoefficients.uniform_part
+  LargeCoefficients.Game.extend_fixed
+LargeCoefficients.cutting_planes_separation
+  LargeCoefficients.many_values
+  LargeCoefficients.standard_separates
+  LargeCoefficients.exists_spread
+  LargeCoefficients.spread_rows
+  LargeCoefficients.pr_lowest_le
+  LargeCoefficients.pr_exists_lowest_le
+  LargeCoefficients.shifting_lemma
+  LargeCoefficients.pr_le_of_density_le
+  LargeCoefficients.pr_sparse_le
+  LargeCoefficients.dense_columns
+  LargeCoefficients.ex_hit
+  LargeCoefficients.ex_hit_mul_hit_le
+  LargeCoefficients.SpreadWishes.le_pr_grants
+  LargeCoefficients.spread_lemma
+  LargeCoefficients.Game.Safe.mono
+  LargeCoefficients.Game.Safe.bits_le
+  LargeCoefficients.Game.Reached.layer_lt
+  LargeCoefficients.Game.Safe.cutOff_iff
+  LargeCoefficients.Game.Safe.shift
+  LargeCoefficients.Game.exists_newGaps
+  LargeCoefficients.Game.exists_fresh_numbers
+  LargeCoefficients.Game.NewGaps.exists_answers
+  LargeCoefficients.Game.spreadWishes_answers
+  LargeCoefficients.Game.Admissible.pr_not_grants_le
+  LargeCoefficients.Game.extension_lemma
+  LargeCoefficients.Game.Harmless.no_state
+  LargeCoefficients.Game.DagStep.harmless
+  LargeCoefficients.Game.forgetting
+  LargeCoefficients.Game.exists_all_harmless
+  LargeCoefficients.Game.hasState_of_large
+  LargeCoefficients.Game.nodeOf_contains
+  LargeCoefficients.Game.leaf_of_axiom
+  LargeCoefficients.Game.triangleDag_of_refutation
+  LargeCoefficients.Game.few_values
+  LargeCoefficients.Game.long_refutation
+  LargeCoefficients.NumberCircuit.short_refutation
+  LargeCoefficients.NumberCircuit.exhaustive_refutation
+  LargeCoefficients.Game.standard_admissible
+  LargeCoefficients.Game.standard_le_R
+  LargeCoefficients.Game.standard_m_le
+  LargeCoefficients.aboutTenthPower
+  LargeCoefficients.le_rpow
+  LargeCoefficients.rpow_le_sub
+  LargeCoefficients.poly_le_two_pow
+  LargeCoefficients.Separates.rename
+  LargeCoefficients.exists_family
+  LargeCoefficients.refutation_rename
+  LargeCoefficients.semanticRefutation_rename
+  LargeCoefficients.uniform_part
+  LargeCoefficients.Game.extend_fixed
+LargeCoefficients.circuit_separation
+  LargeCoefficients.many_values
+  LargeCoefficients.game_circuits
+  LargeCoefficients.exists_spread
+  LargeCoefficients.spread_rows
+  LargeCoefficients.pr_lowest_le
+  LargeCoefficients.pr_exists_lowest_le
+  LargeCoefficients.shifting_lemma
+  LargeCoefficients.pr_le_of_density_le
+  LargeCoefficients.pr_sparse_le
+  LargeCoefficients.dense_columns
+  LargeCoefficients.ex_hit
+  LargeCoefficients.ex_hit_mul_hit_le
+  LargeCoefficients.SpreadWishes.le_pr_grants
+  LargeCoefficients.spread_lemma
+  LargeCoefficients.Game.Safe.mono
+  LargeCoefficients.Game.Safe.bits_le
+  LargeCoefficients.Game.Reached.layer_lt
+  LargeCoefficients.Game.Safe.cutOff_iff
+  LargeCoefficients.Game.Safe.shift
+  LargeCoefficients.Game.exists_newGaps
+  LargeCoefficients.Game.exists_fresh_numbers
+  LargeCoefficients.Game.NewGaps.exists_answers
+  LargeCoefficients.Game.spreadWishes_answers
+  LargeCoefficients.Game.Admissible.pr_not_grants_le
+  LargeCoefficients.Game.extension_lemma
+  LargeCoefficients.Game.Harmless.no_state
+  LargeCoefficients.Game.DagStep.harmless
+  LargeCoefficients.Game.forgetting
+  LargeCoefficients.Game.exists_all_harmless
+  LargeCoefficients.Game.hasState_of_large
+  LargeCoefficients.Game.exists_minMaxPlusCircuit
+  LargeCoefficients.Game.triangleDag_of_circuit
+  LargeCoefficients.Game.large_circuit
+  LargeCoefficients.Game.large_boolean_circuit
+  LargeCoefficients.Game.standard_admissible
+  LargeCoefficients.Game.standard_le_R
+  LargeCoefficients.Game.standard_m_le
+  LargeCoefficients.aboutTenthPower
+  LargeCoefficients.aboutTenthPower_m
+  LargeCoefficients.rpow_le_sub
+  LargeCoefficients.poly_le_two_pow
+  LargeCoefficients.MonotoneRealCircuit.rename
+  LargeCoefficients.uniform_part
+  LargeCoefficients.Game.extend_fixed
+def LargeCoefficients.Spread : {V A : Type} → [Fintype A] → Set (V → A) → Finset V → (V → A) → Prop :=
+fun {V A} [Fintype A] X I x =>
+  ∃ S,
+    ∃ (h : S.Nonempty),
+      (∀ x' ∈ S, x' ∈ X ∧ Set.EqOn x' x ↑I) ∧
+        ∀ (J : Finset V) (γ : V → A),
+          Disjoint J I → ((unifOn S h).pr fun x => Set.EqOn x γ ↑J) ≤ (2 / ↑(Fintype.card A)) ^ J.card
+LargeCoefficients.cutting_planes_separation (printable : LargeCoefficients.Printable) :
+  LargeCoefficients.CuttingPlanesSeparation
+LargeCoefficients.circuit_separation (game_explicit : LargeCoefficients.GameExplicit) :
+  LargeCoefficients.CircuitSeparation
+'LargeCoefficients.many_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.standard_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.game_circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.cutting_planes_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.circuit_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.exists_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.spread_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.pr_lowest_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.pr_exists_lowest_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.shifting_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.pr_le_of_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.pr_sparse_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.dense_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.ex_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.ex_hit_mul_hit_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.SpreadWishes.le_pr_grants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.spread_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.Safe.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.Safe.bits_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.Reached.layer_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.Safe.cutOff_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.Safe.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.exists_newGaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.exists_fresh_numbers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.NewGaps.exists_answers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.spreadWishes_answers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.Admissible.pr_not_grants_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.extension_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.Harmless.no_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.DagStep.harmless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.forgetting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.exists_all_harmless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.hasState_of_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.nodeOf_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.leaf_of_axiom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.triangleDag_of_refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.few_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.long_refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.exists_minMaxPlusCircuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.triangleDag_of_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.large_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.large_boolean_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.NumberCircuit.short_refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.NumberCircuit.exhaustive_refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.standard_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.standard_le_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.standard_m_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.aboutTenthPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.aboutTenthPower_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.le_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.rpow_le_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.poly_le_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Separates.rename' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.exists_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.refutation_rename' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.semanticRefutation_rename' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.MonotoneRealCircuit.rename' depends on axioms: [propext, Classical.choice, Quot.sound]
+LargeCoefficients.Game.extend_fixed {G : LargeCoefficients.Game} [NeZero G.n] [NeZero G.L] (adm : G.Admissible)
+  {X : Set G.Row} {Y : Set G.Column} {x₀ : G.Row} {y₀ : G.Column} {I : Finset G.Vertex} (hI : I.card ≤ G.w)
+  (safe : LargeCoefficients.Game.Safe x₀ y₀ I) (rooted : LargeCoefficients.Game.Rooted x₀ y₀ I)
+  (rows : LargeCoefficients.Spread X I x₀)
+  (dense : G.θ < LargeCoefficients.density Y (LargeCoefficients.Game.trueCopies x₀ I) y₀) (J : G.Row → Finset G.Vertex)
+  (hJ : ∀ (x : G.Row), (J x).card ≤ 2 * G.w) :
+  ∃ x ∈ X,
+    ∃ y ∈ Y,
+      Set.EqOn x x₀ ↑I ∧
+        Set.EqOn y y₀ ↑(LargeCoefficients.Game.trueCopies x₀ I) ∧ LargeCoefficients.Game.Safe x y (I ∪ J x)
+'LargeCoefficients.uniform_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.fraction_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeCoefficients.Game.extend_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
