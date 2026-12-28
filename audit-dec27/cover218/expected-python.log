@@ -1,0 +1,12 @@
+n=0 traces=2 multisets=3 covers=1 incidence=1
+n=1 traces=4 multisets=15 covers=6 incidence=1
+n=2 traces=12 multisets=91 covers=16 incidence=1
+n=3 traces=58 multisets=35990 covers=2366 incidence=182
+n=5 m=3 largest simultaneous omission=3 free sets=8
+n=6 m=3 largest simultaneous omission=4 free sets=16
+n=7 m=4 largest simultaneous omission=3 free sets=8
+n=8 m=4 largest simultaneous omission=4 free sets=16
+n=9 m=5 largest simultaneous omission=3 free sets=8
+n=10 m=5 largest simultaneous omission=4 free sets=16
+n=2 m=3: every direction forced but row 3 redundant
+n=9 m=5: every direction individually optional but all nine together impossible

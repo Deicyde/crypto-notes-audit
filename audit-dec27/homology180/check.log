@@ -1,0 +1,13 @@
+Orders 0 and 1 are boundary checks. Paper construction starts at order 2.
+n=0 labelled=1 edge maps (triangle,adjacency)=(1,1) classes (graph,triangle,adjacency)=(1,1,1) flow rank=0 parity classes=1 balanced lifts=1 binary character maps=1 distinct determinants=1
+n=1 labelled=1 edge maps (triangle,adjacency)=(1,1) classes (graph,triangle,adjacency)=(1,1,1) flow rank=0 parity classes=1 balanced lifts=1 binary character maps=1 distinct determinants=1
+n=2 labelled=2 edge maps (triangle,adjacency)=(1,1) classes (graph,triangle,adjacency)=(2,2,2) flow rank=0 parity classes=1 balanced lifts=1 binary character maps=1 distinct determinants=1
+  Both edge weights have zero flow rank and only the zero parity class.
+n=3 labelled=8 edge maps (triangle,adjacency)=(6,6) classes (graph,triangle,adjacency)=(4,4,4) flow rank=1 parity classes=2 balanced lifts=3 binary character maps=1 distinct determinants=4
+  A primitive generator has squared norm 3 + edge count.
+n=4 labelled=64 edge maps (triangle,adjacency)=(24,48) classes (graph,triangle,adjacency)=(11,11,10) flow rank=3 parity classes=8 balanced lifts=15 binary character maps=24 distinct determinants=11
+  All 24 extra adjacency maps swap the stars with the triangles. Star and triangle determinants 49 and 50.
+n=5 labelled=1024 edge maps (triangle,adjacency)=(120,120) classes (graph,triangle,adjacency)=(34,34,34) flow rank=6 parity classes=64 balanced lifts=219 binary character maps=120 distinct determinants=33
+  Same determinant 1728, different orbits: star at 0 plus 12,13 versus K4 on 0,1,2,3 plus isolated 4.
+Checked 1100 labelled graphs, 1052742 equal-order ordered graph pairs, 66068 parity minima and as many integer Walsh coefficients.
+Lean matrix comparison at side 5: exactly 53 classes under independent row and column permutations across all orders 0 through 5.

@@ -1,0 +1,9 @@
+Common edges: 01 02 04 13 14 23 25. G adds 46. H adds 36.
+Unique degree-two vertex: G 3 off all triangles, H 4 on a triangle.
+cut side 0, (crossing graph edges, multiplicity): [(0, 1)]
+cut side 1, (crossing graph edges, multiplicity): [(1, 2), (2, 1), (3, 4)]
+cut side 2, (crossing graph edges, multiplicity): [(2, 3), (3, 4), (4, 10), (5, 2), (6, 2)]
+cut side 3, (crossing graph edges, multiplicity): [(2, 1), (3, 6), (4, 9), (5, 12), (6, 5), (7, 2)]
+Common histogram by minimum 0..29: [1, 0, 0, 7, 28, 68, 135, 295, 602, 1080, 1687, 2306, 2932, 3481, 3762, 3762, 3481, 2932, 2306, 1687, 1080, 602, 295, 135, 68, 28, 7, 0, 0, 1]
+Cosets per graph: 32768. Cut and direct counts agree.
+Rank 15 integral Gram determinants (G, H): (1139260, 1139084)

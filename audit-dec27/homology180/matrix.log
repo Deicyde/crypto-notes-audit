@@ -1,0 +1,4 @@
+m=2 balanced supports=16 path/padded min tables=2 nonconstant frequencies per table=8 ternary Gram search (path)=81
+m=3 balanced supports=512 path/padded min tables=2 nonconstant frequencies per table=15 ternary Gram search (path)=19683
+m=4 balanced supports=65536 path/padded min tables=2 nonconstant frequencies per table=24 ternary Gram search (path)=skipped
+PASS: parity minima and all integer Walsh coefficients, original and sheared bases

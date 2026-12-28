@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [edge incidence check for Note 218](audit-dec27/cover218/README.md#verification) verifies 13 Lean reports and tests all real equation traces through dimension three. The numerical conclusions use the upstream lower bounds as explicit premises.
+
+The [graph recovery test for Note 180](audit-dec27/homology180/README.md#replay-and-limits) checks 73 Lean reports, including an equivalence on the original graph relations and matrix forms. Three independent finite calculations test the two constructions and the loss of information on discarding the addition law.
+
 The [support equality check for Note 214](audit-dec27/exact214/README.md#reproduction-and-limits) verifies 21 Lean reports including downstream specializations and replays the finite coefficient checks.
 
 The [five-cubes check for Note 212](audit-dec27/form212/README.md#replay-and-limits) rebuilds ten source files in a bundle and checks seven Lean reports including the sharp minimum in degree four. Exact rational elimination checks the ranks, determinants and coefficient certificates separately.
