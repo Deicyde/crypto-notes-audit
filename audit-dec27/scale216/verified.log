@@ -1,0 +1,13 @@
+'Cutoff216.step_mono' depends on axioms: [propext, Quot.sound]
+'Cutoff216.step_neg' depends on axioms: [propext, Quot.sound]
+'Cutoff216.run_mono' depends on axioms: [propext, Quot.sound]
+'Cutoff216.run_neg' depends on axioms: [propext, Quot.sound]
+'Cutoff216.color_mono' depends on axioms: [propext, Quot.sound]
+'Cutoff216.color_neg' depends on axioms: [propext, Quot.sound]
+'Cutoff216.branch_witness' does not depend on any axioms
+'Cutoff216.root_witness' depends on axioms: [propext]
+'Cutoff216.room' does not depend on any axioms
+'Cutoff216.increments' depends on axioms: [propext, Quot.sound]
+'Cutoff216.fluctuation_room' does not depend on any axioms
+'Cutoff216.combined' depends on axioms: [propext, Quot.sound]
+'Cutoff216.stronger_room' does not depend on any axioms

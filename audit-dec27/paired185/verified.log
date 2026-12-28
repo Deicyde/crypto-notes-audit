@@ -1,0 +1,18 @@
+'Paired185.markov' depends on axioms: [propext, Quot.sound]
+'Paired185.overlap' depends on axioms: [propext, Quot.sound]
+'Paired185.split' does not depend on any axioms
+'Paired185.additive' does not depend on any axioms
+'Paired185.consistency' does not depend on any axioms
+'Paired185.low_column' depends on axioms: [propext, Quot.sound]
+'Paired185.refine_error' depends on axioms: [propext, Quot.sound]
+'Paired185.decoded_range' depends on axioms: [propext, Quot.sound]
+'Paired185.losses' depends on axioms: [propext, Quot.sound]
+'Paired185.coordinate' depends on axioms: [propext, Quot.sound]
+'Paired185.overlap_bound' depends on axioms: [propext, Quot.sound]
+'Paired185.paired' does not depend on any axioms
+'Paired185.far' depends on axioms: [propext, Quot.sound]
+'Paired185.two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paired185.replace_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paired185.trade' depends on axioms: [propext, Quot.sound]
+'Paired185.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paired185.trade_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

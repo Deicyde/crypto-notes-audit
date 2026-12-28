@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [coloring check for note 216](audit-dec27/scale216/README.md#replay-and-limits) has 13 Lean reports using an unchanged copy of the message update. The Gaussian continuity and graph variance arguments are written out. The new cutoff is located in an interval.
+
+The [two-cut comparison for note 185](audit-dec27/paired185/README.md#reproduction-and-limits) includes 18 Lean reports and checks 24,576 decompositions of small error sets. The decoder, mixing and transfer to cut guarantees are written deductions from the cited estimates.
+
 The [graph threshold check for note 185](audit-dec27/counts185/README.md#reproduction-and-limits) includes 16 Lean reports and exact counts at 159 field powers. The graph interpretation and probability bounds are written deductions for the concrete generators before the cubic conversion.
 
 The [masking comparison for note 172](audit-dec27/lifting172/README.md#replay-and-limits) has 33 Std reports and 21 reports under direct imports, with 19 in common. A separate calculation checks the mask wiring. The choice of gate occurrences, the generator property and the size estimates are related to the source in writing.
