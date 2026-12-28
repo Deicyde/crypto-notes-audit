@@ -1,0 +1,8 @@
+Facet, rank and dimension checks: 429
+d=5 c=5 facets=7 rows=9 ambient=6 common ranks=5/4 vertices=2 distance=1
+d=7 c=7 facets=11 rows=15 ambient=9 common ranks=7/5 vertices=4 distance=2
+d=9 c=9 facets=15 rows=21 ambient=12 common ranks=9/6 vertices=8 distance=3
+d=11 c=11 facets=19 rows=27 ambient=15 common ranks=11/7 vertices=16 distance=4
+d=13 c=13 facets=23 rows=33 ambient=18 common ranks=13/8 vertices=32 distance=5
+d=15 c=15 facets=27 rows=39 ambient=21 common ranks=15/9 vertices=64 distance=6
+d=17 c=17 facets=31 rows=45 ambient=24 common ranks=17/10 vertices=128 distance=7

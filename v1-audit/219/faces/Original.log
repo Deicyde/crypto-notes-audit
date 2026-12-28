@@ -1,0 +1,173 @@
+PolyhedronDiameter.short_paths
+  PolyhedronDiameter.IsPolyhedron.exists_irredundant
+  PolyhedronDiameter.IsPolyhedron.exists_inequalities
+  PolyhedronDiameter.Inequalities.Irredundant.card_le_facets
+  PolyhedronDiameter.Inequalities.Irredundant.exists_tight_eq
+  PolyhedronDiameter.Inequalities.along_eq_bot_of_maximal
+  PolyhedronDiameter.Inequalities.mem_vertices
+  PolyhedronDiameter.Inequalities.exists_tight_ne_zero
+  PolyhedronDiameter.Inequalities.Improves.exists_ray
+  PolyhedronDiameter.Inequalities.Improves.exists_edge
+  PolyhedronDiameter.Inequalities.exists_better_neighbor
+  PolyhedronDiameter.Inequalities.exists_walk
+  PolyhedronDiameter.Inequalities.isLabeling
+  PolyhedronDiameter.IsLabeling.preconnected
+  PolyhedronDiameter.exists_mem_support_dist_eq
+  PolyhedronDiameter.IsLabeling.isLayerSystem
+  PolyhedronDiameter.IsLabeling.dist_lt
+  PolyhedronDiameter.IsLabeling.ediam_lt
+  PolyhedronDiameter.IsMinor.isLayerSystem
+  PolyhedronDiameter.IsLayerSystem.length_le
+  PolyhedronDiameter.largest_length
+  PolyhedronDiameter.long_minor
+  PolyhedronDiameter.recursion
+  PolyhedronDiameter.F_le_pow
+  PolyhedronDiameter.iterated_bound
+  PolyhedronDiameter.logarithmic_bound
+  PolyhedronDiameter.F_le_rpow
+  PolyhedronDiameter.absorb_twos
+  PolyhedronDiameter.IsPolyhedron.dim_le
+  PolyhedronDiameter.IsPolyhedron.ediam_lt
+PolyhedronDiameter.diameter_bound
+  PolyhedronDiameter.IsPolyhedron.exists_irredundant
+  PolyhedronDiameter.IsPolyhedron.exists_inequalities
+  PolyhedronDiameter.Inequalities.Irredundant.card_le_facets
+  PolyhedronDiameter.Inequalities.Irredundant.exists_tight_eq
+  PolyhedronDiameter.Inequalities.along_eq_bot_of_maximal
+  PolyhedronDiameter.Inequalities.mem_vertices
+  PolyhedronDiameter.Inequalities.exists_tight_ne_zero
+  PolyhedronDiameter.Inequalities.Improves.exists_ray
+  PolyhedronDiameter.Inequalities.Improves.exists_edge
+  PolyhedronDiameter.Inequalities.exists_better_neighbor
+  PolyhedronDiameter.Inequalities.exists_walk
+  PolyhedronDiameter.Inequalities.isLabeling
+  PolyhedronDiameter.IsLabeling.preconnected
+  PolyhedronDiameter.exists_mem_support_dist_eq
+  PolyhedronDiameter.IsLabeling.isLayerSystem
+  PolyhedronDiameter.IsLabeling.dist_lt
+  PolyhedronDiameter.IsLabeling.ediam_lt
+  PolyhedronDiameter.IsMinor.isLayerSystem
+  PolyhedronDiameter.IsLayerSystem.length_le
+  PolyhedronDiameter.largest_length
+  PolyhedronDiameter.long_minor
+  PolyhedronDiameter.recursion
+  PolyhedronDiameter.F_le_pow
+  PolyhedronDiameter.iterated_bound
+  PolyhedronDiameter.logarithmic_bound
+  PolyhedronDiameter.F_le_rpow
+  PolyhedronDiameter.length_bound
+  PolyhedronDiameter.Δ_le_floor
+  PolyhedronDiameter.polyhedron_bound
+  PolyhedronDiameter.IsPolyhedron.ediam_lt
+PolyhedronDiameter.asymptotic_diameter_bound
+  PolyhedronDiameter.IsPolyhedron.exists_irredundant
+  PolyhedronDiameter.IsPolyhedron.exists_inequalities
+  PolyhedronDiameter.Inequalities.Irredundant.card_le_facets
+  PolyhedronDiameter.Inequalities.Irredundant.exists_tight_eq
+  PolyhedronDiameter.Inequalities.along_eq_bot_of_maximal
+  PolyhedronDiameter.Inequalities.mem_vertices
+  PolyhedronDiameter.Inequalities.exists_tight_ne_zero
+  PolyhedronDiameter.Inequalities.Improves.exists_ray
+  PolyhedronDiameter.Inequalities.Improves.exists_edge
+  PolyhedronDiameter.Inequalities.exists_better_neighbor
+  PolyhedronDiameter.Inequalities.exists_walk
+  PolyhedronDiameter.Inequalities.isLabeling
+  PolyhedronDiameter.IsLabeling.preconnected
+  PolyhedronDiameter.exists_mem_support_dist_eq
+  PolyhedronDiameter.IsLabeling.isLayerSystem
+  PolyhedronDiameter.IsLabeling.dist_lt
+  PolyhedronDiameter.IsLabeling.ediam_lt
+  PolyhedronDiameter.IsMinor.isLayerSystem
+  PolyhedronDiameter.IsLayerSystem.length_le
+  PolyhedronDiameter.largest_length
+  PolyhedronDiameter.long_minor
+  PolyhedronDiameter.recursion
+  PolyhedronDiameter.F_le_pow
+  PolyhedronDiameter.iterated_bound
+  PolyhedronDiameter.logarithmic_bound
+  PolyhedronDiameter.asymptotic_length_bound
+  PolyhedronDiameter.Δ_le_floor
+  PolyhedronDiameter.polyhedron_bound
+  PolyhedronDiameter.IsPolyhedron.ediam_lt
+PolyhedronDiameter.short_paths : PolyhedronDiameter.ShortPaths
+PolyhedronDiameter.diameter_bound : PolyhedronDiameter.DiameterBound
+PolyhedronDiameter.asymptotic_diameter_bound : PolyhedronDiameter.AsymptoticDiameterBound
+def PolyhedronDiameter.ShortPaths : Prop :=
+∃ C,
+  ∀ (m d n : ℕ) (Q : Set (Fin m → ℝ)),
+    PolyhedronDiameter.IsPolyhedron Q →
+      PolyhedronDiameter.dim Q = d →
+        2 ≤ d →
+          (PolyhedronDiameter.facets Q).encard = ↑n →
+            ∀ (u v : ↑(PolyhedronDiameter.vertices Q)), ∃ p, p.IsPath ∧ ↑p.length ≤ ↑n ^ (C * √(Real.logb 2 ↑d))
+def PolyhedronDiameter.DiameterBound : Prop :=
+∃ C, ∀ (d n : ℕ), 1 ≤ d → d ≤ n → PolyhedronDiameter.Δ d n ≤ ↑⌊(2 * ↑n) ^ (C * √(Real.logb 2 (2 * ↑d)))⌋₊
+def PolyhedronDiameter.AsymptoticDiameterBound : Prop :=
+∀ (ε : ℝ),
+  0 < ε → ∃ d₀, ∀ (d n : ℕ), d₀ ≤ d → d ≤ n → PolyhedronDiameter.Δ d n ≤ ↑⌊↑n ^ ((10 * √6 + ε) * √(Real.logb 2 ↑d))⌋₊
+def PolyhedronDiameter.PolyhedronBound : Prop :=
+∀ (d n : ℕ), PolyhedronDiameter.Δ d n < ↑(PolyhedronDiameter.F d n)
+def PolyhedronDiameter.Δ : ℕ → ℕ → ℕ∞ :=
+fun d n =>
+  ⨆ m,
+    ⨆ Q,
+      ⨆ (_ :
+        PolyhedronDiameter.IsPolyhedron Q ∧
+          (PolyhedronDiameter.vertices Q).Nonempty ∧
+            PolyhedronDiameter.dim Q = d ∧ (PolyhedronDiameter.facets Q).encard ≤ ↑n),
+        (PolyhedronDiameter.graph Q).ediam
+def PolyhedronDiameter.graph.{u_1} : {E : Type u_1} →
+  [inst : NormedAddCommGroup E] →
+    [inst_1 : NormedSpace ℝ E] → (Q : Set E) → SimpleGraph ↑(PolyhedronDiameter.vertices Q) :=
+fun {E} [NormedAddCommGroup E] [NormedSpace ℝ E] Q => SimpleGraph.fromRel fun u v => IsExposed ℝ Q (segment ℝ ↑u ↑v)
+def PolyhedronDiameter.dim.{u_1} : {E : Type u_1} → [inst : NormedAddCommGroup E] → [NormedSpace ℝ E] → Set E → ℕ :=
+fun {E} [NormedAddCommGroup E] [NormedSpace ℝ E] S => Module.finrank ℝ ↥(vectorSpan ℝ S)
+def PolyhedronDiameter.facets.{u_1} : {E : Type u_1} →
+  [inst : NormedAddCommGroup E] → [NormedSpace ℝ E] → Set E → Set (Set E) :=
+fun {E} [NormedAddCommGroup E] [NormedSpace ℝ E] Q =>
+  {S | IsExposed ℝ Q S ∧ S.Nonempty ∧ PolyhedronDiameter.dim S + 1 = PolyhedronDiameter.dim Q}
+'PolyhedronDiameter.short_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.diameter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.asymptotic_diameter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsPolyhedron.exists_irredundant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsPolyhedron.exists_inequalities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.Inequalities.Irredundant.card_le_facets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.Inequalities.Irredundant.exists_tight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.Inequalities.facets_le_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.Inequalities.along_eq_bot_of_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.Inequalities.mem_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.Inequalities.exists_tight_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.Inequalities.Improves.exists_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.Inequalities.Improves.exists_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.Inequalities.exists_better_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.Inequalities.exists_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.Inequalities.isLabeling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsLabeling.preconnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.exists_mem_support_dist_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsLabeling.isLayerSystem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsLabeling.dist_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsLabeling.ediam_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsMinor.isLayerSystem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.IsLayerSystem.length_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.largest_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.long_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.F_le_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.iterated_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.logarithmic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.F_le_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.asymptotic_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.Δ_le_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyhedronDiameter.absorb_twos' depends on axioms: [propext, Classical.choice, Quot.sound]
+PolyhedronDiameter.polyhedron_bound : PolyhedronDiameter.PolyhedronBound
+'PolyhedronDiameter.polyhedron_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PolyhedronDiameter.IsPolyhedron.dim_le.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E] {Q : Set E} {n : ℕ}
+  [FiniteDimensional ℝ E] (hQ : PolyhedronDiameter.IsPolyhedron Q) (few : (PolyhedronDiameter.facets Q).encard ≤ ↑n)
+  {v : E} (hv : v ∈ PolyhedronDiameter.vertices Q) : PolyhedronDiameter.dim Q ≤ n
+'PolyhedronDiameter.IsPolyhedron.dim_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+PolyhedronDiameter.IsPolyhedron.ediam_lt.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E] {Q : Set E}
+  {n : ℕ} [FiniteDimensional ℝ E] (hQ : PolyhedronDiameter.IsPolyhedron Q)
+  (few : (PolyhedronDiameter.facets Q).encard ≤ ↑n) :
+  (PolyhedronDiameter.graph Q).ediam < ↑(PolyhedronDiameter.F (PolyhedronDiameter.dim Q) n)
+'PolyhedronDiameter.IsPolyhedron.ediam_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
