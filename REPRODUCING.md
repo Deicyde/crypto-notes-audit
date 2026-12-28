@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [valid RAM call recheck for Note 160](audit-dec27/alt160/README.md) gives 13 Lean reports including totalization and strictness for a fixed record. The replay uses the earlier checked strict QBF reduction.
+
 The [length equality check for Note 192](audit-dec27/fan192/README.md#reproduction-and-limits) gives 73 new Lean reports, five replays and finite checks of the translation and its limit. The source fragments are checked against the pin. Iteration over components and the undecidability transfer are written arguments.
 
 The [layer invariant check for Note 178](audit-dec27/layer178/README.md#replay-and-scope) gives 21 Lean reports on the actual source group, row update and component predicates. The running-time variant remains a written argument.
