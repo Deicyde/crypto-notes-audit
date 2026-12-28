@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [query threshold check for Note 168](audit-dec27/law168/README.md#what-was-checked) gives 17 Lean reports, 16,369 ranks and 336 exact margins. Coupling and application of the source resistance theorem are written arguments.
+
+The [uniform RAM verifier recheck for Note 165](audit-dec27/uniform165/README.md#reproduce-and-scope) has 31 Lean reports including 12 replays, 2,925 parameter tuples, 104,640 input reads and 2,728 operand tuples. The physical compiler is a written construction.
+
 The [minimal encoding check for Note 169](audit-dec27/minimal169/README.md#replay-and-scope) gives 25 Lean reports and tests all 1,020 deletions across four examples. The full wiring, proof transfers and resource bounds are written arguments.
 
 The [coefficient ring classification for Note 141](audit-dec27/rings141/README.md#replay) has 16 Lean reports against the original algorithm, statements and local flow construction. The transfer of sufficiency takes the original correctness conclusion as an explicit hypothesis.

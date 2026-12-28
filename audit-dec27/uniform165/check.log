@@ -1,0 +1,4 @@
+clock and resource tuples checked: 2925
+sparse layout observations at claimed scales: 63680
+layout observations covering every address at reduced widths: 40960
+two-width operand tuples checked for all eleven operations: 2728
