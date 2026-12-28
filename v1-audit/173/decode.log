@@ -1,0 +1,10 @@
+ordering 1 clauses 5 sign tests 40
+ordering 2 clauses 18 sign tests 144
+ordering 3 clauses 45 sign tests 360
+ordering 4 clauses 92 sign tests 736
+ordering 5 clauses 165 sign tests 1320
+lift 1 selected clauses 56760 sign tests 16224
+second lift 1 row clauses 160 answer checks 480
+lift 2 selected clauses 1178135 sign tests 16008
+second lift 2 row clauses 160 answer checks 480
+a=1, largest padded name and successor checked, bound bits 6758

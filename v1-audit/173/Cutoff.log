@@ -1,0 +1,4 @@
+'DepthHierarchy.Arithmetic.Cutoff.guard_sigma' depends on axioms: [propext]
+'DepthHierarchy.Arithmetic.Cutoff.guard_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthHierarchy.Arithmetic.Cutoff.guard_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthHierarchy.Arithmetic.Cutoff.simulation' depends on axioms: [propext, Classical.choice, Quot.sound]

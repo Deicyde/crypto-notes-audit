@@ -1,0 +1,10 @@
+b 1 restricted sums 18 zero sums 2
+b 2 restricted sums 648 zero sums 178
+b 3 restricted sums 23328 zero sums 9471
+b 4 restricted sums 839808 zero sums 419282
+zero-column assignments checked 5703
+decimal bracket 0.3733646177016740 0.3733646177016742
+epsilon 0.01 total shortage rate 0.3068528194 one-side rate 0.9439482981 required 0.0069314718
+epsilon 0.025 total shortage rate 0.3068528194 one-side rate 0.8827780136 required 0.0173286795
+both endpoint signs certified by rational bounds
+criterion and cover constants checked
