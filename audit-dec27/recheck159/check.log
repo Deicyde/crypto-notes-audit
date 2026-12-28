@@ -1,0 +1,11 @@
+n=1 d=2 w=1 B=2 | square 1/4 | effective 1/4
+n=1 d=2 w=2 B=3 | square 4536/6561 | effective 56/81
+n=2 d=2 w=2 B=2 | square 52992/65536 | effective 207/256
+n=1 d=3 w=2 B=2 | square 1520/4096 | effective 95/256
+n=2 d=3 w=1 B=4 | square 3375/4096 | effective 3375/4096
+n=1 d=4 w=2 B=2 | square 20464/65536 | effective 1279/4096
+n=1 d=1 w=3 B=2 | square 256/512 | effective 1/2
+n=2 d=1 w=2 B=3 | square 5832/6561 | effective 8/9
+n=2 d=3 w=2 B=1 | square 0/1 | effective 0/1
+Additional reachable-set counts | 1080 congruences including composite grids
+Theorem width | 98304 | square slots 19327352832 | effective 196608 | denominator 2^589824

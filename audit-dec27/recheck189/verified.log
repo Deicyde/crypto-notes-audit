@@ -1,0 +1,25 @@
+'SixCopies.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixCopies.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixCopies.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixCopies.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiftObstruction.determinant' does not depend on any axioms
+'LiftObstruction.cannot_lift' depends on axioms: [propext]
+'LiftObstruction.no_section' depends on axioms: [propext]
+'no_subgroup' depends on axioms: [propext]
+'ExactKernel.central_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactKernel.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformSection.fixed_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recheck189.productSplits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recheck189.character' depends on axioms: [propext, Quot.sound]
+'Recheck189.centralComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recheck189.everyExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recheck189.extendSection' depends on axioms: [propext, Classical.choice, Quot.sound]
+SL(2,5) size 120 quotient size 60 centre of quotient 1
+distinct commutator values in quotient 60
+noncentral involutions 15 lifts squaring to -I 30
+of 3600 table equations, 1650 have central defect -I
+kernel modulus 2 quotient kills 32 tuples, obstructed before 1 after 0
+kernel modulus 3 quotient kills 243 tuples, obstructed before 2 after 0
+kernel modulus 4 quotient kills 1024 tuples, obstructed before 3 after 0
+kernel modulus 5 quotient kills 3125 tuples, obstructed before 4 after 0
+Heisenberg lift comparisons 28561

@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [explicit sampler check for Note 159](audit-dec27/recheck159/README.md#replay) has 13 Lean reports, nine finite comparisons and 1,080 congruence tests. The path interpretation of the count and the application to adaptive draw budgets are written arguments.
+
+The [section recheck for Note 189](audit-dec27/recheck189/README.md#replay-and-limits) gives five new Lean reports, eleven replays and the previous finite calculations. The construction of the universal central extension and transfer of undecidability are written arguments.
+
 The [finite circuit replacement for Note 176](audit-dec27/saturate176/README.md#reproduction) checks 36 Lean results against the pinned program and circuit definitions. These include the compact replacement, separation and all simultaneous comparison statements. The later graph application is written.
 
 The [query threshold check for Note 168](audit-dec27/law168/README.md#what-was-checked) gives 17 Lean reports, 16,369 ranks and 336 exact margins. Coupling and application of the source resistance theorem are written arguments.

@@ -1,0 +1,5 @@
+'Recheck189.productSplits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recheck189.character' depends on axioms: [propext, Quot.sound]
+'Recheck189.centralComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recheck189.everyExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recheck189.extendSection' depends on axioms: [propext, Classical.choice, Quot.sound]
