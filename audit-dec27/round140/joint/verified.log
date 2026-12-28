@@ -1,0 +1,26 @@
+'Upper140.intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper140.read_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper140.read_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper140.Batches.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper140.finished' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper140.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper140.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper140.from_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper140.two_trees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper140.minimum_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper140.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper140.bool_pair' does not depend on any axioms
+'Upper140.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper140.grow_or_save' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper140.trapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper140.two_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+A=2 B=2 m=4 inputs=5120 first_batches=128 Q1=7 Q2=3
+A=2 B=3 m=3 inputs=1728 first_batches=256 Q1=8 Q2=5
+A=3 B=2 m=3 inputs=1728 first_batches=256 Q1=8 Q2=5
+A=3 B=3 m=2 inputs=12288 first_batches=8192 Q1=13 Q2=7
+numeric schedules checked = 1986
+A=B=4 m=3 r=2 combined=14 grid_with_selector=13 pointer=8
+three labels A=2 B=2 m=4 inputs=12500 first_batches=128 Q1=7 Q2=3
+three labels A=2 B=3 m=3 inputs=4096 first_batches=256 Q1=8 Q2=5
+three labels A=3 B=2 m=3 inputs=4096 first_batches=256 Q1=8 Q2=5
+three labels A=3 B=3 m=2 inputs=139968 first_batches=8192 Q1=13 Q2=7

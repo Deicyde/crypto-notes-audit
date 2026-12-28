@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [decision-tree comparison for Note 140](audit-dec27/round140/README.md#reproduction-and-scope) has 81 distinct Lean reports. The ordered selector argument uses written proofs and exhaustive small-instance checks. The combined runner includes two repeats of the 11 upper-bound reports.
+
 The [cubic cut check for Note 185](audit-dec27/cubic185/README.md#reproduction-and-limits) checks 24 Lean reports and the two-vertex graphs. Assignment recovery and the query lower bound also use written proofs.
 
 The [wiring recheck of Note 172](audit-dec27/impact172/README.md#replay-and-scope) extracts the relevant declarations and checks 14 Lean reports. The choices of wires in the repaired stack are written arguments.

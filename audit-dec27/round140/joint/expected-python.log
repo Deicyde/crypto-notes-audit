@@ -1,0 +1,6 @@
+A=2 B=2 m=4 inputs=5120 first_batches=128 Q1=7 Q2=3
+A=2 B=3 m=3 inputs=1728 first_batches=256 Q1=8 Q2=5
+A=3 B=2 m=3 inputs=1728 first_batches=256 Q1=8 Q2=5
+A=3 B=3 m=2 inputs=12288 first_batches=8192 Q1=13 Q2=7
+numeric schedules checked = 1986
+A=B=4 m=3 r=2 combined=14 grid_with_selector=13 pointer=8

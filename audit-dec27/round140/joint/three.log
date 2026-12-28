@@ -1,0 +1,4 @@
+three labels A=2 B=2 m=4 inputs=12500 first_batches=128 Q1=7 Q2=3
+three labels A=2 B=3 m=3 inputs=4096 first_batches=256 Q1=8 Q2=5
+three labels A=3 B=2 m=3 inputs=4096 first_batches=256 Q1=8 Q2=5
+three labels A=3 B=3 m=2 inputs=139968 first_batches=8192 Q1=13 Q2=7
