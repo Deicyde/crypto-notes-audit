@@ -4,6 +4,8 @@
 
 Neither side is a counterexample to [Theorem 1.2][paper]. Both the paper and [Lean][definition] require one positive success probability for the whole code. We checked whether the passage to the length bound relies on being able to integrate the decoder over a continuum of messages. It does not. This sharpens the [earlier comparison](../../v1-audit/206/README.md) of pointwise success with a uniform guarantee.
 
+The [exact pointwise criterion](../card206/README.md) treats arbitrary success levels with no joint measurability assumption. It gives the precise condition for the length conclusion to survive this change.
+
 ## An equivalent test of the code
 
 Let $C$ be a linear map from $k$ real or complex symbols to $n$ symbols. Fix a requested coordinate $j$ and a set $Z$ of at most $\rho n$ positions. Allow the following four choices to depend on $j,Z$.

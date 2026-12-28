@@ -1,0 +1,8 @@
+Q 2 q 1 b 3 k 4 n 12 q-subsets 6 blocks 2 aleph index 1 size hypothesis False
+Q 2 q 2 b 8 k 17 n 64 q-subsets 496 blocks 6 aleph index 5 size hypothesis True
+Q 2 q 3 b 4 k 17 n 64 q-subsets 4960 blocks 14 aleph index 13 size hypothesis False
+Q 2 q 3 b 6 k 25 n 96 q-subsets 17296 blocks 14 aleph index 13 size hypothesis True
+Q 2 q 4 b 4 k 33 n 128 q-subsets 635376 blocks 30 aleph index 29 size hypothesis True
+Q 3 q 2 b 5 k 16 n 90 q-subsets 990 blocks 12 aleph index 11 size hypothesis True
+Q 3 q 3 b 1 k 10 n 54 q-subsets 2925 blocks 39 aleph index 38 size hypothesis False
+Q 5 q 2 b 1 k 6 n 50 q-subsets 300 blocks 30 aleph index 29 size hypothesis False
