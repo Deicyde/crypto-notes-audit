@@ -1,0 +1,10 @@
+'Coupling184.constants' does not depend on any axioms
+'Coupling184.branch' does not depend on any axioms
+'Coupling184.table' depends on axioms: [propext]
+'Coupling184.failures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupling184.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupling184.invert' depends on axioms: [propext, Quot.sound]
+'Coupling184.sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupling184.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupling184.other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupling184.apart' depends on axioms: [propext, Quot.sound]

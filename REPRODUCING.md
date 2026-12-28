@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [repetition check for note 184](audit-dec27/coupling184/README.md#verification) runs ten standalone Lean checks. The sampling inequalities and prior uniform bounds are inputs. The circuit translation and correspondence to the class verifiers are written arguments.
+
+The [matrix comparison for note 148](audit-dec27/aff148/README.md#replay-and-limits) checks 17 Lean reports, all 625 two-by-two matrices over the field of five elements and all 70 Boolean quadratic tables on three bits over that field. The affine decomposition and the transfer to the weighted sums are written proofs.
+
 The [degree and rank comparison in note 161](audit-dec27/rank161/README.md#replay-and-limits) checks 23 standalone Lean reports and 739 finite families. Connecting the models to the source and assembling the multivariate rank formula are written arguments.
 
 The [matching calculation for note 149](audit-dec27/precision149/README.md#reproduction-and-limits) checks seven Lean reports. Applying the smaller degree and denominator premises to the upstream construction, and excluding the earlier gate by restriction, are written steps.
