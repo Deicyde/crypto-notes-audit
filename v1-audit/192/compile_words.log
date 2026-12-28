@@ -1,0 +1,19 @@
+Symbolic layout and all affine rows verified on zero and 25 basis vectors
+x^64+0 names 1417 tokens 1789 1789 constraints 1393
+JSON bytes 109373 SHA256 621a4f3393cb036da5b9305e9c40eaa9a2a160788e7d3c82bb0295893cac40fa
+  at 0 residual 0 largest length 1186586843456000000000000000
+  at 1 residual 1 largest length 1186586843456059329342172800
+  at 2 residual 18446744073709551616 largest length 1186841661040325369580748800
+Symbolic layout and all affine rows verified on zero and 25 basis vectors
+x^64-1 names 1417 tokens 1789 1789 constraints 1393
+JSON bytes 109381 SHA256 57e6cbf4190611456f0b14e85f27c44e5676f497210d9591296c5d9e65a8f71d
+  at 0 residual -1 largest length 1186586843456000000000000000
+  at 1 residual 0 largest length 1186586843456059329342172800
+  at 2 residual 18446744073709551615 largest length 1186841661040325369580748800
+Symbolic layout and all affine rows verified on zero and 25 basis vectors
+x^64-2 names 1417 tokens 1789 1789 constraints 1393
+JSON bytes 109381 SHA256 5b63df0cb46cd94a103d653e7cd2b2e862172b111e814214384466205750290e
+  at 0 residual -2 largest length 1186586843456000000000000000
+  at 1 residual -1 largest length 1186586843456059329342172800
+  at 2 residual 18446744073709551614 largest length 1186841661040325369580748800
+Additional sample points 98 square certificates 1776

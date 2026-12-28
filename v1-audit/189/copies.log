@@ -1,0 +1,9 @@
+SL(2,5) size 120 quotient size 60 centre of quotient 1
+distinct commutator values in quotient 60
+noncentral involutions 15 lifts squaring to -I 30
+of 3600 table equations, 1650 have central defect -I
+kernel modulus 2 quotient kills 32 tuples, obstructed before 1 after 0
+kernel modulus 3 quotient kills 243 tuples, obstructed before 2 after 0
+kernel modulus 4 quotient kills 1024 tuples, obstructed before 3 after 0
+kernel modulus 5 quotient kills 3125 tuples, obstructed before 4 after 0
+Heisenberg lift comparisons 28561

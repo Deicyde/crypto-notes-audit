@@ -1,0 +1,15 @@
+0 inc1 extra 0 edges / D bits / scalar bits 33 1915 11268
+0 inc1 extra 3 edges / D bits / scalar bits 39 1915 12169
+0 inc2 extra 0 edges / D bits / scalar bits 40 1915 16526
+0 inc2 extra 3 edges / D bits / scalar bits 46 1915 17427
+1 dec1 extra 0 edges / D bits / scalar bits 62 4016 27043
+1 dec1 extra 3 edges / D bits / scalar bits 68 4016 27943
+0 zero1 extra 0 edges / D bits / scalar bits 51 1915 27043
+0 zero1 extra 3 edges / D bits / scalar bits 57 1915 27943
+0 zero2 extra 0 edges / D bits / scalar bits 50 1915 27043
+0 zero2 extra 3 edges / D bits / scalar bits 56 1915 27943
+1 zero2 extra 0 edges / D bits / scalar bits 95 4016 53334
+1 zero2 extra 3 edges / D bits / scalar bits 101 4016 54234
+0 inc2,dec2 extra 0 edges / D bits / scalar bits 614 43948 226823
+0 inc2,dec2 extra 3 edges / D bits / scalar bits 620 43948 227723
+Verified all 6 operation types, both zero2 exits, 14 complete paths.
