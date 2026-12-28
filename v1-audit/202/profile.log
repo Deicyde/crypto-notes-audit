@@ -1,0 +1,14 @@
+n 1166400 k 3 epsilon 1/9 q 1000000007 first branch cap 2160 long branch cap 1080
+messages 1440 active 1037517 repeated third-coordinate positions 128883 B 1036797
+distinct pair slopes 1036080 extra active slopes 1437
+L 1 minimum total distance 1037516 margin per L 719
+L 1080 minimum total distance 1119934620 margin per L 359/2
+L 1438 minimum total distance 1490914805 margin per L 1/2
+L 1439 minimum total distance 1491950883 margin per L 0
+root counts (all, two singletons, singleton with large part, none) (128883, 1, 2876, 1034640)
+two gains at both gaps checked, excess exponent at original gap 1437
+numeric probability comparison passed
+second code active 1037337 x and z copies 64531 64532
+minimum at 2t words exceeds 2t times B by 129063
+field 5 words 2 lists per code 7750 minima 4 5
+field 5 words 3 lists per code 317750 minima 7 10

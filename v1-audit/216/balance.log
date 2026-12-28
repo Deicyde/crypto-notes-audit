@@ -1,0 +1,12 @@
+vertices 2 connected prefixes checked 8 tight d at positive cut 4
+vertices 2 graphs 2 simple 0 sets 8 tight d+2 2 of those simple 0 tight 3d with d>0 2
+vertices 4 connected prefixes checked 628 tight d at positive cut 218
+vertices 4 graphs 47 simple 1 sets 752 tight d+2 2 of those simple 2 tight 3d with d>0 0
+vertices 6 connected prefixes checked 420452 tight d at positive cut 40920
+vertices 6 graphs 4720 simple 70 sets 302080 tight d+2 530 of those simple 20 tight 3d with d>0 510
+K3,3 minimum bisection 5
+component size 4 width for odd copies 4 even copies 0, checked 1..101
+component size 2 width for odd copies 3 even copies 0, checked 1..101
+component size 4 probability lower bound for either solid color 37981/100000
+component size 2 probability lower bound for either solid color 45993/100000
+rounded cost 12021/100000 pair cost 120184200003/1000000000000 fluctuation at most 3/2^ 115
