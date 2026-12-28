@@ -1,0 +1,4 @@
+One component | vectors 19525 accepted 25
+Unequal lengths with large gaps or valleys | rejected 166
+Multiple components and sparse names | vectors 4096 accepted 64
+Two varying runs | vectors 24696 accepted 36

@@ -1,0 +1,85 @@
+'WordEquations.substitute_nil' does not depend on any axioms
+'WordEquations.substitute_letter' does not depend on any axioms
+'WordEquations.substitute_var' does not depend on any axioms
+'WordEquations.substitute_append' depends on axioms: [propext]
+'WordEquations.occurrences_nil' does not depend on any axioms
+'WordEquations.occurrences_letter' does not depend on any axioms
+'WordEquations.occurrences_var' does not depend on any axioms
+'WordEquations.occurrences_append' depends on axioms: [propext]
+'WordEquations.occurrences_map_var' depends on axioms: [propext]
+'WordEquations.substitute_congr' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.copies_length' depends on axioms: [propext]
+'WordEquations.Fan.period_pos' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.orient' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.pumpWord' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.hasCut' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.hasPort' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.Cut.fixed' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.Port.pos' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.Port.powers' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.Port.advance' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.single_iff' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.freePowers' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.unbounded' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.noCopy' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.deltaLength' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.sameStep' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.pumpPair' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.pairStepPos' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.adjacent.flip' does not depend on any axioms
+'WordEquations.Fan.shortClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Fan.replaceAbsent' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.pumpOrAbsent' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.external' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Fan.unwrap' depends on axioms: [propext, Quot.sound]
+'WordEquations.Fan.blackBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ring192.mark_length' depends on axioms: [propext]
+'Ring192.marker_unique' depends on axioms: [propext]
+'Ring192.apart' depends on axioms: [propext, Quot.sound]
+'Ring192.at_start' does not depend on any axioms
+'Ring192.occurs.extend' depends on axioms: [propext]
+'Ring192.occurs.len' depends on axioms: [propext, Quot.sound]
+'Ring192.occurs.drop' does not depend on any axioms
+'Ring192.before' depends on axioms: [propext, Quot.sound]
+'Ring192.different' depends on axioms: [propext, Quot.sound]
+'Ring192.noRise' depends on axioms: [propext, Quot.sound]
+'Ring192.hasMin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ring192.all_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ring192.split' depends on axioms: [propext, Quot.sound]
+'Ring192.one_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ring192.exact_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ring192.noVars' depends on axioms: [propext]
+'Ring192.names' depends on axioms: [propext]
+'Ring192.here' depends on axioms: [propext, Quot.sound]
+'Ring192.rotation' depends on axioms: [propext, Quot.sound]
+'Ring192.unique' depends on axioms: [propext, Quot.sound]
+'Ring192.strict' depends on axioms: [propext, Quot.sound]
+'Ring192.literals' depends on axioms: [propext]
+'Ring192.reading' depends on axioms: [propext]
+'Ring192.bridge' depends on axioms: [propext, Quot.sound]
+'Ring192.repeats' depends on axioms: [propext]
+'Ring192.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ring192.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ring192.strict_concat' depends on axioms: [propext, Quot.sound]
+'Ring192.join_length' depends on axioms: [propext]
+'Ring192.balanced' depends on axioms: [propext, Quot.sound]
+'Ring192.separate' depends on axioms: [propext, Quot.sound]
+'Ring192.retain' depends on axioms: [propext, Quot.sound]
+'Ring192.append_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ring192.separate_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ring192.edge' depends on axioms: [propext, Quot.sound]
+'Ring192.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ring192.graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ring192.combine' depends on axioms: [propext]
+'AlignmentAudit.test_iff' depends on axioms: [propext, Quot.sound]
+'AlignmentAudit.feasible_iff' depends on axioms: [propext, Quot.sound]
+'TwoRuns.divisibility' depends on axioms: [propext, Quot.sound]
+'TwoRuns.test_iff' depends on axioms: [propext, Quot.sound]
+'TwoRuns.append_iff' depends on axioms: [propext, Quot.sound]
+One free variable | solutions by shorter, equal, longer left prefix 710 6975 710
+Ordered pair | solutions 13087 different initial periods 1216
+Tautology plus gadget | matching patterns 26 free, external, internal cases 21568 20016 9248
+One component | vectors 19525 accepted 25
+Unequal lengths with large gaps or valleys | rejected 166
+Multiple components and sparse names | vectors 4096 accepted 64
+Two varying runs | vectors 24696 accepted 36
