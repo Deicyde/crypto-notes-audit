@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [binary prices test for Note 154](audit-dec27/lifts154/README.md#verification-and-limits) checks nine Lean reports on the original slack matrix and compares all 32,832 binary prices at orders four and six and two kinds of finite slack calculations. Theorem 5.3(a) supplies the rank bound as a premise.
+
 The [edge incidence check for Note 218](audit-dec27/cover218/README.md#verification) verifies 13 Lean reports and tests all real equation traces through dimension three. The numerical conclusions use the upstream lower bounds as explicit premises.
 
 The [graph recovery test for Note 180](audit-dec27/homology180/README.md#replay-and-limits) checks 73 Lean reports, including an equivalence on the original graph relations and matrix forms. Three independent finite calculations test the two constructions and the loss of information on discarding the addition law.

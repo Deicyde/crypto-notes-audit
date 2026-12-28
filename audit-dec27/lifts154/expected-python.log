@@ -1,0 +1,4 @@
+K4: 64 binary costs, 10 partial matchings, 30 free-matching/vertex pairs, 9 block tests
+K6: 32768 binary costs, 76 partial matchings, 1140 free-matching/vertex pairs, 45 block tests
+Binary cut prices: exact minimum t in 84 cases with 1 to 4 copies and padding.
+Signed residuals on K6: 120 columns, 840 avoiding and 1080 touching entries.
