@@ -1,0 +1,4 @@
+one-round tests: paper only, Lean only
+formal universal sum with paper rule: 378 cases, 22302 rounds
+paper universal sum with formal rule: 2520 cases, 340200 rounds
+restored translated bits 12288

@@ -1,0 +1,3 @@
+'CrossCounts.diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossCounts.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossCounts.costShift' depends on axioms: [propext, Classical.choice, Quot.sound]

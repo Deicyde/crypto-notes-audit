@@ -1,0 +1,2 @@
+'RepeatedSums.copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RepeatedSums.local_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

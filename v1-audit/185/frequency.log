@@ -1,0 +1,9 @@
+q 2 block triples 512 formal, three printed auxiliaries [[316], [302], [302], [302]]
+conditional probabilities, printed and formal 151/256 79/128
+q 4 block triples 262144 formal, three printed auxiliaries [[42688, 42688, 42688], [44284, 44284, 44284], [44284, 44284, 44284], [44284, 44284, 44284]]
+conditional probabilities, printed and formal 11071/65536 667/4096
+j 23 reduced denominator is 2^ 426 numerator bits 324 two-slot shift 0.6846923828124902
+j 91 reduced denominator is 2^ 1650 numerator bits 1276 two-slot shift 0.6846923828125
+j 92 reduced denominator is 2^ 1668 numerator bits 1290 two-slot shift 0.6846923828125
+j 160 reduced denominator is 2^ 2892 numerator bits 2242 two-slot shift 0.6846923828125
+six gadget counts and shifts verified

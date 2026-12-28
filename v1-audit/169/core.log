@@ -1,0 +1,2 @@
+isolated failures {'Routing': 5376, 'Up': 5376, 'Side': 1806, 'Sum': 3598, 'Top': 1792, 'Bottom': 14, 'Tables': 128}
+total 18090

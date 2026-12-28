@@ -1,0 +1,6 @@
+single-block distributions: {'constant': 4, 'uniform': 252}
+nonzero triple counts for r=0,1,t,1+t across all namings: {(138240, 110592, 181872, 181872): 24}
+number of triples per test: 262144
+j=23: lower bound on mixing factor 246266445430779/281474976710656
+j=23: upper bound on near-perfect agreement 3249592603124123221610201817/43556142965880123323311949751266331066368 < 2^-43
+j=23: minimum constant rejection 348449143727026131306024173657938091573247/2787593149816327892691964784081045188247552
