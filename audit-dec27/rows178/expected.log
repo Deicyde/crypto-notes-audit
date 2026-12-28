@@ -1,0 +1,16 @@
+'Directed178.chain' does not depend on any axioms
+'Directed178.maps_reach' does not depend on any axioms
+'Directed178.all_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed178.exact_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed178.componentwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed178.disjoint_iff' does not depend on any axioms
+'Directed178.unfiltered_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed178.arc_failure' depends on axioms: [propext]
+'Layers178.fixes_iff' does not depend on any axioms
+'Layers178.old_or_new' does not depend on any axioms
+'Layers178.shares_neighbor' does not depend on any axioms
+'Layers178.distant' depends on axioms: [propext]
+'Layers178.involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layers178.fixes_swap' depends on axioms: [propext]
+'Layers178.swap_exact' depends on axioms: [propext]
+'Layers178.orbit' depends on axioms: [propext]

@@ -1,0 +1,7 @@
+Families: [6, 6, 8, 8] directed summands: 172
+Symmetric witness: H(full 28)=0, H(full 27)=2, ZY=-1, Delta=0
+Normalized reduced value: -1/2
+Reduced rows for 4*ZY + 2*H(e) + 2*Delta: {'ssa': 16, 'wm': 161}
+Reduced rows for 2*Delta: {'ssa': 10, 'wm': 162}
+Exact 27-party certificate: 4*L_100000 + 2*S(full 27). Every row is tight.
+Nonzero coordinates: 122 in the reduced form, 122 in the first certificate.

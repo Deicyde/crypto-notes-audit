@@ -1,0 +1,5 @@
+n=1, 1 local tests. The unfiltered rule failed 0 times on 0 targets. The filtered rule and componentwise equivalence always held.
+n=2, 128 local tests. The unfiltered rule failed 8 times on 2 targets. The filtered rule and componentwise equivalence always held.
+n=3, 221184 local tests. The unfiltered rule failed 6480 times on 42 targets. The filtered rule and componentwise equivalence always held.
+4 vertices, 65536 graph and row-set pairs. Full and induced kernel orders matched in every case.
+Binary tree with all 64 leaf graphs at height 2 passed. At height 8 with a leaf clique, degree 256 and rooted multiplicity 2.

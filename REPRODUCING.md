@@ -4,6 +4,14 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [purification check for note 220](audit-dec27/entropy220/README.md#verification-and-scope) has 27 Lean reports and a sparse coefficient check of the reduced inequality. The connection to quantum states is a written argument.
+
+The [essential-cover check for note 218](audit-dec27/covers218/README.md#verification-boundary) has 16 Lean reports and tests every candidate extremal support through dimension five. The equality classification is a written proof.
+
+The [finite linear program for note 201](audit-dec27/tail201/README.md#reproduction-and-limits) has seven Lean reports, 231 pairs of exact certificates and a check of 17,576 matrix minors. The all-length size bound is a written proof.
+
+The [graph-solver check for note 178](audit-dec27/rows178/README.md#reproduction-and-limits) gives 16 Lean reports on the directed identities and column orbits. The group and running-time arguments are written proofs.
+
 The [fixed-field check for note 208](audit-dec27/new208/README.md#what-was-verified) has 42 Lean reports, an exhaustive scan through four bits and exact first-level sums on 34,849 bits.
 
 The [two witnesses to Theorem 1.2 in note 162](audit-dec27/hard162/README.md#reproduction-and-limits) have 29 Lean reports, seven source comparisons and finite checks of first halts, suffixes and balancing. The uniform simulation and asymptotic strengthening are written arguments.

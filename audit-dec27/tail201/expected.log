@@ -1,0 +1,7 @@
+'LP201.exchange' depends on axioms: [propext, Quot.sound]
+'LP201.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LP201.weakDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LP201.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LP201.primal9' depends on axioms: [propext, Quot.sound]
+'LP201.dual9' depends on axioms: [propext, Quot.sound]
+'LP201.exact9' depends on axioms: [propext, Classical.choice, Quot.sound]

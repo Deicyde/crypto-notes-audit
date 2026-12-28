@@ -1,0 +1,7 @@
+n=1: 2 candidate supports, 2 extremal, all completed exactly.
+n=2: 6 candidate supports, 6 extremal, all completed exactly.
+n=3: 28 candidate supports, 28 extremal, all completed exactly.
+n=4: 1820 candidate supports, 100 extremal, all completed exactly.
+n=5: 35960 candidate supports, 720 extremal, all completed exactly.
+Pairing without the last row, and every single-row deletion, hit the threshold for n=1..16.
+Non-pairing optimum in dimension four partitions the cube, private counts [6, 6, 4].
