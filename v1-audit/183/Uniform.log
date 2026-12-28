@@ -1,0 +1,5 @@
+'Uniform183.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Uniform183.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Uniform183.grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Uniform183.reprice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Uniform183.shift' depends on axioms: [propext, Classical.choice, Quot.sound]

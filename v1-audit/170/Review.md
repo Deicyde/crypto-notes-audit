@@ -55,3 +55,16 @@ lean +leanprover/lean4:v4.34.1 -j1 -DautoImplicit=false -DrelaxedAutoImplicit=fa
 [many]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000170-frege-mod-p-pigeonhole/lean/FregeModP/LowerBounds.lean#L127-L167
 [blocks]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000170-frege-mod-p-pigeonhole/lean/FregeModP/LowerBounds/Pigeons.lean#L51-L89
 [printed]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000170-frege-mod-p-pigeonhole/tex/bounds.tex#L40-L54
+
+### Conditional replay of the four conclusions
+
+[assemble.py](assemble.py) reads the pinned declarations from Git, uses the [audit locality proof](../../pigeonhole/Locality.lean) and reruns the lower-bound reduction with $c=1$ at both applications. It takes the stated [small and large rank bounds](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000170-frege-mod-p-pigeonhole/lean/FregeModP/Statements.lean#L75-L89) as explicit hypotheses. The resulting [Lean check](Joint.log) covers the conjunction of Theorem 1.1, Theorem 11.3 and Corollaries 11.4 and 11.5, retaining the quantified statements. The run used cached compiled dependencies. To build those dependencies from the pinned checkout and replay, set SOURCE and AUDIT to the two absolute repository paths, then run
+
+~~~sh
+cd "$SOURCE/notes/000017-index-of-encryption-and-complexity-notes"
+lake build FregeModP.LowerBounds.Pigeons FregeModP.Background.Formulas Shared.LinearAlgebra.GrowthTactic
+out=$(mktemp -d)
+python3 -B "$AUDIT/v1-audit/170/assemble.py" "$SOURCE" "$AUDIT" > "$out/Joint.lean"
+lake env lean -j1 -DautoImplicit=false -DrelaxedAutoImplicit=false -Dlinter.all=false -DwarningAsError=true "$out/Joint.lean" > "$out/Joint.log"
+diff -u "$AUDIT/v1-audit/170/Joint.log" "$out/Joint.log"
+~~~

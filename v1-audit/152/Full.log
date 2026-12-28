@@ -1,0 +1,11 @@
+'Full152.budgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Full152.strictDistance' depends on axioms: [propext, Quot.sound]
+'Full152.closed' depends on axioms: [propext, Quot.sound]
+'Full152.padding' depends on axioms: [propext]
+'Full152.force' depends on axioms: [propext, Quot.sound]
+'Full152.shorten' does not depend on any axioms
+'Full152.equivalent' depends on axioms: [propext, Quot.sound]
+'Full152.fits' depends on axioms: [propext, Quot.sound]
+'Full152.proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Full152.compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Full152.obstruction' does not depend on any axioms

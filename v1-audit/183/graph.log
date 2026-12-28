@@ -1,0 +1,7 @@
+1099511627775 vertices, 44 nonisolated, 518 edges, clique number 4
+Nonzero ordered cross terms before coloring: {((0, 1), (2, 3)): 720}
+Nonzero (kept row, inner index) before coloring: {((0, 3), (2, 1)): 720}
+first-fit: main 720, correction 720, count 0
+paper: main 0, correction 0, count 0
+mixed sum 720, count after absolute value and division: 1
+mixed sum -720, count after absolute value and division: 1

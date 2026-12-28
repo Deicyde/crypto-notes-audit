@@ -1,0 +1,12 @@
+base code: 256 words, distance 4, length 16, two local blocks
+k=16 cutoff=2 minimal sets=120, essential bits=768
+k=17 cutoff=3 minimal sets=680, essential bits=867
+k=18 cutoff=3 minimal sets=816, essential bits=972
+k=19 cutoff=3 minimal sets=969, essential bits=1083
+k=20 cutoff=3 minimal sets=1140, essential bits=1200
+k=21 cutoff=3 minimal sets=1330, essential bits=1323
+k=22 cutoff=3 minimal sets=1540, essential bits=1452
+k=23 cutoff=3 minimal sets=1771, essential bits=1587
+2133330 nonzero difference / minimal trial pairs passed
+strict graph misses a valid difference at two successes, closed graph hits it
+an all-one word passes the old window predicate but violates each new zero constraint

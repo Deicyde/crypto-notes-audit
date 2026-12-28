@@ -1,0 +1,4 @@
+680 nested table lengths matched. Consecutive size bands disjoint through 256 atoms.
+1422983 choices of size and true count checked, including both endpoints.
+2560 signed block and padding cases matched every attainable right-hand side.
+450 exact grid counts fit, including the transition between sparse and dense padding.

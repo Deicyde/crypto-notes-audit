@@ -1,0 +1,13 @@
+'LineCheck.step_spec' depends on axioms: [propext, Quot.sound]
+'LineCheck.feasible_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineCheck.witness_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineCheck.follows_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineCheck.valid_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineCheck.verify_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineCheck.refutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineCheck.row_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineCheck.start_bound' depends on axioms: [propext, Quot.sound]
+'LineCheck.step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineCheck.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+(5832, 0)
+[true, false, false, false, true, true]
