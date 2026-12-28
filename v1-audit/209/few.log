@@ -1,0 +1,12 @@
+four-bit classes 222 depending on all bits 208 labelled 64594
+oriented control witnesses 6768 with reversed sign 4480
+dimension 0 ternary affine spaces 81 max correct / 64 32 max weighted 81 bound 81
+dimension 1 ternary affine spaces 1080 max correct / 64 44 max weighted 120 bound 162
+dimension 2 ternary affine spaces 1170 max correct / 64 52 max weighted 160 bound 324
+dimension 3 ternary affine spaces 120 max correct / 64 56 max weighted 192 bound 648
+dimension 4 ternary affine spaces 1 max correct / 64 64 max weighted 256 bound 1296
+four addresses, affine form on data, best correct / 64 40
+integer cutoff 13, color budget checked through sensitivity 1024
+r 7 high data count 562949953420415 13 times address dimension 390963212325517
+r 10 low data count 2417851639229258349402112 13 times address dimension 1832302601893445697592876
+address endpoints through r 64

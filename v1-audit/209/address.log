@@ -1,0 +1,19 @@
+63 small weights, maximum 5/16 at 2
+64 interval bounds, largest rounded up in millionths 309149
+480 clashes, omitting the final sample gives error > 2/5 instead of < 3/10
+source: room first holds permanently at 25, through tested floor log 2048
+floor log 32 32 digits 12 base 7 degree bound 33
+floor log 33 35 digits 11 base 10 degree bound 34
+floor log 36 40 digits 13 base 9 degree bound 36
+floor log 41 47 digits 13 base 13 degree bound 38
+floor log 48 56 digits 14 base 17 degree bound 41
+floor log 57 71 digits 16 base 23 degree bound 45
+floor log 72 91 digits 19 base 29 degree bound 50
+floor log 92 126 digits 22 base 55 degree bound 57
+floor log 127 184 digits 26 base 139 degree bound 67
+floor log 185 255 digits 32 base 512 degree bound 81
+digits 1 base 2 table/input pairs 32
+digits 1 base 3 table/input pairs 208
+digits 2 base 2 table/input pairs 1280
+digits 2 base 3 table/input pairs 1259648
+total table/input pairs 1261168
