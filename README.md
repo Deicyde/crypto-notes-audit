@@ -8,9 +8,11 @@ An independent, AI-assisted review of the Lean specifications in [anthropics/cry
 
 **[Main-theorem audit for v1.0](v1-audit/README.md)** · Evidence and decisions from the 48-hour review
 
-[December 27 theorem rechecks](audit-dec27/README.md) · **[Browse all 110 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
+[December 27 theorem rechecks](audit-dec27/README.md) · **[Browse all 111 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
 
 **[Finding 13 · The general machine misses the faster guarantee](v1-audit/178/Padding.md)**. For two graphs with 1,024 vertices and no edges, the general construction in Note 178 takes over $2^{102}$ steps just to prepare the input. The restricted proof uses a different machine. [Even without that preparation, an internal group calculation can exceed the faster bound.](v1-audit/178/Probe.md) Both stated existence results survive.
+
+[Finding 111 in Note 184](v1-audit/184/Shared.md) shows that the printed and formal verifiers need different proof tables. On the same satisfiable NAND circuit with aligned coordinates, even tables that meet the published error threshold for their own verifier must differ on over 99.9984% of positions. Each construction still supplies a valid proof.
 
 [Findings 108–110](FINDINGS.md) cover the [starting histogram in Note 201](v1-audit/201/Sampled.md), the [error estimate in Note 205](v1-audit/205/Radius.md) and the [per-bit factor in Note 207](v1-audit/207/Arch.md). All three formal bounds survive these checks. [The sampling recheck](audit-dec27/hist201/README.md) shows that the informal feasibility claim in Note 201 holds with high probability. The obstacle in finding 108 concerns simultaneous accuracy in every surviving bin.
 

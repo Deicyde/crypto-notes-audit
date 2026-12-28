@@ -1,0 +1,3 @@
+certified points 32768 good core masks [0, 4] prices 336 21/512 21/512
+per selector copy: least permutation 21/128 required 1 lowest surviving 86037/128
+signed coefficients [((2, 2, 2), -1), ((2, 2, 4), 1), ((2, 4, 2), 1), ((2, 4, 4), -1), ((4, 2, 2), 1), ((4, 2, 4), -1), ((4, 4, 2), -1), ((4, 4, 4), 1)]
