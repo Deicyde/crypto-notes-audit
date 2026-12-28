@@ -1,0 +1,6 @@
+Checked both counts for 924 parameter triples with n=2..12, 1<=k<=n, d=0..11.
+At (d,k,n) = (1,1,2) the exact minimum numbers of ordered triples are
+paper: 206878559548317093691120380359890576421870801458564097
+Lean:  206878559548317093844240279999575570252091672830413825
+minimum number of triples present only in the Lean family: 153119899639684993830220871371849728
+Cross-check from endpoint variables: 17407292195028074496 extra chains in the last lift

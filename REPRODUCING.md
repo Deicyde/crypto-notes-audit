@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [clause and proof comparison for Note 173](audit-dec27/trim173/README.md#replay) has 101 Lean reports on the original definitions and an independent numerical check on 924 triples. The file lists the pinned Lake dependencies and replay commands.
+
 The [finite cover recheck for Note 194](audit-dec27/finite194/README.md#replay-and-limitations) compares 84 Lean reports and checks the integer matrices and permutation actions. Supply the pinned source checkout to the runner. The regular-cover lower bound explicitly assumes a cited fact about small finite simple groups.
 
 The [binary necessity and equivalence check](audit-dec27/pair141/README.md#replay-and-scope) rechecks all 31 reports of the upper package and six conditioning results, with 16 more for the paired-variable construction. The final Lean equivalences no longer take a lower-bound witness hypothesis.
