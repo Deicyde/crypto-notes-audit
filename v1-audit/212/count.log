@@ -1,0 +1,6 @@
+n=3, d=m=2, binary subspaces of dimension at most two: 15
+n=4, d=m=2, binary subspaces of dimension at most two: 715
+x1 x2 and x3 x4, raw dimensions: ([1, 4, 4, 0, 0, 0, 0], [4, 20, 28, 8, 0, 0, 0])
+size-two input, raw dimensions: ([2, 8, 8, 0, 0, 0, 0], [8, 40, 56, 16, 0, 0, 0])
+Other tuple on five variables: [1, 5, 7, 0, 0, 0, 0]
+All expansions, commutation and square-zero tests, sections and dimension identities passed.

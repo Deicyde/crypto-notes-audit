@@ -1,0 +1,8 @@
+Parameter pairs below the automatic cutoff for n=1..15: 497
+Generator ranks checked when degree four survives: 177
+n=12, m=6: [1, 12, 60, 148, 120, -276]
+n=16, m=8 still needs degree five: [1, 16, 112, 432, 896, 464]
+n=16, m=9 still needs degree five: [1, 16, 111, 416, 785, 48]
+One quadric in twelve variables, degrees 0..12: [1, 12, 65, 208, 430, 584, 494, 208, 65, 12, 1, 0, 0]
+Same quotient with m=1, cutoff 11, failures [10]
+Same quotient with m=6, cutoff 5, failures []

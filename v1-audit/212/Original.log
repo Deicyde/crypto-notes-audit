@@ -1,0 +1,171 @@
+Froberg.boolean_bound
+  Froberg.SquareZeroTuple.truncation_le_series
+  Froberg.SquareZeroTuple.exists_roundTrip
+  Froberg.SquareZeroTuple.exists_stepUp
+  Froberg.SquareZeroTuple.exists_stepDown
+  Froberg.ModSquares.exists_isSpanningHom
+  Froberg.IsSpanningHom.hilbertSeries_le
+  Froberg.IsSpanningHom.normalizedSeries_le
+  Froberg.CommutingTuple.series_ofForms
+  Froberg.SquareZeroTuple.ofForms
+  Froberg.ModSquares.mul_self_eq_zero
+  Froberg.SquareZeroTuple.exists_add_variable
+  Froberg.SquareZeroTuple.eventually_seriesModulo_mix_le
+  Froberg.normalizedSeries_skipVar_le
+  Froberg.coeff_le_withVar
+  Froberg.SquareZeroTuple.exists_add_matrix
+  Froberg.IsCoprimeFamily.exists_isExpansion
+  Froberg.IsExpansion.isAlternating
+  Froberg.IsExpansion.dimModulo_le
+  Froberg.IsCoprimeFamily.isAlternating_of_curve
+  Froberg.IsCoprimeFamily.exists_expansion
+  Froberg.neighbours_mul_self
+  Froberg.cokerDim_neighbours_le
+  Froberg.tmul_twice_mem
+  Froberg.IsModuleModSquares.dropVariable
+  Froberg.IsModuleModSquares.derived_isSplit
+  Froberg.IsModuleModSquares.exists_matrices
+  Froberg.roundTrip_booleanSeries
+  Froberg.roundTrip_isAveraging
+  Froberg.stepDown_booleanSeries
+  Froberg.stepUp_booleanSeries
+  Froberg.SquareZeroTuple.exists_le_both
+  Froberg.CommutingTuple.exists_mix_le
+  Froberg.eventually_pencil_le
+  Froberg.eventually_cokerDim_le
+  Froberg.truncation_le_of_averaging
+  Froberg.exists_close_to_best
+  Froberg.comparison
+  Froberg.ratios_never_drop
+  Froberg.IsAveraging.lt
+Froberg.SquareZeroTuple.truncation_le_series
+  Froberg.SquareZeroTuple.exists_roundTrip
+  Froberg.SquareZeroTuple.exists_stepUp
+  Froberg.SquareZeroTuple.exists_stepDown
+  Froberg.SquareZeroTuple.ofForms
+  Froberg.ModSquares.mul_self_eq_zero
+  Froberg.SquareZeroTuple.exists_add_variable
+  Froberg.SquareZeroTuple.eventually_seriesModulo_mix_le
+  Froberg.normalizedSeries_skipVar_le
+  Froberg.coeff_le_withVar
+  Froberg.SquareZeroTuple.exists_add_matrix
+  Froberg.IsCoprimeFamily.exists_isExpansion
+  Froberg.IsExpansion.isAlternating
+  Froberg.IsExpansion.dimModulo_le
+  Froberg.IsCoprimeFamily.isAlternating_of_curve
+  Froberg.IsCoprimeFamily.exists_expansion
+  Froberg.neighbours_mul_self
+  Froberg.cokerDim_neighbours_le
+  Froberg.tmul_twice_mem
+  Froberg.IsModuleModSquares.dropVariable
+  Froberg.IsModuleModSquares.derived_isSplit
+  Froberg.IsModuleModSquares.exists_matrices
+  Froberg.roundTrip_booleanSeries
+  Froberg.roundTrip_isAveraging
+  Froberg.stepDown_booleanSeries
+  Froberg.stepUp_booleanSeries
+  Froberg.SquareZeroTuple.exists_le_both
+  Froberg.CommutingTuple.exists_mix_le
+  Froberg.eventually_pencil_le
+  Froberg.eventually_cokerDim_le
+  Froberg.truncation_le_of_averaging
+  Froberg.exists_close_to_best
+  Froberg.comparison
+  Froberg.ratios_never_drop
+  Froberg.IsAveraging.lt
+Froberg.SquareZeroTuple.exists_roundTrip
+  Froberg.SquareZeroTuple.exists_stepUp
+  Froberg.SquareZeroTuple.exists_stepDown
+  Froberg.SquareZeroTuple.ofForms
+  Froberg.ModSquares.mul_self_eq_zero
+  Froberg.SquareZeroTuple.exists_add_variable
+  Froberg.SquareZeroTuple.eventually_seriesModulo_mix_le
+  Froberg.normalizedSeries_skipVar_le
+  Froberg.coeff_le_withVar
+  Froberg.SquareZeroTuple.exists_add_matrix
+  Froberg.IsCoprimeFamily.exists_isExpansion
+  Froberg.IsExpansion.isAlternating
+  Froberg.IsExpansion.dimModulo_le
+  Froberg.IsCoprimeFamily.isAlternating_of_curve
+  Froberg.IsCoprimeFamily.exists_expansion
+  Froberg.neighbours_mul_self
+  Froberg.cokerDim_neighbours_le
+  Froberg.tmul_twice_mem
+  Froberg.IsModuleModSquares.dropVariable
+  Froberg.IsModuleModSquares.derived_isSplit
+  Froberg.IsModuleModSquares.exists_matrices
+  Froberg.eventually_pencil_le
+  Froberg.eventually_cokerDim_le
+Froberg.SquareZeroTuple.exists_stepUp
+  Froberg.SquareZeroTuple.ofForms
+  Froberg.ModSquares.mul_self_eq_zero
+  Froberg.SquareZeroTuple.exists_add_variable
+  Froberg.SquareZeroTuple.eventually_seriesModulo_mix_le
+  Froberg.normalizedSeries_skipVar_le
+  Froberg.coeff_le_withVar
+  Froberg.SquareZeroTuple.exists_add_matrix
+  Froberg.IsCoprimeFamily.exists_isExpansion
+  Froberg.IsExpansion.isAlternating
+  Froberg.IsExpansion.dimModulo_le
+  Froberg.IsCoprimeFamily.isAlternating_of_curve
+  Froberg.IsCoprimeFamily.exists_expansion
+  Froberg.eventually_pencil_le
+  Froberg.eventually_cokerDim_le
+Froberg.SquareZeroTuple.exists_stepDown
+  Froberg.neighbours_mul_self
+  Froberg.cokerDim_neighbours_le
+  Froberg.tmul_twice_mem
+  Froberg.IsModuleModSquares.dropVariable
+  Froberg.IsModuleModSquares.derived_isSplit
+  Froberg.IsModuleModSquares.exists_matrices
+def Froberg.BooleanBound.{u} : Prop :=
+∀ (F : Type u) [inst : Field F] [CharP F 2] (n m d : ℕ) (f : Fin m → Froberg.ModSquares F n),
+  1 ≤ d →
+    n ≤ d * m →
+      (∀ (i : Fin m), f i ∈ Froberg.ModSquares.forms F n d) →
+        Froberg.CoeffLE (Froberg.truncation (Froberg.booleanSeries n m d))
+          (Froberg.hilbertSeries (Froberg.ModSquares.forms F n) f)
+Froberg.boolean_bound.{u} : Froberg.BooleanBound
+Froberg.SquareZeroTuple.truncation_le_series.{u_1} {F : Type u_1} [Field F] [CharP F 2] [Infinite F] {n m d : ℕ}
+  (hd : 1 ≤ d) (enough : n ≤ d * m) (A : Froberg.SquareZeroTuple F n m d) :
+  Froberg.CoeffLE (Froberg.truncation (Froberg.booleanSeries n m d)) A.series
+'Froberg.boolean_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.SquareZeroTuple.truncation_le_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.SquareZeroTuple.exists_roundTrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.SquareZeroTuple.exists_stepUp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.SquareZeroTuple.exists_stepDown' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.ModSquares.exists_isSpanningHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.IsSpanningHom.hilbertSeries_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.IsSpanningHom.normalizedSeries_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.CommutingTuple.series_ofForms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.SquareZeroTuple.ofForms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.ModSquares.mul_self_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.SquareZeroTuple.exists_add_variable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.SquareZeroTuple.eventually_seriesModulo_mix_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.normalizedSeries_skipVar_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.coeff_le_withVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.SquareZeroTuple.exists_add_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.IsCoprimeFamily.exists_isExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.IsExpansion.isAlternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.IsExpansion.dimModulo_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.IsCoprimeFamily.isAlternating_of_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.IsCoprimeFamily.exists_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.neighbours_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.cokerDim_neighbours_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.tmul_twice_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.IsModuleModSquares.dropVariable' depends on axioms: [propext, Quot.sound]
+'Froberg.IsModuleModSquares.derived_isSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.IsModuleModSquares.exists_matrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.roundTrip_booleanSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.roundTrip_isAveraging' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.stepDown_booleanSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.stepUp_booleanSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.SquareZeroTuple.exists_le_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.CommutingTuple.exists_mix_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.eventually_pencil_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.eventually_cokerDim_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.truncation_le_of_averaging' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.exists_close_to_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.ratios_never_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.IsAveraging.lt' depends on axioms: [propext, Classical.choice, Quot.sound]

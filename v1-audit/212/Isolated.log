@@ -1,0 +1,19 @@
+Absent: Froberg.best
+Absent: Froberg.exists_close_to_best
+Absent: Froberg.comparison
+Absent: Froberg.ratios_never_drop
+Absent: Froberg.truncation_le_of_averaging
+Absent: Froberg.skipVar
+Absent: Froberg.SquareZeroTuple.skip
+Absent: Froberg.SquareZeroTuple.eventually_seriesModulo_mix_le
+Absent: Froberg.SquareZeroTuple.exists_add_variable
+Froberg.SquareZeroTuple.all_sections.{u_1} {F : Type u_1} [Field F] [CharP F 2] {n m d : ℕ}
+  (A : Froberg.SquareZeroTuple F n m d) (j : Fin (n + 1)) : A.augmented.seriesModulo j = A.series
+Froberg.finite_comparison.{u_1} {T : PowerSeries ℝ →ₗ[ℝ] PowerSeries ℝ} {K : PowerSeries ℝ} {c : ℝ} {System : Type u_1}
+  {H : System → PowerSeries ℝ} (nonneg : ∀ (A : System), Froberg.CoeffLE 0 (H A))
+  (start : ∀ (A : System), (PowerSeries.coeff 0) K ≤ (PowerSeries.coeff 0) (H A)) (hT : Froberg.IsAveraging T)
+  (hc : 0 ≤ c) (eq : T K = c • K)
+  (move : ∀ (A : System), ∃ B, Froberg.CoeffLE (H B) (H A) ∧ Froberg.CoeffLE (c • H B) (T (H A))) (A : System) :
+  Froberg.CoeffLE (Froberg.truncation K) (H A)
+Froberg.boolean_bound.{u} : Froberg.BooleanBound
+'Froberg.boolean_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
