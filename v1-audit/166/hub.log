@@ -1,0 +1,3 @@
+9 lanes, 117 elementary matrices by four-symbol words, 524288 stage transitions, 784 ordered block products
+11 lanes, 176 elementary matrices by four-symbol words, 50 stage transitions, 118865 ordered block products
+3 by 3 maximum counts by deletion budgets [1, 2, 3, 2, 4, 6, 3, 6, 9]

@@ -1,0 +1,10 @@
+states reachable 2562 transition checks 10248
+initial loss 128 eight-edge budget 1024
+raw swap loss 2178 corrected loss 128
+corrected ordered edges 72 each with loss 128
+joint loss of eight corrected edges 480 additional loss of sixteen detours 0
+joint loss replacing just the first by the raw swap 2530
+loss of first raw detour 2306 all sixteen 2530
+corrected chain, dimensions 1281 1217 1185 1169 1161 1129 1113 1105 1101 1085 1077 1073 1071 1063 1059 1057 1056
+raw chain, dimensions 1281 192 160 144 136 104 88 80 76 60 52 48 46 38 34 32 31
+total corrected and raw losses 225 1250

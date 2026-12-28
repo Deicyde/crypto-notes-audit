@@ -1,0 +1,7 @@
+paper width 5 at 41/50, excess over 10 41838038163561/1953125000000000
+audit width 6 at 49/60, excess over 12 705214022825341369/36279705600000000000
+sum and rounded loss at 7, 9, 12 lanes [(9, 2), (19, 3), (24, 4)]
+54 lanes, minimum states implied by the three displayed bounds 64 3044 8192
+qualifying squares at 81639/100000 []
+qualifying squares at 2041/2500 [6]
+best exponent for this comparison strictly between 0.29265 and 0.29267

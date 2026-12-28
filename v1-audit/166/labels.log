@@ -1,0 +1,6 @@
+400 one-state tables, 15 words each, 3 systems each {'A': 1875, 'R': 1875, 'loop': 2250}
+five states, all words of length 0 to 4 {'A': 40669, 'loop': 29236}
+selected masks [32, 64, 128, 256, 512, 641, 642, 292, 648, 656] rank 10
+local systems 10240 nonzero kernel directions ruled out 1023
+hidden cycle False projected system solvable True
+hidden cycle True projected system solvable False

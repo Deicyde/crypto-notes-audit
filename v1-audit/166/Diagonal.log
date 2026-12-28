@@ -1,0 +1,130 @@
+TwoWayAutomata.liveness_lower_bound
+  TwoWayAutomata.BoolMatrix.exists_word
+  TwoWayAutomata.LinearSystem.Solvable.replace
+  TwoWayAutomata.LinearSystem.cover
+  TwoWayAutomata.LinearSystem.nonempty_cover
+  TwoWayAutomata.LinearRelation.le_sandwich_of_loss_eq_zero
+  TwoWayAutomata.LinearRelation.loss_conj_le
+  TwoWayAutomata.LinearCover.MinimalLift.exists_conj
+  TwoWayAutomata.LinearCover.IdempotentLift.exists_all_edges
+  TwoWayAutomata.LinearRelation.fix_sandwich_omega_le
+  TwoWayAutomata.Hub.exists_detours
+  TwoWayAutomata.Hub.sum_le_codim
+  TwoWayAutomata.edgesLose_one
+  TwoWayAutomata.EdgesLose.le_finrank
+  TwoWayAutomata.TwoDFA.notMem_accepts_iff
+  TwoWayAutomata.TwoDFA.solvable_equations
+  TwoWayAutomata.TwoDFA.finrank_cut
+  TwoWayAutomata.LinearCover.IdempotentLift.exists_restriction
+  TwoWayAutomata.LinearCover.restrict
+  TwoWayAutomata.EdgesLose.step
+  TwoWayAutomata.EdgesLose.sixteen
+  TwoWayAutomata.EdgesLose.double
+  TwoWayAutomata.edgesLose_two_pow
+  TwoWayAutomata.LinearCover.two_pow_le_finrank
+  TwoWayAutomata.LinearSystem.two_pow_le_finrank
+  TwoWayAutomata.two_pow_le_states
+TwoWayAutomata.better_exponent
+  TwoWayAutomata.BoolMatrix.exists_word
+  TwoWayAutomata.LinearSystem.Solvable.replace
+  TwoWayAutomata.LinearSystem.cover
+  TwoWayAutomata.LinearSystem.nonempty_cover
+  TwoWayAutomata.LinearRelation.le_sandwich_of_loss_eq_zero
+  TwoWayAutomata.LinearRelation.loss_conj_le
+  TwoWayAutomata.LinearCover.MinimalLift.exists_conj
+  TwoWayAutomata.LinearCover.IdempotentLift.exists_all_edges
+  TwoWayAutomata.LinearRelation.fix_sandwich_omega_le
+  TwoWayAutomata.Hub.exists_detours
+  TwoWayAutomata.Hub.sum_le_codim
+  TwoWayAutomata.edgesLose_one
+  TwoWayAutomata.EdgesLose.le_finrank
+  TwoWayAutomata.TwoDFA.notMem_accepts_iff
+  TwoWayAutomata.TwoDFA.solvable_equations
+  TwoWayAutomata.TwoDFA.finrank_cut
+  TwoWayAutomata.LinearCover.IdempotentLift.exists_restriction
+  TwoWayAutomata.LinearCover.restrict
+  TwoWayAutomata.EdgesLose.step
+  TwoWayAutomata.EdgesLose.rows
+  TwoWayAutomata.ten_le_sum
+  TwoWayAutomata.edgesLose_rpow
+  TwoWayAutomata.LinearCover.rpow_le_finrank
+  TwoWayAutomata.LinearSystem.rpow_le_finrank
+TwoWayAutomata.audit_transfer
+  TwoWayAutomata.BoolMatrix.exists_word
+  TwoWayAutomata.LinearSystem.Solvable.replace
+  TwoWayAutomata.LinearSystem.cover
+  TwoWayAutomata.LinearSystem.nonempty_cover
+  TwoWayAutomata.LinearRelation.le_sandwich_of_loss_eq_zero
+  TwoWayAutomata.LinearRelation.loss_conj_le
+  TwoWayAutomata.LinearCover.MinimalLift.exists_conj
+  TwoWayAutomata.LinearCover.IdempotentLift.exists_all_edges
+  TwoWayAutomata.LinearRelation.fix_sandwich_omega_le
+  TwoWayAutomata.Hub.exists_detours
+  TwoWayAutomata.Hub.sum_le_codim
+  TwoWayAutomata.edgesLose_one
+  TwoWayAutomata.EdgesLose.le_finrank
+  TwoWayAutomata.audit_closed
+  TwoWayAutomata.audit_project
+  TwoWayAutomata.audit_cover
+  TwoWayAutomata.audit_stage
+  TwoWayAutomata.audit_step
+  TwoWayAutomata.audit_diagonal
+  TwoWayAutomata.audit_seven
+  TwoWayAutomata.audit_nine
+  TwoWayAutomata.audit_twelve
+  TwoWayAutomata.audit_seed
+  TwoWayAutomata.audit_sum
+  TwoWayAutomata.audit_loss
+  TwoWayAutomata.audit_dimensions
+TwoWayAutomata.audit_both
+  TwoWayAutomata.BoolMatrix.exists_word
+  TwoWayAutomata.LinearSystem.Solvable.replace
+  TwoWayAutomata.LinearSystem.cover
+  TwoWayAutomata.LinearSystem.nonempty_cover
+  TwoWayAutomata.LinearRelation.le_sandwich_of_loss_eq_zero
+  TwoWayAutomata.LinearRelation.loss_conj_le
+  TwoWayAutomata.LinearCover.MinimalLift.exists_conj
+  TwoWayAutomata.LinearCover.IdempotentLift.exists_all_edges
+  TwoWayAutomata.LinearRelation.fix_sandwich_omega_le
+  TwoWayAutomata.Hub.exists_detours
+  TwoWayAutomata.Hub.sum_le_codim
+  TwoWayAutomata.edgesLose_one
+  TwoWayAutomata.EdgesLose.le_finrank
+  TwoWayAutomata.TwoDFA.notMem_accepts_iff
+  TwoWayAutomata.TwoDFA.solvable_equations
+  TwoWayAutomata.TwoDFA.finrank_cut
+  TwoWayAutomata.audit_closed
+  TwoWayAutomata.audit_project
+  TwoWayAutomata.audit_cover
+  TwoWayAutomata.audit_stage
+  TwoWayAutomata.audit_step
+  TwoWayAutomata.audit_diagonal
+  TwoWayAutomata.audit_seven
+  TwoWayAutomata.audit_nine
+  TwoWayAutomata.audit_twelve
+  TwoWayAutomata.audit_seed
+  TwoWayAutomata.audit_sum
+  TwoWayAutomata.audit_loss
+  TwoWayAutomata.audit_dimensions
+  TwoWayAutomata.LinearSystem.exists_coordinates
+  TwoWayAutomata.determinism_gives_equations
+'TwoWayAutomata.liveness_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWayAutomata.better_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWayAutomata.determinism_gives_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWayAutomata.equations_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWayAutomata.exponential_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWayAutomata.exponential_gap_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWayAutomata.exponential_gap_two_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWayAutomata.sakoda_sipser' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWayAutomata.sakoda_sipser_two_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWayAutomata.exponential_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWayAutomata.audit_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWayAutomata.audit_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWayAutomata.audit_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWayAutomata.audit_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWayAutomata.audit_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWayAutomata.audit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWayAutomata.audit_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWayAutomata.audit_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWayAutomata.audit_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWayAutomata.audit_both' depends on axioms: [propext, Classical.choice, Quot.sound]
