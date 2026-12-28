@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [finite random tape argument for note 164](audit-dec27/clock164/README.md#replay-and-limits) has 39 Lean reports on hitting times, Fourier inversion, the coefficient estimate and the program compiler. Exact and numerical checks cover 192 cases. The deduction of the read bound is written.
+
 The [fixed point comparison for note 141](audit-dec27/path141/README.md#replay-and-limits) has 62 Lean reports using the source algorithm, plus finite checks on 4,441 scopes and 14,769 transition inputs. The numerical thresholds specialize a proof for all levels of at least three.
 
 The [dimension and rounding checks for note 198](audit-dec27/affine198/README.md#reproduction-and-limits) include 14 Lean reports and 420 admissible cases. The cutoff concerns the proof conditions for the chosen parameters. The comparison to the real-valued bounds is by hand.

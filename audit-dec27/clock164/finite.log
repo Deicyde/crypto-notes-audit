@@ -1,0 +1,7 @@
+Exact: machines 4 parameter triples 12 inputs per triple 4
+Exact: input cases 192 word enumerations including zero mass 23072
+Exact: D=0 32 arrival bounds 374 below one 8 h>1 96
+Exact: changed signed expectations 14 example D=3 R=1 L=2 x=00: 1 -> 1/2
+Numerical: nonempty-tape cases 160 Fourier mode and layer checks 15392
+Numerical: kernel entries 3784 cases with nonzero absolute late terms cancelling 14
+Numerical: Fourier inversion, coefficient bounds, polygon means and output biases within 1e-9
