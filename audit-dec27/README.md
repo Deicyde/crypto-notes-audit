@@ -244,7 +244,19 @@ The source comparisons for notes 168, 189, 190, 191, 193, 194, 202, 206, 215 and
 
 ## Reproduction
 
-Use Lean 4.34.1. From the audit root, run the first command for the five new logical checks. The second also repeats the four earlier Lean checks and the independent Python count against the pinned checkout. [Recorded output](replay.log) is from the combined command.
+To check the record for this directory, run the [evidence checker](check_evidence.py) from the audit root using Git, Python 3.10 or later and a clean checkout of the pinned source.
+
+~~~sh
+python3 -B audit-dec27/check_evidence.py /absolute/path/to/crypto-notes
+~~~
+
+It compares every tracked file here with the repository checksum list in both directions. It checks local Markdown paths, links to files at the pinned source revision and the bounds of numbered line ranges. It also checks that every indexed directory has Lean output and that the reported axiom lists use only `propext`, `Classical.choice` and `Quot.sound`. A name repeated in expected and replayed output in the same folder counts once. Counts describe recorded evidence. Rows may revisit one issue and many checks found no error.
+
+This check reads logs. It cannot establish that a proof has the right hypotheses, that a line range supports the accompanying claim or that a Lean file compiles. For those questions, see the linked comparisons and run their individual replay commands.
+
+### Original selection checks
+
+Use Lean 4.34.1. From the audit root, run the first command for the five initial logical checks. The second also repeats the four earlier Lean checks and the independent Python count against the pinned checkout. [Recorded output](replay.log) is from the combined command.
 
 ```sh
 sh audit-dec27/replay.sh
