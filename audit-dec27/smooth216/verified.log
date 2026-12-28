@@ -1,0 +1,23 @@
+'Smooth216.core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Smooth216.smooth300' does not depend on any axioms
+'Smooth216.along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Smooth216.branchCount' depends on axioms: [propext, Quot.sound]
+'Smooth216.diagonal' depends on axioms: [propext, Quot.sound]
+'Smooth216.evenPairs' depends on axioms: [propext, Quot.sound]
+'Smooth216.oddPairs' depends on axioms: [propext, Quot.sound]
+'Smooth216.rate' does not depend on any axioms
+'Smooth216.tailStep' depends on axioms: [propext, Quot.sound]
+'Smooth216.sumIdentity' depends on axioms: [propext, Quot.sound]
+'Smooth216.sumBound' depends on axioms: [propext, Quot.sound]
+'Smooth216.factors' does not depend on any axioms
+'Smooth216.law300' does not depend on any axioms
+'Smooth216.law242' does not depend on any axioms
+'Smooth216.certificate' does not depend on any axioms
+'Smooth216.transfer' does not depend on any axioms
+'Smooth216.varianceTransfer' does not depend on any axioms
+Radius 3, n=0..8 | 4356 ordered covariance comparisons
+Radii 0..8 | 780333 ordered pairs obey the middle-vertex and middle-edge counts
+TV upper estimate, r=300, n=262144, units 2^-680 | strictly between 196 and 197
+TV upper estimate, r=242, n=48000, units 10^-10 | strictly between 2732 and 2733
+Simple upper estimate, r=300, units 2^-527 | strictly between 71 and 72
+Same-input label mismatch in units 2^-160 | upper at 254 < 0.804, lower at 255 > 1.007

@@ -1,0 +1,17 @@
+'Smooth216.core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Smooth216.smooth300' does not depend on any axioms
+'Smooth216.along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Smooth216.branchCount' depends on axioms: [propext, Quot.sound]
+'Smooth216.diagonal' depends on axioms: [propext, Quot.sound]
+'Smooth216.evenPairs' depends on axioms: [propext, Quot.sound]
+'Smooth216.oddPairs' depends on axioms: [propext, Quot.sound]
+'Smooth216.rate' does not depend on any axioms
+'Smooth216.tailStep' depends on axioms: [propext, Quot.sound]
+'Smooth216.sumIdentity' depends on axioms: [propext, Quot.sound]
+'Smooth216.sumBound' depends on axioms: [propext, Quot.sound]
+'Smooth216.factors' does not depend on any axioms
+'Smooth216.law300' does not depend on any axioms
+'Smooth216.law242' does not depend on any axioms
+'Smooth216.certificate' does not depend on any axioms
+'Smooth216.transfer' does not depend on any axioms
+'Smooth216.varianceTransfer' does not depend on any axioms

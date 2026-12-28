@@ -1,0 +1,6 @@
+Radius 3, n=0..8 | 4356 ordered covariance comparisons
+Radii 0..8 | 780333 ordered pairs obey the middle-vertex and middle-edge counts
+TV upper estimate, r=300, n=262144, units 2^-680 | strictly between 196 and 197
+TV upper estimate, r=242, n=48000, units 10^-10 | strictly between 2732 and 2733
+Simple upper estimate, r=300, units 2^-527 | strictly between 71 and 72
+Same-input label mismatch in units 2^-160 | upper at 254 < 0.804, lower at 255 > 1.007
