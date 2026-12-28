@@ -1,0 +1,9 @@
+n=2: all arrow identities, 2 paired targets, 4 explicit distance identities
+n=4: all arrow identities, 8 paired targets, 192 explicit distance identities
+n=6: all arrow identities, 48 paired targets, 34560 explicit distance identities
+n=8: all arrow identities, 384 paired targets, 0 explicit distance identities
+Two targets on 4 points: best worst error grows from 2 to 4
+8 points with 1-, 2- and 3-cycles: 23829 strict choices, 16491 ties
+Sampled field translations, lit counts per type-3 coset: {0: 12, 32768: 4}
+Theorem 6.1: fixed at 1/200 = 17537/23800, fixed at 1/600 = 10111/11900, table contradiction for epsilon < 119/10853
+Union.md: fixed at 1/200 = 20609/23800, fixed at 1/600 = 32957/35700, table contradiction for epsilon < 119/5605

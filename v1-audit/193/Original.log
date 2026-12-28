@@ -1,0 +1,154 @@
+Original.lean:2501:96: warning: `Equiv.Perm.mul_apply` does not have the `[simp]` attribute
+HyperbolicNonsofic.dimension_count
+  HyperbolicNonsofic.linearIndependent_eval
+  HyperbolicNonsofic.linearIndependent_mul_of_fibres
+  HyperbolicNonsofic.linearIndependent_prod_of_forall
+  HyperbolicNonsofic.linearIndependent_monomials
+  HyperbolicNonsofic.Exponents.exists_polynomial
+  HyperbolicNonsofic.Exponents.card_below
+  HyperbolicNonsofic.Extra.zBar_row
+  HyperbolicNonsofic.Extra.zBar_column
+  HyperbolicNonsofic.Vertex.monomial_mem_localCode
+  HyperbolicNonsofic.Vertex.bijective_coordinates
+  HyperbolicNonsofic.Vertex.linearIndependent_monomial
+  HyperbolicNonsofic.dual_RS
+  HyperbolicNonsofic.card_lowExponents_le_finrank
+  HyperbolicNonsofic.le_card_lowExponents
+  HyperbolicNonsofic.finrank_localCode
+  HyperbolicNonsofic.dual_lineCode
+  HyperbolicNonsofic.finrank_localFamily
+  HyperbolicNonsofic.dim_two_types
+  HyperbolicNonsofic.dim_pairs
+  HyperbolicNonsofic.code_is_large
+  HyperbolicNonsofic.eq_zero_of_vanishes_on_lit
+  HyperbolicNonsofic.sum_lit_eq_sum_lampsOn
+  HyperbolicNonsofic.code_is_small
+  HyperbolicNonsofic.many_errors
+  HyperbolicNonsofic.Extra.w_row
+  HyperbolicNonsofic.Extra.w_column
+HyperbolicNonsofic.farFromCoboundaries
+  HyperbolicNonsofic.linearIndependent_eval
+  HyperbolicNonsofic.linearIndependent_mul_of_fibres
+  HyperbolicNonsofic.linearIndependent_prod_of_forall
+  HyperbolicNonsofic.linearIndependent_monomials
+  HyperbolicNonsofic.Exponents.exists_polynomial
+  HyperbolicNonsofic.Exponents.card_below
+  HyperbolicNonsofic.Extra.zBar_row
+  HyperbolicNonsofic.Extra.zBar_column
+  HyperbolicNonsofic.Vertex.monomial_mem_localCode
+  HyperbolicNonsofic.Vertex.bijective_coordinates
+  HyperbolicNonsofic.Vertex.linearIndependent_monomial
+  HyperbolicNonsofic.dual_RS
+  HyperbolicNonsofic.card_lowExponents_le_finrank
+  HyperbolicNonsofic.le_card_lowExponents
+  HyperbolicNonsofic.finrank_localCode
+  HyperbolicNonsofic.dual_lineCode
+  HyperbolicNonsofic.finrank_localFamily
+  HyperbolicNonsofic.dim_two_types
+  HyperbolicNonsofic.dim_pairs
+  HyperbolicNonsofic.code_is_large
+  HyperbolicNonsofic.eq_zero_of_vanishes_on_lit
+  HyperbolicNonsofic.sum_lit_eq_sum_lampsOn
+  HyperbolicNonsofic.code_is_small
+  HyperbolicNonsofic.many_errors
+  HyperbolicNonsofic.Extra.w_row
+  HyperbolicNonsofic.Extra.w_column
+HyperbolicNonsofic.Relations.mem_of_finiteIndex
+  HyperbolicNonsofic.linearIndependent_eval
+  HyperbolicNonsofic.linearIndependent_mul_of_fibres
+  HyperbolicNonsofic.linearIndependent_prod_of_forall
+  HyperbolicNonsofic.linearIndependent_monomials
+  HyperbolicNonsofic.Exponents.exists_polynomial
+  HyperbolicNonsofic.Exponents.card_below
+  HyperbolicNonsofic.Extra.zBar_row
+  HyperbolicNonsofic.Extra.zBar_column
+  HyperbolicNonsofic.Vertex.monomial_mem_localCode
+  HyperbolicNonsofic.Vertex.bijective_coordinates
+  HyperbolicNonsofic.Vertex.linearIndependent_monomial
+  HyperbolicNonsofic.dual_RS
+  HyperbolicNonsofic.card_lowExponents_le_finrank
+  HyperbolicNonsofic.le_card_lowExponents
+  HyperbolicNonsofic.finrank_localCode
+  HyperbolicNonsofic.dual_lineCode
+  HyperbolicNonsofic.finrank_localFamily
+  HyperbolicNonsofic.dim_two_types
+  HyperbolicNonsofic.dim_pairs
+  HyperbolicNonsofic.code_is_large
+  HyperbolicNonsofic.eq_zero_of_vanishes_on_lit
+  HyperbolicNonsofic.sum_lit_eq_sum_lampsOn
+  HyperbolicNonsofic.code_is_small
+  HyperbolicNonsofic.many_errors
+  HyperbolicNonsofic.exists_pairing
+  HyperbolicNonsofic.Pairing.exists_movePairs
+  HyperbolicNonsofic.Pairing.card_errors_le
+  HyperbolicNonsofic.many_fixed_points
+  HyperbolicNonsofic.approximate_actions
+  HyperbolicNonsofic.Extra.w_row
+  HyperbolicNonsofic.Extra.w_column
+HyperbolicNonsofic.Relations.not_sofic
+  HyperbolicNonsofic.linearIndependent_eval
+  HyperbolicNonsofic.linearIndependent_mul_of_fibres
+  HyperbolicNonsofic.linearIndependent_prod_of_forall
+  HyperbolicNonsofic.linearIndependent_monomials
+  HyperbolicNonsofic.Exponents.exists_polynomial
+  HyperbolicNonsofic.Exponents.card_below
+  HyperbolicNonsofic.Extra.zBar_row
+  HyperbolicNonsofic.Extra.zBar_column
+  HyperbolicNonsofic.Vertex.monomial_mem_localCode
+  HyperbolicNonsofic.Vertex.bijective_coordinates
+  HyperbolicNonsofic.Vertex.linearIndependent_monomial
+  HyperbolicNonsofic.dual_RS
+  HyperbolicNonsofic.card_lowExponents_le_finrank
+  HyperbolicNonsofic.le_card_lowExponents
+  HyperbolicNonsofic.finrank_localCode
+  HyperbolicNonsofic.dual_lineCode
+  HyperbolicNonsofic.finrank_localFamily
+  HyperbolicNonsofic.dim_two_types
+  HyperbolicNonsofic.dim_pairs
+  HyperbolicNonsofic.code_is_large
+  HyperbolicNonsofic.eq_zero_of_vanishes_on_lit
+  HyperbolicNonsofic.sum_lit_eq_sum_lampsOn
+  HyperbolicNonsofic.code_is_small
+  HyperbolicNonsofic.many_errors
+  HyperbolicNonsofic.exists_pairing
+  HyperbolicNonsofic.Pairing.exists_movePairs
+  HyperbolicNonsofic.Pairing.card_errors_le
+  HyperbolicNonsofic.many_fixed_points
+  HyperbolicNonsofic.approximate_actions
+  HyperbolicNonsofic.Extra.w_row
+  HyperbolicNonsofic.Extra.w_column
+'HyperbolicNonsofic.dimension_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.farFromCoboundaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.Relations.mem_of_finiteIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.Relations.not_sofic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.linearIndependent_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.linearIndependent_mul_of_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.linearIndependent_prod_of_forall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.linearIndependent_monomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.Exponents.exists_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.Exponents.card_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.Extra.zBar_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.Extra.zBar_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.Vertex.monomial_mem_localCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.Vertex.bijective_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.Vertex.linearIndependent_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.dual_RS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.card_lowExponents_le_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.le_card_lowExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.finrank_localCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.dual_lineCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.finrank_localFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.dim_two_types' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.dim_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.code_is_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.eq_zero_of_vanishes_on_lit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.sum_lit_eq_sum_lampsOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.code_is_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.many_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.exists_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.Pairing.exists_movePairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.Pairing.card_errors_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.many_fixed_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.approximate_actions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.Extra.w_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HyperbolicNonsofic.Extra.w_column' depends on axioms: [propext, Classical.choice, Quot.sound]

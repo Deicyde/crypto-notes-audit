@@ -1,0 +1,13 @@
+q=16, extra coordinate=False, direct rank=formula=24
+q=16, extra coordinate=True, direct rank=formula=32
+q=64, extra coordinate=False, direct rank=formula=224
+q=64, extra coordinate=True, direct rank=formula=320
+q=256, extra coordinate=False, direct rank=formula=1920
+q=256, extra coordinate=True, direct rank=formula=2816
+q=65536, extra coordinate=False, h=128, k=128, quotient rank=8355840
+  dim in [69822201217024, 70094940012544]
+  fraction in [4261608961/17179869184, 65281/262144] = [0.248058289348, 0.249027252197]
+q=65536, extra coordinate=True, h=256, k=128, quotient rank=12517376
+  dim in [4540189179614593024, 4584805158151520256]
+  fraction in [1057095169/4294967296, 32577/131072] = [0.246124148602, 0.248542785645]
+coefficient in [1007090179/8589934592, 7969/65536] = [0.117240727297, 0.121597290039]

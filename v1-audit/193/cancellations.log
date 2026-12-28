@@ -1,0 +1,7 @@
+q=16, extra coordinate=False, sample kernel vectors verified=28
+q=16, extra coordinate=True, sample kernel vectors verified=50
+q=64, extra coordinate=False, sample kernel vectors verified=2256
+q=64, extra coordinate=True, sample kernel vectors verified=13260
+q=65536, extra coordinate=False, gain=270595555328, fraction >= 4278124803/17179869184 (0.249019637879)
+q=65536, extra coordinate=True, gain=17594657798094848, fraction >= 2122383489/8589934592 (0.247077956912)
+improved coefficient >= 257949793/2147483648 (0.120117232669)

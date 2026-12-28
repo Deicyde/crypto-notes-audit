@@ -1,0 +1,7 @@
+off-phase indices [0, 1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13, 14, 15]
+maximum fiber sizes [1, 3, 5, 3, 17, 3, 5, 3, 5, 3, 17, 3, 5, 3]
+256 paired samples with phase shifts, ranks [(13, 2), (14, 35), (15, 145), (16, 74)]
+rank-one necessary polynomial roots for trace product at t=1 [0, 1]
+unshifted ranks at these roots [1, 0]
+lower bounds, absorbable and nonabsorbable 8191/65536 268435455/2147483648
+256 shifted trace-product monomial samples, ranks [(14, 39), (15, 130), (16, 87)]
