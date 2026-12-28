@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [table size check for note 160](audit-dec27/alternation160/README.md#reproduction-and-limits) has 13 Lean reports on the counts and padding inequalities. The connection to the printer, its running time and the bit upper bound are written arguments.
+
+The [verifier comparison for note 156](audit-dec27/steps156/README.md#replay-and-limits) checks 13 Lean reports including both line tests and the circuit conversion. The example and the final asymptotic transfer are described separately.
+
 The [repetition check for note 184](audit-dec27/coupling184/README.md#verification) runs ten standalone Lean checks. The sampling inequalities and prior uniform bounds are inputs. The circuit translation and correspondence to the class verifiers are written arguments.
 
 The [matrix comparison for note 148](audit-dec27/aff148/README.md#replay-and-limits) checks 17 Lean reports, all 625 two-by-two matrices over the field of five elements and all 70 Boolean quadratic tables on three bits over that field. The affine decomposition and the transfer to the weighted sums are written proofs.
