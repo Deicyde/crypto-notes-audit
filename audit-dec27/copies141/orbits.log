@@ -1,0 +1,7 @@
+2 names, 6 (cycle type, level) pairs per prime, feasible mod 2,3,5,7: [3, 6, 6, 6]
+3 names, 9 (cycle type, level) pairs per prime, feasible mod 2,3,5,7: [6, 6, 9, 9]
+4 names, 15 (cycle type, level) pairs per prime, feasible mod 2,3,5,7: [7, 12, 15, 15]
+5 names, one 3-cycle, k=1, invariant solution mod 3: True
+5 names, one 3-cycle, k=2, invariant solution mod 3: True
+5 names, one 3-cycle, k=3, invariant solution mod 3: False
+5 names, 21 (cycle type, level) pairs per prime, feasible mod 2,3,5,7: [11, 19, 18, 21]

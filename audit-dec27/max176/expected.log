@@ -1,0 +1,4 @@
+'LSLowerBound.Audit176.gate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LSLowerBound.Audit176.charge_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LSLowerBound.Audit176.nodes_of_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LSLowerBound.Audit176.separation_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

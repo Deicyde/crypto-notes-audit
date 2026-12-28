@@ -1,0 +1,5 @@
+single edge, R=4: 16 retained bits, 8 minimal positives, 16 maximal negatives, 1 crossing tables per negative
+parallel pair plus loop, R=4: 64 retained bits, 32 minimal positives, 128 maximal negatives, 2 crossing tables per negative
+triangle plus two loops, R=4: 96 retained bits, 256 minimal positives, 2048 maximal negatives, 2 crossing tables per negative
+four-cycle, R=2: 32 retained bits, 128 minimal positives, 128 maximal negatives, 2 crossing tables per negative
+complete on four vertices, R=2: 64 retained bits, 512 minimal positives, 512 maximal negatives, 8 crossing tables per negative
