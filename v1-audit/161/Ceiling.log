@@ -1,0 +1,3 @@
+'ShortMapAudit.independent' depends on axioms: [propext, Quot.sound]
+'ShortMapAudit.obstruction' depends on axioms: [propext, Quot.sound]
+'ShortMapAudit.allOrders' depends on axioms: [propext, Quot.sound]

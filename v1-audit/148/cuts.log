@@ -1,0 +1,11 @@
+Lean 4608 transitions
+paper 9216 transitions
+All coefficients match the two decompositions and the common total.
+Pair coefficient of the rank function = 1/8. All four inputs matter.
+q = 1 A = B = 1/4
+Lean  1/1024 -1/1024 0 0
+paper 0 0 0 0
+q = 1001/1000 A = B = 1/4
+Lean  1001/1024000 -503504001/512000000000 0 0
+paper -3004001/2048000000000 -9012003/4096000000000 -9012003/8192000000000 -9012003/8192000000000
+ratio of sums of absolute values 1003001/3001

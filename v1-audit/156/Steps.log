@@ -1,0 +1,4 @@
+'MALowerBound.point_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MALowerBound.support_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MALowerBound.agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MALowerBound.dynamic_induction' depends on axioms: [propext, Quot.sound]

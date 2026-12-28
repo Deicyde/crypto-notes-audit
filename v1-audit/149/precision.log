@@ -1,0 +1,5 @@
+w=1, L=4: 256 inputs per first-part column, 25 entries, 9 second-part arrows, 45 diagonal units after scaling
+w=2, L=6: 4096 inputs per first-part column, 25 entries, 13 second-part arrows, 65 diagonal units after scaling
+w=3, L=8: 65536 inputs per first-part column, 25 entries, 17 second-part arrows, 85 diagonal units after scaling
+Local coefficient -1 verified for block widths 2 through 9
+IP: w=90, L=405000, m=810000, denominator=6477128, minor size > 2^1619617
