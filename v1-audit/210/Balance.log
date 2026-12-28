@@ -1,0 +1,11 @@
+'Balance.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance.symmetric_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance.candidate_bounds' depends on axioms: [propext]
+'Balance.symmetric' does not depend on any axioms
+'Balance.plane' does not depend on any axioms
+'Balance.repeat_diff' depends on axioms: [propext]
+'Balance.parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance.orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance.repair' depends on axioms: [propext, Classical.choice, Quot.sound]

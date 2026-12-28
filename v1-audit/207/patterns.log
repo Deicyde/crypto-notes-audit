@@ -1,0 +1,12 @@
+511 signed input patterns, including the nullary gate
+ 0 votes, mass 1, bound 1
+ 2 votes, mass 2, bound 2
+ 4 votes, mass 7/2, bound 4
+ 6 votes, mass 6, bound 8
+ 8 votes, mass 83/8, bound 16
+10 votes, mass 73/4, bound 32
+12 votes, mass 523/16, bound 64
+14 votes, mass 119/2, bound 128
+16 votes, mass 14051/128, bound 256
+180968 input and signed wire-list pairs with a shared lower gate
+3535 depth-one subset and assignment tests through seven variables

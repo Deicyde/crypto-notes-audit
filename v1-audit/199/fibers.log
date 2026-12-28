@@ -1,0 +1,6 @@
+2048 function and face choices, 16384 successive face checks
+4720 positive-mass states with a resampling, 604160 spectral subfamilies
+One term: a = 31/64 b = 1/8 mass = 1/1024 absolute contribution = 1/256
+Squared bounds: mean 1/8192 < budget 961/4194304 < universal 1/4096
+First step: true mass 49/128 drop 15/64 remaining 17/64 1/2
+Second step: influence 1/4 drop 1/64 required 13/128

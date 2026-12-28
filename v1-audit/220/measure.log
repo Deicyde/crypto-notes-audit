@@ -1,0 +1,7 @@
+11 nonzero coefficients verified from the six information terms
+Both local channel identities and the two erasure equalities verified
+L=14: 1 < 10^9 Delta < 1000 verified
+L=14: I(C;D)>0.99 and I(A;B)+100000 Delta<I(C;D)
+51 coherent states, 8772 directed penalty terms, 19278 entangled pairs
+Loss certificate below Delta and 100000 Delta below I(C;D) in every state
+Hidden basis: per-copy loss at least 33554431 versus penalty at most 17200000

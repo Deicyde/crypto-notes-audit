@@ -1,0 +1,7 @@
+'Votes.union_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.mistakes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.apply_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.circuit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

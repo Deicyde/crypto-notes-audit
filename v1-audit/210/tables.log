@@ -1,0 +1,13 @@
+10 support representatives, 32 phase choices per support
+1024 symmetric forms, 128 balanced
+28672 phase-generator identities
+1720320 explicit corrections checked
+42 full-support representative pairs attaining the positive-rank cap
+44079842304 function and form pairs covered by the stated reductions
+rank 2 zero slices 8 of 16
+rank 4 zero slices 64 of 256
+rank 6 zero slices 512 of 4096
+2^(-104) < (3/4)^240 < 2^(-97)
+2^(-584) < (3/4)^1400 < 2^(-577)
+p=2, 4096 projected cubes, numerator 1408, denominator 4096
+p=3, 531441 projected cubes, numerator 64881, denominator 531441

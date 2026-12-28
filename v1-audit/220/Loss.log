@@ -1,0 +1,8 @@
+'Audit220.symmetric' depends on axioms: [propext, Quot.sound]
+'Audit220.channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit220.purification' depends on axioms: [propext, Quot.sound]
+'Audit220.spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit220.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit220.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit220.uncertainty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit220.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

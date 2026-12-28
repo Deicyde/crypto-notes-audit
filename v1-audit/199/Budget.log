@@ -1,0 +1,8 @@
+'Audit199.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit199.final_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit199.keep_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit199.walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit199.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit199.progress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit199.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit199.team' depends on axioms: [propext, Classical.choice, Quot.sound]
