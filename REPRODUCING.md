@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [automata check for note 166](audit-dec27/live166/README.md#reproduction-and-limits) has 31 Lean reports, exact state counts through nine lanes and 58,296 finite subspace checks. The conversion of accepting paths, duality and the general state counts use written arguments.
+
 The [group construction check for note 193](audit-dec27/sofic193/README.md#reproduction-and-scope) gives 27 Lean reports on cancellation, the motion estimates and the cyclic construction. The group and hyperbolicity arguments use the upstream results in writing.
 
 The [matrix membership check for note 191](audit-dec27/product191/README.md#replay-and-limits) has 26 Lean reports, exact rational products on 64 paths, 32 damaged paths, 1,885 short words and 63 vector matches. The reductions and exclusion of all competing words are written arguments.

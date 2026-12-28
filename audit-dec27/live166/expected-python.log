@@ -1,0 +1,13 @@
+Definitions.lean excerpt matches pinned SHA-256 137aadb8a263c4a147af74907009b5975984e50aee341d24a202841697124f2e
+Definitions.lean excerpt matches pinned SHA-256 5382c1e5284699b91a47a4a159dee1b2904d8c26712a08f60994930b229a9054
+GF(2) intersection ranks for h=2 through 9 [3, 7, 15, 31, 63, 127, 255, 511]
+h=2 isolated=1 odd rank=5 total=8, all two-step choices verified
+h=3 isolated=1 odd rank=13 total=20, all two-step choices verified
+h=4 isolated=2 odd rank=28 total=43, all two-step choices verified
+h=5 isolated=4 odd rank=58 total=89, all two-step choices verified
+h=6 isolated=8 odd rank=118 total=181, all two-step choices verified
+h=7 isolated=16 odd rank=238 total=365, all two-step choices verified
+h=8 isolated=32 odd rank=478 total=733, all two-step choices verified
+h=9 isolated=64 odd rank=958 total=1469, all two-step choices verified
+GF(2) middle dimension 2, all 5976 composable pairs for ends (1 or 2, 0 or 2)
+GF(3) middle dimension 2, all 52320 composable pairs for ends (1 or 2, 0 or 2)

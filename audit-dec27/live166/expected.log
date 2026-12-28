@@ -1,0 +1,31 @@
+'Audit166.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit166.minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit166.assoc' depends on axioms: [propext, Quot.sound]
+'Audit166.pw_one' depends on axioms: [propext, Quot.sound]
+'Audit166.pw_add' depends on axioms: [propext, Quot.sound]
+'Audit166.below_trans' depends on axioms: [propext, Quot.sound]
+'Audit166.pw_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit166.idem_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit166.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit166.split_edge' does not depend on any axioms
+'Audit166.join_edge' does not depend on any axioms
+'Audit166.loop_exists' does not depend on any axioms
+'Audit166.selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit166.cut_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit166.hit_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit166.hit_all_but_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit166.odd_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit166.Binary.walk_keep' does not depend on any axioms
+'Audit166.Binary.walk_avoid' depends on axioms: [propext, Quot.sound]
+'Audit166.Binary.walk_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit166.Binary.extra_safe' does not depend on any axioms
+'Audit166.Binary.drop_safe' does not depend on any axioms
+'Audit166.Binary.extra_same' depends on axioms: [propext, Quot.sound]
+'Audit166.Binary.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit166.Machine.spin_same' does not depend on any axioms
+'Audit166.Machine.spin_no' does not depend on any axioms
+'Audit166.Machine.branch_iff' does not depend on any axioms
+'Audit166.Machine.one_yes' depends on axioms: [propext]
+'Audit166.Machine.zero_no' depends on axioms: [propext]
+'Audit166.Machine.hidden_loop' depends on axioms: [propext]
+'Audit166.Machine.count_check' does not depend on any axioms
