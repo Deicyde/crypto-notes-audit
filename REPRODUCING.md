@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [exact depth test for note 171](audit-dec27/bare171/README.md#replay-and-scope) compiles the original Shoenfield system, rechecks the two modified systems and adds 33 reports for the lower and upper bounds and the finite sample comparison.
+
 The [three-function check for note 147](audit-dec27/triple147/README.md#replay-and-scope) regenerates elementary proof terms from two certificates and verifies the unate theorem in Lean. It needs only the pinned Lean release and Python.
 
 The [two-gate calculation for note 147](audit-dec27/grid147/README.md#checks-and-limits) checks the row inequalities and permitted changes of order. Its independent replay tests 57,471,561 pairs in each of three orientations.
