@@ -4,6 +4,12 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [cubic cut check for Note 185](audit-dec27/cubic185/README.md#reproduction-and-limits) checks 24 Lean reports and the two-vertex graphs. Assignment recovery and the query lower bound also use written proofs.
+
+The [wiring recheck of Note 172](audit-dec27/impact172/README.md#replay-and-scope) extracts the relevant declarations and checks 14 Lean reports. The choices of wires in the repaired stack are written arguments.
+
+The [three-value comparison for Note 141](audit-dec27/local141/README.md#replay-and-limits) has 25 Lean reports and checks integer weights for all 45 targets at level two. The upper bound uses a written induction and Barto’s theorem on relational width.
+
 The [matrix and scalar comparison in Note 208](audit-dec27/rank208/README.md#replay-and-limits) includes 74 Lean reports, exact computations over two fields, and all 1,024 scalar fillings with the 22 prescribed values. The all-field classification also uses written arguments.
 
 The [acyclicity comparison for Note 155](audit-dec27/model155/README.md#replay-and-proof-boundary) checks 18 Lean reports and an explicit four-word program on all 65,536 inputs. The general network construction and asymptotic estimates are written arguments.

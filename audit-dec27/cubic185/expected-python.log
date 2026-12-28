@@ -1,0 +1,4 @@
+sparse residual upper bound / g = 247588007857076054979824844801/316912650057057350374175801344 < 7/8
+v=2 d=4 old_edges=0 orders=6 cuts_per_order=4294967296 choices_per_order=[11301816100]
+v=2 d=4 old_edges=1 orders=6 cuts_per_order=4294967296 choices_per_order=[11301816100]
+cost payment, balance below cutoff, properness, strict sparse inverse and both optima passed

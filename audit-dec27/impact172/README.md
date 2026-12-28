@@ -1,0 +1,75 @@
+# Note 172 · Does every setting of the new seeds decode?
+
+**For a specified wiring with its constants fixed, yes, even if the generator circuits produce completely arbitrary bits.** The [earlier repair](../lifting172/README.md) assumed correct arrival of both arguments at each selected position in its Lean decoder. Here we derive agreement at **every active gate** from local equations, without assuming delivery or any probability law. The check uses the upstream definitions of a masked copy, its decoys and the one-constraint rule for justifying a gate.
+
+This narrows [finding 12](../../note-172/Note-172-review.md). The paper's [Lemma 10.2(a)][switch-text] and [Theorem 10.3(a)][lift-text] require equal sets of attainable truth tables. Its [circuit description][compiler] reads each seed at the position given by the shared pointer bits. The [formal lifting theorem][lift] gives a reduction in one direction, a difference [disclosed upstream][scope]. Some allowed circuits have extra tables, as the [free leaves in the last XOR](../lifting172/README.md) illustrate. A choice of gates within the same budget restores the converse. The weaker statement still suffices for Theorem 1.1.
+
+## Completing one physical execution
+
+Fix an original seeded circuit U, a replacement V and a solution of V for a table f. Treat the generator outputs as raw bits indexed by share, site, coordinate and input row. Distinguish the separate [row-independent shares and seed cells][sources]. There is no need to find keys whose generators actually produced those bits.
+
+[Complete.lean](Complete.lean) uses an auxiliary version of [the layer][layer] whose key for one share at one site is an entire bit table. Its generator reads that table directly. No such generator is built in V.
+
+* On ordinary sites and at the sink use the raw bits. At an old seed a, take the physical pointer shares shared across rows. Write p for their sum and X for the vector of physical seed cells at a. Decode the old seed as X[p]. Evaluate U in order and call its output table g. The resulting assignment satisfies all the original gate equations for g, including the [special output convention][tau].
+* To account for **all** the seed cells with one auxiliary key, choose a share index. This requires only q > 0, automatic for q = 2k + 1. At every offset δ of this seed, give its chosen noise share the bit X[δ+p], and the others zero. By the [source and combination rules][source], the artificial incoming edge of a seed starts with false and only edge zero contributes. The [recursive decoy][decoy] at δ is therefore X[δ+p]. At the pointer, the copy reads the decoded seed. Off it, the decoy at σ−p reads X[σ]. Thus all the original `Layer.copy` formulas for this seed equal the physical cells at once. These auxiliary noise values are never required at external ports.
+* [Decode.lean](Decode.lean) formalizes the remaining check as `Layout`. Mark the gates used to compute the output, stopping at the three kinds of ports. Label each with a function in the auxiliary version. At a port the label is its raw bit, the shared pointer coordinate at row zero, or the seed copy just proved correct. Otherwise it is an ordinary gate, its gate operands are marked, and its Boolean equation on the labels holds unconditionally or given one old constraint, just as in [`Design.Holds`][holds] and [`disguise`][disguise]. The final label is the old output table.
+* All the old constraints hold at the completed assignment for g. Induction over actual gate numbers now shows that every marked gate agrees with its label at that one assignment. At V’s output the actual value is f and the label gives g. Hence f = g. The theorem `decode` proves the missing implication and `exact_range` combines it with the [original direction][projection].
+
+## Why the chosen wiring has these labels
+
+This part is a written instantiation of the local check. The upstream [program construction][program] records sets of functions and can forget which occurrence supplied an operand. The argument fixes the following choices when building the witness. It makes no inference about the wiring of an arbitrary witness of that existential result.
+
+1. Follow [the circuit recipe][circuit] in order, keeping the physical reference for each result. Give every new step a fresh number as in [the numbering argument][number]. Retain references even when different results coincide as functions. A change of budget adds no node. The iterations, finite index enumerations and folds use the same index orders throughout. At an input or pinned constant use an ordinary copy gate on that literal. For the final output use the OR of the indicated result with itself.
+2. Use the generator for each index and site exactly as in the original prefix. At **nonseed** sites, including the sink, take every use of a particular generator coordinate from its one output reference. In particular the two incoming edges use the same target shares, and all occurrences of a pad use the same bit. At a seed site the physical copies are seeds, with no incoming edge computation. On outgoing edges use the separate shared pointer bits, never the ordinary generator's bits at that seed. These are precisely the cases of [`edgeInputs`][inputs] and [`build_copies`][copies]. Other outputs of the prefix can be left unmarked. Constant, input and sink shares that the recipe sets to zero remain zero.
+3. For the rest of the circuit use the same [multiplexer, round and final sum][edge] steps on those references. In [`function` and `fold`][fold] fix the empty-case truth-table leaves and initial values as ordinary OR gates with both arguments equal to the intended literal constant. The empty truth table case is constant for all assignments because its function depends on the empty set. Each replacement uses the one node already charged. All branches, sums and multiplexers then have their indicated Boolean equations on **arbitrary** bit tables. The [first row][row] uses the referenced copies, constants or inputs. The [ordinary copy step][copies] uses a single old constraint via `copy_eq_combine`. The [sink step][sink] uses `result_sink` at zero. This supplies the labels and their equations for the auxiliary version. At a shared seed port or generator output the marking stops. No equation at these ports is needed for decoding.
+4. For the switching argument, read the same suffix with each auxiliary table set to its actual generator's table on a key. This is a separate substitution from the one used to decode physical solutions. `specialized_copy` and `specialized_rule` check that the copy labels and local implications specialize, even for arbitrary old assignments. The [original proof of allowed wires][allows] applies to these original recipe functions. No claim about the probability law of the auxiliary version is needed. The [pinning checks](../lifting172/Pin.lean) apply because those constant wires have their designated values on every design input, at **all** raw rows. Thus the same projection law still works for the chosen fixed circuit.
+
+## Consequences for the two theorems
+
+The replacement adds no gates, so the [one-layer size and switching estimates][switch] are unchanged. Build each successive layer around its already fixed predecessor. Compose the equivalences while reusing the [stacking argument][stack] for the bounds and simplification. For positive d and h, the d layers at k = 3h and d−1 layers at k = 21h² give the paper's converse over the stated size range. The paper assumes the size budget fits under 2ⁿ, while the formal bound permits 2ʰ with h ≥ n. The argument does not require changing the exponent 25d−15. Editing an arbitrary lifted circuit *after* the proof would not establish this, since the hypotheses on which CNFs reduce to it might change.
+
+Independently of any repair, [Theorem 10.3(b)][lift] concerns CNFs reducing to V for that target. If V attains an extra table, **every such CNF is satisfiable** (`cnf_satisfiable`). That case cannot violate a lower bound on refutations. For [Theorem 1.1][main] the [hardness construction][hard] takes the size and proof bounds. The [encoding condition][encoding] requires a reduction to *every* seeded circuit fitting the budget, and [both encodings][encoders] have this property. The check `no_fitted_witness` uses that actual predicate to rule out every fitting witness for an unsatisfiable target. This conclusion needs no local labels or choice of construction.
+
+## Replay and scope
+
+Run with Lean 4.34.1, the pinned checkout and its Mathlib dependencies available.
+
+```sh
+review="$PWD"
+cd "$SOURCE/notes/000017-index-of-encryption-and-complexity-notes"
+lake exe cache get
+lake env sh "$review/replay.sh" "$SOURCE"
+```
+
+[The extractor](extract.py) copies the relevant declarations from the pinned source verbatim and changes imports and section boundaries. It includes the original [CNF semantics][cnf]. The [replay](replay.sh) rejects proof placeholders and warnings, and compares the axiom reports to [the expected log](expected.log). A [second run](verified.log) checks reproducibility. The Lean checks establish completion, local simulation, specialization, decoding and the consequences of the encoding predicate. The choice of physical references in the upstream recipes, its size accounting, preservation of the switching proof and application to the whole stack are written arguments. This does not recompile the full note or claim that `Layout` follows from the statement of `lifting`.
+
+[lift-text]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/tex/lifting.tex#L40-L51
+[lift]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Lifting.lean#L83-L109
+[scope]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/README.md#L49-L50
+[sources]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Masking/Circuit.lean#L85-L100
+[layer]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Masking/Wires.lean#L13-L40
+[tau]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Seeded/Circuits.lean#L39-L77
+[source]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Masking/Values.lean#L19-L36
+[decoy]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Masking/Values.lean#L60-L82
+[holds]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Seeded/Wires.lean#L16-L35
+[disguise]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Seeded/Realization.lean#L103-L126
+[projection]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Basics/Projections.lean#L125-L155
+[program]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Seeded/Programs.lean#L11-L75
+[circuit]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Masking/Circuit.lean#L73-L100
+[number]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Seeded/Realization.lean#L24-L82
+[inputs]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Masking/Circuit.lean#L29-L50
+[copies]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Masking/Circuit.lean#L52-L71
+[edge]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Masking/EdgeGates.lean#L18-L103
+[fold]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Seeded/Wires.lean#L74-L138
+[row]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Masking/Wires.lean#L49-L69
+[sink]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Masking/Wires.lean#L70-L76
+[allows]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Masking/Indices.lean#L13-L59
+[switch]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Masking.lean#L54-L97
+[stack]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Lifting.lean#L53-L81
+[main]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Main.lean#L44-L64
+[hard]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Lifting.lean#L111-L136
+[encoding]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Seeded.lean#L13-L15
+[encoders]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Seeded.lean#L93-L102
+[cnf]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000017-index-of-encryption-and-complexity-notes/lean/shared/Shared/ProofSystems/CNF.lean#L6-L24
+[switch-text]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/tex/lifting.tex#L25-L34
+[compiler]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/tex/compiler.tex#L15-L52
