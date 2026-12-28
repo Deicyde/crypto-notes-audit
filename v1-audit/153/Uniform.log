@@ -1,0 +1,119 @@
+MonotoneMatching.matching_lower_bound
+  MonotoneMatching.blowUp_hard
+  MonotoneMatching.expands_walk
+  MonotoneMatching.exists_blueprint
+  MonotoneMatching.Blueprint.side_spec
+  MonotoneMatching.HardToSeparate.split
+  MonotoneMatching.degreeAtMost_split
+  MonotoneMatching.HasPerfectMatching.split
+  MonotoneMatching.HasSurplus.split
+  MonotoneMatching.HardToSeparate.embed
+  MonotoneMatching.MonotoneCircuit.DecidesWithin.separates
+  MonotoneMatching.HardToSeparate.numbered
+  MonotoneMatching.Blueprint.vertex_injective
+  MonotoneMatching.Blueprint.degreeAtMost_graph
+  MonotoneMatching.Blueprint.hardToSeparate_graph
+  MonotoneMatching.Blueprint.needsExponentialSize
+  MonotoneMatching.Blueprint.logAdjacency_graph
+  MonotoneMatching.exists_hard_graph
+  MonotoneMatching.separation_lower_bound
+  MonotoneMatching.degree_three_lower_bound
+MonotoneMatching.clique_complexity
+  MonotoneMatching.blowUp_hard
+  MonotoneMatching.expands_walk
+  MonotoneMatching.exists_blueprint
+  MonotoneMatching.Blueprint.side_spec
+  MonotoneMatching.HardToSeparate.split
+  MonotoneMatching.degreeAtMost_split
+  MonotoneMatching.HasPerfectMatching.split
+  MonotoneMatching.HasSurplus.split
+  MonotoneMatching.HardToSeparate.embed
+  MonotoneMatching.MonotoneCircuit.DecidesWithin.separates
+  MonotoneMatching.HardToSeparate.numbered
+  MonotoneMatching.Blueprint.vertex_injective
+  MonotoneMatching.Blueprint.degreeAtMost_graph
+  MonotoneMatching.Blueprint.hardToSeparate_graph
+  MonotoneMatching.Blueprint.needsExponentialSize
+  MonotoneMatching.Blueprint.logAdjacency_graph
+  MonotoneMatching.exists_hard_graph
+  MonotoneMatching.separation_lower_bound
+  MonotoneMatching.degree_three_lower_bound
+  MonotoneMatching.Piece.card_le
+  MonotoneMatching.hasPerfectMatching_iff_pieces
+  MonotoneMatching.MonotoneCircuit.exists_substitute_ands
+  MonotoneMatching.MonotoneCircuit.DecidesClique.exists_circuit_matching
+  MonotoneMatching.exists_circuit_dnf
+  MonotoneMatching.exists_circuit_clique
+  MonotoneMatching.clique_upper_bound
+  MonotoneMatching.MonotoneCircuit.DecidesClique.two_le_size
+  MonotoneMatching.MonotoneCircuit.DecidesClique.exists_circuit_subcubic
+  MonotoneMatching.exists_parts
+  MonotoneMatching.exists_le_mul_log
+  MonotoneMatching.clique_lower_bound
+MonotoneMatching.audit_matching
+  MonotoneMatching.blowUp_hard
+  MonotoneMatching.expands_walk
+  MonotoneMatching.exists_blueprint
+  MonotoneMatching.Blueprint.side_spec
+  MonotoneMatching.HardToSeparate.split
+  MonotoneMatching.degreeAtMost_split
+  MonotoneMatching.HasPerfectMatching.split
+  MonotoneMatching.HasSurplus.split
+  MonotoneMatching.HardToSeparate.embed
+  MonotoneMatching.MonotoneCircuit.DecidesWithin.separates
+  MonotoneMatching.audit_hosts
+  MonotoneMatching.audit_unpadded
+  MonotoneMatching.audit_full
+MonotoneMatching.audit_corollary
+  MonotoneMatching.blowUp_hard
+  MonotoneMatching.expands_walk
+  MonotoneMatching.exists_blueprint
+  MonotoneMatching.Blueprint.side_spec
+  MonotoneMatching.HardToSeparate.split
+  MonotoneMatching.degreeAtMost_split
+  MonotoneMatching.HasPerfectMatching.split
+  MonotoneMatching.HasSurplus.split
+  MonotoneMatching.HardToSeparate.embed
+  MonotoneMatching.MonotoneCircuit.DecidesWithin.separates
+  MonotoneMatching.Piece.card_le
+  MonotoneMatching.hasPerfectMatching_iff_pieces
+  MonotoneMatching.MonotoneCircuit.exists_substitute_ands
+  MonotoneMatching.MonotoneCircuit.DecidesClique.exists_circuit_matching
+  MonotoneMatching.exists_circuit_dnf
+  MonotoneMatching.exists_circuit_clique
+  MonotoneMatching.clique_upper_bound
+  MonotoneMatching.audit_hosts
+  MonotoneMatching.audit_unpadded
+  MonotoneMatching.audit_input
+  MonotoneMatching.audit_star
+  MonotoneMatching.audit_capacity
+  MonotoneMatching.audit_tight
+  MonotoneMatching.audit_parts
+  MonotoneMatching.audit_pack
+  MonotoneMatching.audit_charge
+  MonotoneMatching.audit_transfer
+  MonotoneMatching.audit_clique
+'MonotoneMatching.blowUp_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.HardToSeparate.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.exists_hard_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.separation_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.degree_three_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.matching_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.MonotoneCircuit.DecidesClique.exists_circuit_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MonotoneMatching.clique_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.clique_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.clique_complexity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.audit_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.audit_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.audit_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.audit_pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.audit_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.audit_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.audit_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.audit_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.audit_unpadded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.audit_hosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.audit_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.audit_corollary' depends on axioms: [propext, Classical.choice, Quot.sound]

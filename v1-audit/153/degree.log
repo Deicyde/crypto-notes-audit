@@ -1,0 +1,9 @@
+all inputs 1 ((0,), (0,)) (64, 0, 0, None)
+all inputs 1 ((0,), (0,), (0,)) (2048, 9, 4, 7)
+all inputs 2 ((0, 1), (0, 1)) (4096, 0, 0, None)
+all inputs 2 ((0, 1), (1, 0)) (4096, 0, 0, None)
+all inputs 2 ((1, 0), (0, 1)) (4096, 0, 0, None)
+all inputs 2 ((1, 0), (1, 0)) (4096, 0, 0, None)
+sampled 2 2 8 families 8000 inputs
+sampled 3 2 3 families 3000 inputs
+sampled 3 3 3 families 3000 inputs

@@ -1,0 +1,8 @@
+DNF bounds checked 39601 full diagonal exceptions [(4, 2, 17)]
+3 x 3 hosts 512 host and subgraph pairs 19683
+n k degree | graph edges, false pairs, original, unpruned, pruned, subgraphs
+4 2 2 | 4 4 13 17 13 16
+4 2 3 | 1 5 13 14 9 2
+8 4 3 | 4 17 99 103 86 16
+9 3 3 | 9 18 121 130 112 512
+18 2 3 | 12 144 307 319 175 4096

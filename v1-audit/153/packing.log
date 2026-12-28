@@ -1,0 +1,6 @@
+admissible (n,k) through 512 65025
+failures if deleting the +1 from the original exponent 253
+alternative strict gains over original 10838 optimal capacities reached 4167
+equality with base 8 at optimal capacity [(6, 3)]
+n=8 k=3, old capacity 1, new capacity 2, comparison 512 > 243
+endpoint tests on torus sizes 4200

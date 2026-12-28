@@ -1,0 +1,6 @@
+exhaustive checks 51173 with empty parts 44997 cross-only false positives 3942 cross-only overcounts 17016
+link choices checked at all lengths 3..14
+q types D 2 1 3 side 28 maximum 24 pieces present 8 actual cliques 0 cross-only cliques 16
+q types D 3 1 4 side 81 maximum 72 pieces present 24 actual cliques 0 cross-only cliques 512
+q types D 2 2 6 side 104 maximum 88 pieces present 512 actual cliques 0 cross-only cliques 65536
+q types D 5 1 3 side 175 maximum 150 pieces present 160 actual cliques 0 cross-only cliques 33554432
