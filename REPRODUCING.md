@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [conditional overlap analysis for note 171](audit-dec27/overlap171/README.md#consequence-and-verification-boundary) checks 16 Lean reports. The field instantiation, random signs and asymptotic consequences use written arguments.
+
+The [triangle solver comparison for note 187](audit-dec27/weak187/README.md#reproduction-and-limits) includes 24 Lean reports, complete lifting counts at 5,782 small triangles and 6,912 clock margins. The uniform RAM simulation and asymptotic argument are written out.
+
 The [surface domain check for note 180](audit-dec27/surface180/README.md#verification-boundary) has 15 Lean reports covering the finite pairings and conditional statements about representations. The bridges to the original topology results are written deductions.
 
 The [round comparison for note 168](audit-dec27/rounds168/README.md#replay-and-limits) has 20 Lean reports. Pass the pinned upstream checkout to the runner to reproduce the history ranks. The applications to the full query distributions and quantum states use written arguments.
