@@ -1,0 +1,3 @@
+4 letters, 18 widths, 972 rows, lengths aligned to periods 1..128
+2304 two-state unary transitions with right end marker, periods [1, 2]
+10616832 two-state four-cell runs checked by direct simulation and summary composition

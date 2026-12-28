@@ -1,0 +1,3 @@
+'FixedLength.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLength.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLength.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

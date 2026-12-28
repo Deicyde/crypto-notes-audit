@@ -1,0 +1,4 @@
+'Nested.ordered' depends on axioms: [propext]
+'Nested.reversed' depends on axioms: [propext]
+'Nested.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nested.masked' depends on axioms: [propext]

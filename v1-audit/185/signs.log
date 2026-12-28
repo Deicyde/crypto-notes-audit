@@ -1,0 +1,4 @@
+model: 256 sign tables, 80 maps with multiplicity
+constant residual 0: minimum 512 times rejection=22, minimizers=8
+constant residual 1: minimum 512 times rejection=45/2, minimizers=8
+actual constants: P=58529385/512, 14286 reflected weight/RHS cases
