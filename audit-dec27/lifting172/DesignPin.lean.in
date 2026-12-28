@@ -1,0 +1,39 @@
+-- Included after the extracted definitions of Design, Realizes and Pin172.
+namespace CircuitBounds.Pin172
+
+variable {X : Type} {n : Nat} {D : Design X n} {V : SeededCircuit n}
+    {w : Fin V.size → Wire X n} {p : Fin V.size → Option Bool}
+
+/-- Preserving the old semantic wires also preserves the argument to
+    Slots.strategy. A fixed wire needs no gate assumption. -/
+theorem realizes_fixed (r : V.Realizes D w)
+    (pins : ∀ g b, p g = some b → ∀ x α, w g x α = b) :
+    (fixSeeds V p).Realizes D w := by
+  intro g
+  change Fin V.size at g
+  obtain ⟨allow,ignores,gate⟩ := r g
+  refine ⟨allow, fun seed => ignores seed.1, fun ns => ?_⟩
+  cases eq : p g with
+  | none =>
+    have old : ¬V.IsSeed g := fun h => ns ⟨h,eq⟩
+    simpa only [Circuit.CorrectAt,fixSeeds,eq,Option.isSome_none, Bool.false_eq_true,
+      ite_false] using gate old
+  | some b =>
+    refine .inl fun x α => ?_
+    simp [Circuit.CorrectAt,fixSeeds,eq,pins g b eq]
+
+/-- The wire-based projection of Builds.toDisguise fixes these seeds on
+    every input, including the old dummy variables. -/
+theorem pins_from_wires {Y : Type} (ρ : Projection V.Var Y)
+    (view : (Y → Bool) → X)
+    (eval : ∀ y z, ρ.values y z = w z.2 (view y) z.1)
+    (pins : ∀ g b, p g = some b → ∀ x α, w g x α = b) :
+    ∀ y, Pinned V p (ρ.values y) := by
+  intro y g b h α
+  rw [eval]
+  exact pins g b h _ _
+
+end CircuitBounds.Pin172
+
+#print axioms CircuitBounds.Pin172.realizes_fixed
+#print axioms CircuitBounds.Pin172.pins_from_wires

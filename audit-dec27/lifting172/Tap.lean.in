@@ -1,0 +1,254 @@
+-- Std extension to the source-based gate calculations.
+namespace CircuitBounds.Tap172
+open Tail172 Pin172
+
+variable {n : Nat} (W : SeededCircuit n) (s : Fin W.size → Bool)
+
+open Classical in
+/-- Fix every seed in advance and evaluate in gate order. This witnesses at
+least one attainable table even for a circuit with no ordinary inputs. -/
+def run (α : Input n) (g : Fin W.size) : Bool :=
+  if W.IsSeed g then s g else
+    let earlier := fun a : Fin W.size => if _lt : a < g then run α a else false
+    (W.circuit.type g).apply ((W.circuit.arg g 0).value α earlier) ((W.circuit.arg g 1).value α earlier)
+termination_by g.val
+decreasing_by exact _lt
+
+def table (α : Input n) : Bool := run W s α W.output
+
+def fill (z : W.Var) : Bool := run W s z.1 z.2
+
+theorem evaluated (α : Input n) (g : Fin W.size) :
+    W.value (table W s) (fill W s) α g = run W s α g := by
+  classical
+  by_cases endGate : g = W.output
+  · simp [SeededCircuit.value,endGate,table]
+  by_cases seed : W.IsSeed g
+  · simp only [SeededCircuit.value,ite_eq_right endGate,SeededCircuit.var,ite_eq_left seed,fill]
+    rw [run,run]
+    simp [seed]
+  · simp [SeededCircuit.value,endGate,SeededCircuit.var,seed,fill]
+
+theorem realizes : ∀ Γ ∈ W.tau (table W s), Γ (fill W s) := by
+  classical
+  rintro _ ⟨α,g,rfl⟩ nonseed
+  have arg (i : Fin 2) :
+      (W.circuit.arg g i).value α (W.value (table W s) (fill W s) α) =
+      (W.circuit.arg g i).value α (fun a => if _lt : a < g then run W s α a else false) := by
+    cases h : W.circuit.arg g i with
+    | const => rfl
+    | input => rfl
+    | gate a =>
+      rw [Node.value,Node.value,evaluated,dite_eq_left (W.circuit.acyclic _ _ _ h)]
+  rw [Circuit.CorrectAt,evaluated,arg,arg]
+  exact (run.eq_1 W s α g).trans (ite_eq_right nonseed)
+
+variable {W} {f : Input n → Bool} {y : W.Var → Bool}
+
+/-- Every evaluation with the same seed prefix has the same value there. -/
+theorem prefix_eq (sol : ∀ Γ ∈ W.tau f, Γ y) (α : Input n) (g : Fin W.size)
+    (same : ∀ j ≤ g, W.IsSeed j → s j = y (fun _ => false,j)) :
+    run W s α g = W.value f y α g := by
+  rw [run]
+  by_cases free : W.IsSeed g
+  · have ne : g ≠ W.output := fun h => W.output_not_seed (h ▸ free)
+    simp [free, SeededCircuit.value, SeededCircuit.var,ne,same g Fin.le_rfl free]
+  rw [ite_eq_right free]
+  have gate : W.constraint f α g y := sol _ ⟨α,g,rfl⟩
+  have arg (i : Fin 2) :
+      (W.circuit.arg g i).value α (fun a => if _ : a < g then run W s α a else false) =
+      (W.circuit.arg g i).value α (W.value f y α) := by
+    cases e : W.circuit.arg g i with
+    | const => rfl
+    | input => rfl
+    | gate a =>
+      have lt := W.circuit.acyclic _ _ _ e
+      rw [Node.value,Node.value,dite_eq_left lt]
+      exact prefix_eq sol α a (fun j le => same j (Fin.le_trans le (Fin.le_of_lt lt)))
+  simpa only [arg,Circuit.CorrectAt] using (gate free).symm
+termination_by g.val
+decreasing_by exact lt
+
+/-- With a chosen bit at each leaf, a binary subcircuit can copy
+either of its tests. The tests may occur in either order. -/
+structure Link (W : SeededCircuit n) (p : Fin W.size → Option Bool) (a g : Fin W.size) where
+  leaf : Bool → Bool → Fin W.size
+  free : ∀ i j, W.IsSeed (leaf i j)
+  inner : Bool → Fin W.size
+  test : Bool → Fin W.size
+  inside : ∀ i, Mux W (inner i) (test i) (leaf i true) (leaf i false)
+  top : Fin W.size
+  outside : Mux W g top (inner true) (inner false)
+  choice : (top = a ∧ ∀ i j, p (leaf i j) = some i) ∨
+    ((∀ i, test i = a) ∧ ∀ i j, p (leaf i j) = some j)
+
+variable {p : Fin W.size → Option Bool} {a g u : Fin W.size}
+
+theorem Link.pass (l : Link W p a g) (sol : ∀ Γ ∈ W.tau f, Γ y) (hp : Pinned W p y)
+    (α : Input n) : W.value f y α g = W.value f y α a := by
+  have fixed (i j c) (hc : p (l.leaf i j) = some c) : W.value f y α (l.leaf i j) = c := by
+    have ne : l.leaf i j ≠ W.output := fun h => W.output_not_seed (h ▸ l.free i j)
+    simp only [SeededCircuit.value,ite_eq_right ne, hp _ _ hc, SeededCircuit.var]
+  rw [l.outside.eval sol,(l.inside true).eval sol,(l.inside false).eval sol]
+  rcases l.choice with ⟨eq,bits⟩ | ⟨eq,bits⟩
+  · simp only [eq, fixed _ _ _ (bits _ _)]
+    cases W.value f y α a <;> cases W.value f y α (l.test true) <;>
+      cases W.value f y α (l.test false) <;> rfl
+  · simp only [eq, fixed _ _ _ (bits _ _)]
+    cases W.value f y α a <;> cases W.value f y α l.top <;> rfl
+
+inductive Path (W : SeededCircuit n) (p : Fin W.size → Option Bool) (u : Fin W.size) : Fin W.size → Prop
+  | start : Path W p u u
+  | next {a g : Fin W.size} : Path W p u a → Link W p a g → Path W p u g
+
+theorem Path.pass (path : Path W p u g) (sol : ∀ Γ ∈ W.tau f, Γ y)
+    (hp : Pinned W p y) (α : Input n) : W.value f y α g = W.value f y α u := by
+  induction path with
+  | start => rfl
+  | next _ l ih => exact (l.pass sol hp α).trans ih
+
+theorem tap (p : Fin W.size → Option Bool)
+    (ok : Legal W p) (later : ∀ i ≤ u, p i = none)
+    (path : Path W p u g) (out : Gate W W.output .or g g) :
+    Sat (W.tau (fun α => run W s α u)) := by
+  let z (i) := (p i).getD (s i)
+  have hz := realizes W z
+  have hp : Pinned W p (fill W z) := by
+    intro i c eq α
+    rw [fill,run,ite_eq_left (ok i c eq)]
+    simp [z,eq]
+  have same (i) (le : i ≤ u) (seed : W.IsSeed i) : s i = fill W z (fun _ => false,i) := by
+    rw [fill,run,ite_eq_left seed]
+    simp [z,later i le]
+  have dest : table W z = (fun α => run W s α u) := by
+    funext α
+    have h := out.eval hz α
+    rw [Op.apply,Bool.or_self,path.pass hz hp, ← prefix_eq s hz α u same] at h
+    simpa [SeededCircuit.value] using h
+  rw [← dest]
+  exact ⟨fill W z,hz⟩
+
+def words : Nat → List (List Bool)
+  | 0 => [[]]
+  | m + 1 => (words m).map (false :: ·) ++ (words m).map (true :: ·)
+
+theorem size_words (m : Nat) : (words m).length = 2^m := by
+  induction m with
+  | zero => rfl
+  | succ m ih => simp [words,ih,Nat.pow_succ,Nat.mul_two]
+
+theorem nodup_words (m : Nat) : (words m).Nodup := by
+  induction m with
+  | zero => simp [words]
+  | succ m ih =>
+    rw [words,List.nodup_append]
+    constructor
+    · simpa [List.Nodup,List.pairwise_map] using ih
+    constructor
+    · simpa [List.Nodup,List.pairwise_map] using ih
+    · simp
+
+theorem in_words (bs : List Bool) (m : Nat) : bs ∈ words m ↔ bs.length = m := by
+  induction m generalizing bs with
+  | zero => simp [words]
+  | succ m ih =>
+    cases bs with
+    | nil => simp [words]
+    | cons b tail => cases b <;> simp [words,ih]
+
+/-- Bound all of U's row patterns by enumerating one bit per node. -/
+def patterns (U : SeededCircuit n) (rows : List (Input n)) :=
+  (words U.size).map fun bs => rows.map (table U (fun i => bs[i.val]?.getD false))
+
+theorem all_patterns {U : SeededCircuit n} (rows : List (Input n)) (sat : Sat (U.tau f)) :
+    rows.map f ∈ patterns U rows := by
+  obtain ⟨v,sol⟩ := sat
+  let settings (g : Fin U.size) := v (fun _ => false,g)
+  refine List.mem_map.mpr ⟨List.ofFn settings,(in_words _ _).mpr (by simp),?_⟩
+  apply congrArg (fun F => rows.map F)
+  funext α
+  rw [table, prefix_eq _ sol α U.output]
+  · simp [SeededCircuit.value]
+  intro i _ _
+  have lt : i.val < (List.ofFn settings).length := by simp
+  rw [List.getElem?_eq_getElem lt]
+  simp [settings]
+
+/-- If a single coordinate can realize all D-row patterns with D > |U|,
+the existing path suffices for a new full table. -/
+theorem new_table (U : SeededCircuit n) (rows : List (Input n)) (large : U.size < rows.length)
+    (p : Fin W.size → Option Bool) (ok : Legal W p) (later : ∀ i ≤ u, p i = none)
+    (path : Path W p u g) (out : Gate W W.output .or g g)
+    (rich : ∀ bits : List Bool, bits.length = rows.length →
+      ∃ setting : Fin W.size → Bool, rows.map (fun α => run W setting α u) = bits) :
+    ∃ f, Sat (W.tau f) ∧ ¬Sat (U.tau f) := by
+  apply Classical.byContradiction
+  intro same
+  have sub : words rows.length ⊆ patterns U rows := by
+    intro bits mem
+    obtain ⟨setting,r⟩ := rich bits ((in_words _ _).mp mem)
+    have yes := tap setting p ok later path out
+    have old : Sat (U.tau (fun α => run W setting α u)) :=
+      Classical.byContradiction fun no => same ⟨_, yes, no⟩
+    rw [← r]
+    exact all_patterns rows old
+  have thin := (nodup_words _).length_le_of_subset sub
+  rw [patterns,List.length_map,size_words,size_words] at thin
+  exact Nat.not_le_of_lt (Nat.pow_lt_pow_right (by decide : 1 < 2) large) thin
+
+/-- Quantitative version. Distinct missing row patterns have distinct
+full-table witnesses. The inequality has no size or growth side conditions. -/
+theorem many_tables (U : SeededCircuit n) (rows : List (Input n))
+    (p : Fin W.size → Option Bool) (ok : Legal W p) (later : ∀ i ≤ u, p i = none)
+    (path : Path W p u g) (out : Gate W W.output .or g g)
+    (rich : ∀ bits : List Bool, bits.length = rows.length →
+      ∃ setting : Fin W.size → Bool, rows.map (fun α => run W setting α u) = bits) :
+    ∃ gaps : List (List Bool), gaps.Nodup ∧ 2^rows.length ≤ 2^U.size + gaps.length ∧
+      ∀ bits ∈ gaps, ∃ f, rows.map f = bits ∧ Sat (W.tau f) ∧ ¬Sat (U.tau f) := by
+  let old := patterns U rows
+  let yes (b : List Bool) := decide (b ∈ old)
+  let no (b : List Bool) := decide (b ∉ old)
+  have split (xs : List (List Bool)) :
+      (xs.filter yes).length + (xs.filter no).length = xs.length := by
+    induction xs with
+    | nil => rfl
+    | cons b xs ih =>
+      by_cases h : b ∈ old
+      · have h1 : yes b = true := decide_eq_true h
+        have h2 : no b = false := decide_eq_false (fun e => e h)
+        simp only [List.filter_cons,h1,h2,ite_true,Bool.false_eq_true,ite_false,List.length_cons]
+        omega
+      · have h1 : yes b = false := decide_eq_false h
+        have h2 : no b = true := decide_eq_true h
+        simp only [List.filter_cons,h1,h2,ite_true,Bool.false_eq_true,ite_false,List.length_cons]
+        omega
+  have nd := nodup_words rows.length
+  refine ⟨(words rows.length).filter no, List.filter_sublist.nodup nd, ?_, ?_⟩
+  · have sub : (words rows.length).filter yes ⊆ old :=
+      fun _ h => of_decide_eq_true (List.mem_filter.mp h).2
+    have bound := (List.filter_sublist.nodup nd).length_le_of_subset sub
+    have eq := split (words rows.length)
+    have len : old.length = 2^U.size := by rw [show old = patterns U rows from rfl,patterns,List.length_map,size_words]
+    rw [size_words] at eq
+    omega
+  · intro bits mem
+    obtain ⟨existsWord,absent⟩ := List.mem_filter.mp mem
+    obtain ⟨setting,r⟩ := rich bits ((in_words _ _).mp existsWord)
+    refine ⟨_,r,tap setting p ok later path out,fun sat => ?_⟩
+    have notOld : bits ∉ old := of_decide_eq_true absent
+    exact notOld (r ▸ all_patterns rows sat)
+
+end CircuitBounds.Tap172
+
+#print axioms CircuitBounds.Tap172.evaluated
+#print axioms CircuitBounds.Tap172.realizes
+#print axioms CircuitBounds.Tap172.prefix_eq
+#print axioms CircuitBounds.Tap172.Link.pass
+#print axioms CircuitBounds.Tap172.Path.pass
+#print axioms CircuitBounds.Tap172.tap
+#print axioms CircuitBounds.Tap172.size_words
+#print axioms CircuitBounds.Tap172.nodup_words
+#print axioms CircuitBounds.Tap172.in_words
+#print axioms CircuitBounds.Tap172.all_patterns
+#print axioms CircuitBounds.Tap172.new_table
+#print axioms CircuitBounds.Tap172.many_tables

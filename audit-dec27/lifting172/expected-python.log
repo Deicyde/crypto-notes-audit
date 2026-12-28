@@ -1,0 +1,4 @@
+q=1, m=1, independent bits=11, share assignments=4
+  correct full rows=4, unequal target forms after splitting one pad use=4
+q=3, m=2, independent bits=109, share assignments=4096
+  correct full rows=4096, unequal target forms after splitting one pad use=4096
