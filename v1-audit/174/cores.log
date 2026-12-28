@@ -1,0 +1,6 @@
+n 3 partitions by number of used names [((3, 'ordinary'), 1)]
+n 4 partitions by number of used names [((3, 'ordinary'), 4), ((4, 'neither'), 40), ((4, 'ordinary'), 228)]
+n 5 partitions by number of used names [((3, 'ordinary'), 10), ((4, 'neither'), 200), ((4, 'ordinary'), 1140), ((5, 'neither'), 480), ((5, 'ordinary'), 2550)]
+n 6 partitions by number of used names [((3, 'ordinary'), 20), ((4, 'neither'), 600), ((4, 'ordinary'), 3420), ((5, 'neither'), 2880), ((5, 'ordinary'), 15300), ((6, 'neither'), 960), ((6, 'ordinary'), 6840)]
+n 7 partitions by number of used names [((3, 'ordinary'), 35), ((4, 'neither'), 1400), ((4, 'ordinary'), 7980), ((5, 'neither'), 10080), ((5, 'ordinary'), 53550), ((6, 'neither'), 6720), ((6, 'ordinary'), 47880), ((7, 'ordinary'), 5040)]
+deterministic restriction cases [((False, 'larger obstruction'), 41), ((False, 'unchanged'), 40), ((True, 'larger obstruction'), 80), ((True, 'restricted'), 1)]

@@ -1,0 +1,8 @@
+j 2 nonzero kernel weights [3, 3, 6] misses by direction {(1, 0, 1, 0, 1, 0): 16}
+j 3 nonzero kernel weights [4, 4, 8] misses by direction {(1, 0, 1, 0, 1, 0, 1, 0): 32}
+n=6 planes 10416 tests for d 9920 maximum misses 2 example (0, 1, 32, 33) constant derivative outputs 16 of 64
+20 translated quartic interpolation matrices invertible
+n=2^6400 all integer margins passed, block count bit length 5714
+n=2^8000 all integer margins passed, block count bit length 7153
+n=2^10000 all integer margins passed, block count bit length 8951
+n=2^20000 all integer margins passed, block count bit length 17947

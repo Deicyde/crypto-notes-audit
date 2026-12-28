@@ -1,0 +1,23 @@
+N=2 product collisions=64 modulus pairs=0
+N=3 product collisions=352 modulus pairs=1 max correlation=15744/32768
+N=4 product collisions=1792 modulus pairs=3 max correlation=289184/1048576
+N=5 product collisions=8704 modulus pairs=15 max correlation=5922240/33554432
+N=6 product collisions=40960 modulus pairs=36 max correlation=90807168/1073741824
+N=7 product collisions=188416 moduli=18
+N=8 product collisions=851968 moduli=30
+N=9 product collisions=3801088 moduli=56
+N=2 all 1 moduli and 5 thresholds verified
+N=3 all 2 moduli and 9 thresholds verified
+N=4 all 3 moduli and 17 thresholds verified
+N=5 all 6 moduli and 33 thresholds verified
+N=6 all 9 moduli and 65 thresholds verified
+N=7 all 18 moduli and 129 thresholds verified
+N=8 all 30 moduli and 257 thresholds verified
+N=9 all 56 moduli and 513 thresholds verified
+N=10 count=99 first, middle, last=[1835, 1383, 1849]
+N=11 count=186 first, middle, last=[2053, 3179, 3851]
+N=12 count=335 first, middle, last=[8049, 5949, 6511]
+N=13 count=630 first, middle, last=[8219, 14561, 13103]
+N=14 count=1161 first, middle, last=[26191, 22263, 24637]
+N=15 count=2182 first, middle, last=[34123, 37871, 64419]
+N=16 count=4080 first, middle, last=[103243, 129399, 126133]

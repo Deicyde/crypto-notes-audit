@@ -1,0 +1,16 @@
+q=4: 5 profiles, shortest maximum length 2 vs 3
+q=4 changed pool: 2 resting assignments, 1 maximize score 4, witness sizes [2, 3]
+q=8: 81 profiles, shortest maximum length 4 vs 7
+q=8 changed pool: 4 resting assignments, 1 maximize score 9, witness sizes [3, 4, 5]
+q=16: 3961 profiles, shortest maximum length 6 vs 15
+q=16 changed pool: 8 resting assignments, 1 maximize score 11, witness sizes [4, 5, 6, 7]
+q=9: 13 profiles, shortest maximum length 4 vs 8
+q=9 changed pool: 2 resting assignments, 1 maximize score 8, witness sizes [4, 6]
+q=27: 1147 profiles, shortest maximum length 10 vs 26
+q=27 changed pool: 6 resting assignments, 1 maximize score 14, witness sizes [6, 8, 10, 12]
+q=25: 41 profiles, shortest maximum length 10 vs 24
+q=25 changed pool: 2 resting assignments, 1 maximize score 16, witness sizes [8, 12]
+q=4: 30 direct signed products
+q=8: 270 direct signed products
+q=9: 156 direct signed products
+315 larger arithmetic checks through exponent 64
