@@ -1,0 +1,5 @@
+w 2 colors 4 nonconstant 60 shears 6 max self 4 max other 1
+w 3 colors 3 nonconstant 2184 shears 28 max self 16 max other 2
+w 4 colors 2 nonconstant 32766 shears 120 max self 64 max other 4
+all 8 bits and 256 sorted payloads, mean sign 1/8 split 1/64
+all 256 errors tested against all 256 parity masks

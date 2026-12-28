@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [average sorting check for note 139](audit-dec27/bit139/README.md#reproduction-and-limits) has 22 Lean reports and an exact test of 35,010 colorings and a four-row sorting circuit. The full probability and circuit argument is a written deduction from Theorem 7.4.
+
 The [answer alphabet check for note 140](audit-dec27/query140/README.md#verification-and-limits) has 31 Lean reports including pruning on the original tree type, plus exact rational and majority checks. The quantum constructions and the packing argument are written out.
 
 The [sorting and solving check for note 139](audit-dec27/sort139/README.md#replay-and-limits) has 19 Lean reports and tests elimination on 12,800 small masks and 24 masks of the transcribed construction. The rank and probability estimates are written proofs.
