@@ -1,0 +1,5 @@
+'Penalty.witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Penalty.zero_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Penalty.common_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Penalty.recode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Penalty.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]

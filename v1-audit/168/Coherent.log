@@ -1,0 +1,7 @@
+'Coherent.four_ranks' depends on axioms: [propext]
+'Coherent.reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coherent.mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coherent.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coherent.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coherent.detect' depends on axioms: [propext, Quot.sound]
+'Coherent.quartet' depends on axioms: [propext]

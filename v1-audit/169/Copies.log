@@ -1,0 +1,11 @@
+'Superquadratic.Copies.correct' depends on axioms: [propext]
+'Superquadratic.Copies.copies' depends on axioms: [propext]
+'Superquadratic.Copies.guarded' does not depend on any axioms
+'Superquadratic.Copies.and_clauses' does not depend on any axioms
+'Superquadratic.Copies.constants' does not depend on any axioms
+'Superquadratic.Copies.no_fault' depends on axioms: [propext, Quot.sound]
+'Superquadratic.Copies.no_violation' depends on axioms: [propext, Quot.sound]
+'Superquadratic.Copies.repeated' depends on axioms: [propext, Quot.sound]
+'Superquadratic.Copies.ren_proof' depends on axioms: [propext, Quot.sound]
+'Superquadratic.Copies.ren_size' depends on axioms: [propext, Quot.sound]
+'Superquadratic.Copies.ren_extended' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+P=2 h=1 n=128 quartet XOR=0 marker=0001 guard pairs=21 reference replies=25
+P=2 h=2 n=256 quartet XOR=0 marker=0001 guard pairs=21 reference replies=25
+P=2 h=5 n=640 quartet XOR=0 marker=0001 guard pairs=21 reference replies=25
+P=16 h=1 n=1024 quartet XOR=0 marker=0001 guard pairs=189 reference replies=193

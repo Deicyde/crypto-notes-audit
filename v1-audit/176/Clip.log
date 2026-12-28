@@ -1,0 +1,4 @@
+'FiniteGate.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteGate.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteGate.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteGate.reversal' depends on axioms: [propext, Classical.choice, Quot.sound]

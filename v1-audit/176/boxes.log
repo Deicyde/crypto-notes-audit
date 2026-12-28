@@ -1,0 +1,7 @@
+432 maximization gates, 25 input pairs each
+74817 strict comparisons preserved, 19365 lost by direct replacement
+24178 ordered pairs with equal values but different scores before recoding
+0 0 true -inf direct -inf box -61440
+0 1 true -inf direct 17 box -4078
+1 0 true 1 direct 1 box 1
+1 1 true inf direct 33 box 32
