@@ -1,0 +1,6 @@
+Compressed vertices, edges, query contacts: 283 666 304
+Outside guards expand to 1052672 private paths of 12 contacts each.
+Every input leaves a DAG. Unique yes and no paths: 21856 43680
+Same outside row (0,3,8), order of two shared contacts on the unique yes path: {0: [1, 2], 3: [2, 1]}
+Each pair of opposite orders forces a cycle before the trial word is fixed.
+Exact slot constants and near-partner checks pass. 17580 stage size checks.

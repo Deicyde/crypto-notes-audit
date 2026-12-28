@@ -1,0 +1,15 @@
+'Slice146.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slice146.eval_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slice146.product_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slice146.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slice146.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slice146.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slice146.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slice146.all_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slice146.equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slice146.fixed_advantage' depends on axioms: [propext, Classical.choice, Quot.sound]
+00: original=7 unchanged=7 corrected=7 naive=7 ties=3 (out of 16)
+01: original=8 unchanged=8 corrected=8 naive=8 ties=4 (out of 16)
+10: original=8 unchanged=8 corrected=8 naive=8 ties=4 (out of 16)
+11: original=10 unchanged=6 corrected=10 naive=6 ties=4 (out of 16)
+Full agreement 33/64. Only 11 preserves it and must be complemented.

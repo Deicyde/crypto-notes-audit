@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [acyclicity comparison for Note 155](audit-dec27/model155/README.md#replay-and-proof-boundary) checks 18 Lean reports and an explicit four-word program on all 65,536 inputs. The general network construction and asymptotic estimates are written arguments.
+
+The [even-length comparison for Note 146](audit-dec27/main146/README.md#replay) verifies ten Lean reports, including both equivalences for the source statements. A one-gate example checks all 64 input pairs.
+
 The [binary prices test for Note 154](audit-dec27/lifts154/README.md#verification-and-limits) checks nine Lean reports on the original slack matrix and compares all 32,832 binary prices at orders four and six and two kinds of finite slack calculations. Theorem 5.3(a) supplies the rank bound as a premise.
 
 The [edge incidence check for Note 218](audit-dec27/cover218/README.md#verification) verifies 13 Lean reports and tests all real equation traces through dimension three. The numerical conclusions use the upstream lower bounds as explicit premises.
