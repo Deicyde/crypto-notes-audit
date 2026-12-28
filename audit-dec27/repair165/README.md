@@ -4,6 +4,8 @@
 
 The [original example](../../main-theorems/Main-theorem-review.md#1-a-verifier-can-lose-its-time-bound-and-its-test-name) and [minimum-width differences](../../note-165/fits/README.md) stand. The [previous repair](../../note-165/fits/README.md#the-two-repairs) showed that the authors' own construction supplies enough room. This result applies to every witness. It permits a different program, a larger fixed word multiplier and a larger time constant. Simply running the old instructions with wider arithmetic can change the answers.
 
+A [direct recheck on the original machine modules](../native165/README.md) verifies the two interface identifications and the certificate schedule in Lean. It also checks exactly which part of the verifier guarantee the proof of Theorem 1.1 uses.
+
 ## The comparison
 
 The [paper's model][paper-model] requires the extra arguments to fit. Its [Theorem 1.3][paper-speedup] requires a positive certificate constant and considers powers of two. Both [Lean statements][statements] permit zero constants, omit the separate fit guarantee and cover **every integer** $n\le t\le n^d$. Keep that larger set of deadlines in both directions of the comparison.

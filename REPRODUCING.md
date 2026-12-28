@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [direct recheck of Note 165](audit-dec27/native165/README.md#replay) gives 100 Lean reports. One module imports both speedup proofs. Separate modules rebuild Theorem 1.1, Corollary 1.2 and the automata result from weaker hypotheses without importing the proofs of those theorems.
+
 The [local test in Note 142](audit-dec27/pole142/README.md#replay) checks 67 pinned source files in six groups and then 27 Lean reports, including the application of the proof of Theorem 1.1.
 
 The [counting comparison for Note 151](audit-dec27/mod151/README.md#replay) replays 52 Lean reports in batches. It also checks 32,886 length and modulus pairs and 786,390 input and deficit pairs independently.
