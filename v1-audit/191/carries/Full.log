@@ -1,0 +1,152 @@
+MatrixMortality.specialLinearSemigroup
+  Complexity.exists_undecidable_counterMachine
+  MatrixMortality.SL3.halts_iff_mem
+  MatrixMortality.SL3.computable_target
+  MatrixMortality.SL3.target_mem_iff
+  MatrixMortality.SL3.basis_free
+  MatrixMortality.SL3.spells_of_halts
+  MatrixMortality.SL3.halts_of_spells
+  MatrixMortality.SL3.Spells.remains
+  MatrixMortality.SL3.halts_iff_guesses
+  MatrixMortality.SL3.translation_pattern_iff
+  MatrixMortality.SL3.correct_of_leaves
+  MatrixMortality.SL3.leaves_cons
+  MatrixMortality.SL3.leaves_of_correct
+  MatrixMortality.SL3.not_persistent
+  MatrixMortality.SL3.Persistent.next
+  MatrixMortality.SL3.Carries.active
+  MatrixMortality.SL3.Carries.passive
+  MatrixMortality.SL3.lambda_pow_smul
+MatrixMortality.scalar_specialLinearSemigroup
+  Complexity.exists_undecidable_counterMachine
+  MatrixMortality.SL3.scalar_halts_iff_mem
+  MatrixMortality.SL3.computable_target
+  MatrixMortality.SL3.target_mem_iff
+  MatrixMortality.SL3.basis_free
+  MatrixMortality.SL3.scalar_spells_of_halts
+  MatrixMortality.SL3.scalar_halts_of_spells
+  MatrixMortality.SL3.Spells.remains
+  MatrixMortality.SL3.halts_iff_guesses
+  MatrixMortality.SL3.leaves_cons
+  MatrixMortality.SL3.leaves_of_correct
+  MatrixMortality.SL3.Persistent.next
+  MatrixMortality.SL3.Carries.active
+  MatrixMortality.SL3.Carries.passive
+  MatrixMortality.SL3.Endpoint.original
+  MatrixMortality.SL3.Endpoint.exactOne
+  MatrixMortality.SL3.Endpoint.scalar
+  MatrixMortality.SL3.Endpoint.test_iff
+  MatrixMortality.SL3.Endpoint.coord
+  MatrixMortality.SL3.Endpoint.recover
+  MatrixMortality.SL3.Endpoint.excludes
+  MatrixMortality.SL3.Endpoint.at_cons
+  MatrixMortality.SL3.Endpoint.at_nil
+  MatrixMortality.SL3.lambda_pow_smul
+MatrixMortality.SL3.translation_pattern_iff_int
+  MatrixMortality.SL3.translation_pattern_iff
+  MatrixMortality.SL3.correct_of_leaves
+  MatrixMortality.SL3.leaves_cons
+  MatrixMortality.SL3.leaves_of_correct
+  MatrixMortality.SL3.not_persistent
+  MatrixMortality.SL3.Persistent.next
+  MatrixMortality.SL3.Carries.active
+  MatrixMortality.SL3.Carries.passive
+  MatrixMortality.SL3.lambda_pow_smul
+MatrixMortality.SL3.Endpoint.scalar
+  MatrixMortality.SL3.leaves_cons
+  MatrixMortality.SL3.leaves_of_correct
+  MatrixMortality.SL3.Persistent.next
+  MatrixMortality.SL3.Carries.active
+  MatrixMortality.SL3.Carries.passive
+  MatrixMortality.SL3.Endpoint.scalar
+  MatrixMortality.SL3.Endpoint.test_iff
+  MatrixMortality.SL3.Endpoint.coord
+  MatrixMortality.SL3.Endpoint.recover
+  MatrixMortality.SL3.Endpoint.excludes
+  MatrixMortality.SL3.Endpoint.at_cons
+  MatrixMortality.SL3.Endpoint.at_nil
+  MatrixMortality.SL3.lambda_pow_smul
+MatrixMortality.SL3.Cut.endpoints
+  MatrixMortality.SL3.Cut.agreement
+  MatrixMortality.SL3.Cut.independent
+  MatrixMortality.SL3.Cut.residual
+  MatrixMortality.SL3.det_ξ
+  MatrixMortality.SL3.lambda_pow_smul
+MatrixMortality.SL3.sum_eq_zero_iff_carries
+  MatrixMortality.SL3.det_ξ
+  MatrixMortality.SL3.sum_eq_zero_iff_carries
+def MatrixMortality.SpecialLinearSemigroup : Prop :=
+∃ S,
+  S.Finite ∧
+    S ⊆ MatrixMortality.ASL₂ ∧
+      (¬Complexity.ComputablePredOn MatrixMortality.ASL₂ fun x => x ∈ Subsemigroup.closure S) ∧
+        ¬Complexity.ComputablePredOn {T | Matrix.det T = 1} fun x => x ∈ Subsemigroup.closure S
+def MatrixMortality.SL3.Endpoint.test : List MatrixMortality.SL3.Guess → ℤ → ℤ :=
+fun l X =>
+  ((MatrixMortality.SL3.pattern false l)⁻¹ • ![X, 0])
+    (if MatrixMortality.SL3.Endpoint.last false l = true then 1 else 0)
+MatrixMortality.SL3.Endpoint.coord {l : List MatrixMortality.SL3.Guess} {X d : ℤ} :
+  MatrixMortality.SL3.Endpoint.moved false l d = ![X, 0] ↔ d = 0 ∧ ∃ n, X = 6 * ↑n ∧ MatrixMortality.SL3.Correct n l
+MatrixMortality.SL3.Endpoint.scalar {l : List MatrixMortality.SL3.Guess} {X : ℤ} :
+  MatrixMortality.SL3.Endpoint.test l X = 0 ↔ ∃ n, X = 6 * ↑n ∧ MatrixMortality.SL3.Correct n l
+MatrixMortality.SL3.Cut.residual (ε : ℕ → Bool) (x : ℕ → ℕ) (α β : ℕ → ℤ) (r s : ℤ) (origin : β 0 = 0) (k : ℕ)
+  (P Q : ℤ) :
+  MatrixMortality.SL3.blocks ε x α β k • MatrixMortality.SL3.vec (k + 1).bodd P Q - ![r, s] =
+    (P + β k * ↑(x k) - (MatrixMortality.SL3.Cut.pair ε x α β r s k).1 - if k = 0 then r else 0) •
+        MatrixMortality.SL3.ξ ε x (k + 1) +
+      (Q - β (k + 1) * ↑(x (k + 1)) - (MatrixMortality.SL3.Cut.pair ε x α β r s k).2) • MatrixMortality.SL3.ξ ε x k
+MatrixMortality.SL3.Cut.agreement (ε : ℕ → Bool) (x : ℕ → ℕ) (α β : ℕ → ℤ) (r s : ℤ) (origin : β 0 = 0) (k : ℕ)
+  (P Q : ℤ) :
+  MatrixMortality.SL3.blocks ε x α β k • MatrixMortality.SL3.vec (k + 1).bodd P Q = ![r, s] ↔
+    ((MatrixMortality.SL3.Cut.pair ε x α β r s k).1 = P + β k * ↑(x k) - if k = 0 then r else 0) ∧
+      (MatrixMortality.SL3.Cut.pair ε x α β r s k).2 = Q - β (k + 1) * ↑(x (k + 1))
+MatrixMortality.SL3.Cut.endpoints (ε : ℕ → Bool) (x : ℕ → ℕ) (α β : ℕ → ℤ) (r s : ℤ) (origin : β 0 = 0) {L : ℕ}
+  (len : 0 < L) (last : β (L + 1) = 0) :
+  MatrixMortality.SL3.translation (MatrixMortality.SL3.blocks ε x α β L) = ![r, s] ↔
+    (MatrixMortality.SL3.Cut.pair ε x α β r s L).1 = β L * ↑(x L) ∧ (MatrixMortality.SL3.Cut.pair ε x α β r s L).2 = 0
+MatrixMortality.SL3.scalar_halts_iff_mem (M : Complexity.CounterMachine 2) (n : ℕ) :
+  MatrixMortality.Reaches M n none (0, 0) ↔
+    MatrixMortality.SL3.target M ![6 * 2 ^ n, 0] ∈
+      Subsemigroup.closure (MatrixMortality.SL3.generator '' MatrixMortality.SL3.Graph M)
+MatrixMortality.scalar_specialLinearSemigroup : MatrixMortality.SpecialLinearSemigroup
+'MatrixMortality.specialLinearSemigroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.scalar_specialLinearSemigroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.translation_pattern_iff_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.Endpoint.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.Cut.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.sum_eq_zero_iff_carries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complexity.exists_undecidable_counterMachine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.halts_iff_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.scalar_halts_iff_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.computable_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.target_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.basis_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.spells_of_halts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.halts_of_spells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.scalar_spells_of_halts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.scalar_halts_of_spells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.Spells.remains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.halts_iff_guesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.translation_pattern_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.correct_of_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.leaves_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.leaves_of_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.not_persistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.Persistent.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.Carries.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.Carries.passive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.Endpoint.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.Endpoint.exactOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.Endpoint.test_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.Endpoint.coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.Endpoint.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.Endpoint.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.Endpoint.at_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.Endpoint.at_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.Cut.agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.Cut.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.Cut.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.det_ξ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.blocks_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.translation_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixMortality.SL3.lambda_pow_smul' depends on axioms: [propext, Classical.choice, Quot.sound]

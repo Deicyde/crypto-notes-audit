@@ -1,0 +1,9 @@
+All length-1 guesses with exponents 1..4: 80
+All length-2 guesses with exponents 1..4: 6400
+All length-3 guesses with exponents 1..2: 8000
+16-step clearing path, initial counters (12,0): (24576, 0)
+Remark 7.3: all positive signs hit (6,0), alternating signs miss
+All suffix cuts checked, including off-axis targets: 1061128
+Alternating-pattern axis targets: 66789
+Exact hits, exactly when c[L+1] vanishes: 20
+Extra acceptances when testing only c[L]=0: 33

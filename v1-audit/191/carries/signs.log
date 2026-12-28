@@ -1,0 +1,9 @@
+Remark 7.3, legal rule assignments 4 all pass at packed value 1
+Remark 7.3 guard residues [1, 1, 4]
+edges before cleanup 640816 cleanup loops 640816
+all positive after cleanup (6, 0) linear part I
+alternating after cleanup (490910202240006, 1227267835200) linear part I
+Input 1 guard residues [2, 2, 5, 2]
+edges before cleanup 4809638 cleanup loops 4809638
+all positive after cleanup (12, 0) linear part I
+alternating after cleanup (18422853085440012, 46056988785600) linear part I

@@ -2,11 +2,13 @@
 
 An independent, AI-assisted review of the Lean specifications in [anthropics/crypto-notes at `a9d52cd`](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9), dated December 22, 2026. The review asks whether the formal statements capture what the papers and standards say.
 
+**[Read the v1.0 main-theorem report · 28 December 2026](REPORT-v1.0.md)** · [Impact of all 111 observations](v1-audit/IMPACT.md) · [Investigation log](v1-audit/README.md)
+
+We found no counterexample to a main conclusion under its stated assumptions. The [zero-space example](v1-audit/163/Review.md) shows why a printed simulation estimate needs a minimum charge. The lower bound survives. The focused review covered 74 of 204 registered projects and closed early.
+
 **[Final specification report · 27 December 2026](FINAL-REPORT.md)** · [93 decisions](final-review/REGISTER.md) · [Reproduce the checks](final-review/README.md)
 
 **Goldreich’s full Note 18 project passed.** The [main theorem](final-review/note18.log#L42), all four groups and the [final coverage check](final-review/note18.log#L214) passed on Linux. The theorem is conditional. The result verifies the implication and leaves its starting assumption open. The specification review found no counterexample to a main theorem.
-
-**[Main-theorem audit for v1.0](v1-audit/README.md)** · Evidence and decisions from the 48-hour review
 
 [December 27 theorem rechecks](audit-dec27/README.md) · **[Browse all 111 findings](FINDINGS.md)** · [Five new comparisons](model-examples/README.md) · [Earlier examples](theorem-examples/README.md) · [Follow-up review](follow-up/Further-review.md)
 
