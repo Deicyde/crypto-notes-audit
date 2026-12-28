@@ -1,0 +1,10 @@
+'EssentialDouble.projects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialDouble.merged_budget' depends on axioms: [propext, Quot.sound]
+'EssentialDouble.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialDouble.preserves' depends on axioms: [propext]
+'EssentialDouble.distinct' does not depend on any axioms
+'EssentialDouble.exact_from_even' depends on axioms: [propext, Quot.sound]
+'EssentialDouble.tight_failure' depends on axioms: [propext, Quot.sound]
+'EssentialDouble.affine_join' depends on axioms: [propext, Quot.sound]
+'EssentialDouble.add_counts' depends on axioms: [propext, Quot.sound]
+'EssentialDouble.reduce' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,14 @@
+18420 intervals checked by explicit enumeration on even polygons
+M(1,3) = 14752141900339130132294663854941096697315776934052184489505950486454804415777052033024
+round 1, exact width 4654286166557080301152278388121012100733212658785279826944282629308445
+round 2, exact width 1468422678316740937609651369019140075303472910319236466
+round 3, exact width 463285901431790772764677577083633170088
+round 4, exact width 146166243299580887189480
+round 5, exact width 46115305
+32 distinct leaves containing the base, 31 at level zero, no support failures
+Leaf support frequencies: {92230611: 2, 92230613: 30}
+r=1, normalized support bound 289/1024
+r=2, normalized support bound 13831/65536
+r=3, normalized support bound 906839/6291456
+r=4, normalized support bound 6265987/67108864
+Forward calculation and binomial accounting agree for r=1..64

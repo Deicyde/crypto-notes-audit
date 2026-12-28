@@ -1,0 +1,6 @@
+m=2: D=4 blocks fixed residues, D=6 blocks every fixed-value lift
+m=3: D=6 blocks fixed residues, D=8 blocks every fixed-value lift
+m=4: D=8 blocks fixed residues, D=10 blocks every fixed-value lift
+m=5: D=10 blocks fixed residues, D=12 blocks every fixed-value lift
+449272 nonempty vertex sets checked, both parameters tested on all eight graphs
+22878 regular bundle checks through m=32

@@ -1,0 +1,6 @@
+Five distinct planes, all 12 edges cut. Multiplicities: [1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2]
+Source (2, 1, 7) eligible planes [1] maximizer 1
+Source (1, 2, 7) eligible planes [1, 2] maximizer 1
+At (1, 1, 7) uniform incoming mass / target mass: 3 (allowed 2)
+Positive vectors: 59049 exceptional: 2511 paper partners: 2511
+Weighted target capacities and outgoing influence bounds verified, including 5913 targets.

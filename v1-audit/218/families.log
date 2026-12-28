@@ -1,0 +1,8 @@
+Integer pairing in dimensions 1 through 7: 83 choices of the two marked rows
+F2: 1 essential covers in dimension 3, 4 doubles in dimension 6
+F3: 136 essential covers in dimension 5, 1224 doubles in dimension 10
+At (0,1) the joined family uses only the second coordinate among the equations that hold.
+1 rows, 1 support multisets, 1 pass the sharp test, 1 good marks, 0 bad marks
+2 rows, 10 support multisets, 8 pass the sharp test, 12 good marks, 4 bad marks
+3 rows, 462 support multisets, 351 pass the sharp test, 765 good marks, 288 bad marks
+4 rows, 116280 support multisets, 96408 pass the sharp test, 301752 good marks, 83880 bad marks

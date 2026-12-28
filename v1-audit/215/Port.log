@@ -1,0 +1,5 @@
+'Port215.outside' depends on axioms: [propext, Quot.sound]
+'Port215.share' depends on axioms: [propext, Quot.sound]
+'Port215.integral_demand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port215.threshold' depends on axioms: [propext, Quot.sound]
+'Port215.first_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
