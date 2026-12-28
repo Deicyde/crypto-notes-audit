@@ -1,0 +1,7 @@
+'CookCheck.digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CookCheck.block_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CookCheck.ordinary' depends on axioms: [propext, Quot.sound]
+'CookCheck.output' depends on axioms: [propext, Quot.sound]
+'CookCheck.preserve' depends on axioms: [propext, Quot.sound]
+'CookCheck.simulate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CookCheck.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

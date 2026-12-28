@@ -1,0 +1,16 @@
+10 bits 1024 clauses 14 negative signs 5
+11 bits 2048 clauses 30 negative signs 5
+12 bits 4096 clauses 62 negative signs 5
+13 bits 8192 clauses 126 negative signs 4
+14 bits 16384 clauses 254 negative signs 4
+15 bits 32768 clauses 510 negative signs 4
+16 bits 65536 clauses 1022 negative signs 3
+17 bits 131072 clauses 2046 negative signs 3
+18 bits 262144 clauses 4094 negative signs 3
+19 bits 524288 clauses 8190 negative signs 3
+20 bits 1048576 clauses 16382 negative signs 2
+21 bits 2097152 clauses 32766 negative signs 2
+22 bits 4194304 clauses 65534 negative signs 2
+23 bits 8388608 clauses 131070 negative signs 1
+24 bits 16777216 clauses 262142 negative signs 1
+Header and clause counts checked for 10 <= k <= 1000

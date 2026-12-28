@@ -1,0 +1,6 @@
+'Unit163.one' depends on axioms: [propext, Quot.sound]
+'Unit163.back' depends on axioms: [propext, Quot.sound]
+'Unit163.equiv' depends on axioms: [propext, Quot.sound]
+'AuditWidth.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditWidth.memory' depends on axioms: [propext, Quot.sound]
+'AuditWidth.mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]

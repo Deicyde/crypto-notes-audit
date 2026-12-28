@@ -1,0 +1,3 @@
+'ParityInterpolation.Game.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityInterpolation.same_dialogue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityInterpolation.must_name_alice' depends on axioms: [propext, Classical.choice, Quot.sound]

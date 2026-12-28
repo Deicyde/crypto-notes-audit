@@ -1,0 +1,4 @@
+'SubgroupMembership.one_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubgroupMembership.Layout.noRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubgroupMembership.Network.forever_of_room' depends on axioms: [propext]
+'SubgroupMembership.fullEval' depends on axioms: [propext, Classical.choice, Quot.sound]
