@@ -1,0 +1,10 @@
+Class 0 last one 24 next requires two 27 bias per million 498530 500248
+Class 1 last one 76 next requires two 79 bias per million 499886 500400
+Class 2 last one 50 next requires two 53 bias per million 499586 500377
+One-bit constructive margin > 1/25000 on all 51 parameters
+Distance parameter 27 errors 9 length exponent 10800 odd samples per billion, floor 249875516
+Distance parameter 79 errors 27 length exponent 31600 odd samples per billion, floor 249799531
+Distance parameter 53 errors 18 length exponent 21200 odd samples per billion, floor 249811397
+Finite samples without replacement 14589
+XOR law checks 2304 pair covariances 576
+Two-bit law checks 192

@@ -1,0 +1,13 @@
+tuples count target and unordered triple
+q 2 r 2 length 16 rank 2 tuples 80 min TV 1/16 one-error failure 1/5 vs 3/16
+q 2 r 3 length 64 rank 6 tuples 1344 min TV 1/64 one-error failure 1/21 vs 3/64
+q 2 r 4 length 256 rank 12 tuples 21760 min TV 1/256 one-error failure 1/85 vs 3/256
+q 3 r 2 length 13 rank 6 tuples 52 min TV 1/13 one-error failure 1/4 vs 3/13
+q 3 r 3 length 40 rank 10 tuples 520 min TV 1/40 one-error failure 1/13 vs 3/40
+q 4 r 2 length 21 rank 6 tuples 420 min TV 1/21 one-error failure 3/20 vs 1/7
+q 5 r 2 length 31 rank 6 tuples 1860 min TV 1/2 one-error failure 1/10 vs 3/31
+q 7 r 2 length 57 rank 6 tuples 15960 min TV 4/5 one-error failure 3/56 vs 1/19
+q 8 r 2 length 73 rank 6 tuples 36792 min TV 6/7 one-error failure 1/24 vs 3/73
+q 11 r 2 length 133 rank 6 tuples 263340 min TV 14/15 one-error failure 1/44 vs 3/133
+total 342128
+q 101 length 10303 errors 1030 printed failure 4681/17170 cyclic failure 3090/10303 gap 4826957/176902510

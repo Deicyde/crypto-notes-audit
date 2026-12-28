@@ -1,0 +1,5 @@
+q 9 switched cut 1/81 profiles 104976
+q 16 switched cut 1/256 profiles 1048576
+q 9 all z 8 edges and factorizations 720 vertices per part 80
+q 16 all z 15 edges and factorizations 4080 vertices per part 255
+K=81 additive characters tested 80 orbit size 40
