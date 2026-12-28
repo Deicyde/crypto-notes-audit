@@ -1,0 +1,14 @@
+r 1 vertices 4 private per unrestricted row 2 nonnegative partition sizes [1, 1, 2]
+r 2 vertices 16 private per unrestricted row 4 nonnegative partition sizes [4, 4, 2, 2, 4]
+r 3 vertices 64 private per unrestricted row 8 nonnegative partition sizes [16, 16, 8, 8, 4, 4, 8]
+r 4 vertices 256 private per unrestricted row 16 nonnegative partition sizes [64, 64, 32, 32, 16, 16, 8, 8, 16]
+r 5 vertices 1024 private per unrestricted row 32 nonnegative partition sizes [256, 256, 128, 128, 64, 64, 32, 32, 16, 16, 32]
+r 6 vertices 4096 private per unrestricted row 64 nonnegative partition sizes [1024, 1024, 512, 512, 256, 256, 128, 128, 64, 64, 32, 32, 64]
+r 7 vertices 16384 private per unrestricted row 128 nonnegative partition sizes [4096, 4096, 2048, 2048, 1024, 1024, 512, 512, 256, 256, 128, 128, 64, 64, 128]
+r 8 vertices 65536 private per unrestricted row 256 nonnegative partition sizes [16384, 16384, 8192, 8192, 4096, 4096, 2048, 2048, 1024, 1024, 512, 512, 256, 256, 128, 128, 256]
+r 1 integer normal minimum L1 2 last 11 minimum RHS 2 candidates after pruning 1 1 attainers 1 1
+r 2 integer normal minimum L1 6 last 11 minimum RHS 5 candidates after pruning 1 3 attainers 1 2
+r 3 integer normal minimum L1 14 last 11 minimum RHS 11 candidates after pruning 2 13 attainers 1 3
+r 4 integer normal minimum L1 30 last 11 minimum RHS 23 candidates after pruning 18 94 attainers 1 4
+r 5 integer normal minimum L1 62 last 11 minimum RHS 47 candidates after pruning 509 1093 attainers 1 5
+r 6 integer normal minimum L1 126 last 11 minimum RHS 95 candidates after pruning 41023 20650 attainers 1 6

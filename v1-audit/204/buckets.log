@@ -1,0 +1,17 @@
+field 32 buckets 8 pair 7/31 seeds 248
+ weight 2 sets through pair 1 H 1 required factor 31 actual odd lcm 31 repeat xors checked 8 5
+ weight 3 sets through pair 30 H 24 required factor 31 actual odd lcm 31 repeat xors checked 8 5
+ weight 4 sets through pair 435 H 274 required factor 31 actual odd lcm 31 repeat xors checked 8 5
+ weight 5 sets through pair 4060 H 1976 required factor 31 actual odd lcm 31 repeat xors checked 8 5
+ weight 6 sets through pair 27405 H 10075 required factor 1 actual odd lcm 31 repeat xors checked 8 5
+field 128 buckets 32 pair 31/508 seeds 4064
+ weight 2 sets through pair 1 H 1 required factor 127 actual odd lcm 127 repeat xors checked 32 5
+ weight 3 sets through pair 126 H 120 required factor 127 actual odd lcm 127 repeat xors checked 32 5
+ weight 4 sets through pair 7875 H 7138 required factor 127 actual odd lcm 127 repeat xors checked 32 5
+ weight 5 sets through pair 325500 H 280600 required factor 127 actual odd lcm 127 repeat xors checked 32 5
+field 2048 buckets 64 pair 63/2047 seeds 131008
+ weight 2 sets through pair 1 H 1 required factor 2047 actual odd lcm 2047 repeat xors checked 64 5
+ weight 3 sets through pair 2046 H 1984 required factor 2047 actual odd lcm 2047 repeat xors checked 64 5
+small-residue checks 1398
+bounded-bit soundness checks 255
+modulo sampler lower bounds 6000 ordinary test margin 195341/102400000
