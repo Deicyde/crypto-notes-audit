@@ -1,0 +1,17 @@
+Projected matrices agree on 21760 assignment tests and 680 games.
+m=3 first=E h=11 L=1048587 fillers=5644 flips=38
+m=3 first=A h=11 L=1048587 fillers=6577 flips=3
+m=5 first=E h=12 L=2097163 fillers=10020 flips=7
+m=5 first=A h=12 L=2097163 fillers=11713 flips=38
+m=7 first=E h=12 L=2097163 fillers=10020 flips=7
+m=7 first=A h=12 L=2097163 fillers=11713 flips=38
+m=23 first=E h=14 L=8388619 fillers=32184 flips=44
+m=23 first=A h=14 L=8388619 fillers=37870 flips=60
+m=25 first=E h=14 L=8388619 fillers=32184 flips=40
+m=25 first=A h=14 L=8388619 fillers=37870 flips=64
+m=25 first=E h=14 L=8388619 fillers=32184 flips=48
+m=25 first=A h=14 L=8388619 fillers=37870 flips=64
+m=55 first=E h=15 L=16777227 fillers=58146 flips=21
+m=55 first=A h=15 L=16777227 fillers=68379 flips=27
+Checked 94371994 actual encoded bits across 14 outputs.
+All repeated (orientation, length) pairs share the promised prefix.

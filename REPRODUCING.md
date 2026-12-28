@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [additional syntax check for note 160](audit-dec27/again160/README.md#verification-boundary) uses 20 Lean reports and a direct encoder for 14 outputs. The multitape construction and composition with the earlier reductions are written arguments.
+
+The [oracle comparison for note 148](audit-dec27/law148/README.md#reproduction-and-scope) includes 22 Lean reports, exact Walsh counts and 17,280 quantified games. The separate probability argument distinguishes averaging over unary inputs from averaging over all strings.
+
 The [parity comparison in note 147](audit-dec27/agreement147/README.md#reproduction-and-scope) includes 40 Lean reports and a separate two-report test on six bits. The nine-gate probability and 22-gate exact construction use the upstream definitions. Python checks the gates at every weight and on 765 small truth tables.
 
 The [subset-sum comparison for note 213](audit-dec27/new213/README.md#verification-boundary) includes 14 Lean reports and a check of all 65,536 assignments and 800 single-bit restrictions of the target indicators.

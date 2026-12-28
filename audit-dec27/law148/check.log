@@ -1,0 +1,6 @@
+k=0: YES=2, NO=0, outside=2
+k=1: YES=8, NO=0, outside=8
+k=2: YES=8, NO=48, outside=200
+k=3: YES=2816, NO=16128, outside=46592
+Pair lengths checked for 2,044 pairs. Empty input plus one witness bit costs 5 or 7.
+Compared 17,280 mixed-quantifier games at primes 2 and 3, including variable widths.
