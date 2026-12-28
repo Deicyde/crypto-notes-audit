@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [coordinate comparison for Note 220](audit-dec27/quantum220/README.md#scope-and-replay) checks 16 Lean reports against the pinned state, marginal, entropy and cone definitions.
+
 The [linear correction check for Note 205](audit-dec27/revisit205/README.md#reproduction-and-scope) replays 22 Lean reports, two transfers from the source rank estimates, a five-symbol example and 101,931 tests with binary generator matrices.
 
 The [covering-radius check for Note 215](audit-dec27/check215/README.md#replay) checks the copied definitions and corollary against the pinned Git objects, then verifies six Lean reports including attainment and both directions of the comparison.
