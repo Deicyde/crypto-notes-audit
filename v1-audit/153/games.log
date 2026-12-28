@@ -1,0 +1,4 @@
+k=0 dnfs=2 strategies=32768 labelings=32768 disagreements=0
+k=1 dnfs=10 strategies=3200 labelings=62336 disagreements=0
+k=2 dnfs=16 strategies=942 labelings=64594 disagreements=0
+168 antichains represent 65536 families per width.

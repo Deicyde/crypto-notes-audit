@@ -1,0 +1,18 @@
+10 m = 576 flags on 00, 01, uniform [(True, False), (True, True), (False, True)]
+00 m = 576 flags on 00, 01, uniform [(True, True), (True, False), (False, False)]
+11 m = 576 flags on 00, 01, uniform [(True, True), (True, True), (False, True)]
+01 m = 576 flags on 00, 01, uniform [(False, False), (False, False), (False, False)]
+m = 6 truth table/histogram pairs 1344 steady 264
+m = 12 truth table/histogram pairs 7280 steady 1260
+m = 24 truth table/histogram pairs 46800 steady 9560
+m = 48 truth table/histogram pairs 333200 steady 74476
+distinct mask pairs 10548
+l = 2 m = 576 expected extra calls, outward rounded 0 1
+l = 4 m = 864 expected extra calls, outward rounded 0 1
+l = 8 m = 1440 expected extra calls, outward rounded 0 1
+l = 16 m = 2592 expected extra calls, outward rounded 0 1
+l = 32 m = 4896 expected extra calls, outward rounded 0 1
+l = 64 m = 9504 expected extra calls, outward rounded 0 1
+l = 128 m = 18720 expected extra calls, outward rounded 5 12
+l = 256 m = 37152 expected extra calls, outward rounded 32637 65275
+l = 512 m = 74016 expected extra calls, outward rounded 1430301361471 2860602722944

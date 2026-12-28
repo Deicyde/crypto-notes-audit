@@ -1,0 +1,3 @@
+'MALowerBound.flip_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MALowerBound.flipped_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MALowerBound.constant_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]

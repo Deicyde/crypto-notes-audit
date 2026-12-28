@@ -1,0 +1,8 @@
+'MonotoneMatching.TightWalk.no_pair_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.TightWalk.escape_of_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.TightWalk.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.TightWalk.pairStrategy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.TightWalk.Live.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.TightWalk.Live.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.TightWalk.Live.stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotoneMatching.TightWalk.no_labels' depends on axioms: [propext, Classical.choice, Quot.sound]

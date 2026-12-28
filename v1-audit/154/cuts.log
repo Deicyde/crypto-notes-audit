@@ -1,0 +1,7 @@
+K4  odd rows=8  perfect matchings=3  common sum at eps=0 is 0
+K6  odd rows=32  perfect matchings=15  common sum at eps=0 is 16
+K6  eps=0  C=16  all 480 entries preserved in order 15
+K6  eps=1/2  C=195/8  all 480 entries preserved in order 15
+K6  eps=1267650600228229401496703205375/1267650600228229401496703205376  C=166062228629898051596068119904189/5070602400912917605986812821504  all 480 entries preserved in order 15
+K8  odd rows=128  perfect matchings=105  common sum at eps=0 is 128
+K10  odd rows=512  perfect matchings=945  common sum at eps=0 is 768

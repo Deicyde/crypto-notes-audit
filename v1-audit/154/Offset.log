@@ -1,0 +1,6 @@
+'Audit154.same_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit154.nonneg_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit154.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit154.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit154.pinned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit154.no_raw' depends on axioms: [propext, Classical.choice, Quot.sound]

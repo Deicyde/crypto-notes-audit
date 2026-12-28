@@ -1,0 +1,8 @@
+'WordRouting.no_splice' depends on axioms: [propext]
+'WordRouting.capacity' depends on axioms: [propext]
+'WordRouting.outcomes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordRouting.exact_cell' depends on axioms: [propext, Quot.sound]
+'WordRouting.slot_count' depends on axioms: [propext, Quot.sound]
+'WordRouting.inflate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordRouting.collision_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordRouting.halve' depends on axioms: [propext, Classical.choice, Quot.sound]

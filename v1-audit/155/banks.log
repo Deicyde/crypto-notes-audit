@@ -1,0 +1,5 @@
+831 vertices and 1846 edges before expanding guards, acyclic
+65536 inputs, 21856 accepting, unique final path on every input
+64 distinct outside rows use the second stage, selected reads [536, 544]
+1253070 node and slot assignments checked without splicing
+100 slot sums and correction products, 1024 Hamming ball bounds
