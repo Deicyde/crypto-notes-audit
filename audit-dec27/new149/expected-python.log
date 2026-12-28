@@ -1,0 +1,11 @@
+All four-variable Boolean tables by degree: [(0, 2), (1, 30), (2, 1120), (3, 31616), (4, 32768)]
+m=0 size=1 degrees(bit,sign)=(0,0) interpolation errors for w=1..m: []
+m=1 size=4 degrees(bit,sign)=(2,1) interpolation errors for w=1..m: [1]
+m=2 size=16 degrees(bit,sign)=(3,2) interpolation errors for w=1..m: [6, 1]
+m=3 size=64 degrees(bit,sign)=(4,3) interpolation errors for w=1..m: [29, 8, 1]
+m=4 size=256 degrees(bit,sign)=(5,4) interpolation errors for w=1..m: [120, 46, 10, 1]
+m=5 size=1024 degrees(bit,sign)=(6,5) interpolation errors for w=1..m: [562, 232, 67, 12, 1]
+m=6 size=4096 degrees(bit,sign)=(7,6) interpolation errors for w=1..m: [2016, 1093, 378, 92, 14, 1]
+m=7 size=16384 degrees(bit,sign)=(8,7) interpolation errors for w=1..m: [9949, 4944, 1941, 576, 121, 16, 1]
+m=8 size=65536 degrees(bit,sign)=(9,8) interpolation errors for w=1..m: [32640, 21778, 9402, 3214, 834, 154, 18, 1]
+For m=1..4 every shift and input tested, including exact pointwise error counts.
