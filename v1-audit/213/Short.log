@@ -1,0 +1,126 @@
+AdditiveBases.criterion_by_subgroups
+  AdditiveBases.isAdditiveBasis_map
+  AdditiveBases.Admissible.combine
+  AdditiveBases.Admissible.climb
+  AdditiveBases.choose_levels
+  AdditiveBases.isIndependence_nonzeroProduct
+  AdditiveBases.AtRest.coset
+  AdditiveBases.covers_coset
+  AdditiveBases.mul_ne_zero_of_supported
+  AdditiveBases.three_parts
+  AdditiveBases.olson
+  AdditiveBases.covers_all
+  AdditiveBases.mem_subsetSums_of_covered
+  AdditiveBases.outside_le_card_compl
+  AdditiveBases.exists_sub_mem_of_mem_subsetSums
+  AdditiveBases.add_mem_subsetSums
+  AdditiveBases.exists_large_half
+  AdditiveBases.criterion_by_subgroups
+AdditiveBases.union_of_bases
+  AdditiveBases.isAdditiveBasis_map
+  AdditiveBases.Admissible.combine
+  AdditiveBases.Admissible.climb
+  AdditiveBases.choose_levels
+  AdditiveBases.isIndependence_nonzeroProduct
+  AdditiveBases.AtRest.coset
+  AdditiveBases.covers_coset
+  AdditiveBases.mul_ne_zero_of_supported
+  AdditiveBases.three_parts
+  AdditiveBases.olson
+  AdditiveBases.covers_all
+  AdditiveBases.mem_subsetSums_of_covered
+  AdditiveBases.outside_le_card_compl
+  AdditiveBases.exists_sub_mem_of_mem_subsetSums
+  AdditiveBases.add_mem_subsetSums
+  AdditiveBases.exists_large_half
+  AdditiveBases.criterion_by_subgroups
+  AdditiveBases.union_of_generating_sets
+  AdditiveBases.davenport_le_outside
+  AdditiveBases.outside_sum
+  AdditiveBases.outside_le_outside_erase
+  AdditiveBases.closure_eq_top_of_span
+  AdditiveBases.sum_singleton_eq_map
+AdditiveBases.audit_criterion
+  AdditiveBases.isAdditiveBasis_map
+  AdditiveBases.Admissible.combine
+  AdditiveBases.Admissible.climb
+  AdditiveBases.choose_levels
+  AdditiveBases.isIndependence_nonzeroProduct
+  AdditiveBases.AtRest.coset
+  AdditiveBases.covers_coset
+  AdditiveBases.mul_ne_zero_of_supported
+  AdditiveBases.three_parts
+  AdditiveBases.olson
+  AdditiveBases.covers_all
+  AdditiveBases.mem_subsetSums_of_covered
+  AdditiveBases.outside_le_card_compl
+  AdditiveBases.exists_sub_mem_of_mem_subsetSums
+  AdditiveBases.add_mem_subsetSums
+  AdditiveBases.audit_period_span
+  AdditiveBases.audit_miss
+  AdditiveBases.audit_short
+  AdditiveBases.audit_block
+  AdditiveBases.audit_affine
+  AdditiveBases.audit_reflect
+  AdditiveBases.AuditFloor
+  AdditiveBases.audit_pair
+  AdditiveBases.audit_subgroups
+  AdditiveBases.audit_floor_le
+AdditiveBases.audit_bases
+  AdditiveBases.isAdditiveBasis_map
+  AdditiveBases.Admissible.combine
+  AdditiveBases.Admissible.climb
+  AdditiveBases.choose_levels
+  AdditiveBases.isIndependence_nonzeroProduct
+  AdditiveBases.AtRest.coset
+  AdditiveBases.covers_coset
+  AdditiveBases.mul_ne_zero_of_supported
+  AdditiveBases.three_parts
+  AdditiveBases.olson
+  AdditiveBases.covers_all
+  AdditiveBases.mem_subsetSums_of_covered
+  AdditiveBases.outside_le_card_compl
+  AdditiveBases.exists_sub_mem_of_mem_subsetSums
+  AdditiveBases.add_mem_subsetSums
+  AdditiveBases.audit_period_span
+  AdditiveBases.audit_miss
+  AdditiveBases.audit_short
+  AdditiveBases.audit_block
+  AdditiveBases.audit_affine
+  AdditiveBases.audit_reflect
+  AdditiveBases.AuditFloor
+  AdditiveBases.audit_pair
+  AdditiveBases.audit_subgroups
+  AdditiveBases.audit_floor_le
+  AdditiveBases.audit_outside
+  AdditiveBases.audit_delete
+  AdditiveBases.audit_sets
+  AdditiveBases.davenport_le_outside
+  AdditiveBases.outside_sum
+  AdditiveBases.outside_le_outside_erase
+  AdditiveBases.closure_eq_top_of_span
+  AdditiveBases.sum_singleton_eq_map
+'AdditiveBases.choose_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.AtRest.coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.mul_ne_zero_of_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.three_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.olson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.covers_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.criterion_by_subgroups' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.union_of_generating_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.union_of_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.additive_basis_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.audit_period_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.audit_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.audit_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.audit_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.audit_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.audit_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.audit_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.audit_subgroups' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.audit_floor_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.audit_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.audit_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.audit_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.audit_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveBases.audit_bases' depends on axioms: [propext, Classical.choice, Quot.sound]

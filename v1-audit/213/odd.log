@@ -1,0 +1,4 @@
+C3 x C3 normalized 3+2 pairs by transfer size {'one': 144, 'two': 4}
+C9 x C3 16 positions, 9 proper subgroups, minimum slack by d [(2, 1), (4, -1), (8, 2), (10, -1)] missing [(0, 2), (3, 2), (6, 2)]
+C9 x C3 17 positions, 9 proper subgroups, minimum slack by d [(2, 1), (4, 0), (8, 3), (10, 0)] missing []
+C9 x C3 19 positions, 9 proper subgroups, minimum slack by d [(2, 1), (4, 2), (8, 5), (10, 2)] missing []

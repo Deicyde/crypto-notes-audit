@@ -1,0 +1,13 @@
+(2,) blocked sides 0 blocked pairs 0 no full side 0 only zero remainders 0
+(2, 2) blocked sides 0 blocked pairs 0 no full side 0 only zero remainders 0
+(2, 2, 2) blocked sides 0 blocked pairs 0 no full side 0 only zero remainders 0
+(4,) blocked sides 1 blocked pairs 1 no full side 1 only zero remainders 0
+(4, 2) blocked sides 7 blocked pairs 28 no full side 22 only zero remainders 4
+(4, 4) blocked sides 192 blocked pairs 18528 no full side 2460 only zero remainders 5124
+(8,) blocked sides 6 blocked pairs 21 no full side 0 only zero remainders 0
+(8, 2) blocked sides 320 blocked pairs 51360 no full side 0 only zero remainders 0
+k 1 group order 4 proper subgroups 2 split subgroups 2 ordered index splits 3
+k 2 group order 8 proper subgroups 7 split subgroups 4 ordered index splits 9
+k 3 group order 16 proper subgroups 26 split subgroups 8 ordered index splits 27
+k 4 group order 32 proper subgroups 117 split subgroups 16 ordered index splits 81
+k 5 group order 64 proper subgroups 680 split subgroups 32 ordered index splits 243
