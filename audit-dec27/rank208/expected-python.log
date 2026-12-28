@@ -1,0 +1,6 @@
+32 exact Hermitian projections, entry degrees Counter({3: 12, 0: 4}) ranks Counter({0: 13, 2: 10, 4: 9})
+All 1,024 scalar completions have gcd one across high coefficients.
+Flipping one pin: 16 odd masks with 32 completions each, 6 even masks with 1 each.
+Best mean absolute error 1/32, best maximum error 1/22
+Real level masses 7/16 5/16 7/16 11/16 0 0
+Theorem 5.1 at 1/99: 4519/1411344 < 7/16

@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [matrix and scalar comparison in Note 208](audit-dec27/rank208/README.md#replay-and-limits) includes 74 Lean reports, exact computations over two fields, and all 1,024 scalar fillings with the 22 prescribed values. The all-field classification also uses written arguments.
+
 The [acyclicity comparison for Note 155](audit-dec27/model155/README.md#replay-and-proof-boundary) checks 18 Lean reports and an explicit four-word program on all 65,536 inputs. The general network construction and asymptotic estimates are written arguments.
 
 The [even-length comparison for Note 146](audit-dec27/main146/README.md#replay) verifies ten Lean reports, including both equivalences for the source statements. A one-gate example checks all 64 input pairs.
