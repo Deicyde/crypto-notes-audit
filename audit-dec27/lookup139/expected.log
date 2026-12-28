@@ -1,0 +1,21 @@
+'Slots139.stays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slots139.mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slots139.buckets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slots139.untouched' does not depend on any axioms
+'Slots139.read_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slots139.read_other' does not depend on any axioms
+'Slots139.split_bits' does not depend on any axioms
+'Absolute139.triangle' depends on axioms: [propext, Quot.sound]
+'Absolute139.sign_irrelevant' depends on axioms: [propext, Quot.sound]
+'Absolute139.frozen_bound' depends on axioms: [propext, Quot.sound]
+'Absolute139.interchange' depends on axioms: [propext, Quot.sound]
+'Absolute139.perm_sum' depends on axioms: [propext, Quot.sound]
+'Absolute139.reshuffle' depends on axioms: [propext, Quot.sound]
+'Budget139.leftovers' depends on axioms: [propext, Quot.sound]
+'Budget139.pack' depends on axioms: [propext, Quot.sound]
+'Budget139.compare_pow' depends on axioms: [propext, Quot.sound]
+'Budget139.common_payload' depends on axioms: [propext, Quot.sound]
+'Budget139.array_pow' depends on axioms: [propext]
+'Budget139.gate_budget' depends on axioms: [propext, Quot.sound]
+'Budget139.slices' does not depend on any axioms
+'Budget139.widths' depends on axioms: [propext]

@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [quantum gate comparison for note 139](audit-dec27/channel139/README.md#replay-and-limits) has 14 Lean reports. The locality, dilation and circuit simulation arguments are written proofs.
+
+The [lookup language check in note 139](audit-dec27/lookup139/README.md#reproduction-and-limits) gives 21 Lean reports and tests address shuffles, data bits and header lengths. The application of the predictor theorem and the asymptotic bounds are written proofs.
+
 The [purification check for note 220](audit-dec27/entropy220/README.md#verification-and-scope) has 27 Lean reports and a sparse coefficient check of the reduced inequality. The connection to quantum states is a written argument.
 
 The [essential-cover check for note 218](audit-dec27/covers218/README.md#verification-boundary) has 16 Lean reports and tests every candidate extremal support through dimension five. The equality classification is a written proof.

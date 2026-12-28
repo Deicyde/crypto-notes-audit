@@ -1,0 +1,4 @@
+Lengths 0..65536, 196323 legal layouts. Array lengths coincide at every length.
+All 32767 raw inputs through length 14 matched the occupancy calculation.
+168 small tables with a full block. Checked 22020096 table, shuffle and data combinations by comparing all Z coefficients.
+336 seeded shuffles through 1024 addresses checked high bits, inverse, packing and parity.

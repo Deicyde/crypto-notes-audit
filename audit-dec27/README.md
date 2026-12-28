@@ -28,6 +28,8 @@ The reverse implication holds if linked lengths eventually pass every fixed boun
 
 | Statement | Test and outcome | Evidence |
 |---|---|---|
+| Note 139, Theorems 1.1 and 7.4 | Always answering no nearly solves the language on raw uniform strings. Conditioned on a valid header, even superlinear circuits of the stated size make a constant fraction of errors. The argument handles repeated addresses. | [The exact parser, shuffling proof and balanced variant](lookup139/README.md) |
+| Note 139, Theorems 1.1–1.3 and 7.4 | Four qubits per channel gate suffice for the wired model at the same gate count and are necessary in general. The extra input length condition in the signed-sum step costs only a constant factor. | [Sharp simulation factors and Lemma 20.2](channel139/README.md) |
 | Note 141, Theorem 1.2 and Corollary 11.2 | Repeating unknowns preserves the decision. Even for a singleton domain, no solution vector of the repeated system modulo two can respect a swap of two names at level two or higher. | [Solvability and invariant solutions](copies141/README.md) |
 | Note 142, Theorem 1.1 and Corollary 7.3 | An auxiliary search accepts a 93-face sphere immediately, although the target has 63 faces. The proof only needs the forward implication. At every sufficiently large admissible size, two spheres with identical face counts can have radically different minimum peak sizes. | [The search, matched counts and a bound for every large size](peaks142/README.md) |
 | Note 143, Theorems 1.1 and 5.2, finding 35 | The full cut partitions the input sums. Even testing only pairs with uniquely represented sums suffices for the 5.23n bound, with the same entropy, error and starting length. | [Partition and multiplicity checks](orbits143/README.md) |
