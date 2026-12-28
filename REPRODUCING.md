@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [guarded arithmetic proof for Note 173](audit-dec27/active173/README.md#replay) recompiles the two earlier comparisons and verifies 51 further reports, including the modified induction proof and the two search relations. Use a full audit checkout.
+
 The [arithmetic comparison for Note 173](audit-dec27/arith173/README.md#replay) compiles 42 upstream modules, repeats the previous 101 reports and checks 114 new results. A separate integer check enumerates the 56,760 first-lift indices and tests the exact recurrence at 32 inputs.
 
 The [printer and four separation proofs for Note 173](audit-dec27/print173/README.md#replay) recompile the 38 upstream modules for the propositional theorems, match the previous 101 reports and check 69 additional results. Run from a full audit checkout with the pinned Shared modules built.

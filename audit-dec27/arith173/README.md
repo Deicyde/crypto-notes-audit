@@ -51,6 +51,8 @@ $$
 
 The same holds with the trimmed count in place of $C_t$. Each old address supplies a distinct split clause. This gives the large lower bound on actual triples even without the exact recurrence. The ratio grows without bound as $a$ grows at any fixed positive depth. This is consistent with [polynomial size at fixed depth][uniform].
 
+[A second construction](../active173/README.md) removes the chains for unused numbers in every lift and rechecks the induction argument in arbitrary models. It gives two witnesses with different answers on one assignment and identical query budgets.
+
 ## Boundary and scope
 
 * [The printed convention][definition] gives a positive literal an even code. [Lean][codes] gives it an odd code. [Witness.lean](Witness.lean) checks the conversion and the resulting falsity test on the naturals.
