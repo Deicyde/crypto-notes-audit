@@ -1,0 +1,15 @@
+n 3 paired 256 all faces pass 256 essential candidates 218
+  bases 58 orbits 10 rejected 4 largest rejection certificate 5/8
+  optimal success 0x1:11/16 0x6:2/3 0x7:11/16 0x17:3/4 0x1b:2/3 0x69:3/4
+  total passing 160 essential passing 122
+n 4 paired 25600 all faces pass 7568 essential candidates 7010
+  bases 3008 orbits 35 rejected 32 largest rejection certificate 25/38
+  optimal success 0x117:2/3 0x17f:11/16 0x69f:2/3
+  total passing 702 essential passing 144
+n 5 paired 492804 all faces pass 2084 essential candidates 32
+  total passing 2084 essential passing 32
+n 6 paired 4343056 all faces pass 4956 essential candidates 0
+  total passing 4956 essential passing 0
+five bits: 15 error pairs, twice each, both endpoints miss only 3-weight
+uniform laws: constructions for 1 through 1000 equiprobable draws verified
+16 equiprobable quadratics: maximum misses 5 at 23 inputs

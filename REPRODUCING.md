@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [five-bit minimum check for Note 209](audit-dec27/minimum209/README.md#replay-and-limits) verifies 14 Lean reports including the six forced masses. An exact integer checker verifies 45 small truth-table classes and joins all passing faces through six variables.
+
+The [positive-volume check for Note 206](audit-dec27/region206/README.md#replay-and-limits) verifies 12 Lean reports with the original decoder definitions, a finite grid lemma and a transfer to the length bound.
+
 The [coordinate comparison for Note 220](audit-dec27/quantum220/README.md#scope-and-replay) checks 16 Lean reports against the pinned state, marginal, entropy and cone definitions.
 
 The [linear correction check for Note 205](audit-dec27/revisit205/README.md#reproduction-and-scope) replays 22 Lean reports, two transfers from the source rank estimates, a five-symbol example and 101,931 tests with binary generator matrices.
