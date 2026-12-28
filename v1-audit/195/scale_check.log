@@ -1,0 +1,17 @@
+coefficient slots=1, compatibility rank=8, affine nullity=570
+coefficient slots=6, compatibility rank=216, affine nullity=3252
+six identical copies: 3420 difference: 168
+Frobenius losses: [8, 68, 32, 8, 68, 32]
+equal cutoffs: [0, 62, 63]
+largest positive difference: 2766 at 31
+most negative difference: 0 at 0
+cutoff, first three twists, six identical copies, transported matrix, difference
+0 289 289 289 1734 1734 0
+1 570 510 546 3420 3252 168
+2 835 791 769 5010 4790 220
+3 1083 1004 960 6498 6094 404
+7 1916 1904 1888 11496 11416 80
+15 3768 3360 3576 22608 21408 1200
+31 7128 6592 6281 42768 40002 2766
+62 12378 12378 12378 74268 74268 0
+63 12489 12489 12489 74934 74934 0

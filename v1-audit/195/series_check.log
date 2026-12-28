@@ -1,0 +1,8 @@
+q=64, k=1, row: 6 monomials, 38 nonzero terms, maximum degree 0
+q=64, k=1, column: 6 monomials, 113 nonzero terms, maximum degree 7
+q=64, k=2, row: 10 monomials, 459 nonzero terms, maximum degree 7
+q=64, k=2, column: 10 monomials, 602 nonzero terms, maximum degree 7
+q=81, k=1, row: 6 monomials, 55 nonzero terms, maximum degree 0
+q=81, k=1, column: 6 monomials, 161 nonzero terms, maximum degree 8
+q=81, k=2, row: 10 monomials, 726 nonzero terms, maximum degree 8
+q=81, k=2, column: 10 monomials, 937 nonzero terms, maximum degree 8

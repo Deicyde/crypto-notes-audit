@@ -1,0 +1,190 @@
+Lueck.main_theorem
+  Lueck.Setting.ofPrime
+  Lueck.Setting.bijective_lift_γ
+  Lueck.Setting.nonempty_mulEquiv_freeGroup
+  Lueck.Setting.alternating_degrees
+  Lueck.Setting.toMatrix_injective
+  Lueck.Setting.N_two
+  Lueck.Setting.N_le_H
+  Lueck.Setting.hasPowerIndex_N
+  Lueck.Setting.congruenceSubgroups
+  Lueck.Setting.congruenceChain
+  Lueck.Setting.isPChain_congruenceChain
+  Lueck.Setting.one_le_congruenceChain
+  Lueck.Setting.large_limit
+  Lueck.Setting.exists_blocks
+  Lueck.Setting.exists_representation
+  Lueck.Setting.exists_solution
+  Lueck.Setting.one_le_ν
+  Lueck.Step.exists_extension
+  Lueck.Step.exists_root_mem
+  Lueck.Step.follows_rows
+  Lueck.Step.follows_columns
+  Lueck.Step.follows_telescoped
+  Lueck.Step.telescoped_add
+  Lueck.Step.entriesLE_telescoped
+  Lueck.Step.W_eq_row
+  Lueck.Step.W_eq_column
+  Lueck.Step.telescope
+  Lueck.Plane.root_origin
+  Lueck.Plane.root_shift_mem
+  Lueck.Plane.lineRoot_mem
+  Lueck.Plane.root_swap
+  Lueck.Setting.mem_kernel_M
+  Lueck.Setting.bijective_point
+  Lueck.Setting.finrank_solutions
+  Lueck.Setting.ν_eq
+  Lueck.exists_fixed_ne_zero
+  Lueck.finrank_le_card_mul_finrank_invariants
+  Lueck.nullity_mono
+  Lueck.nullity_le_relIndex_mul
+  Lueck.normalizedNullity_le
+  Lueck.ResidualChain.IsPChain.antitone
+  Lueck.ResidualChain.IsPChain.exists_hasLimit
+  Lueck.coordinates_mem_kernel
+  Lueck.nullity_inCoordinates
+  Lueck.nullity_transport
+  Lueck.Setting.isCounterexample
+  Lueck.IsCounterexample.of_nullity_eq
+  Lueck.Setting.exists_counterexample
+  Lueck.Setting.K_antitone
+  Lueck.Setting.hasPowerIndex_K
+  Lueck.Setting.tendsto_index_K
+  Lueck.Setting.d_lt_card_trace_zero
+  Lueck.Setting.eq_zero_of_vanishes_on_block
+  Lueck.Setting.finrank_solutions_le
+  Lueck.Setting.ν_le
+  Lueck.Setting.unwoundChain
+  Lueck.Setting.isPChain_unwoundChain
+  Lueck.Setting.unwoundChain_le
+  Lueck.Setting.le_unwoundChain
+  Lueck.Setting.tendsto_bound
+  Lueck.Setting.zero_limit
+  Lueck.Setting.small_limit
+Lueck.conjecture_fails
+  Lueck.Setting.ofPrime
+  Lueck.Setting.bijective_lift_γ
+  Lueck.Setting.nonempty_mulEquiv_freeGroup
+  Lueck.Setting.alternating_degrees
+  Lueck.Setting.toMatrix_injective
+  Lueck.Setting.N_two
+  Lueck.Setting.N_le_H
+  Lueck.Setting.hasPowerIndex_N
+  Lueck.Setting.congruenceSubgroups
+  Lueck.Setting.congruenceChain
+  Lueck.Setting.isPChain_congruenceChain
+  Lueck.Setting.one_le_congruenceChain
+  Lueck.Setting.large_limit
+  Lueck.Setting.exists_blocks
+  Lueck.Setting.exists_representation
+  Lueck.Setting.exists_solution
+  Lueck.Setting.one_le_ν
+  Lueck.Step.exists_extension
+  Lueck.Step.exists_root_mem
+  Lueck.Step.follows_rows
+  Lueck.Step.follows_columns
+  Lueck.Step.follows_telescoped
+  Lueck.Step.telescoped_add
+  Lueck.Step.entriesLE_telescoped
+  Lueck.Step.W_eq_row
+  Lueck.Step.W_eq_column
+  Lueck.Step.telescope
+  Lueck.Plane.root_origin
+  Lueck.Plane.root_shift_mem
+  Lueck.Plane.lineRoot_mem
+  Lueck.Plane.root_swap
+  Lueck.Setting.mem_kernel_M
+  Lueck.Setting.bijective_point
+  Lueck.Setting.finrank_solutions
+  Lueck.Setting.ν_eq
+  Lueck.exists_fixed_ne_zero
+  Lueck.finrank_le_card_mul_finrank_invariants
+  Lueck.nullity_mono
+  Lueck.nullity_le_relIndex_mul
+  Lueck.normalizedNullity_le
+  Lueck.ResidualChain.IsPChain.antitone
+  Lueck.ResidualChain.IsPChain.exists_hasLimit
+  Lueck.coordinates_mem_kernel
+  Lueck.nullity_inCoordinates
+  Lueck.nullity_transport
+  Lueck.Setting.isCounterexample
+  Lueck.IsCounterexample.of_nullity_eq
+  Lueck.Setting.exists_counterexample
+  Lueck.Setting.K_antitone
+  Lueck.Setting.hasPowerIndex_K
+  Lueck.Setting.tendsto_index_K
+  Lueck.Setting.d_lt_card_trace_zero
+  Lueck.Setting.eq_zero_of_vanishes_on_block
+  Lueck.Setting.finrank_solutions_le
+  Lueck.Setting.ν_le
+  Lueck.Setting.unwoundChain
+  Lueck.Setting.isPChain_unwoundChain
+  Lueck.Setting.unwoundChain_le
+  Lueck.Setting.le_unwoundChain
+  Lueck.Setting.tendsto_bound
+  Lueck.Setting.zero_limit
+  Lueck.Setting.small_limit
+'Lueck.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.conjecture_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.ofPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.bijective_lift_γ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.nonempty_mulEquiv_freeGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.alternating_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.toMatrix_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.N_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.N_le_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.hasPowerIndex_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.congruenceSubgroups' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.congruenceChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.isPChain_congruenceChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.one_le_congruenceChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.large_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.exists_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.exists_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.exists_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.one_le_ν' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Step.exists_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Step.exists_root_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Step.follows_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Step.follows_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Step.follows_telescoped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Step.telescoped_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Step.entriesLE_telescoped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Step.W_eq_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Step.W_eq_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Step.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Plane.root_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Plane.root_shift_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Plane.lineRoot_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Plane.root_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.mem_kernel_M' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.bijective_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.finrank_solutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.ν_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.exists_fixed_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.finrank_le_card_mul_finrank_invariants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.nullity_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.nullity_le_relIndex_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.normalizedNullity_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.ResidualChain.IsPChain.antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.ResidualChain.IsPChain.exists_hasLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.coordinates_mem_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.nullity_inCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.nullity_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.isCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.IsCounterexample.of_nullity_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.exists_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.K_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.hasPowerIndex_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.tendsto_index_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.d_lt_card_trace_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.eq_zero_of_vanishes_on_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.finrank_solutions_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.ν_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.unwoundChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.isPChain_unwoundChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.unwoundChain_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.le_unwoundChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.tendsto_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.zero_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lueck.Setting.small_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
