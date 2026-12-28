@@ -1,0 +1,8 @@
+q=2 controlled, correlation 804259071/70368878395456
+independent weighted mean 646832653285783041/20769266662415161646106061563756544
+shared with adjoint, weighted mean 0
+nearest rounding, correlation before and after 47321/1119638521 0
+64 by 4 isometry, squared norm after outward rounding 9/8
+four-copy value with 14 and 15 repeated gates 0.73453345 1.17658056
+square gate widths checked 1 through 64
+64 by 4 outward failure checked at all h=0,...,6

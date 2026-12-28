@@ -1,0 +1,136 @@
+Superlinear.Quantum.exists_signedSum
+  Superlinear.Quantum.isLocalProduct_circuit
+  Superlinear.Quantum.exists_writing
+  Superlinear.Quantum.IsLocalProduct.exists_used
+  Superlinear.Quantum.onWires_injective
+  Superlinear.Quantum.opNorm_onWires_le
+  Superlinear.Quantum.exists_large_diagonal
+  Superlinear.Quantum.sum_smul_pow
+  Superlinear.Quantum.IsLocalProduct.prod_ofFn
+  Superlinear.Quantum.IsLocalProduct.comp_proj
+  Superlinear.Quantum.IsLocalProduct.mem_convexHull
+  Superlinear.Quantum.IsLocal.mem_convexHull
+  Superlinear.Quantum.mem_convexHull_dyadic
+  Superlinear.Quantum.opNorm_le_one_of_near
+  Superlinear.Quantum.IsLocalProduct.exists_signedSum
+  Superlinear.Quantum.HasPaths.isSignedSum
+  Superlinear.Quantum.HasPaths.mul
+  Superlinear.Quantum.hasPaths_onWires
+  Superlinear.Quantum.IsDyadic.exists_phases
+  Superlinear.Quantum.quarter_le_shrinking
+  Superlinear.Quantum.simulation_size
+  Superlinear.Quantum.exists_observable
+  Superlinear.Quantum.exists_small_observable
+  Superlinear.Quantum.exists_signedSum
+Superlinear.Quantum.exists_signedSum_mean
+  Superlinear.Quantum.isLocalProduct_circuit
+  Superlinear.Quantum.exists_writing
+  Superlinear.Quantum.IsLocalProduct.exists_used
+  Superlinear.Quantum.onWires_injective
+  Superlinear.Quantum.opNorm_onWires_le
+  Superlinear.Quantum.exists_large_diagonal
+  Superlinear.Quantum.sum_smul_pow
+  Superlinear.Quantum.IsLocalProduct.prod_ofFn
+  Superlinear.Quantum.IsLocalProduct.comp_proj
+  Superlinear.Quantum.IsLocalProduct.mem_convexHull
+  Superlinear.Quantum.IsLocal.mem_convexHull
+  Superlinear.Quantum.mem_convexHull_dyadic
+  Superlinear.Quantum.opNorm_le_one_of_near
+  Superlinear.Quantum.IsLocalProduct.exists_signedSum
+  Superlinear.Quantum.HasPaths.isSignedSum
+  Superlinear.Quantum.HasPaths.mul
+  Superlinear.Quantum.hasPaths_onWires
+  Superlinear.Quantum.IsDyadic.exists_phases
+  Superlinear.Quantum.quarter_le_shrinking
+  Superlinear.Quantum.simulation_size
+  Superlinear.Quantum.exists_observable
+  Superlinear.Quantum.exists_small_observable
+  Superlinear.Quantum.exists_signedSum
+Superlinear.Quantum.audit_signed
+  Superlinear.Quantum.isLocalProduct_circuit
+  Superlinear.Quantum.exists_writing
+  Superlinear.Quantum.IsLocalProduct.exists_used
+  Superlinear.Quantum.onWires_injective
+  Superlinear.Quantum.opNorm_onWires_le
+  Superlinear.Quantum.exists_large_diagonal
+  Superlinear.Quantum.sum_smul_pow
+  Superlinear.Quantum.IsLocalProduct.prod_ofFn
+  Superlinear.Quantum.IsLocalProduct.comp_proj
+  Superlinear.Quantum.IsLocalProduct.mem_convexHull
+  Superlinear.Quantum.IsLocal.mem_convexHull
+  Superlinear.Quantum.mem_convexHull_dyadic
+  Superlinear.Quantum.opNorm_le_one_of_near
+  Superlinear.Quantum.IsLocalProduct.exists_signedSum
+  Superlinear.Quantum.HasPaths.isSignedSum
+  Superlinear.Quantum.HasPaths.mul
+  Superlinear.Quantum.hasPaths_onWires
+  Superlinear.Quantum.IsDyadic.exists_phases
+  Superlinear.Quantum.quarter_le_shrinking
+  Superlinear.Quantum.simulation_size
+  Superlinear.Quantum.audit_lift
+  Superlinear.Quantum.audit_cone
+  Superlinear.Quantum.audit_slice
+  Superlinear.Quantum.audit_agree
+  Superlinear.Quantum.audit_observable
+  Superlinear.Quantum.audit_small
+  Superlinear.Quantum.audit_signed
+Superlinear.Quantum.audit_mean
+  Superlinear.Quantum.isLocalProduct_circuit
+  Superlinear.Quantum.exists_writing
+  Superlinear.Quantum.IsLocalProduct.exists_used
+  Superlinear.Quantum.onWires_injective
+  Superlinear.Quantum.opNorm_onWires_le
+  Superlinear.Quantum.exists_large_diagonal
+  Superlinear.Quantum.sum_smul_pow
+  Superlinear.Quantum.IsLocalProduct.prod_ofFn
+  Superlinear.Quantum.IsLocalProduct.comp_proj
+  Superlinear.Quantum.IsLocalProduct.mem_convexHull
+  Superlinear.Quantum.IsLocal.mem_convexHull
+  Superlinear.Quantum.mem_convexHull_dyadic
+  Superlinear.Quantum.opNorm_le_one_of_near
+  Superlinear.Quantum.IsLocalProduct.exists_signedSum
+  Superlinear.Quantum.HasPaths.isSignedSum
+  Superlinear.Quantum.HasPaths.mul
+  Superlinear.Quantum.hasPaths_onWires
+  Superlinear.Quantum.IsDyadic.exists_phases
+  Superlinear.Quantum.quarter_le_shrinking
+  Superlinear.Quantum.simulation_size
+  Superlinear.Quantum.audit_lift
+  Superlinear.Quantum.audit_cone
+  Superlinear.Quantum.audit_slice
+  Superlinear.Quantum.audit_agree
+  Superlinear.Quantum.audit_observable
+  Superlinear.Quantum.audit_small
+  Superlinear.Quantum.audit_signed
+'Superlinear.Quantum.exists_signedSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.exists_signedSum_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.audit_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.audit_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.exists_observable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.exists_small_observable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.audit_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.audit_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.audit_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.audit_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.audit_observable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.audit_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.isLocalProduct_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.exists_writing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.IsLocalProduct.exists_used' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.onWires_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.opNorm_onWires_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.exists_large_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.sum_smul_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.IsLocalProduct.prod_ofFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.IsLocalProduct.comp_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.IsLocalProduct.mem_convexHull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.IsLocal.mem_convexHull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.mem_convexHull_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.opNorm_le_one_of_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.IsLocalProduct.exists_signedSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.HasPaths.isSignedSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.HasPaths.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.hasPaths_onWires' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.IsDyadic.exists_phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.quarter_le_shrinking' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Superlinear.Quantum.simulation_size' depends on axioms: [propext, Classical.choice, Quot.sound]

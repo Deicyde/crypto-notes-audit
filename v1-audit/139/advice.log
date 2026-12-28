@@ -1,0 +1,9 @@
+advice bits 1 blockings 1 ranks [1] minimum diagonal 1/2
+advice bits 2 blockings 2 ranks [1, 2] minimum diagonal 1/4
+advice bits 3 blockings 4 ranks [1, 2, 4] minimum diagonal 1/8
+advice bits 4 blockings 8 ranks [1, 2, 4, 8] minimum diagonal 1/16
+advice bits 5 blockings 16 ranks [1, 2, 4, 8, 16] minimum diagonal 1/32
+t,w 1 1 permutation/mask pairs 8 correlation 1/4
+t,w 2 1 permutation/mask pairs 64 correlation 1/16
+t,w 1 2 permutation/mask pairs 6144 correlation 1/256
+Ordered cross terms +i and -i. Signed half-difference squared gives I/2.

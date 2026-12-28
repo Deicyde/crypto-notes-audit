@@ -1,0 +1,11 @@
+w=2: identical labels, signed correlation is +/- 1/256 by half, averaging to zero
+w=2: 12 observed label orders, 24 permutations, 1572864 full inputs with hidden permutations
+w=4: both orientations at all 120 tie locations per list, 5919 binary gates, budget 8192
+w=4: joint signed correlations 287/512 257/512 257/512 -223/512
+w=2 k=1 optimum=5/8 maximizing sign tables up to negation=1
+w=2 k=2 optimum=1/2 maximizing sign tables up to negation=4
+w=4 k=1 optimum=17/32 maximizing sign tables up to negation=1
+w=4 k=2 optimum=1/2 maximizing sign tables up to negation=4
+w=4 k=4 optimum=1/4 maximizing sign tables up to negation=448
+w=8 k=4 optimum=1/4 maximizing sign tables up to negation=448
+Even-pair certificate checked through w=128.

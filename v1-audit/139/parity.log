@@ -1,0 +1,6 @@
+data 2 aux 0 gates 0 states 1 output pairs 16 correlation -1/2 0
+data 3 aux 0 gates 1 states 34 output pairs 388 correlation -1/2 1/2
+data 3 aux 1 gates 1 states 65 output pairs 868 correlation -1/2 1/2
+data 4 aux 0 gates 2 states 3281 output pairs 13228 correlation -1/2 1/2
+data 4 aux 1 gates 2 states 8566 output pairs 35644 correlation -1/2 1/2
+data 4 aux 2 gates 2 states 18247 output pairs 77656 correlation -1/2 1/2
