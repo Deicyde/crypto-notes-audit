@@ -1,0 +1,3 @@
+(False, False, True, True) 37 1110100110110000111100100111100010000 True False
+(True, False, False, True) 37 1111001001101100001111000111100010000 True True
+distinct words 16 true 12 true restricted 8
