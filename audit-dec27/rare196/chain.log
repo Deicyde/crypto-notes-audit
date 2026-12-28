@@ -1,0 +1,6 @@
+S3 d=10^-60, all prefixes 2..50 and all 6 targets pass both bounds
+  0 < final odd mass <= 25/10^60, relative error exceeds eps^k on 49 prefixes
+S4 d=10^-60, all prefixes 2..50 and all 24 targets pass both bounds
+  0 < final odd mass <= 25/10^60, relative error exceeds eps^k on 49 prefixes
+S5 d=10^-60, all prefixes 2..50 and all 120 targets pass both bounds
+  0 < final odd mass <= 25/10^60, relative error exceeds eps^k on 49 prefixes

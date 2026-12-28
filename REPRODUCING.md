@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [conditional parity proof for Note 196](audit-dec27/rare196/README.md#reproduction-and-limits) checks 26 Lean reports and 7,350 target probabilities. It uses the original probability definitions and takes the signatures of two upstream mixing results as premises for the length calculation.
+
 The [degree-nine recheck for Note 203](audit-dec27/graph203/README.md#verification-boundary) gives seven Lean reports on the algebraic steps and finite checks on both code families. The field tower argument, graph identifications and counting are written proofs.
 
 The [Note 204 rejection check](audit-dec27/optimal204/README.md#reproduction-and-limits) gives 20 Lean reports on the numerical bounds for the specified independent test and a correlated test. The connection to Theorem 7.1, the averaging argument and the limiting quantifiers are written proofs.
