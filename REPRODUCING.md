@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [advice comparison for note 148](audit-dec27/witness148/README.md#replay-and-limits) gives 44 Lean reports including the actual predicate for shallow machines, the test on a free table, a finite probability comparison and a count of admissible target vectors. Exact finite tests cover the tables at widths two and three.
+
 The [exact depth test for note 171](audit-dec27/bare171/README.md#replay-and-scope) compiles the original Shoenfield system, rechecks the two modified systems and adds 33 reports for the lower and upper bounds and the finite sample comparison.
 
 The [three-function check for note 147](audit-dec27/triple147/README.md#replay-and-scope) regenerates elementary proof terms from two certificates and verifies the unate theorem in Lean. It needs only the pinned Lean release and Python.

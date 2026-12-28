@@ -1,0 +1,54 @@
+'Weights148.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weights148.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weights148.zeroAbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weights148.oneAbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weights148.parts' depends on axioms: [propext, Quot.sound]
+'Weights148.extendRaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weights148.extendScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weights148.yes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weights148.attainableNo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness148.unary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness148.lengths_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness148.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness148.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness148.exactly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness148.advice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Covers148.late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Covers148.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Covers148.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Covers148.defeats_all_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Covers148.same_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Covers148.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forrelation.HasOracleCircuit.inSizeDepth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compare148.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compare148.membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compare148.free_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hybrid148.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hybrid148.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hybrid148.quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hybrid148.local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hybrid148.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hybrid148.run_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hybrid148.hybrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lists148.mismatches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lists148.ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lists148.sphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lists148.volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lists148.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lists148.probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lists148.equal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lists148.count_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lists148.prob_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lists148.close_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lists148.count_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lists148.prob_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+k=2 total=256 YES=8 NO=48 outside=200 selected=4 first-bit probability=1/3
+k=3 total=65536 YES=2816 NO=16128 outside=46592 selected=4 first-bit probability=2/5
+parity fixed-advice coordinate gaps=0,0,0,0
+parity order=2,3 success=1 -> 1/2 -> 1/2 absolute gap budget=1
+parity order=3,2 success=1 -> 1/2 -> 1/2 absolute gap budget=1
+parity frozen costs +/0/-=16/0/8 synthetic=1/2 list bound=1/2
+mixed order=2,3 success=7/15 -> 5/12 -> 3/8 absolute gap budget=17/40
+mixed order=3,2 success=7/15 -> 2/5 -> 3/8 absolute gap budget=49/120
+mixed frozen costs +/0/-=10/4/10 synthetic=3/8 list bound=1/2
+PASS exact rational checks on 16 table pairs and 48 frozen slices
