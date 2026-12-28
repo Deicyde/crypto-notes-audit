@@ -1,0 +1,6 @@
+n m k L 7400000 2 37 6
+batches 231250 462500 925000 1850000 3700000 7400000
+powers 4885 6510 8809 12060 16658 23160 total degree 144164
+maximum scale 603 near mass ratio below 2^ -111391
+signed sums 1850001 good sums 1849395 minimizers [-303] [304]
+candidates 6937500 nonzero 1387500 maximum sum on k bits 74/605

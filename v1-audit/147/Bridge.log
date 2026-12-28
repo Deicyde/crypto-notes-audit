@@ -1,0 +1,109 @@
+ParityThreshold.parity_lower_bound
+  ParityThreshold.size_lower_bound
+  ParityThreshold.Layers.product_of_widths
+  ParityThreshold.Layers.exists_constantBelow
+  ParityThreshold.Layers.ConstantBelow.succ
+  ParityThreshold.exists_common_subcube_within
+  ParityThreshold.exists_candidates
+  ParityThreshold.MostProfitable.exists_struck
+  ParityThreshold.MostProfitable.exists_input
+  ParityThreshold.MostProfitable.few_heavy_if_off
+  ParityThreshold.MostProfitable.switch
+  ParityThreshold.MostProfitable.wide_if_off
+  ParityThreshold.MostProfitable.narrow_if_on
+  ParityThreshold.MostProfitable.few_sold
+  ParityThreshold.dial_turns
+  ParityThreshold.few_bits_turn
+  ParityThreshold.Parameters.total_degree
+  ParityThreshold.Parameters.total_share
+  ParityThreshold.exists_free_bits
+  ParityThreshold.StrictGate.same_sign
+  ParityThreshold.IsThreshold.exists_strictGate
+  subPoisson_subset_sum
+  ParityThreshold.inSizeDepth_of_paths
+  ParityThreshold.Layers.ConstantBelow.card_lt_two
+  ParityThreshold.Layers.ConstantBelow.exists_threshold
+  ParityThreshold.weights_are_arbitrary
+  ParityThreshold.prod_max_one_le
+  ParityThreshold.exists_common_subcube
+ParityThreshold.audit_implication
+  ParityThreshold.inSizeDepth_of_paths
+  ParityThreshold.Layers.ConstantBelow.card_lt_two
+  ParityThreshold.Layers.ConstantBelow.exists_threshold
+  ParityThreshold.weights_are_arbitrary
+  ParityThreshold.prod_max_one_le
+  ParityThreshold.audit_bound
+  ParityThreshold.audit_layers
+  ParityThreshold.audit_restrict
+ParityThreshold.audit_parity
+  ParityThreshold.exists_candidates
+  ParityThreshold.MostProfitable.exists_struck
+  ParityThreshold.MostProfitable.exists_input
+  ParityThreshold.MostProfitable.few_heavy_if_off
+  ParityThreshold.MostProfitable.switch
+  ParityThreshold.MostProfitable.wide_if_off
+  ParityThreshold.MostProfitable.narrow_if_on
+  ParityThreshold.MostProfitable.few_sold
+  ParityThreshold.dial_turns
+  ParityThreshold.few_bits_turn
+  ParityThreshold.Parameters.total_degree
+  ParityThreshold.Parameters.total_share
+  ParityThreshold.exists_free_bits
+  ParityThreshold.StrictGate.same_sign
+  ParityThreshold.IsThreshold.exists_strictGate
+  subPoisson_subset_sum
+  ParityThreshold.inSizeDepth_of_paths
+  ParityThreshold.Layers.ConstantBelow.card_lt_two
+  ParityThreshold.Layers.ConstantBelow.exists_threshold
+  ParityThreshold.weights_are_arbitrary
+  ParityThreshold.prod_max_one_le
+  ParityThreshold.audit_bound
+  ParityThreshold.audit_layers
+  ParityThreshold.audit_restrict
+  ParityThreshold.common_subcube
+  ParityThreshold.exists_common_subcube
+ParityThreshold.audit_combined
+  ParityThreshold.MostProfitable.few_heavy_if_off
+  ParityThreshold.MostProfitable.switch
+  ParityThreshold.MostProfitable.wide_if_off
+  ParityThreshold.MostProfitable.narrow_if_on
+  ParityThreshold.MostProfitable.few_sold
+  ParityThreshold.dial_turns
+  ParityThreshold.few_bits_turn
+  ParityThreshold.Parameters.total_degree
+  ParityThreshold.Parameters.total_share
+  ParityThreshold.exists_free_bits
+  ParityThreshold.StrictGate.same_sign
+  ParityThreshold.IsThreshold.exists_strictGate
+  subPoisson_subset_sum
+  ParityThreshold.inSizeDepth_of_paths
+  ParityThreshold.Layers.ConstantBelow.card_lt_two
+  ParityThreshold.Layers.ConstantBelow.exists_threshold
+  ParityThreshold.weights_are_arbitrary
+  ParityThreshold.prod_max_one_le
+  ParityThreshold.audit_bound
+  ParityThreshold.audit_layers
+  ParityThreshold.audit_restrict
+  ParityThreshold.audit_anchors
+  ParityThreshold.audit_mass
+  ParityThreshold.audit_uniform
+  ParityThreshold.audit_subcube
+'ParityThreshold.weights_are_arbitrary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityThreshold.common_subcube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityThreshold.large_common_subcube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityThreshold.every_exponent_above_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityThreshold.subcube_is_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityThreshold.counting_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityThreshold.most_inputs_need_fewer_gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityThreshold.parity_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityThreshold.counting_is_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityThreshold.audit_anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityThreshold.audit_subcube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityThreshold.audit_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityThreshold.audit_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityThreshold.audit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityThreshold.audit_implication' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityThreshold.audit_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityThreshold.audit_combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityThreshold.audit_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityThreshold.audit_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
