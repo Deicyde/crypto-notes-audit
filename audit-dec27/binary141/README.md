@@ -2,7 +2,7 @@
 
 **Every prime $p$ with $p^2\le d$ is indispensable for a uniform result at arity two.** Fix such a prime. There is one finite binary language on $p^2$ values with a Taylor polymorphism such that for **every** level $k$ an unsatisfiable instance passes all the prime tests other than $p$, even together. At every $k\ge2$, including the test at $p$ deletes every tuple in the first round on that instance.
 
-This checks [Theorem 1.2][paper] at its minimum arity bound. The theorem retains all these tests and stands. The [earlier comparison](../primes141/README.md) proves necessity for every $p\le d$ at arity at least three. The new bound gives a sharp dimension threshold for affine relations on vector spaces over $\mathbb F_p$. It leaves the general binary Taylor case with $p\le d<p^2$ unclassified here.
+This checks [Theorem 1.2][paper] at its minimum arity bound. The theorem retains all these tests and stands. The [earlier comparison](../primes141/README.md) proves necessity for every $p\le d$ at arity at least three. The new bound gives a sharp dimension threshold for affine relations on vector spaces over $\mathbb F_p$. The [subsequent general upper bound](../limit141/README.md) resolves the remaining binary case at the certified levels. See also the [small-domain result](../local141/README.md) for two and three values.
 
 The [formal statement][statement] chooses the level threshold before the instance. Accordingly our language is fixed for each $p$, while the instance can grow with $k$. No unsatisfiable finite instance could keep passing all levels with even one nonzero test field, since a level covering every variable would include the full scope.
 
