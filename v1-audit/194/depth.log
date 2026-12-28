@@ -1,0 +1,6 @@
+Derived subgroup orders for A, B, first coordinate: [6, 3, 1] [24, 8, 2, 1] [48, 24, 8, 2, 1]
+r=1: all relations passed on 8 points, final involution has no fixed points
+r=2: all relations passed on 64 points, final involution has no fixed points
+r=3: all relations passed on 512 points, final involution has no fixed points
+r=4: all relations passed on 4096 points, final involution has no fixed points
+r=5: all relations passed on 32768 points, final involution has no fixed points

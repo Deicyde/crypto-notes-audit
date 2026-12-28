@@ -1,0 +1,150 @@
+RelationGap.gap_of_one
+  RelationGap.not_independent_of_presents_G
+  RelationGap.least_module_generators
+  RelationGap.four_generate
+  RelationGap.fifth_relator_mem
+  RelationGap.FourRelations.circle
+  RelationGap.card_generators_le
+  RelationGap.independent_of_few_relators
+  RelationGap.cochain_eq_zero
+  RelationGap.howie_for_presentations
+  RelationGap.Tower.exists_faces
+  RelationGap.Tower.exists_top
+  RelationGap.Tower.IsLevel.isPerfect
+  RelationGap.Tower.IsLevel.hom_eq_one
+  RelationGap.Tower.IsLevel.unroll
+  RelationGap.Tower.IsLevel.trim
+  RelationGap.Tower.image_fg
+  RelationGap.Tower.isLevel_bottom
+  RelationGap.Tape.exists_action
+  RelationGap.Tape.exists_le_rightOf
+  RelationGap.Tape.exists_reach
+  RelationGap.Tape.multiplier_congr
+  RelationGap.G.exists_hom
+  RelationGap.G.eq_bot_of_perfect
+  RelationGap.G.orderOf_a
+  RelationGap.G.isFreeGroup
+  RelationGap.Tape.isFreeGroup_of_fixes
+  RelationGap.Tape.peel
+  RelationGap.Tape.smul_eq_of_perfect
+RelationGap.deficiency_zero
+  RelationGap.not_independent_of_presents_G
+  RelationGap.card_generators_le
+  RelationGap.independent_of_few_relators
+  RelationGap.cochain_eq_zero
+  RelationGap.howie_for_presentations
+  RelationGap.Tower.exists_faces
+  RelationGap.Tower.exists_top
+  RelationGap.Tower.IsLevel.isPerfect
+  RelationGap.Tower.IsLevel.hom_eq_one
+  RelationGap.Tower.IsLevel.unroll
+  RelationGap.Tower.IsLevel.trim
+  RelationGap.Tower.image_fg
+  RelationGap.Tower.isLevel_bottom
+  RelationGap.Tape.exists_action
+  RelationGap.Tape.exists_le_rightOf
+  RelationGap.Tape.exists_reach
+  RelationGap.Tape.multiplier_congr
+  RelationGap.G.exists_hom
+  RelationGap.G.eq_bot_of_perfect
+  RelationGap.G.orderOf_a
+  RelationGap.G.isFreeGroup
+  RelationGap.Tape.isFreeGroup_of_fixes
+  RelationGap.Tape.peel
+  RelationGap.Tape.smul_eq_of_perfect
+RelationGap.circular_proof
+  RelationGap.not_independent_of_presents_G
+  RelationGap.fifth_relator_mem
+  RelationGap.FourRelations.circle
+  RelationGap.howie_for_presentations
+  RelationGap.Tower.exists_faces
+  RelationGap.Tower.exists_top
+  RelationGap.Tower.IsLevel.isPerfect
+  RelationGap.Tower.IsLevel.hom_eq_one
+  RelationGap.Tower.IsLevel.unroll
+  RelationGap.Tower.IsLevel.trim
+  RelationGap.Tower.image_fg
+  RelationGap.Tower.isLevel_bottom
+  RelationGap.Tape.exists_action
+  RelationGap.Tape.exists_le_rightOf
+  RelationGap.Tape.exists_reach
+  RelationGap.Tape.multiplier_congr
+  RelationGap.G.exists_hom
+  RelationGap.G.eq_bot_of_perfect
+  RelationGap.G.orderOf_a
+  RelationGap.G.isFreeGroup
+  RelationGap.Tape.isFreeGroup_of_fixes
+  RelationGap.Tape.peel
+  RelationGap.Tape.smul_eq_of_perfect
+RelationGap.not_independent_of_presents_G
+  RelationGap.howie_for_presentations
+  RelationGap.Tower.exists_faces
+  RelationGap.Tower.exists_top
+  RelationGap.Tower.IsLevel.isPerfect
+  RelationGap.Tower.IsLevel.hom_eq_one
+  RelationGap.Tower.IsLevel.unroll
+  RelationGap.Tower.IsLevel.trim
+  RelationGap.Tower.image_fg
+  RelationGap.Tower.isLevel_bottom
+  RelationGap.Tape.exists_action
+  RelationGap.Tape.exists_le_rightOf
+  RelationGap.Tape.exists_reach
+  RelationGap.Tape.multiplier_congr
+  RelationGap.G.exists_hom
+  RelationGap.G.eq_bot_of_perfect
+  RelationGap.G.orderOf_a
+  RelationGap.G.isFreeGroup
+  RelationGap.Tape.isFreeGroup_of_fixes
+  RelationGap.Tape.peel
+  RelationGap.Tape.smul_eq_of_perfect
+def RelationGap.GapOfOne : Prop :=
+IsLeast {n | ∃ s, Submodule.span (MonoidAlgebra ℤ RelationGap.G) (Set.range s) = ⊤} 4 ∧
+  IsLeast {n | ∃ r, Subgroup.normalClosure (Set.range r) = RelationGap.R} 5
+def RelationGap.DeficiencyZero : Prop :=
+IsGreatest {d | ∃ n m, RelationGap.HasPresentation RelationGap.G n m ∧ d = ↑n - ↑m} 0
+def RelationGap.CircularProof : Prop :=
+RelationGap.N ⊔ ⁅RelationGap.R, RelationGap.R⁆ = RelationGap.R ∧ RelationGap.relator 4 ∉ RelationGap.N
+def RelationGap.HowiesTower : Prop :=
+∀ (Y : RelationGap.CWSpace),
+  Y.DimLE 2 →
+    RelationGap.AlmostAcyclic Y.space →
+      ∀ (y : Y.space) (g : FundamentalGroup Y.space y), orderOf g = 2 → ∃ P, P.FG ∧ Group.IsPerfect ↥P ∧ g ∈ P
+def RelationGap.Obstruction : Prop :=
+∀ (Y : RelationGap.CWSpace),
+  Y.DimLE 2 → RelationGap.AlmostAcyclic Y.space → ¬RelationGap.HasFundamentalGroup Y.space RelationGap.G
+RelationGap.gap_of_one : RelationGap.GapOfOne
+RelationGap.deficiency_zero : RelationGap.DeficiencyZero
+RelationGap.circular_proof : RelationGap.CircularProof
+RelationGap.not_independent_of_presents_G {S J : Type} {r : J → FreeGroup S}
+  (e : PresentedGroup (Set.range r) ≃* RelationGap.G) : ¬RelationGap.IndependentModPrimes r
+'RelationGap.gap_of_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.deficiency_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.circular_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.not_independent_of_presents_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.least_module_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.four_generate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.fifth_relator_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.FourRelations.circle' depends on axioms: [propext]
+'RelationGap.card_generators_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.independent_of_few_relators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.cochain_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.howie_for_presentations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.Tower.exists_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.Tower.exists_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.Tower.IsLevel.isPerfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.Tower.IsLevel.hom_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.Tower.IsLevel.unroll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.Tower.IsLevel.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.Tower.image_fg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.Tower.isLevel_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.Tape.exists_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.Tape.exists_le_rightOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.Tape.exists_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.Tape.multiplier_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.G.exists_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.G.eq_bot_of_perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.G.orderOf_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.G.isFreeGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.Tape.isFreeGroup_of_fixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.Tape.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationGap.Tape.smul_eq_of_perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
