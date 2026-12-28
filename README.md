@@ -6,6 +6,10 @@ An independent, AI-assisted review of the Lean specifications in [anthropics/cry
 
 We found no counterexample to a main conclusion under its stated assumptions. The [zero-space example](v1-audit/163/Review.md) shows why a printed simulation estimate needs a minimum charge. The lower bound survives. The focused review covered 74 of 204 registered projects and closed early.
 
+**[Comparison with Symbolic Software’s review](symbolic-comparison/README.md)** · [Record-by-record evidence](symbolic-comparison/evidence.md) · [Reproduce the count](symbolic-comparison/recount.py)
+
+In Note 90, at least one grader reported recalling the outcome of 70 of 82 proposals labeled broken. Both reported recall on 60. Of 18 competition entries flagged by the study’s rule, 13 had two yes answers and five had a yes and an unclear answer.
+
 **[Final specification report · 27 December 2026](FINAL-REPORT.md)** · [93 decisions](final-review/REGISTER.md) · [Reproduce the checks](final-review/README.md)
 
 **Goldreich’s full Note 18 project passed.** The [main theorem](final-review/note18.log#L42), all four groups and the [final coverage check](final-review/note18.log#L214) passed on Linux. The theorem is conditional. The result verifies the implication and leaves its starting assumption open. The specification review found no counterexample to a main theorem.
