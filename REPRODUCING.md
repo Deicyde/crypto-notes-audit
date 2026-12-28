@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [Note 204 rejection check](audit-dec27/optimal204/README.md#reproduction-and-limits) gives 20 Lean reports on the numerical bounds for the specified independent test and a correlated test. The connection to Theorem 7.1, the averaging argument and the limiting quantifiers are written proofs.
+
 The [valid RAM call recheck for Note 160](audit-dec27/alt160/README.md) gives 13 Lean reports including totalization and strictness for a fixed record. The replay uses the earlier checked strict QBF reduction.
 
 The [length equality check for Note 192](audit-dec27/fan192/README.md#reproduction-and-limits) gives 73 new Lean reports, five replays and finite checks of the translation and its limit. The source fragments are checked against the pin. Iteration over components and the undecidability transfer are written arguments.

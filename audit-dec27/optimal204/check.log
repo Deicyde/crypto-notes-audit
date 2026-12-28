@@ -1,0 +1,9 @@
+Complete subset enumeration | size triples 505 pairs 1398100
+Independent draws | parameter triples 220 samples 82400
+d = 2 h = 1 limiting supremum 0.500000000 independent ceiling 0.484375000
+d = 3 h = 1 limiting supremum 0.333333333 independent ceiling 0.326388889
+d = 27 h = 9 limiting supremum 0.287989736 independent ceiling 0.287218131
+d = 53 h = 18 limiting supremum 0.290267762 independent ceiling 0.289867263
+d = 79 h = 27 limiting supremum 0.291038245 independent ceiling 0.290767856
+d = 128 h = 43 limiting supremum 0.286274348 independent ceiling 0.286110316
+Exact correlated test parameters | cases 762
