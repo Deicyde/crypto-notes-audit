@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <title>Auditing Anthropic’s Crypto Notes — Jack McCarthy</title>
-  <meta name="description" content="Seven findings from an independent review of Anthropic’s Crypto Notes. Where the papers and Lean proofs differ, and what changes for the main results.">
+  <meta name="description" content="We compared the claims in Anthropic’s Crypto Notes with the theorems proved in Lean. Here are seven discrepancies and their consequences for the main results.">
   <link rel="canonical" href="https://deicyde.github.io/crypto-notes-audit/">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Auditing Anthropic’s Crypto Notes">
-  <meta property="og:description" content="A two-step program, a missing deadline and five more examples of what a formal proof can leave open.">
+  <meta property="og:description" content="We compared the claims in Anthropic’s Crypto Notes with the theorems proved in Lean. Here are seven discrepancies and their consequences for the main results.">
   <meta property="og:url" content="https://deicyde.github.io/crypto-notes-audit/">
   <meta name="theme-color" content="#fdfdfc">
   <link rel="icon" type="image/svg+xml" href="monogram.svg">
@@ -40,16 +40,14 @@
         </header>
 
         <div class="intro">
-          <p>A program reads one bit and returns it. It takes two steps. How much time should another machine get to simulate it? On one input, a formula in Anthropic’s <a href="https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9">Crypto Notes</a> gives the simulator <em>zero steps</em>.</p>
-          <p>The paper’s main result still has a valid proof in Lean. What changed between the page and the proof?</p>
-          <p>We compared the papers with the precise statements that Lean checks. Across <a href="https://github.com/Deicyde/crypto-notes-audit/blob/cd6a0f7224f644e9c6c69d72c6e89834bfd31e50/FINDINGS.md">111 observations</a>, we found <strong>no counterexample to a main theorem</strong> under its stated assumptions. We did find cases where a single definition, a missing condition or a test label changes what a reader can conclude.</p>
+          <p>We compared the claims in Anthropic’s <a href="https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9">Crypto Notes</a> with the theorems proved in Lean. We examined <a href="https://github.com/Deicyde/crypto-notes-audit/blob/cd6a0f7224f644e9c6c69d72c6e89834bfd31e50/v1-audit/README.md">74 of the 204 projects</a> in detail and found no counterexample to a main theorem under its stated assumptions.</p>
         </div>
 
         <details class="contents" id="findings">
           <summary>Contents</summary>
           <nav aria-label="Article contents">
             <ol>
-              <li><a href="#zero-steps">A simulation in zero steps</a></li>
+              <li><a href="#zero-steps">A counterexample to the simulation bound in Note 163</a></li>
               <li><a href="#deadline">A verifier that loses its deadline</a></li>
               <li><a href="#empty-premise">An assumption no solver can meet</a></li>
               <li><a href="#alternation">A restriction that needs its own proof</a></li>
@@ -63,14 +61,15 @@
 
         <div class="cases">
           <section id="zero-steps" aria-labelledby="zero-title">
-            <h2 id="zero-title"><span>1.</span> A simulation in zero steps</h2>
-            <p>The catch in <a href="https://github.com/Deicyde/crypto-notes-audit/blob/cd6a0f7224f644e9c6c69d72c6e89834bfd31e50/v1-audit/163/Review.md">Note 163</a> is how the model charges for memory. When the first bit is zero, every register in our two-step program can stay at zero. The model charges nothing for that space.</p>
-            <p>The paper’s appendix multiplies the running time by a positive power of the space used and a factor that depends on the input length. Write that factor as <i>p</i>(<i>n</i>). On this input, the time budget becomes</p>
+            <h2 id="zero-title"><span>1.</span> A counterexample to the simulation bound in Note 163</h2>
+            <p>Appendix B.2 of <a href="https://github.com/Deicyde/crypto-notes-audit/blob/cd6a0f7224f644e9c6c69d72c6e89834bfd31e50/v1-audit/163/Review.md">Note 163</a> gives an upper bound on the time one machine needs to simulate another. In the machine model used in the proof, the space a program occupies depends on the values in its registers.</p>
+            <p>For example, a program can read the first bit of its input and return it in two steps. If the bit is zero, every register stays at zero, so the program’s measured space usage is also zero.</p>
+            <p>The printed formula multiplies the running time by a positive power of the space used and a factor <i>p</i>(<i>n</i>) that depends on the input length. On this input the simulator gets</p>
             <div class="equation" role="math" aria-label="Two times zero to the power k times p of n equals zero, for k at least one.">
               2 · 0<sup><i>k</i></sup> · <i>p</i>(<i>n</i>) = 0<span>,</span> &nbsp; <i>k</i> ≥ 1.
             </div>
-            <p>A simulator that halts immediately has no chance to read the bit. Give it a leading one instead, and it will return the same answer. The original program returns a different answer.</p>
-            <p>Lean adds one to both time and space before multiplying. That small change prevents the zero budget. We also checked that a minimum charge preserves the positive range of space exponents in the appendix for nonnegative time exponents. The lower bound survives.</p>
+            <p>To meet that bound, the simulator’s first instruction would have to be a halt. It would then give the same answer on inputs beginning with zero and one, even though the original program gives different answers.</p>
+            <p>The Lean proof uses a different formula. It adds one to both time and space before multiplying. This gives the simulator a positive time budget even when all the registers stay at zero. We checked that, for nonnegative time exponents, the lower bound still holds for the full range of positive space exponents in the appendix.</p>
             <p class="sources"><a href="https://github.com/Deicyde/crypto-notes-audit/blob/cd6a0f7224f644e9c6c69d72c6e89834bfd31e50/v1-audit/163/Review.md">Finding 103</a><span>·</span><a href="https://github.com/Deicyde/crypto-notes-audit/blob/cd6a0f7224f644e9c6c69d72c6e89834bfd31e50/audit-dec27/unit163/README.md">Counterexample and repair</a></p>
           </section>
 
