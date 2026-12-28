@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [finite cover recheck for Note 194](audit-dec27/finite194/README.md#replay-and-limitations) compares 84 Lean reports and checks the integer matrices and permutation actions. Supply the pinned source checkout to the runner. The regular-cover lower bound explicitly assumes a cited fact about small finite simple groups.
+
 The [binary necessity and equivalence check](audit-dec27/pair141/README.md#replay-and-scope) rechecks all 31 reports of the upper package and six conditioning results, with 16 more for the paired-variable construction. The final Lean equivalences no longer take a lower-bound witness hypothesis.
 
 The [binary prime cutoff for Note 141](audit-dec27/limit141/README.md#verification-and-scope) adapts the pinned induction and checks 31 reports. The proof uses the original acceptance and level definitions. The standalone upper package takes a specified witness premise for its converse.

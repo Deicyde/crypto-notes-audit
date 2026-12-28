@@ -1,0 +1,6 @@
+'Detect194.solve_conic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detect194.respects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detect194.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detect194.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detect194.range_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detect194.exact_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

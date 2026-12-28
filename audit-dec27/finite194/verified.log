@@ -1,0 +1,104 @@
+'WallAudit.Top.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Top.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Top.coordinate_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Top.consequences' depends on axioms: [propext, Quot.sound]
+'WallFinite.away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.large_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.rational_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.bounded_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.core_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.dualAction' depends on axioms: [propext, Quot.sound]
+'WallFinite.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall194.Compress.extend_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall194.Compress.extend_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall194.Compress.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall194.Compress.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall194.Compress.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall194.Compress.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall194.Compress.finite_retraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall194.Compress.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall194.Compress.finite_detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.automorphisms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.representation_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.field_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.product_commutes' depends on axioms: [propext]
+'WallFinite.end_pow' depends on axioms: [propext, Quot.sound]
+'WallFinite.kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.generator_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.module_unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.survives_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.field_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.intertwine_pow' depends on axioms: [propext, Quot.sound]
+'WallFinite.intertwine_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.intertwine_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.at_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Lower.T_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Lower.identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Lower.image_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Lower.Relations.powers' depends on axioms: [propext]
+'WallAudit.Lower.Relations.central' depends on axioms: [propext]
+'WallAudit.Lower.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Lower.negative_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Lower.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Lower.at_least_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Lower.finite_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detect194.solve_conic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detect194.respects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detect194.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detect194.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detect194.range_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detect194.exact_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Join.relators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Join.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Join.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Normal.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Normal.conjugate' depends on axioms: [propext]
+'WallAudit.Normal.membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Small.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Small.even_of_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Small.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Descent.simple_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Descent.surviving_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Descent.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.Central.matrix_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.Central.matrix_centralizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.Central.center_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.Central.lift_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.Central.sl_centralizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.Central.psl_centralizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.Central.psl_product_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.Central.psl_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.Upper.aut_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.Upper.center_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.Upper.quotient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.Upper.noncentral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.Upper.projective_detection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallFinite.Upper.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Regular.Pattern.map' depends on axioms: [propext]
+'WallAudit.Regular.sheets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Regular.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Regular.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Eight.respects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallAudit.Eight.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+q=3: identity through 1 sheets, 2-cycle determinant checked, nullity mod 3 = 1
+q=4: identity through 2 sheets, 3-cycle determinant checked, nullity mod 2 = 2
+q=5: identity through 3 sheets, 4-cycle determinant checked, nullity mod 5 = 2
+q=7: identity through 5 sheets, 6-cycle determinant checked, nullity mod 7 = 2
+q=8: identity through 6 sheets, 7-cycle determinant checked, nullity mod 2 = 6
+q=9: identity through 7 sheets, 8-cycle determinant checked, nullity mod 3 = 4
+q=16: identity through 14 sheets, 15-cycle determinant checked, nullity mod 2 = 8
+q=25: identity through 23 sheets, 24-cycle determinant checked, nullity mod 5 = 8
+q=27: identity through 25 sheets, 26-cycle determinant checked, nullity mod 3 = 12
+q=32: identity through 30 sheets, 31-cycle determinant checked, nullity mod 2 = 30
+Eight-sheet action: five relators, transitive B of order 24, unique involution, four a-pairs
+p=3: determinant 81, nullity mod p = 4, nullity mod 2 = 0
+p=5: determinant 625, nullity mod p = 4, nullity mod 2 = 0
+p=7: determinant 2401, nullity mod p = 4, nullity mod 2 = 0
+p=11: determinant 14641, nullity mod p = 4, nullity mod 2 = 0
+p=13: determinant 28561, nullity mod p = 4, nullity mod 2 = 0
+p=17: determinant 83521, nullity mod p = 4, nullity mod 2 = 0
+p=19: determinant 130321, nullity mod p = 4, nullity mod 2 = 0
+p=23: determinant 279841, nullity mod p = 4, nullity mod 2 = 0
+Regular cover: five determinant-one matrices mod 3, five relators, a nonidentity, image order 5616

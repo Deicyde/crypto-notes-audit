@@ -1,0 +1,20 @@
+q=3: identity through 1 sheets, 2-cycle determinant checked, nullity mod 3 = 1
+q=4: identity through 2 sheets, 3-cycle determinant checked, nullity mod 2 = 2
+q=5: identity through 3 sheets, 4-cycle determinant checked, nullity mod 5 = 2
+q=7: identity through 5 sheets, 6-cycle determinant checked, nullity mod 7 = 2
+q=8: identity through 6 sheets, 7-cycle determinant checked, nullity mod 2 = 6
+q=9: identity through 7 sheets, 8-cycle determinant checked, nullity mod 3 = 4
+q=16: identity through 14 sheets, 15-cycle determinant checked, nullity mod 2 = 8
+q=25: identity through 23 sheets, 24-cycle determinant checked, nullity mod 5 = 8
+q=27: identity through 25 sheets, 26-cycle determinant checked, nullity mod 3 = 12
+q=32: identity through 30 sheets, 31-cycle determinant checked, nullity mod 2 = 30
+Eight-sheet action: five relators, transitive B of order 24, unique involution, four a-pairs
+p=3: determinant 81, nullity mod p = 4, nullity mod 2 = 0
+p=5: determinant 625, nullity mod p = 4, nullity mod 2 = 0
+p=7: determinant 2401, nullity mod p = 4, nullity mod 2 = 0
+p=11: determinant 14641, nullity mod p = 4, nullity mod 2 = 0
+p=13: determinant 28561, nullity mod p = 4, nullity mod 2 = 0
+p=17: determinant 83521, nullity mod p = 4, nullity mod 2 = 0
+p=19: determinant 130321, nullity mod p = 4, nullity mod 2 = 0
+p=23: determinant 279841, nullity mod p = 4, nullity mod 2 = 0
+Regular cover: five determinant-one matrices mod 3, five relators, a nonidentity, image order 5616
