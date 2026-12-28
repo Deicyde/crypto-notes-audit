@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [near-one analysis for Note 210](audit-dec27/near210/README.md#replay-and-scope) has 27 Lean reports including simultaneous correction of multilinear phases and exponent transfer using the original statements. The norm estimates and integration in arbitrary dimension are written arguments, with separate exact finite tests.
+
 The [two-query completion for Note 156](audit-dec27/refine156/README.md#evidence-and-limits) has 12 Lean reports and 332,016 finite table and sample comparisons, plus exact counts at 576 blocks. The probability estimates and the link to the source trial are written arguments.
 
 The [advice comparison for note 148](audit-dec27/witness148/README.md#replay-and-limits) gives 44 Lean reports including the actual predicate for shallow machines, the test on a free table, a finite probability comparison and a count of admissible target vectors. Exact finite tests cover the tables at widths two and three.
