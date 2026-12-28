@@ -1,0 +1,7 @@
+'RamLinearTime.OnlyPowers.computed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.OnlyPowers.lower' depends on axioms: [propext, Quot.sound]
+'RamLinearTime.OnlyPowers.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.OnlyPowers.late' depends on axioms: [propext, Quot.sound]
+'RamLinearTime.OnlyPowers.fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.OnlyPowers.hard_language' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamLinearTime.OnlyPowers.separation_from_test' depends on axioms: [propext, Classical.choice, Quot.sound]

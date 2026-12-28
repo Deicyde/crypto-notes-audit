@@ -1,0 +1,8 @@
+size 1 fixed counts [1]
+size 2 fixed counts [2, 0]
+size 3 fixed counts [27, 3, 3, 3, 3, 3]
+counts [157464, 36, 9] levels [34971608, 33554756, 33554513] gap 1416852
+k 2 scopes 7 tuples 29 compatible full rows 8 extensions of zero target 0
+k 3 scopes 15 tuples 143 compatible full rows 38 extensions of zero target 0
+k 4 scopes 31 tuples 629 compatible full rows 128 extensions of zero target 0
+k 5 scopes 63 tuples 2663 compatible full rows 398 extensions of zero target 0

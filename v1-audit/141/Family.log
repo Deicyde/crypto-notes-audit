@@ -1,0 +1,4 @@
+'StableWitness.partial_solution' depends on axioms: [propext]
+'StableWitness.signed_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StableWitness.fixing' depends on axioms: [propext]
+'StableWitness.no_extension' depends on axioms: [propext]

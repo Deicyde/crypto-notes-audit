@@ -1,0 +1,12 @@
+3 bits, 256 tables, max gates 24 budget 37
+4 bits, 40 tables, max gates 33 budget 40
+6 bits, 40 tables, max gates 155 budget 194
+8 bits, 40 tables, max gates 252 budget 272
+10 bits, 40 tables, max gates 677 budget 698
+64 bits, upper gate budget divided by 2^n/n 1.656643
+128 bits, upper gate budget divided by 2^n/n 1.304766
+256 bits, upper gate budget divided by 2^n/n 1.156267
+512 bits, upper gate budget divided by 2^n/n 1.082035
+1024 bits, upper gate budget divided by 2^n/n 1.043946
+4096 bits, upper gate budget divided by 2^n/n 1.012695
+Integer bounds verified for all 4033 lengths from 64 through 4096

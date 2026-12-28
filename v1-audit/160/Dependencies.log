@@ -1,0 +1,10 @@
+'SizeDepth.Strict.Audit.from_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.Strict.Audit.no_first_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.Strict.Audit.any_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.Strict.Audit.numbered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.Strict.Audit.no_stable_ram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SizeDepth.Strict.Audit.numbered_ram' depends on axioms: [propext, Classical.choice, Quot.sound]
+SizeDepth.Strict.Audit.numbered: 7 required and 6 excluded dependencies verified
+SizeDepth.Strict.Audit.numbered_ram: 6 required and 6 excluded dependencies verified
+SizeDepth.qbf_lower_bound: 2 required and 5 excluded dependencies verified
+SizeDepth.ram_lower_bound: 2 required and 5 excluded dependencies verified
