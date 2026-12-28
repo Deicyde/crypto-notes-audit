@@ -1,0 +1,5 @@
+binary tables 65536 first laws 19 second laws 55
+distance vectors 81 maximizations 243
+minimum cover sizes [(2, 864), (3, 1920), (5, 2304), (6, 384)]
+no cover 60064
+even parity, flat sources only 8 rows, minimum 6 sets
