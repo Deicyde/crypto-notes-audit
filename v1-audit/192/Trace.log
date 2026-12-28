@@ -1,0 +1,166 @@
+WordEquations.Double.from_main
+  WordEquations.Double.from_statement
+  WordEquations.Double.consequence
+  WordEquations.Double.all_lengths
+  WordEquations.Double.fixed
+  WordEquations.Double.move
+  WordEquations.Double.positions
+  WordEquations.Double.undo
+  WordEquations.Double.preserves
+  WordEquations.Double.word
+  WordEquations.Double.distinct
+  WordEquations.Double.sameNames
+  WordEquations.Double.strict
+  WordEquations.Double.solution
+  WordEquations.Double.first
+  WordEquations.Double.exactLengths
+  WordEquations.Double.test_regular
+  WordEquations.Double.test_correct
+  WordEquations.Double.test_prim
+  WordEquations.Double.decides
+  WordEquations.ConstrainedEquation.isSolution_pad
+  WordEquations.ConstrainedEquation.isStrictlyRegular_pad
+  WordEquations.ConstrainedEquation.variables_subset_pad
+  WordEquations.eval_lengthForm
+  WordEquations.substitute_renameVars
+  WordEquations.occurrences_renameVars
+WordEquations.Double.via_construction
+  WordEquations.Double.from_construction
+  WordEquations.Double.consequence
+  WordEquations.Double.all_lengths
+  WordEquations.Double.fixed
+  WordEquations.Double.move
+  WordEquations.Double.positions
+  WordEquations.Double.undo
+  WordEquations.Double.preserves
+  WordEquations.Double.word
+  WordEquations.Double.distinct
+  WordEquations.Double.sameNames
+  WordEquations.Double.strict
+  WordEquations.Double.solution
+  WordEquations.Double.first
+  WordEquations.Double.exactLengths
+  WordEquations.Double.test_regular
+  WordEquations.Double.test_correct
+  WordEquations.Double.test_prim
+  WordEquations.Double.decides
+  WordEquations.ConstrainedEquation.isSolution_pad
+  WordEquations.ConstrainedEquation.isStrictlyRegular_pad
+  WordEquations.ConstrainedEquation.variables_subset_pad
+  WordEquations.WordEquation.isSolution_concat_iff
+  WordEquations.eval_lengthForm
+  WordEquations.substitute_renameVars
+  WordEquations.occurrences_renameVars
+  WordEquations.Gadget.isSolution_toEquation
+  WordEquations.Gadget.Defines.lengths_toEquation
+  WordEquations.Gadget.Defines.isStrictlyRegular_toEquation
+  WordEquations.Gadget.Defines.all
+  WordEquations.Gadget.Defines.project
+  WordEquations.Gadget.Defines.on
+  WordEquations.Gadget.Defines.and
+  WordEquations.eq_sq_iff
+  WordEquations.Bound.le_cube
+  WordEquations.bound_of_le_sq
+  WordEquations.product_dvd_of_four_conditions
+  WordEquations.Arithmetic.large_square
+  WordEquations.Arithmetic.square
+  WordEquations.Arithmetic.product
+  WordEquations.Arithmetic.definable
+  WordEquations.divides_iff
+  WordEquations.admissible_iff
+  WordEquations.definable_product
+  WordEquations.eval_formInMonomials
+  WordEquations.eq_monomialValue
+  WordEquations.defines_monomialGadget
+  WordEquations.defines_polynomialGadget
+  WordEquations.reduction_correct
+WordEquations.Double.ordinary
+  WordEquations.Double.test_correct
+  WordEquations.Double.test_prim
+  WordEquations.Double.decides
+WordEquations.Double.stronger
+  WordEquations.Double.distinct
+  WordEquations.Double.sameNames
+  WordEquations.Double.strict
+  WordEquations.Double.solution
+  WordEquations.Double.first
+  WordEquations.Double.exactLengths
+  WordEquations.Double.test_regular
+  WordEquations.Double.test_correct
+  WordEquations.Double.test_prim
+  WordEquations.Double.decides
+  WordEquations.ConstrainedEquation.isSolution_pad
+  WordEquations.ConstrainedEquation.isStrictlyRegular_pad
+  WordEquations.ConstrainedEquation.variables_subset_pad
+  WordEquations.eval_lengthForm
+  WordEquations.substitute_renameVars
+  WordEquations.occurrences_renameVars
+WordEquations.Double.from_main (poly : WordEquations.Double.PolynomialRepresentation)
+  (main : WordEquations.LengthsCanBeTheZerosOfAnyPolynomial) :
+  WordEquations.RegularEquationsAreUndecidable ∧ WordEquations.StrictlyRegularEquationsAreUndecidable
+WordEquations.Double.via_construction (poly : WordEquations.Double.PolynomialRepresentation) :
+  WordEquations.RegularEquationsAreUndecidable ∧ WordEquations.StrictlyRegularEquationsAreUndecidable
+def WordEquations.Double.PolynomialRepresentation : Prop :=
+∀ {A : Set ℕ},
+  (REPred fun x => x ∈ A) → ∃ d f, ∀ (n : ℕ), n ∈ A ↔ ∃ x, x 0 = n ∧ (MvPolynomial.eval fun i => ↑(x i)) f = 0
+def WordEquations.Double.Projection : Prop :=
+∀ (d : ℕ) (f : MvPolynomial (Fin (d + 1)) ℤ),
+  ∃ I,
+    I.equation.IsRegular ∧
+      0 ∈ I.equation.variables ∧
+        ∀ (x : Fin (d + 1) → ℕ),
+          (∃ σ, I.IsSolution σ ∧ ∀ (i : Fin (d + 1)), (σ ↑i).length = x i) ↔ (MvPolynomial.eval fun i => ↑(x i)) f = 0
+'WordEquations.Double.from_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Double.via_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Double.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Double.stronger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Double.from_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Double.from_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Double.consequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Double.all_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Double.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Double.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Double.positions' depends on axioms: [propext]
+'WordEquations.Double.undo' depends on axioms: [propext, Quot.sound]
+'WordEquations.Double.preserves' depends on axioms: [propext, Quot.sound]
+'WordEquations.Double.word' depends on axioms: [propext]
+'WordEquations.Double.distinct' depends on axioms: [propext, Quot.sound]
+'WordEquations.Double.sameNames' depends on axioms: [propext, Quot.sound]
+'WordEquations.Double.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Double.solution' depends on axioms: [propext, Quot.sound]
+'WordEquations.Double.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Double.exactLengths' depends on axioms: [propext, Quot.sound]
+'WordEquations.Double.test_regular' depends on axioms: [propext, Quot.sound]
+'WordEquations.Double.test_correct' depends on axioms: [propext, Quot.sound]
+'WordEquations.Double.test_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Double.decides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.ConstrainedEquation.isSolution_pad' depends on axioms: [propext, Quot.sound]
+'WordEquations.ConstrainedEquation.isStrictlyRegular_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.ConstrainedEquation.variables_subset_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.WordEquation.isSolution_concat_iff' depends on axioms: [propext, Quot.sound]
+'WordEquations.eval_lengthForm' depends on axioms: [propext, Quot.sound]
+'WordEquations.substitute_renameVars' depends on axioms: [propext]
+'WordEquations.occurrences_renameVars' depends on axioms: [propext]
+'WordEquations.Gadget.isSolution_toEquation' depends on axioms: [propext, Quot.sound]
+'WordEquations.Gadget.Defines.lengths_toEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Gadget.Defines.isStrictlyRegular_toEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Gadget.Defines.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Gadget.Defines.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Gadget.Defines.on' depends on axioms: [propext, Quot.sound]
+'WordEquations.Gadget.Defines.and' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.eq_sq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Bound.le_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.bound_of_le_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.product_dvd_of_four_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Arithmetic.large_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Arithmetic.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Arithmetic.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.Arithmetic.definable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.divides_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.admissible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.definable_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.eval_formInMonomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.eq_monomialValue' depends on axioms: [propext]
+'WordEquations.defines_monomialGadget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.defines_polynomialGadget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordEquations.reduction_correct' depends on axioms: [propext, Classical.choice, Quot.sound]

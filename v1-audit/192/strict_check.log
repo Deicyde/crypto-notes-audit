@@ -1,0 +1,7 @@
+Binary patterns of length 0 to 3, old names 0 and 1, word lengths 0 to 2
+63 patterns, 3969 ordered equations, all doubles strictly regular
+194481 original assignments, 1105293 expanded assignments
+With length check: identical projections, 11183 original solutions
+Without length check: 21544 extra projections on 1506 equations
+Without length check: 440 equations change from no to yes within the tested bounds
+Xa = Xaa fails, but XaYaa = XaaYa succeeds with empty Y for all tested X

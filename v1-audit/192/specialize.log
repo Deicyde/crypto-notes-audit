@@ -1,0 +1,5 @@
+d=0 polynomials=125 evaluations=875 stable support checks=486
+d=1 polynomials=15625 evaluations=328125 stable support checks=50598
+d=2 polynomials=15625 evaluations=984375 stable support checks=68142
+1 + T + (-2) T^2 at T=1 gives 0, premature deduplication gives -1
+1 + T + (-1) T^2 at T=1 gives 1, premature deduplication gives 0
