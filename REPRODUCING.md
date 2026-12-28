@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [missing-period comparison in note 181](audit-dec27/residues181/README.md#replay-and-scope) uses 20 Lean reports, the pinned example code and all 59,049 orbit-count profiles through period ten. The proof upgrade to exact residues is a written argument.
+
 The [matrix dimension selection in note 157](audit-dec27/orders157/README.md#replay-and-scope) checks 12 reports on availability, growth and interval coverage. Oracle scheduling and the asymptotic counts are written arguments.
 
 The [presentation check in note 169](audit-dec27/spelling169/README.md#replay) checks 13 reports about extended proofs using extracted definitions. The upper bounds and spelling arguments are written out.
