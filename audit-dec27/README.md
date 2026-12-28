@@ -1,6 +1,6 @@
 # Theorem rechecks, December 27–28
 
-[Source revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9) · [Findings index](../FINDINGS.md) · [Reproduction](#reproduction)
+[Summary of the December 27–28 review](Summary.md) · [Source revision a9d52cd](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9) · [Findings index](../FINDINGS.md) · [Reproduction](#reproduction)
 
 **Finding 17 needs a qualification.** A particular answer can skip the only size where its solver succeeds. In the circuit model, if at least one family meets the eventual cost bound, the reduction also implies that *some* answer family works past a single cutoff for every locally affordable successful circuit. For the full circuit clauses of Theorem 5.3 [the wire restriction can be handled inside the proof](circuit187/README.md#the-full-list-theorem-removes-the-extra-condition). A single cutoff even works across all target-search capacities. Theorem 1.1 retains its exponent.
 
