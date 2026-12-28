@@ -1,0 +1,22 @@
+'RankRows.pointwise_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankRows.row_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankRows.worst' depends on axioms: [propext, Quot.sound]
+'RankRows.nearest' depends on axioms: [propext, Quot.sound]
+'RankRows.strict_choice' depends on axioms: [propext, Quot.sound]
+'Directions.no_zero_row' does not depend on any axioms
+'Directions.compose' does not depend on any axioms
+'Directions.zero_row_add' does not depend on any axioms
+'Directions.quotient_defect' does not depend on any axioms
+'Directions.representative' does not depend on any axioms
+'Robust.ball' depends on axioms: [propext, Quot.sound]
+'Robust.intersect' depends on axioms: [propext, Quot.sound]
+'Robust.robustness_constant' depends on axioms: [propext, Quot.sound]
+'Robust.charge' depends on axioms: [propext, Quot.sound]
+'Robust.thin' depends on axioms: [propext, Quot.sound]
+'Robust.enough_for_rounding' depends on axioms: [propext, Quot.sound]
+'Robust.unique_affine' depends on axioms: [propext, Quot.sound]
+'Boundary.sparse_threshold' depends on axioms: [propext, Quot.sound]
+'Boundary.one_error' depends on axioms: [propext, Quot.sound]
+'Boundary.eleven_ball' depends on axioms: [propext, Quot.sound]
+'Boundary.eleven_errors' depends on axioms: [propext, Quot.sound]
+'Boundary.singleton_count' depends on axioms: [propext, Classical.choice, Quot.sound]

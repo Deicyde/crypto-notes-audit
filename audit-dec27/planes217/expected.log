@@ -1,0 +1,12 @@
+'Planes217.both_cover_once' depends on axioms: [propext]
+'Planes217.essential' depends on axioms: [propext, Quot.sound]
+'Planes217.every_vertex_tied' depends on axioms: [propext, Quot.sound]
+'Planes217.cube_zero' depends on axioms: [propext, Quot.sound]
+'Planes217.formal_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes217.lower_coin' depends on axioms: [propext, Quot.sound]
+'Planes217.coins' does not depend on any axioms
+'Planes217.strict_gaps' does not depend on any axioms
+'Planes217.joint_lowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes217.bad_margin' does not depend on any axioms
+'Planes217.restricted_shift' depends on axioms: [propext]
+'Planes217.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]

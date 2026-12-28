@@ -1,0 +1,10 @@
+F_2^1: 2 reduced tables, minimum nonzero defect sum 4.
+F_3^1: 9 reduced tables, minimum nonzero defect sum 4.
+F_2^2: 4 reduced tables, minimum nonzero defect sum 6.
+F_5^1: 625 reduced tables, minimum nonzero defect sum 10.
+F_7^1: 117649 reduced tables, minimum nonzero defect sum 16.
+F_2^3: 32 reduced tables, minimum nonzero defect sum 18.
+F_3^2: 2187 reduced tables, minimum nonzero defect sum 22.
+All 256 scalar F_2^3 maps passed the direction and mean-minimizer tests.
+Rank-two spike on F_2^4: 42 failed pairs, sum 84, unique affine minimum 2/16 at zero, linear minimax 1 (zero has maximum 2).
+All 32768 symmetric reflexive six-point relations passed the two-step ball test.

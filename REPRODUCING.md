@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [hypercube slicing check for note 217](audit-dec27/planes217/README.md#checks) gives 12 Lean reports and exact degree averages over 100,000 exponent vectors.
+
+The [rank stability check for note 210](audit-dec27/rank210/README.md#verification-boundary) gives 22 Lean reports and finite checks of the small orders, minimizers and exceptional sets. The matrix arguments are written proofs.
+
 The [integer-polynomial comparison for note 149](audit-dec27/new149/README.md#reproduction-and-limits) includes 24 Lean reports on an independent model and a comparison on all 65,536 Boolean tables of four inputs. The translation and probability estimates are written out.
 
 The [additional syntax check for note 160](audit-dec27/again160/README.md#verification-boundary) uses 20 Lean reports and a direct encoder for 14 outputs. The multitape construction and composition with the earlier reductions are written arguments.
