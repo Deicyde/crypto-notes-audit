@@ -1,0 +1,9 @@
+'Common184.nonzero_product' does not depend on any axioms
+'Common184.weight_nonzero' does not depend on any axioms
+'Common184.shift_nonzero' does not depend on any axioms
+'Common184.vanish_rest' depends on axioms: [propext]
+'Common184.slices' depends on axioms: [propext]
+'Common184.inconsistent' does not depend on any axioms
+'Common184.diagonal_conflict' does not depend on any axioms
+'Common184.proper_subset' depends on axioms: [propext]
+'Common184.minimal' depends on axioms: [propext]

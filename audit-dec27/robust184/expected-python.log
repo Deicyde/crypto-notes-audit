@@ -1,0 +1,5 @@
+GF(4), 64 symmetric blocks, 24 namings, input or NAND output, all auxiliary choices
+comparisons with separately evaluated equations 110592
+admissible 3 by 3 incidence cases 669
+at j=23, agreement upper bound 16777229/70368744177664
+sum of rejection probabilities at least 70368727400435/562949953421312

@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [shared table bound for note 184](audit-dec27/robust184/README.md#reproduction-and-limits) has 21 Lean reports, 110,592 coefficient checks and 669 incidence counts. The application of the source distance estimate and the verifier coupling are written arguments.
+
+The [six-constraint check for note 184](audit-dec27/common184/README.md#reproduction-and-limits) gives nine Lean reports on the two slices, the conflict and all six deletion witnesses. The alignment with the actual table positions is written out.
+
 The [output name check for note 174](audit-dec27/names174/README.md#reproduction-and-scope) has 31 Lean reports using the pinned proof rules, coding and machine clock. The general polynomial-time equivalence is a written argument.
 
 The [prime tests for note 141](audit-dec27/primes141/README.md#reproduction-and-limits) give 14 Lean reports, two independent calculations on 16 finite instances and 12 inversion checks. The general reconstruction and the application to the main theorem are written arguments.
