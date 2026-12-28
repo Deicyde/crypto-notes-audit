@@ -1,0 +1,7 @@
+d=1 objectives=2 response vectors=4 directed comparisons=4
+d=2 objectives=4 response vectors=16 directed comparisons=32
+d=3 objectives=8 response vectors=64 directed comparisons=192
+d=4 objectives=16 response vectors=256 directed comparisons=1024
+d=5 objectives=32 response vectors=1024 directed comparisons=5120
+d=6 objectives=64 response vectors=4096 directed comparisons=24576
+d=7 objectives=128 response vectors=16384 directed comparisons=114688

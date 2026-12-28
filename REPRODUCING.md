@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [finite-family search in note 168](audit-dec27/families168/README.md#reproduction-and-limits) uses 25 Lean reports and exact edge tests through dimension seven. Geometric realization, the class count and the link to the upstream query model are given in writing.
+
 The [universal-first check for note 160](audit-dec27/universal160/README.md#replay) adds 11 Lean reports to the original 130. This pass reused the verified prerequisite build. The reproduction script includes both stages.
 
 The [four-sphere move comparison in note 142](audit-dec27/peaks142/README.md#replay-and-scope) checks 20 Lean reports and two finite labelings. The geometric and computability inputs to the conditional proof are given in writing.
