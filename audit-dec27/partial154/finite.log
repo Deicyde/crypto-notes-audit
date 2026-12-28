@@ -1,0 +1,6 @@
+cycle 4 degree 2 N 46 assignments 16 violations [(1, 8), (3, 8)]
+cycle 4 degree 4 N 118 assignments 256 violations [(1, 128), (3, 128)]
+cycle 6 degree 4 N 172 assignments 4096 violations [(1, 768), (3, 2560), (5, 768)]
+K8 partial matchings 764 rows tested 195584 with crossing free pair 163184
+3 by 3 signs, number of positive determinant terms [(1, 96), (3, 320), (5, 96)]
+five-permutation hull, denominator 20 determinants tested 10626

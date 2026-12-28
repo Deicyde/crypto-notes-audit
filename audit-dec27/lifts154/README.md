@@ -4,7 +4,7 @@
 
 Here is a consequence of [Theorem 5.3(a)][rank]. Suppose that for each even $N$, a fixed semidefinite program of size $2^{o(N)}$ returned every such minimum within a fixed additive error on $K_N$. **For exponentially many choices of a perfect matching $W$ to price at zero, every near-optimal output would have exponentially large positive coordinates on linearly many edges of $W$.** This holds even for signed outputs and for infima approached only in the limit. In particular the exponential lower bound applies to binary prices alone if every such query admits a near-optimal output with coordinates bounded by $2^{o(N)}$.
 
-This does not decide whether a small formulation exists with unrestricted outputs. Below we exhibit projections that get every binary value exactly and force large coordinates. They use large formulations. The earlier [two-menu comparison][both] tests another price level as well. Neither [finding 7 nor finding 39][prior] changes the rank theorem used here.
+This does not decide whether a small formulation exists with unrestricted outputs. A [follow-up with local symmetry](../partial154/README.md) removes the coordinate bound for exact values when the required permutations lift to orthogonal conjugations. Below we exhibit projections that get every binary value exactly and force large coordinates. They use large formulations. The earlier [two-menu comparison][both] tests another price level as well. Neither [finding 7 nor finding 39][prior] changes the rank theorem used here.
 
 ## A finite bound
 

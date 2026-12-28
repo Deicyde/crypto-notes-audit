@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [partial matching comparison for Note 154](audit-dec27/partial154/README.md#replay-and-limits) replays the prior nine reports and adds 25. Exact tests cover 195,584 partial matching and row pairs on eight vertices, three graph constructions and two sign computations. The full local symmetry bound is a written proof.
+
 The [guarded arithmetic proof for Note 173](audit-dec27/active173/README.md#replay) recompiles the two earlier comparisons and verifies 51 further reports, including the modified induction proof and the two search relations. Use a full audit checkout.
 
 The [arithmetic comparison for Note 173](audit-dec27/arith173/README.md#replay) compiles 42 upstream modules, repeats the previous 101 reports and checks 114 new results. A separate integer check enumerates the 56,760 first-lift indices and tests the exact recurrence at 32 inputs.
