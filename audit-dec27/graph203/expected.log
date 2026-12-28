@@ -1,0 +1,7 @@
+'Graph203.indicatorValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graph203.slice' depends on axioms: [propext, Quot.sound]
+'Graph203.localWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graph203.induced' depends on axioms: [propext]
+'Graph203.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graph203.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graph203.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
