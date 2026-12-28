@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [minimal encoding check for Note 169](audit-dec27/minimal169/README.md#replay-and-scope) gives 25 Lean reports and tests all 1,020 deletions across four examples. The full wiring, proof transfers and resource bounds are written arguments.
+
+The [coefficient ring classification for Note 141](audit-dec27/rings141/README.md#replay) has 16 Lean reports against the original algorithm, statements and local flow construction. The transfer of sufficiency takes the original correctness conclusion as an explicit hypothesis.
+
 The [depth budget comparison for Note 147](audit-dec27/clamp147/README.md#replay-and-scope) includes 29 Lean reports using the original parity module, including a replay of the earlier digit construction. The three-bit threshold and counterexamples at every width use the source real-power expression.
 
 The [binary prime test for Note 141](audit-dec27/binary141/README.md#replay-and-scope) includes 20 Lean reports, 3,370 signed fixing tests and 3,018 conflicting pair targets. The arbitrary-level construction uses the source flow theorem and a written conditioning proof.

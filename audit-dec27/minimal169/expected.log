@@ -1,0 +1,25 @@
+'Critical169.link_forces' does not depend on any axioms
+'Critical169.characterize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical169.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical169.skip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical169.satisfiable_ready' does not depend on any axioms
+'Critical169.two_sides' does not depend on any axioms
+'Critical169.active' depends on axioms: [propext]
+'Critical169.breakOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical169.rootCritical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical169.forward' depends on axioms: [propext, Quot.sound]
+'Critical169.agree' depends on axioms: [propext, Quot.sound]
+'Critical169.expand_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical169.pad_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical169.honest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical169.split_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical169.pad_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical169.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical169.node_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical169.lengths' depends on axioms: [propext, Quot.sound]
+'Critical169.sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical169.eval_sub' depends on axioms: [propext]
+'Critical169.support' does not depend on any axioms
+'Critical169.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical169.disj' depends on axioms: [propext, Quot.sound]
+'Critical169.tautology' depends on axioms: [propext, Classical.choice, Quot.sound]
