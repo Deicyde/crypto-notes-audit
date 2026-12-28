@@ -1,0 +1,31 @@
+'Audit140.relabel_eval' does not depend on any axioms
+'Audit140.relabel_depth' depends on axioms: [propext]
+'Audit140.prune_depth' depends on axioms: [propext, Quot.sound]
+'Audit140.prune_fresh' does not depend on any axioms
+'Audit140.prune_eval' does not depend on any axioms
+'Audit140.compile' depends on axioms: [propext, Quot.sound]
+'Audit140.screening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit140.recovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit140.slack' does not depend on any axioms
+'Audit140.xor_call' depends on axioms: [propext, Quot.sound]
+'Audit140.edge' does not depend on any axioms
+'Audit140.mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit140.unmarked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit140.central_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit140.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit140.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit140.decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit140.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit140.even_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit140.odd_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit140.peak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit140.margin_le' depends on axioms: [propext, Quot.sound]
+'Audit140.majority_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit140.pascal' depends on axioms: [propext, Quot.sound]
+'Audit140.vote_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit140.vote_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit140.vote_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit140.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit140.squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit140.adv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit140.lower' depends on axioms: [propext, Classical.choice, Quot.sound]

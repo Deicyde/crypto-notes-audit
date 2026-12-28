@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [answer alphabet check for note 140](audit-dec27/query140/README.md#verification-and-limits) has 31 Lean reports including pruning on the original tree type, plus exact rational and majority checks. The quantum constructions and the packing argument are written out.
+
+The [sorting and solving check for note 139](audit-dec27/sort139/README.md#replay-and-limits) has 19 Lean reports and tests elimination on 12,800 small masks and 24 masks of the transcribed construction. The rank and probability estimates are written proofs.
+
 The [quantum gate comparison for note 139](audit-dec27/channel139/README.md#replay-and-limits) has 14 Lean reports. The locality, dilation and circuit simulation arguments are written proofs.
 
 The [lookup language check in note 139](audit-dec27/lookup139/README.md#reproduction-and-limits) gives 21 Lean reports and tests address shuffles, data bits and header lengths. The application of the predictor theorem and the asymptotic bounds are written proofs.

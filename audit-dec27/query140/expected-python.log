@@ -1,0 +1,11 @@
+Core DecisionTree.lean matches pinned SHA-256 e72006948455115e97367916a746cd2e516571aecd36dc2b32b6e0faf3845c79
+m=1: first depth with 3/4 optimal majority accuracy = 1
+m=3: first depth with 3/4 optimal majority accuracy = 1
+m=5: first depth with 3/4 optimal majority accuracy = 3
+m=9: first depth with 3/4 optimal majority accuracy = 5
+m=13: first depth with 3/4 optimal majority accuracy = 7
+m=25: first depth with 3/4 optimal majority accuracy = 13
+m=65: first depth with 3/4 optimal majority accuracy = 33
+Boundary checks on weight classes: 41616
+Cross-multiplied depth slack: 66504851456
+Dyadic rounding and screening endpoints passed.

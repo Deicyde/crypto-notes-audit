@@ -1,0 +1,15 @@
+sort w=1 distinct=2/4 zero-correct-on-promise=1/4
+sort w=2 distinct=24/256 zero-correct-on-promise=1/256
+toy E=[[1], [0], []] g=1 tail=0 invertible=15/512
+toy E=[[0, 1], [0, 1]] g=2 tail=1 invertible=651/8192
+toy E=[[1], [0]] g=2 tail=0 invertible=1031/4096
+construction n=2048 g=672 N=1 self-loop invertible; nullities(zeros,ones,3 samples)=[33, 0, 14, 14, 15]
+construction n=4096 g=672 N=2 self-loop invertible; nullities(zeros,ones,3 samples)=[66, 1, 34, 28, 31]
+construction n=16384 g=672 N=8 self-loop invertible; nullities(zeros,ones,3 samples)=[264, 7, 131, 147, 142]
+construction n=65536 g=1050 N=20 self-loop invertible; nullities(zeros,ones,3 samples)=[2556, 19, 1290, 1317, 1269]
+strides h=1 cells=4 tested=2
+strides h=2 cells=16 tested=32
+strides h=3 cells=64 tested=288
+strides h=4 cells=256 tested=2048
+strides h=5 cells=1024 tested=12800
+strides h=6 cells=4096 tested=73728
