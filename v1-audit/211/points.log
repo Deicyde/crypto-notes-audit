@@ -1,0 +1,6 @@
+prime 2 mask pairs 256 translated jet checks 64
+prime 3 mask pairs 6561 translated jet checks 729
+prime 5 mask pairs 390625 translated jet checks 15625
+coarser conditioning: event probability > 1/19, point shortfall > 1/300
+field threshold 262144 all 32 rounding classes and both binary entropy bounds verified
+middle step: uniform redraw over four primes, 16 rounding classes at threshold 4294967296

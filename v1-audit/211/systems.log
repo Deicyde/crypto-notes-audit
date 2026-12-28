@@ -1,0 +1,14 @@
+control 2 1 polynomial-point pairs 64 outcomes and jet tests 5 320
+control 2 2 polynomial-point pairs 1024 outcomes and jet tests 7 3584
+control 2 3 polynomial-point pairs 16384 outcomes and jet tests 11 45056
+control 3 1 polynomial-point pairs 729 outcomes and jet tests 11 8019
+control 3 2 polynomial-point pairs 59049 outcomes and jet tests 17 334611
+control 5 1 polynomial-point pairs 15625 outcomes and jet tests 29 453125
+paired complements 2 2 inputs per choice 32
+paired complements 3 2 inputs per choice 243
+paired complements 5 2 inputs per choice 3125
+paired complements 2 3 inputs per choice 64
+20 full-range probability and mean checks
+q 262144 m 17 blocks 3 3s 51 16b 48
+ordered EDD between 2^-1837 and 2^-1836
+DDD between 2^-919 and 2^-918

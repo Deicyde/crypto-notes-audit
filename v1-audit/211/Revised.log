@@ -1,0 +1,264 @@
+PartitionRank.main
+  PartitionRank.Map.prank_le_of_large
+  PartitionRank.Map.exists_tensor
+  PartitionRank.Map.IsRestriction.exists_splitting
+  PartitionRank.Tensor.exists_splitting
+  PartitionRank.Tensor.isRestriction_derivative
+  PartitionRank.Tensor.sum_rank_system_le
+  PartitionRank.sum_rank_le_of_blockTriangular
+  PartitionRank.taylor_decomposition
+  PartitionRank.exists_expansion
+  PartitionRank.exists_inverse
+  PartitionRank.Expansion.prank_main_le
+  PartitionRank.Expansion.arank_rem_le
+  PartitionRank.pr_zero_le_pr_derivative_zero
+  PartitionRank.pr_zero_le_pr_leadingPart_zero
+  PartitionRank.exists_isFamily
+  PartitionRank.exists_isSweep
+  PartitionRank.exists_sequential
+  PartitionRank.IsSweep.stages
+  PartitionRank.IsSweep.isFamily
+  PartitionRank.IsSweep.ex_finrank_le_condEntropy
+  PartitionRank.le_finrank_solutions
+  PartitionRank.interpolates_aeval
+  PartitionRank.interpolates_jetAt
+  PartitionRank.finrank_le_mul_ex_values
+  PartitionRank.degreeBound_le
+  PartitionRank.sum_degreeBound_le
+  PartitionRank.IsFamily.stages_point
+  PartitionRank.IsFamily.entropy_jet_le
+  PartitionRank.condEntropy_le_of_mulVec_eq_zero
+  PartitionRank.condEntropy_le_of_determines
+  PartitionRank.entropy_chain_tuple
+  PartitionRank.tolerance_mul
+  PartitionRank.prank_le_prank_curryRight
+  PartitionRank.arank_curryRight
+  PartitionRank.audit_jet_grid
+  PartitionRank.IsFamily.pool
+  PartitionRank.IsFamily.audit_gap_nonneg
+  PartitionRank.IsFamily.audit_step
+  PartitionRank.IsFamily.audit_charge
+  PartitionRank.Tensor.audit_sum
+  PartitionRank.IsFamily.audit_pool
+  PartitionRank.audit_account
+  PartitionRank.Tensor.audit_expected
+  PartitionRank.Tensor.audit_peel
+  PartitionRank.audit_peel
+  PartitionRank.Map.audit_descent
+  PartitionRank.Map.prank_le_mul_arank
+  PartitionRank.Tensor.arank_baseChange_le
+  PartitionRank.Tensor.prank_le_baseChange
+PartitionRank.main_large_field
+  PartitionRank.Map.prank_le_of_large
+  PartitionRank.Map.exists_tensor
+  PartitionRank.Map.IsRestriction.exists_splitting
+  PartitionRank.Tensor.exists_splitting
+  PartitionRank.Tensor.isRestriction_derivative
+  PartitionRank.Tensor.sum_rank_system_le
+  PartitionRank.sum_rank_le_of_blockTriangular
+  PartitionRank.taylor_decomposition
+  PartitionRank.exists_expansion
+  PartitionRank.exists_inverse
+  PartitionRank.Expansion.prank_main_le
+  PartitionRank.Expansion.arank_rem_le
+  PartitionRank.pr_zero_le_pr_derivative_zero
+  PartitionRank.pr_zero_le_pr_leadingPart_zero
+  PartitionRank.exists_isFamily
+  PartitionRank.exists_isSweep
+  PartitionRank.exists_sequential
+  PartitionRank.IsSweep.stages
+  PartitionRank.IsSweep.isFamily
+  PartitionRank.IsSweep.ex_finrank_le_condEntropy
+  PartitionRank.le_finrank_solutions
+  PartitionRank.interpolates_aeval
+  PartitionRank.interpolates_jetAt
+  PartitionRank.finrank_le_mul_ex_values
+  PartitionRank.degreeBound_le
+  PartitionRank.sum_degreeBound_le
+  PartitionRank.IsFamily.stages_point
+  PartitionRank.IsFamily.entropy_jet_le
+  PartitionRank.condEntropy_le_of_mulVec_eq_zero
+  PartitionRank.condEntropy_le_of_determines
+  PartitionRank.entropy_chain_tuple
+  PartitionRank.tolerance_mul
+  PartitionRank.prank_le_prank_curryRight
+  PartitionRank.arank_curryRight
+  PartitionRank.audit_jet_grid
+  PartitionRank.IsFamily.pool
+  PartitionRank.IsFamily.audit_gap_nonneg
+  PartitionRank.IsFamily.audit_step
+  PartitionRank.IsFamily.audit_charge
+  PartitionRank.Tensor.audit_sum
+  PartitionRank.IsFamily.audit_pool
+  PartitionRank.audit_account
+  PartitionRank.Tensor.audit_expected
+  PartitionRank.Tensor.audit_peel
+  PartitionRank.audit_peel
+  PartitionRank.Map.audit_descent
+PartitionRank.biased_forms_are_short_sums
+  PartitionRank.Map.prank_le_of_large
+  PartitionRank.Map.exists_tensor
+  PartitionRank.Map.IsRestriction.exists_splitting
+  PartitionRank.Tensor.exists_splitting
+  PartitionRank.Tensor.isRestriction_derivative
+  PartitionRank.Tensor.sum_rank_system_le
+  PartitionRank.sum_rank_le_of_blockTriangular
+  PartitionRank.taylor_decomposition
+  PartitionRank.exists_expansion
+  PartitionRank.exists_inverse
+  PartitionRank.Expansion.prank_main_le
+  PartitionRank.Expansion.arank_rem_le
+  PartitionRank.pr_zero_le_pr_derivative_zero
+  PartitionRank.pr_zero_le_pr_leadingPart_zero
+  PartitionRank.exists_isFamily
+  PartitionRank.exists_isSweep
+  PartitionRank.exists_sequential
+  PartitionRank.IsSweep.stages
+  PartitionRank.IsSweep.isFamily
+  PartitionRank.IsSweep.ex_finrank_le_condEntropy
+  PartitionRank.le_finrank_solutions
+  PartitionRank.interpolates_aeval
+  PartitionRank.interpolates_jetAt
+  PartitionRank.finrank_le_mul_ex_values
+  PartitionRank.degreeBound_le
+  PartitionRank.sum_degreeBound_le
+  PartitionRank.IsFamily.stages_point
+  PartitionRank.IsFamily.entropy_jet_le
+  PartitionRank.condEntropy_le_of_mulVec_eq_zero
+  PartitionRank.condEntropy_le_of_determines
+  PartitionRank.entropy_chain_tuple
+  PartitionRank.tolerance_mul
+  PartitionRank.prank_le_prank_curryRight
+  PartitionRank.arank_curryRight
+  PartitionRank.audit_jet_grid
+  PartitionRank.IsFamily.pool
+  PartitionRank.IsFamily.audit_gap_nonneg
+  PartitionRank.IsFamily.audit_step
+  PartitionRank.IsFamily.audit_charge
+  PartitionRank.Tensor.audit_sum
+  PartitionRank.IsFamily.audit_pool
+  PartitionRank.audit_account
+  PartitionRank.Tensor.audit_expected
+  PartitionRank.Tensor.audit_peel
+  PartitionRank.audit_peel
+  PartitionRank.Map.audit_descent
+  PartitionRank.Map.prank_le_mul_arank
+  PartitionRank.Tensor.arank_baseChange_le
+  PartitionRank.Tensor.prank_le_baseChange
+  PartitionRank.partition_rank_is_attained
+  PartitionRank.bias_eq_expect
+PartitionRank.exponential_constant_suffices
+  PartitionRank.Map.prank_le_of_large
+  PartitionRank.Map.exists_tensor
+  PartitionRank.Map.IsRestriction.exists_splitting
+  PartitionRank.Tensor.exists_splitting
+  PartitionRank.Tensor.isRestriction_derivative
+  PartitionRank.Tensor.sum_rank_system_le
+  PartitionRank.sum_rank_le_of_blockTriangular
+  PartitionRank.taylor_decomposition
+  PartitionRank.exists_expansion
+  PartitionRank.exists_inverse
+  PartitionRank.Expansion.prank_main_le
+  PartitionRank.Expansion.arank_rem_le
+  PartitionRank.pr_zero_le_pr_derivative_zero
+  PartitionRank.pr_zero_le_pr_leadingPart_zero
+  PartitionRank.exists_isFamily
+  PartitionRank.exists_isSweep
+  PartitionRank.exists_sequential
+  PartitionRank.IsSweep.stages
+  PartitionRank.IsSweep.isFamily
+  PartitionRank.IsSweep.ex_finrank_le_condEntropy
+  PartitionRank.le_finrank_solutions
+  PartitionRank.interpolates_aeval
+  PartitionRank.interpolates_jetAt
+  PartitionRank.finrank_le_mul_ex_values
+  PartitionRank.degreeBound_le
+  PartitionRank.sum_degreeBound_le
+  PartitionRank.IsFamily.stages_point
+  PartitionRank.IsFamily.entropy_jet_le
+  PartitionRank.condEntropy_le_of_mulVec_eq_zero
+  PartitionRank.condEntropy_le_of_determines
+  PartitionRank.entropy_chain_tuple
+  PartitionRank.tolerance_mul
+  PartitionRank.prank_le_prank_curryRight
+  PartitionRank.arank_curryRight
+  PartitionRank.audit_jet_grid
+  PartitionRank.IsFamily.pool
+  PartitionRank.IsFamily.audit_gap_nonneg
+  PartitionRank.IsFamily.audit_step
+  PartitionRank.IsFamily.audit_charge
+  PartitionRank.Tensor.audit_sum
+  PartitionRank.IsFamily.audit_pool
+  PartitionRank.audit_account
+  PartitionRank.Tensor.audit_expected
+  PartitionRank.Tensor.audit_peel
+  PartitionRank.audit_peel
+  PartitionRank.Map.audit_descent
+  PartitionRank.Tensor.prank_le_baseChange
+  PartitionRank.Map.prank_le_two_pow_mul_arank
+  PartitionRank.Tensor.mul_arank_baseChange_le
+  PartitionRank.Multiplies.exponential
+  PartitionRank.Multiplies.groups
+  PartitionRank.Multiplies.interpolate
+'PartitionRank.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.main_large_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.biased_forms_are_short_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.exponential_constant_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Map.prank_le_of_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Map.exists_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Map.IsRestriction.exists_splitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Tensor.exists_splitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Tensor.isRestriction_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Tensor.sum_rank_system_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.sum_rank_le_of_blockTriangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.taylor_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.exists_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.exists_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Expansion.prank_main_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Expansion.arank_rem_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.pr_zero_le_pr_derivative_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.pr_zero_le_pr_leadingPart_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.exists_isFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.exists_isSweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.exists_sequential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.IsSweep.stages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.IsSweep.isFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.IsSweep.ex_finrank_le_condEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.le_finrank_solutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.interpolates_aeval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.interpolates_jetAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.finrank_le_mul_ex_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.degreeBound_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.sum_degreeBound_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.IsFamily.stages_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.IsFamily.entropy_jet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.condEntropy_le_of_mulVec_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.condEntropy_le_of_determines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.entropy_chain_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.tolerance_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.prank_le_prank_curryRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.arank_curryRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.audit_jet_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.IsFamily.pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.IsFamily.audit_gap_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.IsFamily.audit_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.IsFamily.audit_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Tensor.audit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.IsFamily.audit_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.audit_account' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Tensor.audit_expected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Tensor.audit_peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.audit_peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Map.audit_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.audit_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Tensor.audit_simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Map.prank_le_mul_arank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Tensor.arank_baseChange_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Tensor.prank_le_baseChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Map.prank_le_two_pow_mul_arank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Tensor.mul_arank_baseChange_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Multiplies.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Multiplies.groups' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.Multiplies.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.partition_rank_is_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRank.bias_eq_expect' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+binary polynomials 128 jet triples per polynomial 2097152 equalities 2
+xy(1+z) full, top, derivative 23/128 65/128 43/64
+binary directions 2 rank counts [(0, 2), (1, 6)] zero probability 5/8
+binary directions 3 rank counts [(0, 2), (1, 14), (3, 112)] zero probability 23/128
+binary directions 4 rank counts [(0, 2), (1, 30), (3, 1120), (5, 896), (7, 30720)] zero probability 425/32768
+binary projections 256 restricted inputs per projection 512 comparisons 262144
+d 3 Q = 2^ 32 blocks 24 retained fraction 23/24
+d 4 Q = 2^ 50 blocks 48 retained fraction 47/48
+d 5 Q = 2^ 72 blocks 96 retained fraction 95/96
+d 6 Q = 2^ 98 blocks 192 retained fraction 191/192
+d 7 Q = 2^ 128 blocks 384 retained fraction 383/384
+d 8 Q = 2^ 162 blocks 768 retained fraction 767/768
+d 9 Q = 2^ 200 blocks 1536 retained fraction 1535/1536
+d 10 Q = 2^ 242 blocks 3072 retained fraction 3071/3072
+d 11 Q = 2^ 288 blocks 6144 retained fraction 6143/6144
+d 12 Q = 2^ 338 blocks 12288 retained fraction 12287/12288
