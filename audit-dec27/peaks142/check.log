@@ -1,0 +1,6 @@
+Pinned source predicates matched at three locations.
+Maximum vertex 5. All 30 ordered adjacent pairs gave 63 -> 93 -> 105.
+Each 93-face intermediate has five apex witnesses and cannot be a 63-face target.
+Maximum vertex 100001. All 30 ordered adjacent pairs gave 63 -> 93 -> 105.
+Each 93-face intermediate has five apex witnesses and cannot be a 63-face target.
+Iterated padding and local inverses checked for all 40 gaps from 144 to 378 in steps of six.

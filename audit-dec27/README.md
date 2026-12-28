@@ -28,6 +28,7 @@ The reverse implication holds if linked lengths eventually pass every fixed boun
 
 | Statement | Test and outcome | Evidence |
 |---|---|---|
+| Note 142, Theorem 1.1 and Corollary 7.3 | An auxiliary search accepts a 93-face sphere immediately, although the target has 63 faces. The proof only needs the forward implication. At every sufficiently large admissible size, two spheres with identical face counts can have radically different minimum peak sizes. | [The search, matched counts and a bound for every large size](peaks142/README.md) |
 | Note 143, Theorems 1.1 and 5.2, finding 35 | The full cut partitions the input sums. Even testing only pairs with uniquely represented sums suffices for the 5.23n bound, with the same entropy, error and starting length. | [Partition and multiplicity checks](orbits143/README.md) |
 | Note 144, Theorems 5.1 and 5.3 | The field construction needs odd degrees. A different choice of parameters covers every sufficiently large length at the same gate budget. Both choices pass an independent binomial estimate. | [All lengths and thresholds](length144/README.md) |
 | Note 145, Theorem 1.1 and Corollary 1.2 | A single sorter can handle many hard blocks. The lower bound extends to distinct numbers of width only slightly above the minimum. The index bits are necessary for this local encoding. | [Packing and the exact width requirement](packed145/README.md) |
