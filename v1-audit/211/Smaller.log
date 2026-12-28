@@ -1,0 +1,3 @@
+'SmallerGrid.bernoulli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallerGrid.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallerGrid.tight' does not depend on any axioms

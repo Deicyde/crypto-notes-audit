@@ -1,0 +1,6 @@
+'CommonRows.compareRuns' does not depend on any axioms
+'CommonRows.common' does not depend on any axioms
+'CommonRows.cumulative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonRows.incidence' depends on axioms: [propext, Quot.sound]
+'CommonRows.node_bound' depends on axioms: [propext, Quot.sound]
+'CommonRows.retained' depends on axioms: [propext, Classical.choice, Quot.sound]

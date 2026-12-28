@@ -58,6 +58,16 @@ Indeed $2k\le4\log_2 n+2\le13n/32$ at 64 and thereafter by the slope bound, so $
 
 ## Reproduction
 
+The [additional Lean proof](Range.lean) checks both directions of the union claim on the original definitions for all positive gate budgets. It also gives a useful control. Satisfiability of the circuit formula is equivalent to satisfiability of **every** encoding with the specified projection property, because the circuit formula is itself one such encoding. The word **every** matters. As a check by hand, a formula with no clauses accepts every assignment. It satisfies [the projection condition][projection] for every table because there are no clauses to check. Take three-bit parity at a budget of one gate. A binary gate reads at most two input bits, so the actual circuit formula is unsatisfiable even though that empty formula is satisfiable. The main proof uses the actual formula.
+
+From the pinned Note 17 project directory build **CircuitBounds.Seeded** using Lake and set AUDIT to the absolute path of this audit. With Lean 4.34.1 run the following and compare [the four reports](Range.log).
+
+~~~sh
+lake env lean -j1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -Dpp.fullNames=true "$AUDIT/v1-audit/172/Range.lean"
+~~~
+
+This check reused previously built upstream modules. It does not formalize the asymptotic counts.
+
 Run **python3 -B threshold.py** and compare [the transcript](threshold.log). The [script](threshold.py) builds and evaluates the circuits, compresses them using the traversal, decodes the records, then evaluates the decoded circuits. It exhausts all 256 three-bit functions and tests 160 more functions with fixed random seeds. These small tests use smaller block parameters. The actual integer bounds are checked separately for all lengths from 64 through 4096. The asymptotic arguments and correspondence with the source are by hand.
 
 I also reran the [wire consistency check](../../audit-dec27/lifting172/edge.py) with **python3 -B**. The [stored output](../../audit-dec27/lifting172/expected-python.log) matched byte for byte. Correct wiring passed all 4 and 4,096 cases respectively. Splitting one use of the shared pad changed the target forms in every case. This checks sensitivity to the wiring assumption on two finite instances.

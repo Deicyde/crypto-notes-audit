@@ -1,0 +1,12 @@
+64-element field, power sums 0 through 49 and 34 Lagrange indicators verified
+group d 2 n 1 order 8 old-label kernel 1 stabilizer winding residues 1
+group d 2 n 2 order 64 old-label kernel 8 stabilizer winding residues 2
+group d 2 n 4 order 512 old-label kernel 64 stabilizer winding residues 4
+group d 2 n 8 order 4096 old-label kernel 512 stabilizer winding residues 8
+group d 4 n 2 order 2048 old-label kernel 32 stabilizer winding residues 2
+group d 4 n 4 order 65536 old-label kernel 1024 stabilizer winding residues 4
+sheets 4096 shift cycles 2 grid dimension 577
+sheets 8192 shift cycles 3 grid dimension 865
+sheets 16384 shift cycles 5 grid dimension 1441
+sheets 32768 shift cycles 9 grid dimension 2593
+sheets 65536 shift cycles 17 grid dimension 4897

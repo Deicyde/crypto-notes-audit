@@ -1,0 +1,4 @@
+'Audit172.Closing.from_description' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit172.Closing.carried' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit172.Closing.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit172.Closing.all_encodings' depends on axioms: [propext, Classical.choice, Quot.sound]

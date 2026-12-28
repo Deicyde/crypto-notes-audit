@@ -1,0 +1,4 @@
+Q=4 d=1 cutoff=2 rank polynomial/table=6/6 kernel=4 values=2 jets=4 at all 4 points
+Q=4 d=1 cutoff=4 rank polynomial/table=10/8 kernel=10 values=3 jets=6 at all 4 points
+Q=8 d=2 cutoff=6 rank polynomial/table=215/215 kernel=181 values=6 jets=21 at all 64 points
+Q=8 d=2 cutoff=8 rank polynomial/table=375/320 kernel=329 values=6 jets=24 at all 64 points

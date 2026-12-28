@@ -1,0 +1,16 @@
+verified 385 density and 16149 noise entries
+eta 1 verified 4612 label entries
+eta -1 verified 4612 label entries
+eta 1 checked 5324 color decisions, 14 final types
+eta -1 checked 5324 color decisions, 14 final types
+largest doubled density 856722022
+largest convolution 10407460825199061891
+largest row bound 14718372189853945714 of 18446744073709551616
+largest bound after shift by 35 428361008
+bound on sum of all joint accumulators 75557860614067793975156
+bound on sum after final shift 4611685828495348753
+Poisson discount verified
+all generated inputs and local decisions agree with the pin
+eta 1 scaled by 2^62 before kappa^2 2305848908264882476 2121109680112250837 ten-millionths 5000012 4599423
+eta -1 scaled by 2^62 before kappa^2 2305835033382039245 2121095818815644441 ten-millionths 4999982 4599393
+cut, bias and bisection inequalities passed

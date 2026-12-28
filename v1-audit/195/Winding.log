@@ -1,0 +1,4 @@
+'SwitchedRing.one_step' depends on axioms: [propext, Quot.sound]
+'SwitchedRing.whole_word' depends on axioms: [propext, Quot.sound]
+'SwitchedRing.core_winding' depends on axioms: [propext, Quot.sound]
+'SwitchedRing.stabilizer' depends on axioms: [propext, Quot.sound]
