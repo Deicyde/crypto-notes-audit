@@ -31,6 +31,16 @@ The [formal lifting theorem](https://github.com/anthropics/crypto-notes/blob/a9d
 
 There is a further check on Theorem 1.1. If the final circuit-size formula for a target is unsatisfiable, then **every** seeded circuit within that size budget must miss the target. Otherwise the [encoding projection](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Seeded.lean#L94-L103) would give a satisfying assignment to the final formula. The all-yes table already has a one-gate ordinary circuit. Adding it cannot turn a genuine impossible case of the main theorem into a solvable one. See the [separate review of this implication](../../v1-audit/172/README.md).
 
+## What the combined check adds to finding 12
+
+[Fixed.lean](Fixed.lean) joins the circuit construction to the full random switching test on the upstream definitions. In `augmented_iff`, the [formal statement of Lemma 10.2](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Masking.lean#L54-L58) is equivalent to requiring in addition that the chosen replacement can produce the all-yes table. One replacement serves every target. The random projection may depend on the target. The forward proof increases the existential constant from $C$ to $C+2$, so the size premise also becomes stricter.
+
+Taking that formal statement as a hypothesis, `under_paper_cap` gives a separation for every sufficiently large $n$ with $h=k=n$. A one-gate circuit that always says no misses the all-yes table. Its replacement passes the switching test and can say yes everywhere, within the [paper’s $2^n$ ceiling](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/tex/lifting.tex#L25-L33). This example isolates Lemma 10.2. Its impossible output equation already violates [local consistency](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Basics/Strategies.lean#L20-L29) with no answers remembered. The [earlier slot construction](../../note-172/Note-172-review.md) addresses that separate premise of Theorem 10.3(b).
+
+[Fresh.lean](Fresh.lean) proves the safeguard for the main theorems directly. If either the ordinary formula or the split 4-CNF is unsatisfiable, every seeded circuit within its size budget misses that target. This follows from the [two encoding lemmas](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Seeded.lean#L93-L103) alone.
+
+The file also extends the [upstream result on extra variable names](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Checks/Encodings.lean#L16-L23) to any injective renaming. Given the [Frege](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Main.lean#L44-L48) and [algebraic](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/lean/CircuitBounds/Algebraic.lean#L125-L128) lower bounds as hypotheses, the same constants work for the ordinary formula when proofs may use additional names. The input clauses stay unchanged apart from renaming. Adding [axioms that define new variables](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000172-circuit-bounds-hard-in-frege/tex/limits.tex#L9) remains outside this check.
+
 ## Reproduction and limits
 
 Run the following in this directory with Lean 4.34.1 and Python 3.11 or later.
@@ -51,4 +61,11 @@ lake build CircuitBounds.Basics.Switches Shared.Probability.Events
 lake env sh "$AUDIT/audit-dec27/switching172/native.sh" "$SOURCE"
 ```
 
-The [eight additional reports](native.log) cover the general implication and separation. The connection between the two files, the size comparison and the application to the numbered theorems remain written arguments. Neither check rebuilds the full lifting proof.
+The [eight additional reports](native.log) cover precomposition and the general separation. To check the entire implication and the encoding safeguard together, continue in the same directory.
+
+```sh
+lake build CircuitBounds.Seeded CircuitBounds.Seeded.Circuits Shared.LinearAlgebra.GrowthTactic
+lake env sh "$AUDIT/audit-dec27/switching172/combined.sh" "$SOURCE"
+```
+
+The combined run repeats the eight reports and adds [28 more](combined.log). The 18 in `Fixed` include a native version of the 13 circuit checks. The ten in `Fresh` cover renaming, the two conditional applications and the encoding safeguard. The equivalence and size comparison take the statement of the switching lemma as an input where indicated. The correspondence to that statement, the local consistency observation and the application to the paper are checked by reading the sources. These replays do not rebuild the full lifting proof.

@@ -91,7 +91,7 @@ theorem switches_of_sat {P : Constraints X} (s : Sat P) (Q : Constraints Y) (k h
     exact fun c hc => .inl fun _ => ok c hc
   · intro F _
     refine ⟨fun _ => 0,fun i => ?_⟩
-    rw [Law.pr_pure,if_neg (not_not.mpr (fixed_simple x Q _ _))]
+    rw [Law.pr_pure,ite_eq_right (not_not.mpr (fixed_simple x Q _ _))]
     positivity
 
 /-- For an original system with a solution, the full existential switching
