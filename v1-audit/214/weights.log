@@ -1,0 +1,11 @@
+connected representatives 141 nonempty row sets 141215 proper tight path 3 cycle 8 ordinary deficits 3
+pairs of masses 4096 two-target patterns passing the structural tests 247
+pairs 2 labelled lifts 4 tests 12 equality 0
+pairs 3 labelled lifts 48 tests 144 equality 24
+pairs 4 labelled lifts 1024 tests 3072 equality 0
+path vertices 4 tested 27 valid 6
+path vertices 6 tested 243 valid 24
+path vertices 8 tested 2187 valid 120
+path vertices 10 tested 19683 valid 480
+path vertices 12 tested 177147 valid 2016
+path vertices 14 tested 1594323 valid 8064

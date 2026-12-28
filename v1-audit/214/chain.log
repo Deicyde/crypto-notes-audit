@@ -1,0 +1,68 @@
+List123.audit_graph
+  List123.audit_plain_split
+  List123.exists_basis_kept
+  List123.hasMonomialDividing_of_kept
+  List123.avoid_all_factors
+  List123.safe_route
+  List123.linearIndependent_standard
+  List123.raise
+List123.audit_square
+  List123.audit_plain_split
+  List123.exists_basis_kept
+  List123.hasMonomialDividing_of_kept
+  List123.avoid_all_factors
+  List123.safe_route
+  List123.linearIndependent_standard
+  List123.raise
+List123.list_one_two_three
+  List123.exists_basis_kept
+  List123.hasMonomialDividing_of_count_single
+  List123.exists_refined_split
+  List123.exists_basis_kept_without
+  List123.hasMonomialDividing_of_kept
+  List123.avoid_all_factors
+  List123.safe_route
+  List123.linearIndependent_standard
+  List123.raise
+List123.counting_criterion
+  List123.exists_basis_kept
+  List123.hasMonomialDividing_of_count
+  List123.exists_refined_split
+  List123.exists_basis_kept_without
+  List123.hasMonomialDividing_of_kept
+  List123.avoid_all_factors
+  List123.safe_route
+  List123.linearIndependent_standard
+  List123.raise
+List123.splitting_theorem
+  List123.exists_basis_kept
+  List123.exists_split_of_hall
+  List123.exists_refined_split
+  List123.exists_basis_kept_without
+  List123.hasMonomialDividing_of_kept
+  List123.avoid_all_factors
+  List123.safe_route
+  List123.linearIndependent_standard
+  List123.raise
+EssentialCovers.smallest_cover
+  List123.exists_basis_kept
+  List123.hasMonomialDividing_of_count
+  List123.counting_criterion
+  List123.exists_refined_split
+  List123.exists_basis_kept_without
+  List123.hasMonomialDividing_of_kept
+  List123.avoid_all_factors
+  List123.safe_route
+  List123.linearIndependent_standard
+  List123.raise
+  EssentialCovers.IsCover.exists_crowded
+  EssentialCovers.IsEssentialCover.le_card
+  EssentialCovers.isEssentialCover_pairing
+EssentialCovers.isEssentialCover_pairing
+'List123.list_one_two_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'List123.counting_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'List123.splitting_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.smallest_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EssentialCovers.isEssentialCover_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'List123.audit_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'List123.audit_square' depends on axioms: [propext, Classical.choice, Quot.sound]

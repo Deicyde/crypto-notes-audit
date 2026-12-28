@@ -1,0 +1,15 @@
+n 2 m 2 tested 45 essential 1 missed faces 5 with a dispensable label 0
+n 3 m 3 tested 9880 essential 88 missed faces 1564 with a dispensable label 720
+n 3 m 4 tested 91390 essential 4086 missed faces 146274 with a dispensable label 113420
+n 4 m 3 tested 529396 essential 72 missed faces 2328 with a dispensable label 1200
+disjoint (1, 1) n 8 m 5 choices 2 longest 2
+disjoint (1, 2) n 10 m 6 choices 2 longest 2
+disjoint (1, 3) n 12 m 7 choices 2 longest 2
+disjoint (1, 1, 1) n 12 m 7 choices 3 longest 3
+disjoint (1, 1, 1, 1) n 16 m 9 choices 4 longest 4
+shared (1, 1) n 6 m 4 choices 2 longest 2
+shared (2, 2) n 8 m 5 choices 2 longest 2
+shared (3, 3) n 10 m 6 choices 2 longest 2
+shared (4, 4) n 12 m 7 choices 2 longest 2
+shared (5, 5) n 14 m 8 choices 2 longest 2
+crowded (1, 1) n 12 m 9 choices 2 longest 2

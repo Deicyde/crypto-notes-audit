@@ -30,7 +30,7 @@ For example, take rows $x+y,x-y$, both of multiplicity one, and the variable bas
 
 ## Verification and limits
 
-The equivalence above is a written proof. We checked the upstream direction by compiling the Lean source of the refined splitting theorem and its dependencies with warnings treated as errors. [The source combiner](combine.py) takes 28 pinned modules in dependency order, removes their import lines and encloses each body in its own section. This checks their combined source with one Mathlib import. It does not reproduce Lake's separate compilation or rebuild the rest of the repository. The combined file had SHA-256 `91f1b8539f7ca5f4b5ede630ac891ba87a21e07126c3509ed3459932d3b26e79`.
+[The Lean check](Extraction.lean) proves the equivalence of conditions 1 and 3 and specializes it to every [target fraction][numerator]. It uses the upstream direction from condition 3 to condition 1. The converse uses the basis lemma and closure under multiplication, without assuming any splitting theorem. The [four axiom reports](Extraction.log) also include the upstream refined splitting theorem. [The source combiner](combine.py) takes 28 pinned modules in dependency order, removes their import lines and encloses each body in its own section. This checks their combined source with one Mathlib import. It does not reproduce Lake's separate compilation or rebuild the rest of the repository. The combined file had SHA-256 `91f1b8539f7ca5f4b5ede630ac891ba87a21e07126c3509ed3459932d3b26e79`.
 
 [The independent derivative test](mixed.py) examines all nonzero two-entry rows over $\{-1,0,1\}$ up to sign, with two labelled rows, multiplicities one to three and capacities zero to four. Among 1,634 instances satisfying Hall, [8,070 candidate fractions](mixed.log) gave identical exponent sets by the two calculations. Of 7,444 kept fractions, 3,960 lost some terms. There were also 203 inhomogeneous tests. The general mixed derivative formula is a written argument.
 
@@ -41,10 +41,12 @@ python3 -I -B mixed.py | diff -u mixed.log -
 tmp=$(mktemp -d)
 python3 -I -B combine.py "$SOURCE" > "$tmp/Combined.lean"
 shasum -a 256 "$tmp/Combined.lean"
+export LEAN_PATH="$tmp:$LEAN_PATH"
 check_lean() {
   lean +leanprover/lean4:v4.34.1 -j1 -DautoImplicit=false -DrelaxedAutoImplicit=false -Dlinter.all=false -DwarningAsError=true "$@"
 }
-(cd "$tmp" && check_lean -o Combined.olean Combined.lean)
+(cd "$tmp" && check_lean -o Combined.olean Combined.lean) &&
+  check_lean Extraction.lean | diff -u Extraction.log -
 ~~~
 
 [discard]: https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000214-list-1-2-3-conjecture/lean/List123/Identity/ReadingOff.lean#L4-L27
