@@ -1,0 +1,10 @@
+Averaged ZY plus half I(a;b): absolute coefficient sum 43/2
+t = 0 profiles 20 two-site checks 320
+t = 1/50 profiles 20 two-site checks 320
+Monochrome assignments 256 negative at t = 0 4
+Sum slope 314 valid for all C >= 15
+  C = 100000 distance 2/62800043
+Maximum slope 2 valid for all C >= 15
+  C = 35696 distance 2/142827
+  C = 32592 distance 2/130411
+  C = 16640 distance 2/66603

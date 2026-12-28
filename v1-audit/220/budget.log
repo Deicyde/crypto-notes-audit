@@ -1,0 +1,6 @@
+linear identities on 63 S and 15 h coordinates
+first, second, independence [[14, 48, 30], [15, 39, 30], [29, 78, 60]]
+ZY -92 error 1 second marginals failing ['f', 'ef', 'fc', 'fd', 'fcd'] CMI sums (0, 65)
+ZY -84 error 1 second marginals failing [] CMI sums (7, 0)
+ZY -167 error 2 second marginals failing [] CMI sums (17, 0)
+ZY 0 error 0 second marginals failing [] CMI sums (0, 0)

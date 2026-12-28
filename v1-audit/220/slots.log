@@ -1,0 +1,5 @@
+20 sample tables on eight sites, 1310720 subset pairs
+All 16 choices of B covered up to the indicated relabelings
+B = cd no fit at 24 or 26 sites for ac, ad, bc, bd, acd, bcd
+B = ac no fit at 24 or 26 sites for ab, bc, ad, bd, cd, acd, bcd
+All 12 published rows pass at 28 sites

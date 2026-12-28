@@ -1,0 +1,174 @@
+QuantumEntropy.inequality_holds
+  QuantumEntropy.State.basic
+  QuantumEntropy.State.exists_restriction
+  QuantumEntropy.State.exists_purification
+  QuantumEntropy.exists_normalized
+  QuantumEntropy.exists_setting
+  QuantumEntropy.eventually_hasTypicalProjectors
+  QuantumEntropy.IsCut.isTypical
+  QuantumEntropy.exists_secondSample
+  QuantumEntropy.economicalLayout
+  QuantumEntropy.Setting.exists_threeProperties
+  QuantumEntropy.Setting.exists_equalityTest
+  QuantumEntropy.Ties.isEqualityTest
+  QuantumEntropy.Setting.exists_flattened
+  QuantumEntropy.Setting.exists_flat
+  QuantumEntropy.HasTypicalProjectors.exists_flat
+  QuantumEntropy.Setting.le_norm_glue
+  QuantumEntropy.Allows.le_norm_glue
+  QuantumEntropy.Setting.IsFlattened.agreement
+  QuantumEntropy.Setting.IsFlattened.marginals
+  QuantumEntropy.Setting.IsFlattened.independence
+  QuantumEntropy.schmidt_glue_mirror
+  QuantumEntropy.maxEntropyLE_glue_half
+  QuantumEntropy.ThreeProperties.copies
+  QuantumEntropy.ThreeProperties.exchange
+  QuantumEntropy.ThreeProperties.independent
+  QuantumEntropy.ThreeProperties.isSecondSample
+  QuantumEntropy.IsSecondSample.div
+  QuantumEntropy.Basic.replace
+  QuantumEntropy.Basic.five_systems
+  QuantumEntropy.Basic.five_systems_collected
+  QuantumEntropy.originals_eq_image
+  QuantumEntropy.sum_nonneg_of_pairs
+  QuantumEntropy.Basic.audit_cross
+  QuantumEntropy.Basic.audit_rows
+  QuantumEntropy.IsSecondSample.audit_swap
+  QuantumEntropy.audit_copies
+  QuantumEntropy.audit_linear
+QuantumEntropy.inequality_is_independent
+  QuantumEntropy.basic_vamosTable
+  QuantumEntropy.penalizedZY_vamosTable
+QuantumEntropy.basic_inequalities_are_incomplete
+  QuantumEntropy.State.basic
+  QuantumEntropy.State.exists_restriction
+  QuantumEntropy.State.exists_purification
+  QuantumEntropy.exists_normalized
+  QuantumEntropy.exists_setting
+  QuantumEntropy.eventually_hasTypicalProjectors
+  QuantumEntropy.IsCut.isTypical
+  QuantumEntropy.exists_secondSample
+  QuantumEntropy.economicalLayout
+  QuantumEntropy.Setting.exists_threeProperties
+  QuantumEntropy.Setting.exists_equalityTest
+  QuantumEntropy.Ties.isEqualityTest
+  QuantumEntropy.Setting.exists_flattened
+  QuantumEntropy.Setting.exists_flat
+  QuantumEntropy.HasTypicalProjectors.exists_flat
+  QuantumEntropy.Setting.le_norm_glue
+  QuantumEntropy.Allows.le_norm_glue
+  QuantumEntropy.Setting.IsFlattened.agreement
+  QuantumEntropy.Setting.IsFlattened.marginals
+  QuantumEntropy.Setting.IsFlattened.independence
+  QuantumEntropy.schmidt_glue_mirror
+  QuantumEntropy.maxEntropyLE_glue_half
+  QuantumEntropy.ThreeProperties.copies
+  QuantumEntropy.ThreeProperties.exchange
+  QuantumEntropy.ThreeProperties.independent
+  QuantumEntropy.ThreeProperties.isSecondSample
+  QuantumEntropy.IsSecondSample.div
+  QuantumEntropy.Basic.replace
+  QuantumEntropy.Basic.five_systems
+  QuantumEntropy.Basic.five_systems_collected
+  QuantumEntropy.originals_eq_image
+  QuantumEntropy.sum_nonneg_of_pairs
+  QuantumEntropy.basic_vamosTable
+  QuantumEntropy.penalizedZY_vamosTable
+  QuantumEntropy.card_system
+  QuantumEntropy.penalizedForm
+  QuantumEntropy.Basic.audit_cross
+  QuantumEntropy.Basic.audit_rows
+  QuantumEntropy.IsSecondSample.audit_swap
+  QuantumEntropy.audit_copies
+  QuantumEntropy.audit_linear
+QuantumEntropy.cones_differ
+  QuantumEntropy.State.basic
+  QuantumEntropy.State.exists_restriction
+  QuantumEntropy.State.exists_purification
+  QuantumEntropy.exists_normalized
+  QuantumEntropy.exists_setting
+  QuantumEntropy.eventually_hasTypicalProjectors
+  QuantumEntropy.IsCut.isTypical
+  QuantumEntropy.exists_secondSample
+  QuantumEntropy.economicalLayout
+  QuantumEntropy.Setting.exists_threeProperties
+  QuantumEntropy.Setting.exists_equalityTest
+  QuantumEntropy.Ties.isEqualityTest
+  QuantumEntropy.Setting.exists_flattened
+  QuantumEntropy.Setting.exists_flat
+  QuantumEntropy.HasTypicalProjectors.exists_flat
+  QuantumEntropy.Setting.le_norm_glue
+  QuantumEntropy.Allows.le_norm_glue
+  QuantumEntropy.Setting.IsFlattened.agreement
+  QuantumEntropy.Setting.IsFlattened.marginals
+  QuantumEntropy.Setting.IsFlattened.independence
+  QuantumEntropy.schmidt_glue_mirror
+  QuantumEntropy.maxEntropyLE_glue_half
+  QuantumEntropy.ThreeProperties.copies
+  QuantumEntropy.ThreeProperties.exchange
+  QuantumEntropy.ThreeProperties.independent
+  QuantumEntropy.ThreeProperties.isSecondSample
+  QuantumEntropy.IsSecondSample.div
+  QuantumEntropy.Basic.replace
+  QuantumEntropy.Basic.five_systems
+  QuantumEntropy.Basic.five_systems_collected
+  QuantumEntropy.originals_eq_image
+  QuantumEntropy.sum_nonneg_of_pairs
+  QuantumEntropy.basic_vamosTable
+  QuantumEntropy.penalizedZY_vamosTable
+  QuantumEntropy.nonneg_on_quantumCone
+  QuantumEntropy.quantumCone_subset_basicCone
+  QuantumEntropy.card_system
+  QuantumEntropy.penalizedForm
+  QuantumEntropy.Basic.audit_cross
+  QuantumEntropy.Basic.audit_rows
+  QuantumEntropy.IsSecondSample.audit_swap
+  QuantumEntropy.audit_copies
+  QuantumEntropy.audit_linear
+'QuantumEntropy.inequality_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.inequality_is_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.basic_inequalities_are_incomplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.cones_differ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.State.basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.State.exists_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.State.exists_purification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.exists_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.exists_setting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.eventually_hasTypicalProjectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.IsCut.isTypical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.exists_secondSample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.economicalLayout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.Setting.exists_threeProperties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.Setting.exists_equalityTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.Ties.isEqualityTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.Setting.exists_flattened' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.Setting.exists_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.HasTypicalProjectors.exists_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.Setting.le_norm_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.Allows.le_norm_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.Setting.IsFlattened.agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.Setting.IsFlattened.marginals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.Setting.IsFlattened.independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.schmidt_glue_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.maxEntropyLE_glue_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.ThreeProperties.copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.ThreeProperties.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.ThreeProperties.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.ThreeProperties.isSecondSample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.IsSecondSample.div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.Basic.replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.Basic.five_systems' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.Basic.five_systems_collected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.originals_eq_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.sum_nonneg_of_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.basic_vamosTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.penalizedZY_vamosTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.nonneg_on_quantumCone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.quantumCone_subset_basicCone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.card_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.penalizedForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.Basic.audit_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.Basic.audit_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.IsSecondSample.audit_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.audit_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumEntropy.audit_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
