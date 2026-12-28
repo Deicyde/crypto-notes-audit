@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [five-cubes check for Note 212](audit-dec27/form212/README.md#replay-and-limits) rebuilds ten source files in a bundle and checks seven Lean reports including the sharp minimum in degree four. Exact rational elimination checks the ranks, determinants and coefficient certificates separately.
+
+The [stabilization clock test for Note 160](audit-dec27/time160/README.md#verification-and-limits) replays the earlier evaluator and constructor simulation, then checks 19 further Lean reports. The alternating and clock lower bounds are unconditional. The implementation of the RAM signal is a written argument.
+
 The [five-bit minimum check for Note 209](audit-dec27/minimum209/README.md#replay-and-limits) verifies 14 Lean reports including the six forced masses. An exact integer checker verifies 45 small truth-table classes and joins all passing faces through six variables.
 
 The [positive-volume check for Note 206](audit-dec27/region206/README.md#replay-and-limits) verifies 12 Lean reports with the original decoder definitions, a finite grid lemma and a transfer to the length bound.

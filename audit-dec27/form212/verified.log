@@ -1,0 +1,7 @@
+'Froberg.Cubes.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.Cubes.commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.Cubes.all_quartics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.Cubes.quartic_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.Cubes.prediction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.Cubes.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Froberg.Cubes.least' depends on axioms: [propext, Classical.choice, Quot.sound]
