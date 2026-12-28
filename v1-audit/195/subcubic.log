@@ -1,0 +1,13 @@
+p 2 shift 1 vertices 840 nullities [22, 0, 0, 0]
+p 2 shift 2 vertices 840 nullities [24, 0, 0, 0]
+matched radius-8 balls 840
+p 3 shift 1 vertices 1320 nullities [0, 22, 0, 0]
+p 3 shift 2 vertices 1320 nullities [0, 24, 0, 0]
+matched radius-8 balls 1320
+p 5 shift 1 vertices 2280 nullities [0, 0, 22, 0]
+p 5 shift 2 vertices 2280 nullities [0, 0, 24, 0]
+matched radius-8 balls 2280
+joined 4448 vertices, nullities [22, 22, 22, 0]
+joined 4448 vertices, nullities [24, 24, 24, 0]
+joined root pairs at radius 8 4448
+path and cycle checks 392

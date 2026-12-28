@@ -1,0 +1,16 @@
+S3 denominator=7 laws=108 pairs=11664 targets=69984 occupied-class zeros (only possible at error 1)=0
+S3 denominator=7 nonidentical 25-factor words=108, all prefixes 2..25 checked
+S3 denominator=8 laws=252 pairs=63504 targets=381024 occupied-class zeros (only possible at error 1)=0
+S3 denominator=8 nonidentical 25-factor words=252, all prefixes 2..25 checked
+S4 d=1/2 missing odd per law=6/12 a_n=2 conditional errors=+/-1
+S4 d=1/3 missing odd per law=6/12 a_n=14/9 conditional errors=+/-1/2
+S4 d=1/16 missing odd per law=6/12 a_n=57/32 conditional errors=+/-1/15
+S4 d=1/1000000 missing odd per law=6/12 a_n=249999500001/125000000000 conditional errors=+/-1/999999
+S5 d=1/2 missing odd per law=30/60 a_n=2 conditional errors=+/-1
+S5 d=1/3 missing odd per law=30/60 a_n=14/9 conditional errors=+/-1/2
+S5 d=1/16 missing odd per law=30/60 a_n=57/32 conditional errors=+/-1/15
+S5 d=1/1000000 missing odd per law=30/60 a_n=249999500001/125000000000 conditional errors=+/-1/999999
+S6 d=1/2 missing odd per law=180/360 a_n=2 conditional errors=+/-1
+S6 d=1/3 missing odd per law=180/360 a_n=14/9 conditional errors=+/-1/2
+S6 d=1/16 missing odd per law=180/360 a_n=57/32 conditional errors=+/-1/15
+S6 d=1/1000000 missing odd per law=180/360 a_n=249999500001/125000000000 conditional errors=+/-1/999999

@@ -1,0 +1,4 @@
+q 4 half sets 6 planes tested in total 1440 minimum tested count per active link 32 of 256
+q 16 half sets 2 planes tested in total 2 minimum tested count per active link 15872 of 65536
+q 65536 roots 2 marked nonroots 32768 other nonroots 32766
+mismatches per sheet 649037106107927633951682866446336 saved 1208925819614629174706176

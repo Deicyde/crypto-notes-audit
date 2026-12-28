@@ -1,0 +1,7 @@
+'Parity.one_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity.two_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity.full' depends on axioms: [propext, Classical.choice, Quot.sound]

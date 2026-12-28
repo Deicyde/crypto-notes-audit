@@ -1,0 +1,6 @@
+'CyclicLayers.propagate' depends on axioms: [propext]
+'CyclicLayers.one_square' depends on axioms: [propext, Quot.sound]
+'CyclicLayers.edge3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicLayers.edge2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicLayers.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicLayers.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
