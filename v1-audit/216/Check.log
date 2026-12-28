@@ -1,0 +1,348 @@
+Bisection.small_bisections
+  Bisection.good_rule_exists
+  Bisection.isGoodRule_minSumRule
+  Bisection.isLocalRule_minSumRule
+  Bisection.ideal_le_minSumRule
+  Bisection.cutProbability_eq
+  Bisection.bias_le
+  Bisection.Certificate.one_end
+  Bisection.Certificate.both_ends
+  Bisection.Certificate.probability_of_lastStep
+  Bisection.Certificate.reaches_finalState
+  Bisection.Certificate.reaches_corner
+  Bisection.Certificate.reaches_round
+  Bisection.Certificate.reaches_zero
+  Bisection.Certificate.Reaches.next
+  Bisection.Certificate.Reaches.segment
+  Bisection.Certificate.Reaches.lastStep_le
+  Bisection.Certificate.red_rounds
+  Bisection.Certificate.blue_rounds
+  Bisection.Certificate.red_corners
+  Bisection.Certificate.red_middles
+  Bisection.Certificate.blue_corners
+  Bisection.Certificate.blue_middles
+  Bisection.Certificate.redLast_eq
+  Bisection.Certificate.blueLast_eq
+  Bisection.Certificate.one_red
+  Bisection.Certificate.one_blue
+  Bisection.Certificate.both_red
+  Bisection.Certificate.both_blue
+  Bisection.transfer
+  Bisection.exists_cover
+  Bisection.exists_ports
+  Bisection.Cover.exists_step
+  Bisection.Cover.exists_deck
+  Bisection.Cover.image_ball
+  Bisection.IsLocalRule.lifts_agree
+  Bisection.same_everywhere
+  Bisection.trade_comp
+  Bisection.dependsOn_trade
+  Bisection.uniforms_trade
+  Bisection.uniforms_trade_diff_le
+  Bisection.lintegral_settle_diff_le
+  Bisection.exists_law
+  Bisection.exists_ball
+  Bisection.three_mul_card_vertices
+  Bisection.rebalancing
+  Bisection.GoodRuleExists.smallBisections
+  Bisection.IsLocalRule.hasBisection
+  Bisection.bisection_from_rule
+  Bisection.ex_imbalance_le
+  Bisection.variance_reds_le
+  Bisection.indepFun_of_dependsOn
+Bisection.small_bisections_of_simple_graphs
+  Bisection.good_rule_exists
+  Bisection.isGoodRule_minSumRule
+  Bisection.isLocalRule_minSumRule
+  Bisection.ideal_le_minSumRule
+  Bisection.cutProbability_eq
+  Bisection.bias_le
+  Bisection.Certificate.one_end
+  Bisection.Certificate.both_ends
+  Bisection.Certificate.probability_of_lastStep
+  Bisection.Certificate.reaches_finalState
+  Bisection.Certificate.reaches_corner
+  Bisection.Certificate.reaches_round
+  Bisection.Certificate.reaches_zero
+  Bisection.Certificate.Reaches.next
+  Bisection.Certificate.Reaches.segment
+  Bisection.Certificate.Reaches.lastStep_le
+  Bisection.Certificate.red_rounds
+  Bisection.Certificate.blue_rounds
+  Bisection.Certificate.red_corners
+  Bisection.Certificate.red_middles
+  Bisection.Certificate.blue_corners
+  Bisection.Certificate.blue_middles
+  Bisection.Certificate.redLast_eq
+  Bisection.Certificate.blueLast_eq
+  Bisection.Certificate.one_red
+  Bisection.Certificate.one_blue
+  Bisection.Certificate.both_red
+  Bisection.Certificate.both_blue
+  Bisection.transfer
+  Bisection.exists_cover
+  Bisection.exists_ports
+  Bisection.Cover.exists_step
+  Bisection.Cover.exists_deck
+  Bisection.Cover.image_ball
+  Bisection.IsLocalRule.lifts_agree
+  Bisection.same_everywhere
+  Bisection.trade_comp
+  Bisection.dependsOn_trade
+  Bisection.uniforms_trade
+  Bisection.uniforms_trade_diff_le
+  Bisection.lintegral_settle_diff_le
+  Bisection.exists_law
+  Bisection.exists_ball
+  Bisection.three_mul_card_vertices
+  Bisection.rebalancing
+  Bisection.GoodRuleExists.smallBisections
+  Bisection.IsLocalRule.hasBisection
+  Bisection.bisection_from_rule
+  Bisection.ex_imbalance_le
+  Bisection.variance_reds_le
+  Bisection.SmallBisections.simpleGraphs
+  Bisection.exists_multigraph
+  Bisection.indepFun_of_dependsOn
+Bisection.Reads.at_reduced_order
+  Bisection.good_rule_exists
+  Bisection.isGoodRule_minSumRule
+  Bisection.isLocalRule_minSumRule
+  Bisection.ideal_le_minSumRule
+  Bisection.cutProbability_eq
+  Bisection.bias_le
+  Bisection.Certificate.one_end
+  Bisection.Certificate.both_ends
+  Bisection.Certificate.probability_of_lastStep
+  Bisection.Certificate.reaches_finalState
+  Bisection.Certificate.reaches_corner
+  Bisection.Certificate.reaches_round
+  Bisection.Certificate.reaches_zero
+  Bisection.Certificate.Reaches.next
+  Bisection.Certificate.Reaches.segment
+  Bisection.Certificate.Reaches.lastStep_le
+  Bisection.Certificate.red_rounds
+  Bisection.Certificate.blue_rounds
+  Bisection.Certificate.red_corners
+  Bisection.Certificate.red_middles
+  Bisection.Certificate.blue_corners
+  Bisection.Certificate.blue_middles
+  Bisection.Certificate.redLast_eq
+  Bisection.Certificate.blueLast_eq
+  Bisection.Certificate.one_red
+  Bisection.Certificate.one_blue
+  Bisection.Certificate.both_red
+  Bisection.Certificate.both_blue
+  Bisection.transfer
+  Bisection.exists_cover
+  Bisection.exists_ports
+  Bisection.Cover.exists_step
+  Bisection.Cover.exists_deck
+  Bisection.Cover.image_ball
+  Bisection.IsLocalRule.lifts_agree
+  Bisection.same_everywhere
+  Bisection.trade_comp
+  Bisection.dependsOn_trade
+  Bisection.uniforms_trade
+  Bisection.uniforms_trade_diff_le
+  Bisection.lintegral_settle_diff_le
+  Bisection.exists_law
+  Bisection.exists_ball
+  Bisection.three_mul_card_vertices
+  Bisection.rebalancing
+  Bisection.Reads.improved
+  Bisection.Reads.budget
+  Bisection.Reads.bisection
+  Bisection.Reads.deviation
+  Bisection.Reads.count_variance
+  Bisection.Reads.read_bound
+  Bisection.Reads.table_law
+  Bisection.Reads.signs
+  Bisection.Reads.split_sq
+  Bisection.indepFun_of_dependsOn
+Bisection.Reads.replayed
+  Bisection.good_rule_exists
+  Bisection.isGoodRule_minSumRule
+  Bisection.isLocalRule_minSumRule
+  Bisection.ideal_le_minSumRule
+  Bisection.cutProbability_eq
+  Bisection.bias_le
+  Bisection.Certificate.one_end
+  Bisection.Certificate.both_ends
+  Bisection.Certificate.probability_of_lastStep
+  Bisection.Certificate.reaches_finalState
+  Bisection.Certificate.reaches_corner
+  Bisection.Certificate.reaches_round
+  Bisection.Certificate.reaches_zero
+  Bisection.Certificate.Reaches.next
+  Bisection.Certificate.Reaches.segment
+  Bisection.Certificate.Reaches.lastStep_le
+  Bisection.Certificate.red_rounds
+  Bisection.Certificate.blue_rounds
+  Bisection.Certificate.red_corners
+  Bisection.Certificate.red_middles
+  Bisection.Certificate.blue_corners
+  Bisection.Certificate.blue_middles
+  Bisection.Certificate.redLast_eq
+  Bisection.Certificate.blueLast_eq
+  Bisection.Certificate.one_red
+  Bisection.Certificate.one_blue
+  Bisection.Certificate.both_red
+  Bisection.Certificate.both_blue
+  Bisection.transfer
+  Bisection.exists_cover
+  Bisection.exists_ports
+  Bisection.Cover.exists_step
+  Bisection.Cover.exists_deck
+  Bisection.Cover.image_ball
+  Bisection.IsLocalRule.lifts_agree
+  Bisection.same_everywhere
+  Bisection.trade_comp
+  Bisection.dependsOn_trade
+  Bisection.uniforms_trade
+  Bisection.uniforms_trade_diff_le
+  Bisection.lintegral_settle_diff_le
+  Bisection.exists_law
+  Bisection.exists_ball
+  Bisection.three_mul_card_vertices
+  Bisection.rebalancing
+  Bisection.Reads.improved
+  Bisection.Reads.budget
+  Bisection.Reads.bisection
+  Bisection.Reads.deviation
+  Bisection.Reads.count_variance
+  Bisection.Reads.read_bound
+  Bisection.Reads.table_law
+  Bisection.Reads.signs
+  Bisection.Reads.split_sq
+  Bisection.Reads.original
+  Bisection.indepFun_of_dependsOn
+Bisection.Reads.replayed_simple
+  Bisection.good_rule_exists
+  Bisection.isGoodRule_minSumRule
+  Bisection.isLocalRule_minSumRule
+  Bisection.ideal_le_minSumRule
+  Bisection.cutProbability_eq
+  Bisection.bias_le
+  Bisection.Certificate.one_end
+  Bisection.Certificate.both_ends
+  Bisection.Certificate.probability_of_lastStep
+  Bisection.Certificate.reaches_finalState
+  Bisection.Certificate.reaches_corner
+  Bisection.Certificate.reaches_round
+  Bisection.Certificate.reaches_zero
+  Bisection.Certificate.Reaches.next
+  Bisection.Certificate.Reaches.segment
+  Bisection.Certificate.Reaches.lastStep_le
+  Bisection.Certificate.red_rounds
+  Bisection.Certificate.blue_rounds
+  Bisection.Certificate.red_corners
+  Bisection.Certificate.red_middles
+  Bisection.Certificate.blue_corners
+  Bisection.Certificate.blue_middles
+  Bisection.Certificate.redLast_eq
+  Bisection.Certificate.blueLast_eq
+  Bisection.Certificate.one_red
+  Bisection.Certificate.one_blue
+  Bisection.Certificate.both_red
+  Bisection.Certificate.both_blue
+  Bisection.transfer
+  Bisection.exists_cover
+  Bisection.exists_ports
+  Bisection.Cover.exists_step
+  Bisection.Cover.exists_deck
+  Bisection.Cover.image_ball
+  Bisection.IsLocalRule.lifts_agree
+  Bisection.same_everywhere
+  Bisection.trade_comp
+  Bisection.dependsOn_trade
+  Bisection.uniforms_trade
+  Bisection.uniforms_trade_diff_le
+  Bisection.lintegral_settle_diff_le
+  Bisection.exists_law
+  Bisection.exists_ball
+  Bisection.three_mul_card_vertices
+  Bisection.rebalancing
+  Bisection.Reads.improved
+  Bisection.Reads.budget
+  Bisection.Reads.bisection
+  Bisection.Reads.deviation
+  Bisection.Reads.count_variance
+  Bisection.Reads.read_bound
+  Bisection.Reads.table_law
+  Bisection.Reads.signs
+  Bisection.Reads.split_sq
+  Bisection.SmallBisections.simpleGraphs
+  Bisection.exists_multigraph
+  Bisection.Reads.original
+  Bisection.Reads.simple
+  Bisection.indepFun_of_dependsOn
+'Bisection.small_bisections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.small_bisections_of_simple_graphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Reads.at_reduced_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Reads.replayed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Reads.replayed_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.good_rule_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.isGoodRule_minSumRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.isLocalRule_minSumRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.ideal_le_minSumRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.cutProbability_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.bias_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Certificate.one_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Certificate.both_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Certificate.probability_of_lastStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Certificate.reaches_finalState' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Certificate.reaches_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Certificate.reaches_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Certificate.reaches_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Certificate.Reaches.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Certificate.Reaches.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Certificate.Reaches.lastStep_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Certificate.red_rounds' depends on axioms: [propext, Quot.sound]
+'Bisection.Certificate.blue_rounds' depends on axioms: [propext, Quot.sound]
+'Bisection.Certificate.red_corners' depends on axioms: [propext, Quot.sound]
+'Bisection.Certificate.red_middles' depends on axioms: [propext, Quot.sound]
+'Bisection.Certificate.blue_corners' depends on axioms: [propext, Quot.sound]
+'Bisection.Certificate.blue_middles' depends on axioms: [propext, Quot.sound]
+'Bisection.Certificate.redLast_eq' depends on axioms: [propext]
+'Bisection.Certificate.blueLast_eq' depends on axioms: [propext]
+'Bisection.Certificate.one_red' depends on axioms: [propext]
+'Bisection.Certificate.one_blue' depends on axioms: [propext]
+'Bisection.Certificate.both_red' depends on axioms: [propext]
+'Bisection.Certificate.both_blue' depends on axioms: [propext]
+'Bisection.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.exists_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.exists_ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Cover.exists_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Cover.exists_deck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Cover.image_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.IsLocalRule.lifts_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.same_everywhere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.trade_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.dependsOn_trade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.uniforms_trade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.uniforms_trade_diff_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.lintegral_settle_diff_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.exists_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.exists_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.three_mul_card_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.rebalancing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.GoodRuleExists.smallBisections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.IsLocalRule.hasBisection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.bisection_from_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.ex_imbalance_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.variance_reds_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Reads.improved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Reads.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Reads.bisection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Reads.deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Reads.count_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Reads.read_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Reads.table_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Reads.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Reads.split_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.SmallBisections.simpleGraphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.exists_multigraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Reads.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.Reads.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bisection.indepFun_of_dependsOn' depends on axioms: [propext, Classical.choice, Quot.sound]

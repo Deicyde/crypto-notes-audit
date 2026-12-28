@@ -1,0 +1,6 @@
+vertices 2 graphs 2 looped 1 parallel 1 disconnected 0 ordered edge views 12
+vertices 4 graphs 47 looped 37 parallel 39 disconnected 12 ordered edge views 564
+vertices 6 graphs 4720 looped 3960 parallel 3990 disconnected 1170 ordered edge views 84960
+test laws 819 full edge tables 7074
+independent spacing 524771 sample count > 2^524980
+monochromatic mass possible >= 22997/25000 mean imbalance per vertex >= 22997/50000
