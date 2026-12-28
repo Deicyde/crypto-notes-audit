@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [witness comparison for Note 209](audit-dec27/new209/README.md#replay-and-limits) checks six source excerpts, 15 Lean reports and exact expansions on 17 bits. The products for the two winning guesses and the products of stepwise maxima are evaluated separately.
+
 The [finite maximum and erasure check for Note 201](audit-dec27/finite201/README.md#replay-and-limits) uses the upstream declarations and the earlier finite LP comparison. Nine Lean reports include an unconditional maximum theorem and a transfer from the stated curve and erasure results.
 
 The [conditional parity proof for Note 196](audit-dec27/rare196/README.md#reproduction-and-limits) checks 26 Lean reports and 7,350 target probabilities. It uses the original probability definitions and takes the signatures of two upstream mixing results as premises for the length calculation.

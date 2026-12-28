@@ -1,0 +1,10 @@
+n=17, kappa=5, h=1, support=767/131072, monomials=767, nonzero eligible-at-some-threshold derivatives=639
+  capped winner: D=5, product=131072/767, (max D, degree, before, after)=[(5, 9, 767, 131072)]
+  raw with capped guess: D=5, product=131072/767, (max D, degree, before, after)=[(10, 9, 65664, 131072), (10, 9, 767, 65664)]
+  raw winner: D=7, product=65664/767, (max D, degree, before, after)=[(10, 6, 65536, 65536), (10, 9, 767, 65664)]
+  products of maxima: original=131072/767, capped=131072/767
+n=1, kappa=2, h=0, support=1/2, monomials=2, nonzero eligible-at-some-threshold derivatives=2
+  capped winner: D=0, product=1, (max D, degree, before, after)=[]
+  raw with capped guess: D=0, product=2, (max D, degree, before, after)=[(2, 1, 1, 2)]
+  raw winner: D=1, product=2, (max D, degree, before, after)=[(2, 1, 1, 2)]
+  products of maxima: original=2, capped=1
