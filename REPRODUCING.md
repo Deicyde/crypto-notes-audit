@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [covering-radius check for Note 215](audit-dec27/check215/README.md#replay) checks the copied definitions and corollary against the pinned Git objects, then verifies six Lean reports including attainment and both directions of the comparison.
+
+The [full conditioning check for Note 211](audit-dec27/transfer211/README.md#replay-and-limits) imports the original construction bundled from 22 pinned source files. Ten Lean reports cover uniqueness, support, both entropy estimates and the projection to the recorded family.
+
 The [relabeling check for Note 185](audit-dec27/recheck185/README.md#checks-and-scope) has 21 Lean reports and five finite tests. The alignment and degree arguments apply these calculations to the verifier and cut estimates in the earlier reports.
 
 The [witness comparison for Note 209](audit-dec27/new209/README.md#replay-and-limits) checks six source excerpts, 15 Lean reports and exact expansions on 17 bits. The products for the two winning guesses and the products of stepwise maxima are evaluated separately.
