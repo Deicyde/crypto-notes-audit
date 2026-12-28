@@ -1,0 +1,4 @@
+UT3 p 2 Q 8 S 5 all singletons/pairs 36 translated word masks 60 singleton obstruction confirmed
+UT3 p 3 Q 27 S 11 all singletons/pairs 378 translated word masks 126 singleton obstruction confirmed
+UT3 p 5 Q 125 S 29 all singletons/pairs 7875 translated word masks 214 singleton obstruction confirmed
+base C4 target UT3(F2) lift: image 2048 signed transitions 8192 recovered 2048 target image 8 point stabilizer 4 stabilizer target image 2

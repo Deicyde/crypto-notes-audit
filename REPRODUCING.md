@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [normal core comparison for note 195](audit-dec27/core195/README.md#replay-and-limits) has 30 Lean reports on the free-group actions and recovery from small sets of colors, with 516 additive lifts and a noncommutative example of image order 2,048. The infinite construction is a written argument.
+
 The [finite random tape argument for note 164](audit-dec27/clock164/README.md#replay-and-limits) has 39 Lean reports on hitting times, Fourier inversion, the coefficient estimate and the program compiler. Exact and numerical checks cover 192 cases. The deduction of the read bound is written.
 
 The [fixed point comparison for note 141](audit-dec27/path141/README.md#replay-and-limits) has 62 Lean reports using the source algorithm, plus finite checks on 4,441 scopes and 14,769 transition inputs. The numerical thresholds specialize a proof for all levels of at least three.
