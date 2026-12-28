@@ -1,0 +1,88 @@
+namespace Precision
+open Matrix
+
+/-- Use the smaller denominator on the very same switch, lattice and partition. -/
+theorem reserve {κ u : ℕ} {Λ : Set (Ω → ℝ)} {q : ℝ} {P : Ω → ℝ}
+    (s : Switch D (ϖ D ^ (κ + 1)) Λ f q) (le : u ≤ κ) (hP : ϖ D ^ u • P ∈ Λ) :
+    ∃ Z ∈ integralOn s.M, s.d + ϖ D ^ (κ - u + 1) • Z =
+      ϖ D ^ (κ + 1) • J f * s.conjugate (diagonal (asBit f - P)) := by
+  have ne : ϖ D ^ (κ + 1) ≠ 0 := pow_ne_zero _ ϖ_ne_zero
+  let Y := J f * (ϖ D ^ κ • diagonal (asBit f) - s.conjugate (diagonal (ϖ D ^ κ • P)))
+  have linear : s.conjugate (diagonal (asBit f - P)) = s.conjugate (diagonal (asBit f)) - s.conjugate (diagonal P) := by
+    rw [Switch.conjugate, Switch.conjugate, Switch.conjugate, ← sub_mul, ← mul_sub, diagonal_sub]
+    rfl
+  have scale : s.conjugate (diagonal (ϖ D ^ κ • P)) = ϖ D ^ κ • s.conjugate (diagonal P) := by
+    simp only [Switch.conjugate, diagonal_smul, mul_smul_comm, smul_mul_assoc]
+  have eq : s.d + ϖ D • Y = ϖ D ^ (κ + 1) • J f * s.conjugate (diagonal (asBit f - P)) := by
+    simp only [Y, linear, scale, Switch.conjugate_bit, mul_sub, mul_add, smul_mul_assoc, mul_smul_comm, ← mul_assoc, J_mul_J, one_mul,
+      inv_smul_smul₀ ne]
+    module
+  let Z := J f * (ϖ D ^ u • diagonal (asBit f) - s.conjugate (diagonal (ϖ D ^ u • P)))
+  have mem : Z ∈ integralOn s.M := mul_mem s.J_mem (sub_mem (smul_mem_integralOn (ϖ_pow_mem u) s.bit_mem)
+    (s.conjugate_mem (ϖ_pow_mem _) ne hP))
+  have split : ϖ D ^ (κ-u) * ϖ D ^ u = ϖ D ^ κ := by rw [← pow_add, Nat.sub_add_cancel le]
+  have factor : Y = ϖ D ^ (κ-u) • Z := by
+    have scale' : s.conjugate (diagonal (ϖ D ^ u • P)) = ϖ D ^ u • s.conjugate (diagonal P) := by
+      simp only [Switch.conjugate, diagonal_smul, mul_smul_comm, smul_mul_assoc]
+    dsimp only [Y, Z]
+    rw [scale, scale', ← mul_smul_comm, smul_sub, smul_smul, smul_smul, split]
+  rw [factor, smul_smul, ← pow_succ'] at eq
+  exact ⟨Z, mem, eq⟩
+
+theorem flip_degree {X : Type} {P : X → ℤ} {A : Set (X → ZMod 2)} {u : ℕ}
+    (h : IsPolynomialIn A P u) : IsPolynomialIn A (fun x => 1 - P x) u := by
+  obtain ⟨p, d, hp⟩ := h
+  refine ⟨1-p, (MvPolynomial.totalDegree_sub _ _).trans (max_le (by simp) d), fun z => ?_⟩
+  simp [hp]
+
+theorem actual_degrees (ℓ h : ℕ) (pos : 1 ≤ ℓ) :
+    2 * ℓ * (10 * ℓ ^ 2) ^ h < (10 * ℓ ^ 2) ^ (h+1) := by
+  rw [pow_succ' (10 * ℓ ^ 2) h]
+  have hℓ : ℓ ≤ ℓ ^ 2 := by
+    rw [pow_two]
+    exact Nat.le_mul_of_pos_left ℓ pos
+  have small : 2 * ℓ < 10 * ℓ ^ 2 := by omega
+  have big : 0 < (10 * ℓ ^ 2) ^ h := Nat.pow_pos (by omega)
+  exact Nat.mul_lt_mul_of_pos_right small big
+
+
+/-- The term tested by the rank proof on a polynomial. Use the selected
+    switch at its *published* denominator, with no repartitioning. -/
+def hasReserve {X : Type} {Λ : Set (Ω → ℝ)} {q : ℝ} {w : ℕ}
+    (s : Switch D (ϖ D ^ (D*w + 1)) Λ f q) (e : Ω → X) (u : ℕ) (P : X → ℤ) : Prop :=
+    ∃ Z ∈ integralOn s.M, s.d + ϖ D ^ (D*w-D*u+1) • Z =
+      ϖ D ^ (D*w+1) • J f * s.conjugate (diagonal (asBit f - fun z => (P (e z) : ℝ)))
+
+/-- Use the sharper witness before the final monotonicity step.
+The degree-to-denominator implication is supplied by Weights.lean. -/
+theorem support_reserve {X : Type} {A : Set (X → ZMod 2)} {C : X → ZMod 2}
+    {Λ : Set (Ω → ℝ)} {q ε : ℝ} {u w : ℕ} (e : Ω → X)
+    (s : Switch D (ϖ D ^ (D*w+1)) Λ f q) (le : u ≤ w)
+    (close : HasProbabilisticPolynomial A C u ε)
+    (denom : ∀ P, IsPolynomialIn A P u → ϖ D ^ (D*u) • (fun z => (P (e z) : ℝ)) ∈ Λ) :
+    ∃ μ : Law (X → ℤ),
+      (∀ z, (μ.pr fun P => P z ≠ (C z).val) ≤ ε) ∧
+      (∀ P ∈ μ.support, IsPolynomialIn A P u ∧
+        hasReserve s e u P ∧ hasReserve s e u (fun z => 1 - P z)) := by
+  obtain ⟨μ, degree, error⟩ := close
+  refine ⟨μ, error, fun P hP => ?_⟩
+  have h := degree P hP
+  have hu := Nat.mul_le_mul_left D le
+  exact ⟨h, reserve s hu (denom P h), reserve s hu (denom _ (flip_degree h))⟩
+
+theorem concrete : let ℓ := 3; let h := 1; let D := 1
+                   let u := 2 * ℓ * (10 * ℓ ^ 2) ^ (h-1)
+                   let w := (10 * ℓ ^ 2) ^ h
+                   u = 6 ∧ w = 90 ∧ D*w-D*u+1 = 85 ∧ 2*(50*(D*w)^2) = 810000 := by decide
+
+#print axioms Switch.conjugate_mem
+#print axioms Switch.conjugate_bit
+#print axioms support_reserve
+#print axioms concrete
+
+#print axioms reserve
+#print axioms flip_degree
+#print axioms actual_degrees
+
+end Precision
+end AC0OfParities

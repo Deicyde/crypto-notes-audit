@@ -1,0 +1,15 @@
+q=1 widths=2,2 families=3 full-rank=4
+q=1 widths=4,8 families=6 full-rank=32
+q=1 widths=8,4 families=6 full-rank=32
+q=2 widths=2,4 families=6 full-rank=64
+q=2 widths=4,2 families=6 full-rank=64
+q=2 widths=4,4 families=168 full-rank=256
+  order one per digit, nonzero rows=319, rank=205
+q=2 widths=4,8 families=168 full-rank=1024
+  order one per digit, nonzero rows=895, rank=709
+q=2 widths=8,4 families=168 full-rank=1024
+  order one per digit, nonzero rows=895, rank=709
+q=3 widths=2,4 families=20 full-rank=512
+q=3 widths=4,2 families=20 full-rank=512
+q=4 widths=2,2 families=168 full-rank=256
+Total rank and basis comparisons 739

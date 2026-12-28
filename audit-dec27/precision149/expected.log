@@ -1,0 +1,7 @@
+'AC0OfParities.Switch.conjugate_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC0OfParities.Switch.conjugate_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC0OfParities.Precision.support_reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC0OfParities.Precision.concrete' depends on axioms: [propext]
+'AC0OfParities.Precision.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC0OfParities.Precision.flip_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC0OfParities.Precision.actual_degrees' depends on axioms: [propext, Quot.sound]

@@ -4,6 +4,10 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [degree and rank comparison in note 161](audit-dec27/rank161/README.md#replay-and-limits) checks 23 standalone Lean reports and 739 finite families. Connecting the models to the source and assembling the multivariate rank formula are written arguments.
+
+The [matching calculation for note 149](audit-dec27/precision149/README.md#reproduction-and-limits) checks seven Lean reports. Applying the smaller degree and denominator premises to the upstream construction, and excluding the earlier gate by restriction, are written steps.
+
 The [search and orbit comparison for note 190](audit-dec27/halts190/README.md#verification-boundary) checks 20 standalone Lean reports on search, partial bijections and paths. The application to the evaluator, computability and subgroup membership is by hand.
 
 The [game comparison in note 175](audit-dec27/winner175/README.md#independent-finite-check) checks 14 Lean reports on the position updates and ten finite cases. The general query count and its comparison with the time guarantee are written arguments.

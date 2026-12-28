@@ -1,0 +1,37 @@
+# Note 149 · Does the one-factor example occur in the circuit proof?
+
+**The universal matching calculation in [Precision.md](../../v1-audit/149/Precision.md) survives review. Its one-factor example cannot occur in the smaller-degree distribution that the approximation proof supplies.** In the worked example, the same matching matrix used for the theorem has a correction divisible by at least $2^{85}$ for every polynomial in that distribution. The exact gate in the earlier test has one entry divisible by $2$ but not $4$. The distinction matters when interpreting the test. It does not invalidate the advantage bound.
+
+## What the proof passes to matching
+
+For positive $\ell,h$ in [Theorem 6.1](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000149-inner-product-not-in-ac0-parity/tex/proof-main.tex#L5-L13) and [Theorem 7.1](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000149-inner-product-not-in-ac0-parity/tex/proof-degree.tex#L5-L17), put
+
+$$
+w=(10\ell^2)^h,\qquad u=2\ell(10\ell^2)^{h-1}=w/(5\ell).
+$$
+
+The formal [trial bound](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000149-inner-product-not-in-ac0-parity/lean/AC0OfParities/Approximation.lean#L107-L132) with $2\ell$ output trials already gives error at most $2^{-\ell}$ and degree at most $u$. The final [monotonicity step](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000149-inner-product-not-in-ac0-parity/lean/AC0OfParities/Approximation.lean#L22-L26) keeps the law and relaxes its degree certificate to $w$. This agrees with the [paper's construction](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000149-inner-product-not-in-ac0-parity/tex/proof-main.tex#L19-L32). A bottom gate has at most $2\ell$ nonconstant trial factors, since its sets of earlier gates are empty. Each further layer multiplies the bound by at most $10\ell^2$.
+
+[The advantage argument](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000149-inner-product-not-in-ac0-parity/lean/AC0OfParities/Hardness.lean#L24-L42) takes a polynomial from the support and tests $P$ and $1-P$. Both still have degree at most $u$. This is an existence statement about an available distribution. [The degree-$w$ predicate](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000149-inner-product-not-in-ac0-parity/lean/AC0OfParities/Definitions.lean#L97-L103) alone permits other distributions, including the point mass at the exact gate in the earlier example. The formal theorem does not prescribe a unique random polynomial.
+
+## Same partition, same lattice, extra divisibility
+
+Keep $a=2^{1/D}$, $\kappa=Dw$, $c=a^{\kappa+1}$, and the [original partition at degree $w$](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000149-inner-product-not-in-ac0-parity/lean/AC0OfParities/Weights.lean#L121-L139). For ordinary parity take $D=1$. Denote conjugation by $1+d/c$ by $T$. For $v=Du$, the [degree-to-denominator lemma](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000149-inner-product-not-in-ac0-parity/lean/AC0OfParities/Weights.lean#L45-L60) gives $a^v P\in\Lambda$. The input hypotheses for [all three cases](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000149-inner-product-not-in-ac0-parity/lean/AC0OfParities/ExplicitBounds.lean#L19-L75) ensure that lemma applies. Treat functions as diagonal matrices in the next identity.
+
+$$
+cJ\,T(f-P)=d+a^{\kappa-v+1}\underbrace{J\big(a^v f-T(a^vP)\big)}_{Z}.
+$$
+
+The [switch integrality argument](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000149-inner-product-not-in-ac0-parity/lean/AC0OfParities/Matching/Switch.lean#L88-L133) makes $Z$ preserve the original lattice. In particular the whole difference from $d$ is divisible by $a^{1+D(w-u)}$ on that lattice, including the mixed term singled out by the earlier check. There is no need to change basis or recalculate the number of parts. For part (c), [a vote of $t$ polynomials](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000149-inner-product-not-in-ac0-parity/lean/AC0OfParities/Approximation/MajorityVote.lean#L31-L60) allows the same calculation with $tu,tw$ for $t\ge1$. Part (a) uses a different argument.
+
+An independent way to see why the earlier gate is excluded is to set all but one of its active blocks per group to zero. In the split case set the entire $x$ side to zero too. The gate becomes AND on $w$ free bits, and its allowed tests become affine. In the generalized case leave the $D$ bits of the chosen $Y_i$ free in each group. The gate is AND on $Dw$ bits, and all tests have binary degree at most $D$. Reducing an integer polynomial of degree $u$ in the tests modulo two would give binary degree at most $u$ or $Du$, respectively. Neither suffices. The full conjunction is the unique multilinear representation of AND over the binary field, as follows by evaluating on subsets in increasing order of size.
+
+For the ordinary inner-product bound with $D=1$, $\ell=3$, $h=1$ we get $w=90$, $u=6$, and $m=810000$ at two parts of $50w^2$ pairs each. Thus the correction for the narrower law contains at least $90-6+1=85$ factors of two. The [printed bound (b)](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000149-inner-product-not-in-ac0-parity/lean/AC0OfParities/Definitions.lean#L82-L88) is $1/8+1/4=3/8$. The [intermediate matching bound](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000149-inner-product-not-in-ac0-parity/lean/AC0OfParities/Hardness.lean#L60-L70) even retains a factor of one half in the second term before weakening it. Divisibility by a single factor already suffices for rank reduction. The additional factors here give no further rank claim.
+
+## Reproduction and limits
+
+Run `sh replay.sh /path/to/crypto-notes` in the pinned Mathlib environment with Lean 4.34.1. [The extractor](extract.py) reads the original definitions of the distribution, polynomial degree, lattice-preserving operators, switch and conjugation, along with the upstream conjugation proofs. It proves $J^2=1$ directly and uses a [short proof of the sign identity](Sign.lean.in) with the original definitions. [The audit proof](Precision.lean.in) checks the matrix identity, integrality, the distribution implication for both tests, the degree comparison and the numerical example. [Expected axiom report](expected.log) and [second run](verified.log).
+
+The check takes the smaller-degree distribution and the degree-to-denominator implication as explicit hypotheses. Their application to the circuit proof is by inspection of the linked statements and proofs. The restriction argument, the vote specialization and the earlier example's exact minor are not re-proved in Lean. No full project rebuild was performed.
+
+The identity calculation adapts [the upstream proof](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000149-inner-product-not-in-ac0-parity/lean/AC0OfParities/Matching/Switch.lean#L120-L130) under its [MIT license](LICENSE-MIT).

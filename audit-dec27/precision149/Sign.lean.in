@@ -1,0 +1,7 @@
+theorem asSign_eq (f : Ω → ZMod 2) : asSign f = 1 - (2 : ℝ) • asBit f := by
+  funext z
+  change bitSign (f z) = 1 - 2 * ((f z).val : ℝ)
+  have cases2 : ∀ b : ZMod 2, b = 0 ∨ b = 1 := by decide
+  have s0 : bitSign (0 : ZMod 2) = 1 := by rw [bitSign, ite_eq_right (by decide)]
+  have s1 : bitSign (1 : ZMod 2) = -1 := by rw [bitSign, ite_eq_left (by decide)]
+  rcases cases2 (f z) with h | h <;> rw [h] <;> norm_num [s0, s1, ZMod.val_one]
