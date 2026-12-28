@@ -1,0 +1,68 @@
+Majority.formula_bound
+  Majority.low_weight_approximation
+  Majority.exists_small_spectralNorm
+  Majority.ParityLeaves.bernstein
+  Majority.ParityLeaves.exists_slow_waves
+  Majority.ParityLeaves.one_le_spectralNorm_of_jump
+  Majority.JumpsAt.sq_le_Lxor
+  Majority.parity_shrinkage
+  Majority.Parameters.exists_scale_shrinks
+  Majority.Parameters.exists_good_scale
+  Majority.Parameters.ex_Lxor_le
+  Majority.JumpsAt.sq_le_Lxor_restrict
+  Majority.JumpsAt.le_ex_Lxor_restrict
+  Majority.exists_rare_variables
+  Majority.SymmetricFunctions.compare
+  Majority.SymmetricFunctions.jump_at_middle
+  Majority.SymmetricFunctions.jump_anywhere
+  Majority.SymmetricFunctions.jump_near_middle
+  Majority.eventually_range_small
+  Majority.tendsto_gain
+Majority.audit_transfer
+  Majority.audit_survival
+  Majority.audit_variance
+  Majority.audit_cancel
+  Majority.audit_extend
+  Majority.audit_embed
+  Majority.eventually_range_small
+  Majority.tendsto_gain
+Majority.audit_bound
+  Majority.low_weight_approximation
+  Majority.exists_small_spectralNorm
+  Majority.ParityLeaves.bernstein
+  Majority.ParityLeaves.exists_slow_waves
+  Majority.ParityLeaves.one_le_spectralNorm_of_jump
+  Majority.JumpsAt.sq_le_Lxor
+  Majority.parity_shrinkage
+  Majority.Parameters.exists_scale_shrinks
+  Majority.Parameters.exists_good_scale
+  Majority.Parameters.ex_Lxor_le
+  Majority.audit_survival
+  Majority.audit_variance
+  Majority.audit_cancel
+  Majority.audit_extend
+  Majority.audit_embed
+  Majority.eventually_range_small
+  Majority.tendsto_gain
+Majority.audit_equiv
+  Majority.audit_extend
+  Majority.audit_embed
+'Majority.low_weight_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majority.exists_small_spectralNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majority.ParityLeaves.one_le_spectralNorm_of_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majority.JumpsAt.sq_le_Lxor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majority.quadratic_with_parity_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majority.parity_shrinkage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majority.formula_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majority.jump_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majority.counting_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majority.most_symmetric_functions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majority.audit_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majority.audit_embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majority.audit_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majority.audit_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majority.audit_survival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majority.audit_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majority.audit_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majority.audit_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majority.audit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

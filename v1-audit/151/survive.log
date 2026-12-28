@@ -1,0 +1,6 @@
+small exact threshold laws 140 restriction and layer checks 319860
+n k p leaf exponent 8192 2048 1/4 104
+untrimmed nonconstant strictly between 2^(-424) and 2^(-423)
+untrimmed expected parity leaves, upper bound strictly between 2^(-320) and 2^(-319)
+trimmed constant strictly between 2^(-196) and 2^(-195)
+trimmed radius below 256, union bound strictly between 2^(-52) and 2^(-51)

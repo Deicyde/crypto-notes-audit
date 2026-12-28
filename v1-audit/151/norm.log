@@ -1,0 +1,9 @@
+states, monomials, degree 19 63 17
+unreduced polynomial weight 1156380809309449428337/54184163342216682681
+leaf values 0 0 output 1655240957647859761/54184163342216682681
+leaf values 0 1 output 36238144053959069137/54184163342216682681
+leaf values 1 0 output 279791969243/419576389587
+leaf values 1 1 output 335920503227/419576389587
+smallest accepting value minus 2/3 74376185/419576389587
+spectral norm after XOR and second-bit substitution 78255220954883417/74326698686168289
+ordered affine substitutions including constants and complements 64
