@@ -4,6 +4,8 @@ The reviews use [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.com/an
 
 ## December 27 theorem rechecks
 
+The [finite circuit replacement for Note 176](audit-dec27/saturate176/README.md#reproduction) checks 36 Lean results against the pinned program and circuit definitions. These include the compact replacement, separation and all simultaneous comparison statements. The later graph application is written.
+
 The [query threshold check for Note 168](audit-dec27/law168/README.md#what-was-checked) gives 17 Lean reports, 16,369 ranks and 336 exact margins. Coupling and application of the source resistance theorem are written arguments.
 
 The [uniform RAM verifier recheck for Note 165](audit-dec27/uniform165/README.md#reproduce-and-scope) has 31 Lean reports including 12 replays, 2,925 parameter tuples, 104,640 input reads and 2,728 operand tuples. The physical compiler is a written construction.
