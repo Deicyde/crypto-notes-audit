@@ -1,0 +1,12 @@
+single edge R=4, bits=16 (0 repeated), one-per-vertex selections=64, minimal one-per-vertex positives=8 over 8 signatures, maximal negatives=16 over 16 signatures, completions per negative=1
+parallel edges R=2, bits=47 (7 repeated), one-per-vertex selections=420, minimal one-per-vertex positives=25 over 8 signatures, maximal negatives=16 over 8 signatures, completions per negative=2
+two loops at one vertex R=2, bits=68 (0 repeated), one-per-vertex selections=256, minimal one-per-vertex positives=16 over 4 signatures, maximal negatives=16 over 4 signatures, completions per negative=4
+triangle and two loops R=2, bits=85 (13 repeated), one-per-vertex selections=11520, minimal one-per-vertex positives=184 over 32 signatures, maximal negatives=128 over 32 signatures, completions per negative=4
+local degree 1, R=2: 9 signed subsets, 8 attain coverage 1/4
+local degree 1, R=4: 81 signed subsets, 32 attain coverage 1/8
+local degree 2, R=2: 81 signed subsets, 40 attain coverage 1/8
+local degree 3, R=2: 6561 signed subsets, 256 attain coverage 1/16
+Margulis a=2, R=2: 1024 port rows, ranks full/crossing=19/11, completions per negative=2^8
+Margulis a=3, R=2: 2304 port rows, ranks full/crossing=44/32, completions per negative=2^12
+Margulis a=4, R=2: 4096 port rows, ranks full/crossing=79/63, completions per negative=2^16
+Margulis a=7, R=2: 12544 port rows, ranks full/crossing=244/216, completions per negative=2^28

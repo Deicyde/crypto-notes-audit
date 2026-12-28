@@ -1,0 +1,20 @@
+'Full176.incomparable' depends on axioms: [propext, Quot.sound]
+'Full176.maximal_iff' depends on axioms: [propext, Quot.sound]
+'Full176.leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Full176.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Full176.linear' does not depend on any axioms
+'Full176.separate' depends on axioms: [propext, Quot.sound]
+'Full176.insensitive' depends on axioms: [propext]
+'Full176.same_iff' depends on axioms: [propext, Quot.sound]
+'Full176.cancel' depends on axioms: [propext]
+'Full176.flat_ports' depends on axioms: [propext, Quot.sound]
+'Full176.full_iff' depends on axioms: [propext, Quot.sound]
+'Full176.normal_iff' depends on axioms: [propext, Quot.sound]
+'Full176.separated_of_truth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Full176.rows' does not depend on any axioms
+'Full176.columns' does not depend on any axioms
+'Full176.injective_of_incomparable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Full176.subadd' depends on axioms: [propext, Quot.sound]
+'Full176.union_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Full176.cover_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Full176.single_bit' depends on axioms: [propext]

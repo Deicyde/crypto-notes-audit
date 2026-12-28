@@ -1,0 +1,6 @@
+Lagrangians 135, retained through e 10, retained away 40, removed 5
+55 planes, multiplicities on 315 isotropic lines [(1, 280), (3, 35)]
+50 planes, multiplicities on 315 isotropic lines [(1, 280), (2, 35)]
+Standard dot product, all 4096 entries checked, 2080 zeros, 1953 nonzero flags
+Flag multiplicities [(1, 1680), (2, 210), (5, 32), (6, 30), (10, 1)]
+All 50 listed Lean rectangles match the independently generated planes and their dot-product annihilators.
