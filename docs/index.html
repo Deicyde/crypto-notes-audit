@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <title>Auditing Anthropic’s Crypto Notes — Jack McCarthy</title>
-  <meta name="description" content="We compared the claims in Anthropic’s Crypto Notes with the theorems proved in Lean. Here are seven discrepancies and their consequences for the main results.">
+  <meta name="description" content="Nine findings from an independent audit of Anthropic’s Crypto Notes, including what the formal proof checks about 250 answers from two graders.">
   <link rel="canonical" href="https://deicyde.github.io/crypto-notes-audit/">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Auditing Anthropic’s Crypto Notes">
-  <meta property="og:description" content="We compared the claims in Anthropic’s Crypto Notes with the theorems proved in Lean. Here are seven discrepancies and their consequences for the main results.">
+  <meta property="og:description" content="Nine findings from an independent audit of Anthropic’s Crypto Notes, including what the formal proof checks about 250 answers from two graders.">
   <meta property="og:url" content="https://deicyde.github.io/crypto-notes-audit/">
   <meta name="theme-color" content="#fdfdfc">
   <link rel="icon" type="image/svg+xml" href="monogram.svg">
@@ -34,19 +34,21 @@
     <main id="main">
       <article>
         <header class="titleblock">
-          <p class="kicker"><time datetime="2026-12-28">December 28, 2026</time><span>·</span>Independent audit</p>
+          <p class="kicker">Updated <time datetime="2026-12-29">December 29, 2026</time></p>
           <h1>Auditing Anthropic’s<br><em>Crypto Notes</em></h1>
-          <p class="subtitle">Seven findings on what the formal proofs establish</p>
+          <p class="subtitle">Nine findings on what the formal proofs establish</p>
         </header>
 
         <div class="intro">
-          <p>We compared the claims in Anthropic’s <a href="https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9">Crypto Notes</a> with the theorems proved in Lean. We examined <a href="https://github.com/Deicyde/crypto-notes-audit/blob/cd6a0f7224f644e9c6c69d72c6e89834bfd31e50/v1-audit/README.md">74 of the 204 projects</a> in detail and found no counterexample to a main theorem under its stated assumptions.</p>
+          <p>We compared the claims in Anthropic’s <a href="https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9">Crypto Notes</a> with the theorems proved in Lean. None of the examples we checked overturned a main theorem under its stated assumptions.</p>
+          <p>Of the <a href="#method">204 projects</a>, we examined 74 in depth, checked specific claims in another 100 and traced the documentation and proof records for the remaining 30.</p>
         </div>
 
         <details class="contents" id="findings">
           <summary>Contents</summary>
           <nav aria-label="Article contents">
             <ol>
+              <li><a href="#grader-names">A wrong name counts as an answer</a></li>
               <li><a href="#zero-steps">A counterexample to the simulation bound in Note 163</a></li>
               <li><a href="#deadline">A verifier that loses its deadline</a></li>
               <li><a href="#empty-premise">An assumption no solver can meet</a></li>
@@ -54,14 +56,24 @@
               <li><a href="#proof-tables">Two proofs that disagree almost everywhere</a></li>
               <li><a href="#processor-tests">The 288 comparisons that never ran</a></li>
               <li><a href="#standards">How can two lists share three items?</a></li>
+              <li><a href="#proof-coverage">What a proof count leaves out</a></li>
             </ol>
-            <a class="method-link" href="#method">Method and sources</a>
+            <a class="method-link" href="#method">Method and scope</a>
           </nav>
         </details>
 
         <div class="cases">
+          <section id="grader-names" aria-labelledby="names-title">
+            <h2 id="names-title"><span>1.</span> A wrong name counts as an answer</h2>
+            <p>In Note 90, the authors hid the names of 125 competition entries and asked two graders to identify them. The <a href="https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000090-broken-pke-designs/tex/hindsight.tex#L3">paper</a> says both graders named every entry correctly.</p>
+            <p>We replaced all 250 answers with made-up names. We did the same for the 871 names the graders supplied for a separate set of proposals. Then we ran the authors’ program to generate the data file used by the Lean proof.</p>
+            <p><strong>The file was identical, byte for byte.</strong> When we erased just one of the made-up answers, one line changed.</p>
+            <p>The program records whether each grader filled in the field and discards the name itself. The authors <a href="https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000090-broken-pke-designs/lean/README.md#L3-L5">explain in their guide</a> that Lean checks the counts. Our experiment leaves open whether the graders got every name right.</p>
+            <p class="sources"><a href="https://github.com/Deicyde/crypto-notes-audit/blob/dc4826760443c8da7ace6fcac813e497802dae97/followup-130/090/Review.md">Note 90 review</a><span>·</span><a href="https://github.com/Deicyde/crypto-notes-audit/blob/dc4826760443c8da7ace6fcac813e497802dae97/followup-130/090/check.log">Experiment log</a><span>·</span><a href="https://github.com/Deicyde/crypto-notes-audit/blob/dc4826760443c8da7ace6fcac813e497802dae97/followup-130/090/check.py">Test script</a></p>
+          </section>
+
           <section id="zero-steps" aria-labelledby="zero-title">
-            <h2 id="zero-title"><span>1.</span> A counterexample to the simulation bound in Note 163</h2>
+            <h2 id="zero-title"><span>2.</span> A counterexample to the simulation bound in Note 163</h2>
             <p>Appendix B.2 of <a href="https://github.com/Deicyde/crypto-notes-audit/blob/cd6a0f7224f644e9c6c69d72c6e89834bfd31e50/v1-audit/163/Review.md">Note 163</a> gives an upper bound on the time one machine needs to simulate another. In the machine model used in the proof, the space a program occupies depends on the values in its registers.</p>
             <p>For example, a program can read the first bit of its input and return it in two steps. If the bit is zero, every register stays at zero, so the program’s measured space usage is also zero.</p>
             <p>The printed formula multiplies the running time by a positive power of the space used and a factor <i>p</i>(<i>n</i>) that depends on the input length. On this input the simulator gets</p>
@@ -74,7 +86,7 @@
           </section>
 
           <section id="deadline" aria-labelledby="deadline-title">
-            <h2 id="deadline-title"><span>2.</span> A verifier that loses its deadline</h2>
+            <h2 id="deadline-title"><span>3.</span> A verifier that loses its deadline</h2>
             <p>Imagine giving a program a deadline of 16, then storing it in a field with room for just three binary digits. The binary representation of 16 is 10000. Keep the last three digits and the program reads 000.</p>
             <p>In our example from Note 165, the verifier stores each number in a three-bit word. That gives it access to addresses 0 through 7. The name of the test it should run sits at address 12.</p>
             <figure class="experiment" id="experiment" hidden>
@@ -100,7 +112,7 @@
           </section>
 
           <section id="empty-premise" aria-labelledby="empty-title">
-            <h2 id="empty-title"><span>3.</span> An assumption no solver can meet</h2>
+            <h2 id="empty-title"><span>4.</span> An assumption no solver can meet</h2>
             <p>Three results in Note 187 start by asking us to suppose that an algorithm solves a problem reliably within a given budget. At one end of the allowed range, that budget is exactly the number of entries in the input list.</p>
             <p>In one model the input wires alone cost more than the entire budget. In the other, the program reads one bit per input instruction. Even when each read can depend on everything the program has seen, the permitted reads are too few to meet the required success rate at large sizes.</p>
             <p>At that endpoint the implication is true because nothing satisfies its premise. This leaves the other parameter values untouched. It also matters that the second model reads a single bit at a time. The same argument gives no such conclusion for a machine that reads an entire entry in one step.</p>
@@ -108,7 +120,7 @@
           </section>
 
           <section id="alternation" aria-labelledby="alternation-title">
-            <h2 id="alternation-title"><span>4.</span> A restriction that needs its own proof</h2>
+            <h2 id="alternation-title"><span>5.</span> A restriction that needs its own proof</h2>
             <p>Consider the sentence “There exist <i>x</i> and <i>y</i> such that <i>x</i> or <i>y</i> is true.” In the notation of mathematical logic, we can write it as</p>
             <div class="equation" role="math" aria-label="There exists x, there exists y, such that x or y.">∃<i>x</i> &nbsp;∃<i>y</i> &nbsp;(<i>x</i> ∨ <i>y</i>).</div>
             <p>The sentence is true. But it starts with two “there exists” choices in a row. A solver that only promises to handle formulas alternating between “there exists” and “for every” can reject it without breaking its promise.</p>
@@ -118,7 +130,7 @@
           </section>
 
           <section id="proof-tables" aria-labelledby="tables-title">
-            <h2 id="tables-title"><span>5.</span> Two proofs that disagree almost everywhere</h2>
+            <h2 id="tables-title"><span>6.</span> Two proofs that disagree almost everywhere</h2>
             <p>In Note 184, a proof takes the form of a table. A verifier reads a few entries to decide whether to accept it. The paper and the Lean development build these tables differently.</p>
             <p>We gave both constructions the same satisfiable circuit and lined up the positions in their tables. Even allowing each verifier a rejection probability of up to 2<sup>−52</sup> on its own table, the tables must differ in <strong>more than 99.9984% of positions</strong> in this example.</p>
             <p>Why does the result stand? Each construction has to provide a good table for its own verifier. Neither has to provide one table that both verifiers accept. The discrepancy rules out using the tables interchangeably.</p>
@@ -126,7 +138,7 @@
           </section>
 
           <section id="processor-tests" aria-labelledby="tests-title">
-            <h2 id="tests-title"><span>6.</span> The 288 comparisons that never ran</h2>
+            <h2 id="tests-title"><span>7.</span> The 288 comparisons that never ran</h2>
             <p>To check a processor model, run the same instruction on the processor and in the model, then compare the outcomes. Some summaries in Note 15 labeled trials as faults on both sides.</p>
             <table>
               <caption>Trials reported as shared faults</caption>
@@ -143,19 +155,38 @@
           </section>
 
           <section id="standards" aria-labelledby="standards-title">
-            <h2 id="standards-title"><span>7.</span> How can two lists share three items?</h2>
+            <h2 id="standards-title"><span>8.</span> How can two lists share three items?</h2>
             <p>Note 14 estimates how many requirements might still be missing from a collection of formalized standards. The lower end of the estimate depends on how often two separate readings spotted the same item.</p>
             <p>For one document, RFC 8452, the first reading listed <strong>two</strong> items and the second listed <strong>four</strong>. The table reports <strong>three</strong> in common. Nine of the 88 documents have more reported matches than entries on the first list.</p>
             <p>One broad entry could match several narrower ones. That would explain the counts, but it would change what an overlap means. Without the matching rule, we cannot reproduce the lower estimate of 80 remaining omissions from the table alone.</p>
             <p class="sources"><a href="https://github.com/Deicyde/crypto-notes-audit/blob/cd6a0f7224f644e9c6c69d72c6e89834bfd31e50/note-014/readings/README.md">Finding 42</a><span>·</span><a href="https://github.com/Deicyde/crypto-notes-audit/blob/cd6a0f7224f644e9c6c69d72c6e89834bfd31e50/symbolic-comparison/evidence.md#reported-overlaps">All nine rows</a></p>
           </section>
+
+          <section id="proof-coverage" aria-labelledby="coverage-title">
+            <h2 id="coverage-title"><span>9.</span> What a proof count leaves out</h2>
+            <p>The <a href="https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000117-two-weak-make-one-strong/lean/README.md#L3">guide to Note 117</a> opens by saying the project proves the theorems of both parts of the paper. We traced all 32 proof declarations in the project file. Two correspond to a single result, Proposition 9.3.</p>
+            <p>Theorem 8.7 and Lemma 8.9 have no entries of their own. The authors <a href="https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000117-two-weak-make-one-strong/lean/README.md#L68">explicitly list both exclusions</a> near the end of the guide and point to alternative arguments. We didn’t evaluate those alternatives.</p>
+            <p>In <a href="https://github.com/Deicyde/crypto-notes-audit/blob/dc4826760443c8da7ace6fcac813e497802dae97/coverage-30/035/Review.md">Note 35</a>, the guide’s naming rule gives two proof names for Remarks 9.3 and 9.4. The project file lists a third, with the extra word <i>uniform</i> in its name. Here the proof is present and the guide misses it.</p>
+            <p class="sources"><a href="https://github.com/Deicyde/crypto-notes-audit/blob/dc4826760443c8da7ace6fcac813e497802dae97/coverage-30/117/Review.md">Note 117 review</a><span>·</span><a href="https://github.com/Deicyde/crypto-notes-audit/blob/dc4826760443c8da7ace6fcac813e497802dae97/coverage-30/117/guide.tsv">All 32 entries</a><span>·</span><a href="https://github.com/Deicyde/crypto-notes-audit/blob/dc4826760443c8da7ace6fcac813e497802dae97/coverage-30/Lookup.md">Name index</a></p>
+          </section>
         </div>
 
         <section id="method" aria-labelledby="method-title">
           <h2 id="method-title">Method and scope</h2>
-          <p>This independent, AI-assisted audit looked at <a href="https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9">one revision</a> of Anthropic’s repository. We inventoried 222 notes. Of the 204 registered paper projects, <a href="https://github.com/Deicyde/crypto-notes-audit/blob/cd6a0f7224f644e9c6c69d72c6e89834bfd31e50/v1-audit/README.md">74 received focused follow-up</a>. The review was selective, and we did not rebuild every project.</p>
-          <p>For each candidate gap, we asked whether the example meets the stated assumptions, which proof steps use the disputed claim, and whether another argument recovers the conclusion. The evidence records distinguish written arguments, numerical checks and proofs verified in Lean.</p>
-          <p>The <a href="https://github.com/Deicyde/crypto-notes-audit/blob/cd6a0f7224f644e9c6c69d72c6e89834bfd31e50/v1-audit/IMPACT.md">111 observations</a> include 26 qualifications, 26 local issues, 40 differences of scope, 18 reporting observations and one unresolved interpretation. Several concern the same theorem. These counts cannot be used to estimate an error rate. This work does not assess the security of deployed systems.</p>
+          <p>This independent, AI-assisted audit looked at <a href="https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9">one revision</a> of Anthropic’s repository. We inventoried 222 notes and found 204 registered paper projects. We did not rebuild every project.</p>
+          <table>
+            <caption>What we checked in each group</caption>
+            <thead><tr><th scope="col">Review</th><th scope="col">Projects</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a href="https://github.com/Deicyde/crypto-notes-audit/blob/cd6a0f7224f644e9c6c69d72c6e89834bfd31e50/v1-audit/README.md">Original review of possible gaps and their consequences</a></th><td>74</td></tr>
+              <tr><th scope="row"><a href="https://github.com/Deicyde/crypto-notes-audit/blob/dc4826760443c8da7ace6fcac813e497802dae97/followup-130/README.md">Follow-up checks of selected claims, data or components</a></th><td>100</td></tr>
+              <tr><th scope="row"><a href="https://github.com/Deicyde/crypto-notes-audit/blob/dc4826760443c8da7ace6fcac813e497802dae97/coverage-30/README.md">Documentation and proof records</a></th><td>30</td></tr>
+            </tbody>
+            <tfoot><tr><th scope="row">Total</th><td>204</td></tr></tfoot>
+          </table>
+          <p>In the original review, we asked whether each example met the stated assumptions, which proof steps used the disputed claim and whether another argument recovered the conclusion.</p>
+          <p>For the final 30 projects, we located a statement and a proof declaration for each of the 474 registered results. We checked the names and locations against the guides and the source files. We did not rerun those proofs or assess whether their statements captured the main claims of the papers.</p>
+          <p>The <a href="https://github.com/Deicyde/crypto-notes-audit/blob/cd6a0f7224f644e9c6c69d72c6e89834bfd31e50/v1-audit/IMPACT.md">111 observations</a> in the original report include 26 qualifications, 26 local issues, 40 differences of scope, 18 reporting observations and one unresolved interpretation. Several concern the same theorem. These counts cannot be used to estimate an error rate. This work does not assess the security of deployed systems.</p>
           <p>For the full record, see the <a href="https://github.com/Deicyde/crypto-notes-audit/blob/cd6a0f7224f644e9c6c69d72c6e89834bfd31e50/REPORT-v1.0.md">v1.0 report</a>, the <a href="https://github.com/Deicyde/crypto-notes-audit/blob/cd6a0f7224f644e9c6c69d72c6e89834bfd31e50/FINDINGS.md">findings index</a> and the <a href="https://github.com/Deicyde/crypto-notes-audit/blob/cd6a0f7224f644e9c6c69d72c6e89834bfd31e50/REPRODUCING.md">reproduction guide</a>. A <a href="https://github.com/Deicyde/crypto-notes-audit/blob/cd6a0f7224f644e9c6c69d72c6e89834bfd31e50/symbolic-comparison/README.md">separate comparison with Symbolic Software</a> examines the two reviews and recounts the original grading data.</p>
         </section>
       </article>
