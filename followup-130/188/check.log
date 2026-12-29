@@ -1,0 +1,4 @@
+Signed width and input checks: 172053
+15/4 at width 2: (False, 15) decoded 15/4
+4 at width 2: (False, 0) decoded 0
+-4 at width 2: (True, 0) decoded 0

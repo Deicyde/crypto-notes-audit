@@ -1,0 +1,7 @@
+Rows 603 submissions with both names 125 proposals with both names 419
+Submission fields equal to published name verbatim 235 of 250
+Original CSV files exact match True changed lines [] SHA256 2333f5802418ba909c49912a563f0abb0bff3619e6e872aea6bb14ecb5b3ef92
+Reserialized CSV control exact match True changed lines [] SHA256 2333f5802418ba909c49912a563f0abb0bff3619e6e872aea6bb14ecb5b3ef92
+Replaced nonempty names {'submissions': 250, 'proposals': 871}
+Every nonempty answer replaced exact match True changed lines [] SHA256 2333f5802418ba909c49912a563f0abb0bff3619e6e872aea6bb14ecb5b3ef92
+One filled answer cleared exact match False changed lines [6] SHA256 bb29ae47188f31a0c44cf45c4c382d3d95a222477b17e8908187840c8eabcf37

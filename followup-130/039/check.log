@@ -1,0 +1,2 @@
+The denominator is strictly between 512/73 and 8, and floors to 7
+73/512 meets the rounded tolerance and exceeds the unrounded tolerance

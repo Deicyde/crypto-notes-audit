@@ -1,0 +1,4 @@
+predicate-listed: named=4, listed step=1, rejected controls=3, uncovered=0, exit=0
+predicate-unlisted: named=4, listed step=0, rejected controls=3, uncovered=1, exit=1
+closed-listed: named=4, listed step=1, rejected controls=3, uncovered=1, exit=1
+closed-unlisted: named=4, listed step=0, rejected controls=3, uncovered=1, exit=1

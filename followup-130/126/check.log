@@ -1,0 +1,2 @@
+32 sizes, 11440 ordered bids. Every transcript depends only on the correct output.
+At every size 2 through 32, truncating one more message merges the top two outputs.

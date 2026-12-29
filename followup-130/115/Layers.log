@@ -1,0 +1,3 @@
+'Audit115.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit115.disjoint' depends on axioms: [propext, Quot.sound]
+'Audit115.fits' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,7 @@
+# Note 106 · The initial and final key additions
+
+**Secondary review of operation order.** The [paper’s expression](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000106-single-key-alternating-cipher/tex/intro.tex#L9-L12) numbers the permutations from one and the keys from zero. The [Lean recursion](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000106-single-key-alternating-cipher/lean/OneKey/Definitions.lean#L19-L27) indexes both from zero, so paper permutation $P_j$ is the formal entry at index $j-1$.
+
+The base case adds the first key even with zero permutations. At the next step, dropping the last entry of each array keeps the first $r$ permutations and $r+1$ keys. Function composition applies this prefix first, then permutation number $r+1$, then the last key. This proves agreement by induction. The [formal three-round expansion](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000106-single-key-alternating-cipher/lean/OneKey/Sanity.lean#L22-L24) has the expected four keys. Replacing the permutation array with a constant function preserves the order.
+
+Run `python3 check.py` here for the [finite check](check.py) and [log](check.log). It compares iteration with recursion on two-bit words over zero through three rounds, all key strings and four sample permutations, for 69,904 cases. No Lean rebuild or assessment of the main theorem was performed.

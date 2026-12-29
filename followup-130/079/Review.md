@@ -1,0 +1,9 @@
+# Note 79 · Counting bits in the input record
+
+**Secondary review of the input layout.** The [paper](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000079-owf-from-worst-case-max-cut/tex/function.tex#L18-L20) allocates $m$ fixed-width strings of $\ell$ bits to each of $\lambda$ copies. The formal length is exactly $\lambda m\ell$.
+
+The [typed input](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000079-owf-from-worst-case-max-cut/lean/MaxCutOneWay/Definitions/Function.lean#L81-L91) contains a collection of tables and $k$ further strings. One table accounts for $T=\binom{k}{2} b^2 d\ell$ bits. The [length proof](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000079-owf-from-worst-case-max-cut/lean/MaxCutOneWay/Function/Lengths.lean#L18-L28) combines a first table, $D-1$ more tables and $k\ell$ remaining bits. Since $D\ge1$, $T+(D-1)T+k\ell=(D\binom{k}{2}b^2d+k)\ell=m\ell$. Repeating the block gives the [declared length](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000079-owf-from-worst-case-max-cut/lean/MaxCutOneWay/Definitions/Function.lean#L109-L110).
+
+A length identity alone would allow unused bit patterns. The separate [bijection statement](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000079-owf-from-worst-case-max-cut/lean/MaxCutOneWay/Sanity/Function.lean#L10-L12) uses the `AllBits` instance for the seed to account for every bit string in the input type.
+
+Run `python3 check.py` here for [15,000 comparisons of the size formulas](check.py) and [output](check.log). This checks data layout only. It does not reprove the bijection or assess the main theorem. No Lean rebuild was performed.

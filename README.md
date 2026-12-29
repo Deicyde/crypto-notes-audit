@@ -4,9 +4,13 @@
 
 An independent, AI-assisted review of the Lean specifications in [anthropics/crypto-notes at `a9d52cd`](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9), dated December 22, 2026. The review asks whether the formal statements capture what the papers and standards say.
 
+**[Follow-up on the other 130 projects](followup-130/README.md)** · [Proof and statement imports](followup-130/Visibility.md) · [Reproduction log](followup-130/verify.log)
+
+The follow-up includes 100 project-specific checks. The other 30 projects received import checks only. In [Note 90](followup-130/090/Review.md), replacing every grader’s nonempty name answer with a deliberately incorrect name leaves the formal data identical. In [Note 126](followup-130/126/Review.md), shortening the auction by two messages attains the lower bound for two or more prices.
+
 **[Read the v1.0 main-theorem report · 28 December 2026](REPORT-v1.0.md)** · [Impact of all 111 observations](v1-audit/IMPACT.md) · [Investigation log](v1-audit/README.md)
 
-We found no counterexample to a main conclusion under its stated assumptions. The [zero-space example](v1-audit/163/Review.md) shows why a printed simulation estimate needs a minimum charge. The lower bound survives. The focused review covered 74 of 204 registered projects and closed early.
+We found no counterexample to a main conclusion under its stated assumptions. The [zero-space example](v1-audit/163/Review.md) shows why a printed simulation estimate needs a minimum charge. The lower bound survives. The v1.0 review covered 74 of 204 registered projects and closed early.
 
 **[Comparison with Symbolic Software’s review](symbolic-comparison/README.md)** · [Record-by-record evidence](symbolic-comparison/evidence.md) · [Reproduce the count](symbolic-comparison/recount.py)
 

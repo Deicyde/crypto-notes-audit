@@ -1,0 +1,8 @@
+copies=0 strict=0 tied=2
+copies=1 strict=2 tied=0
+copies=2 strict=2 tied=4
+copies=3 strict=8 tied=0
+copies=4 strict=10 tied=12
+copies=15 strict=32768 tied=0
+copies=16 strict=52666 tied=25740
+Vote words paired with intended bits: 262142

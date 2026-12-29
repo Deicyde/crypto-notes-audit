@@ -1,0 +1,3 @@
+'Audit133.disjoint' depends on axioms: [propext, Quot.sound]
+'Audit133.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit133.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]

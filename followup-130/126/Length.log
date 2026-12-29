@@ -1,0 +1,4 @@
+'Audit126.exactLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit126.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit126.shortenOnce' depends on axioms: [propext, Quot.sound]
+'Audit126.singleton' depends on axioms: [propext, Quot.sound]

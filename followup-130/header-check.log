@@ -1,0 +1,4 @@
+{'notes': 130, 'groups': 163, 'theorems': 1974, 'steps': 5096, 'outside_group': 2005, 'outside_project': 1981, 'later': 73, 'other': 1908, 'external': 21, 'controls': 130}
+Projects with at least one step in a file outside every named target module closure: 109
+Distinct source sites for those registrations: 1907
+Projects with at least one step outside all named targets: 116

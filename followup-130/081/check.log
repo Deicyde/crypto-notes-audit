@@ -1,0 +1,2 @@
+ell = 12, k = 32, m = 4096, bound = 1/2, slack = 223/524288
+Checked 245 lengths with a common conservative alphabet bound.

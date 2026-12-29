@@ -1,0 +1,9 @@
+# Note 134 · Two numerical ranges for the agreement parameter
+
+**Secondary review of the numerical convention.** The upper endpoint in the [paper](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000134-owf-can-help-key-agreement/tex/definitions.tex#L26-L29) is $1-2^{-\ell}$. The [formal predicate](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000134-owf-can-help-key-agreement/lean/OneWayHelp/Definitions/Standard.lean#L116-L119) permits $1-2^{-(\ell+10)}$. The authors [report the wider range](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000134-owf-can-help-key-agreement/lean/README.md#L63-L64).
+
+The difference matters for interpreting small indices. The formal upper bound applies at every index and has its minimum at zero, where it is $1023/1024$. Thus a positive constant of $999/1000$ meets it everywhere. The lower bound is eventual, so $1/\ell\le999/1000$ need only hold for all sufficiently large $\ell$. In contrast, imposing the printed upper bound at length zero would exclude every positive constant. An asymptotic reading permits such a constant eventually.
+
+The printed upper endpoint itself satisfies both formal conditions. For $\ell\ge2$, it is at least $1/2\ge1/\ell$, and its complement is exactly 1,024 times the complement of the formal upper endpoint. This matches the [two formal examples](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000134-owf-can-help-key-agreement/lean/OneWayHelp/Sanity.lean#L28-L41).
+
+Run `python3 check.py` here for the [exact arithmetic](check.py) and [output](check.log). We checked the parameter definitions and examples only. No Lean rebuild or assessment of the main theorem was performed.

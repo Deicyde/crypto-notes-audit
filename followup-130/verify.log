@@ -1,0 +1,4 @@
+Reports 100, source references 639, distinct source files 481, local references 465
+Scope totals {'Component': 25, 'Correctness': 63, 'Data': 3, 'Imports only': 30, 'Result': 9}
+Matched output from 93 Python checks and 10 standalone Lean files.
+Matched all 130 project rows, aggregate counts and four checker experiments.

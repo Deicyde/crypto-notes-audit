@@ -1,0 +1,11 @@
+# Note 180 · Counting oriented sides and recovering the genus
+
+**Secondary review of the triangulation data format.** The [paper](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000180-mapping-class-conjugacy-gi-equivalent/tex/tools.tex#L9-L9) counts unoriented edges. Lean’s [`Triangulation.size`](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000180-mapping-class-conjugacy-gi-equivalent/lean/MappingClasses/Definitions.lean#L52-L78) counts oriented sides. The factor of two is accounted for, and the division by two in the genus formula is exact on the stated domain.
+
+Write $s$ for the number of oriented sides and $v$ for the number of vertices. Reversal is a fixed-point-free involution, giving $s/2$ edges. The next-side permutation has cycles of size three, giving $s/3$ faces. Thus $s$ is divisible by six. Removing the vertices leaves Euler characteristic $s/3-s/2=-s/6$, consistent with the paper’s $m=-3\chi$ edges. For the filled surface the characteristic is $v-s/6=2-2g$.
+
+The [formal identity](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000180-mapping-class-conjugacy-gi-equivalent/lean/MappingClasses/Sanity/Surfaces.lean#L95-L100) is $s+12=6(2g+v)$. It forces $2+s/6-v=2g$ to be nonnegative and even, ruling out rounding or truncation in the natural-number definition. The [torus example](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000180-mapping-class-conjugacy-gi-equivalent/lean/MappingClasses/Sanity/Torus.lean#L34-L40) has genus one and one vertex.
+
+We fixed the cyclic order within two or four labelled triangles, enumerated all pairings of sides and retained the connected gluings. Counting cycles of the next-side permutation after reversal gave 15 connected gluings with two faces and 9,720 with four. Every one satisfied the identity, including gluings with a single vertex.
+
+Run `python3 check.py` here for the [enumeration](check.py) and [log](check.log). The check concerns only surface data and Euler characteristic. No Lean rebuild, algorithm review or assessment of the main theorem was performed.

@@ -1,0 +1,2 @@
+'Audit65.decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit65.seven' does not depend on any axioms

@@ -1,0 +1,11 @@
+# Note 129 · One set of honest coins for every message
+
+[The paper](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000129-deniable-encryption-from-io/tex/definitions.tex#L15) requires all messages to decrypt correctly for the same setup and pair of random tapes, outside a negligible event. The [error definition](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000129-deniable-encryption-from-io/lean/Deniable/Definitions.lean#L52-L55) puts the existential choice of a wrongly decrypted message inside the probability. The [correctness clause](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000129-deniable-encryption-from-io/lean/Deniable/Definitions.lean#L92-L93) therefore asks for the simultaneous guarantee.
+
+The distinction can be large. For a toy test with $2^n$ messages and just as many equally likely tape labels, declare a test failure when the message equals the label. A fixed message fails with probability $2^{-n}$. Every tape fails for some message. A proof for each fixed message alone would leave the actual error bound open.
+
+The [proof of correctness](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000129-deniable-encryption-from-io/lean/Deniable/Protocol.lean#L138-L148) first fixes the setup and both tapes. The mismatch event concerns the resulting pair of states and no message. Given any witness to wrong decryption, agreement of the states would cancel the mask and recover that very message. Thus one event bounds the full union without multiplying by the number of messages. The [final construction](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000129-deniable-encryption-from-io/lean/Deniable/Main.lean#L37-L39) uses that correctness result directly.
+
+This checks the order of quantifiers and the final honest-output implication, taking the supplied probability estimates as hypotheses. The toy test illustrates the logical distinction. It is independent of the protocol.
+
+The [test](check.py) constructs the failure sets and checks both probabilities for $n=1$ through $10$. Run `python3 -B check.py` here and compare the [output](check.log).

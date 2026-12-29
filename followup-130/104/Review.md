@@ -1,0 +1,9 @@
+# Note 104 · Round numbering and the direction flag
+
+**Partial review of the Feistel input and output conventions.** The [paper](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000104-six-round-feistel-ideal-cipher/tex/statements.tex#L21-L24) numbers the rounds from one and returns the last two words in order. The [formal definition](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000104-six-round-feistel-ideal-cipher/lean/SixRounds/Definitions.lean#L20-L24) starts at zero. The conventions agree after shifting the round index by one.
+
+Fix a key and identify the function at Lean index $i$ with the paper’s function $F_{i+1}$. After $i$ updates the pair is $(x_i,x_{i+1})$. The next update returns $(x_{i+1},x_i+F_{i+1}(x_{i+1}))$, which is exactly the next pair. Reversing an update subtracts the added value on the right. Thus the reversed fold returns the original input, also for zero rounds where both folds are identities.
+
+The [formal recurrence, inverse and library comparison](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000104-six-round-feistel-ideal-cipher/lean/SixRounds/Sanity.lean#L38-L53) distinguish the hypotheses. The recurrence and inversion need a group. The identification with the shared library is stated for commutative groups. The direction argument follows the key, and `true` means forward. [Note 109](../109/Review.md) has a different interface for the shared permutation.
+
+Run `python3 check.py` here for the [6,813 recurrence and round-trip checks](check.py) and [log](check.log). This covers all unary functions on the three-element additive group for zero through two rounds. The general comparison is by source and induction. No Lean rebuild or security assessment was performed.

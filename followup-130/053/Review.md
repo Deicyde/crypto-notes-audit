@@ -1,0 +1,9 @@
+# Note 53 · Strict inequalities in perfect decryption
+
+The [paper](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000053-pke-from-lpn-beyond-alekhnovich/tex/scheme.tex#L31-L31) needs two rank contributions strictly below $N/4$. [The formal premise](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000053-pke-from-lpn-beyond-alekhnovich/lean/BeyondAlekhnovich/Statements.lean#L24-L29) allows a different pair of widths for each draw in the support. [The proof](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000053-pke-from-lpn-beyond-alekhnovich/lean/BeyondAlekhnovich/Scheme/Correct.lean#L66-L86) obtains witnesses separately from key generation and encryption, so it does not need uniform widths.
+
+**The threshold is strict on both sides.** Each contribution has integer rank at most $\lfloor(N-1)/4\rfloor$. For the sum $D$, this gives $2\operatorname{rank}(D)<N$. Since $(I+D)+D=I$ in characteristic two, $\operatorname{rank}(I+D)≥N-\operatorname{rank}(D)>N/2$. The two messages therefore lie strictly on opposite sides of the decision threshold. At $N=4$ the width constraint allows only zero, whereas at $N=5$ each contribution can have rank one. The sum still has rank at most two and its translate at least three.
+
+The [main proof](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000053-pke-from-lpn-beyond-alekhnovich/lean/BeyondAlekhnovich/Main.lean#L45-L50) invokes uniform correctness at $N=(n+1)^m$. Even at $n=0$ this is positive, so the premise covers [the all-parameter conclusion](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000053-pke-from-lpn-beyond-alekhnovich/lean/BeyondAlekhnovich/Statements.lean#L18-L19). This is a written check of honest recovery.
+
+[Finite check](check.py) · [Output](check.log)

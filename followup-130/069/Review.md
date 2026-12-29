@@ -1,0 +1,9 @@
+# Note 69 · What happens when the error count rounds up?
+
+For [the fixed-weight case](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000069-lpn-from-worst-case-decoding/tex/intro.tex#L27-L27) the [formalization notes](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000069-lpn-from-worst-case-decoding/lean/README.md#L35-L38) describe the probability of correctly decrypting zero. The [exact identity](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000069-lpn-from-worst-case-decoding/lean/WorstCaseCodes/Sanity/Scheme.lean#L78-L89) averages over generated keys and fresh encryption coins. The wrong-answer event is odd intersection size for two independent sets of error positions.
+
+For $k>0$ and sets of size $t≤2k$, each of the first set’s $t$ positions belongs to the second with probability $t/(2k)$. Odd intersection implies nonempty intersection, giving [the upper bound](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000069-lpn-from-worst-case-decoding/lean/WorstCaseCodes/Sanity/Scheme.lean#L102-L123) $t^2/(2k)$. For $k=4,t=2$, exactly 12 of 28 possible second sets meet a fixed first set oddly, giving $3/7<1/2$.
+
+**Rounding leaves the limit intact.** For $0<ε<1/2$, $t=\lceil k^{1/2-ε}\rceil≤2k^{1/2-ε}$, giving error at most $2k^{-2ε}$. This recovers [the stated limit](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000069-lpn-from-worst-case-decoding/lean/WorstCaseCodes/Sanity/Scheme.lean#L125-L131) for zero. The result is a separate check of the unamplified operation and makes no assertion about both messages together.
+
+[Finite check](check.py) · [Output](check.log)

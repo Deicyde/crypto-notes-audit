@@ -1,0 +1,9 @@
+# Note 113 · What the AES example verifies
+
+**Secondary interoperability check.** The [single-block example in the Lean project](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000113-aes-like-t-wise-independence/lean/AESIndependence/AES/TestVector.lean#L4-L29) agrees with a separate OpenSSL encryption of the same public input. The example supplies all eleven round keys explicitly, as the [project description](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000113-aes-like-t-wise-independence/lean/README.md#L10-L10) specifies.
+
+The [round definition](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000113-aes-like-t-wise-independence/lean/AESIndependence/Definitions/AES.lean#L28-L45) numbers the bytes by column and then row. In the hexadecimal loader the shift is $8(15-(4c+i))$, so column zero starts with the most significant byte. The initial addition uses key zero. The fold uses keys one through ten and omits the column mixture precisely when $j+1=10$. The [formal proof](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000113-aes-like-t-wise-independence/lean/AESIndependence/AES/TestVector.lean#L28-L46) checks the initial state, the transitions between supplied states and their composition.
+
+Our check used the first key alone with the library’s standard key expansion. The 16-byte result was `69c4e0d86a7b0430d8cdb78070b4c55a`, identical to the last listed state. This is an end-to-end check for one example. Neither the example nor the comparison verifies a general key-expansion implementation in Lean.
+
+Run `python3 check.py` here with `openssl` available to reproduce the [test](check.py) and [log](check.log). The library’s raw block operation is used solely for this public test vector. No Lean rebuild or assessment of the main theorem was performed.
