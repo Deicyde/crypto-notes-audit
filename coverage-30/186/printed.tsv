@@ -1,0 +1,14 @@
+number	item	tex_site	pdf_page	guide_lines	statement_file_sites
+1.1	Definition	intro.tex#L13	2	-	-
+1.2	Theorem	intro.tex#L19	2	19,48	DecodingHard/Statements.lean#L12
+1.3	Theorem	intro.tex#L29	2	23	DecodingHard/Statements.lean#L31
+1.4	Theorem	intro.tex#L37	2	25,32,57	DecodingHard/Statements.lean#L41
+2.1	Theorem	idea.tex#L66	5	26,56	DecodingHard/Statements.lean#L48
+4.1	Definition	spurious.tex#L9	8	39	-
+4.2	Lemma	spurious.tex#L32	8	60	-
+4.3	Lemma	spurious.tex#L57	9	-	-
+5.1	Lemma	code.tex#L18	9	40	-
+5.2	Example	code.tex#L51	10	41	-
+6.1	Proposition	hardness.tex#L7	11	44	-
+6.2	Lemma	hardness.tex#L23	11	43,61	-
+6.3	Proposition	hardness.tex#L43	12	45	-

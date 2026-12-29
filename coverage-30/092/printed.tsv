@@ -1,0 +1,23 @@
+number	item	tex_site	pdf_page	guide_lines	statement_file_sites
+3.1	Theorem	recipient.tex#L10	4	18,46	AlekhnovichSize/Statements.lean#L16
+4.1	Definition	keys.tex#L6	6	-	-
+4.2	Theorem	keys.tex#L12	6	22,28	AlekhnovichSize/Statements.lean#L56
+4.3	Theorem	keys.tex#L18	6	23	AlekhnovichSize/Statements.lean#L65
+5.1	Open Problem	escapes.tex#L15	8	-	-
+A.1	Definition	size-proof.tex#L17	9	-	-
+A.2	Theorem	size-proof.tex#L33	9	19	AlekhnovichSize/Statements.lean#L25,AlekhnovichSize/Statements.lean#L32
+A.3	Lemma	size-proof.tex#L48	10	37,48	-
+A.4	Lemma	size-proof.tex#L60	10	38	-
+A.5	Lemma	size-proof.tex#L75	10	39	-
+A.6	Lemma	size-proof.tex#L84	11	-	-
+A.7	Lemma	size-proof.tex#L98	11	40,48	-
+A.8	Fact	size-proof.tex#L106	11	48	-
+A.9	Lemma	size-proof.tex#L113	12	36	-
+A.10	Lemma	size-proof.tex#L128	12	37	-
+A.11	Lemma	size-proof.tex#L165	13	38	-
+A.12	Remark	size-proof.tex#L187	14	21,49	AlekhnovichSize/Statements.lean#L46
+B.1	Lemma	keys-proof.tex#L9	15	-	-
+B.2	Lemma	keys-proof.tex#L23	16	39,48	-
+B.3	Theorem	keys-proof.tex#L50	17	25	AlekhnovichSize/Statements.lean#L83
+B.4	Lemma	keys-proof.tex#L55	17	24,40,48,48	AlekhnovichSize/Statements.lean#L72
+C.1	Theorem	tests.tex#L10	20	26,28,50	AlekhnovichSize/Statements.lean#L95

@@ -1,0 +1,2 @@
+number	item	tex_site	pdf_page	guide_lines	statement_file_sites
+1.1	Theorem	intro.tex#L11	1	7,13,42	AdaptiveCoinFlipping/Statements.lean#L16,AdaptiveCoinFlipping/Statements.lean#L57,AdaptiveCoinFlipping/Statements.lean#L84,AdaptiveCoinFlipping/Statements.lean#L94

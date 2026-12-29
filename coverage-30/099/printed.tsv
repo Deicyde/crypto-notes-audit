@@ -1,0 +1,17 @@
+number	item	tex_site	pdf_page	guide_lines	statement_file_sites
+1.1	Theorem	intro.tex#L35	1	11,21,40	BackdooredHashes/Statements.lean#L21,BackdooredHashes/Statements.lean#L116
+1.2	Theorem	intro.tex#L49	2	14	BackdooredHashes/Statements.lean#L94
+5.1	Definition	extrinsic.tex#L11	9	23	-
+5.2	Lemma	extrinsic.tex#L20	9	23	-
+5.3	Lemma	extrinsic.tex#L52	10	23	-
+6.1	Proposition	simulator.tex#L52	11	-	-
+6.2	Proposition	simulator.tex#L56	11	-	-
+8.1	Definition	error.tex#L27	13	-	-
+8.2	Lemma	error.tex#L45	14	30	-
+8.3	Lemma	error.tex#L90	15	31	-
+8.4	Lemma	error.tex#L113	15	-	-
+8.5	Lemma	error.tex#L153	16	34	-
+9.1	Corollary	games.tex#L5	17	-	BackdooredHashes/Statements.lean#L30
+9.2	Corollary	games.tex#L15	17	19	BackdooredHashes/Statements.lean#L60
+10.1	Proposition	lower.tex#L5	18	15	BackdooredHashes/Statements.lean#L110
+10.2	Remark	lower.tex#L25	18	16	BackdooredHashes/Statements.lean#L116

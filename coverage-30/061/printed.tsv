@@ -1,0 +1,23 @@
+number	item	tex_site	pdf_page	guide_lines	statement_file_sites
+1.1	Theorem	intro.tex#L13	1	3,19,40	RingLPN/Statements.lean#L31,RingLPN/Statements.lean#L36,RingLPN/Statements.lean#L41,RingLPN/Statements.lean#L58,RingLPN/Statements.lean#L67
+3.1	Open Problem	limits.tex#L9	6	-	-
+4.1	Definition	notation.tex#L10	6	-	-
+4.2	Lemma	notation.tex#L46	7	-	-
+5.1	Lemma	detector.tex#L21	8	25,44	-
+5.2	Lemma	detector.tex#L52	9	-	-
+5.3	Definition	detector.tex#L64	9	-	-
+5.4	Lemma	detector.tex#L84	9	26,47	-
+5.5	Proposition	detector.tex#L99	10	27	-
+5.6	Lemma	detector.tex#L155	11	28,44	-
+6.1	Proposition	many.tex#L5	11	29,47	-
+6.2	Remark	many.tex#L40	12	19	RingLPN/Statements.lean#L41
+7.1	Theorem	few.tex#L5	12	3,21	RingLPN/Statements.lean#L46
+7.2	Lemma	few.tex#L20	13	30	-
+7.3	Lemma	few.tex#L44	14	31,44,47	-
+7.4	Lemma	few.tex#L83	15	-	-
+8.1	Theorem	exact.tex#L6	15	3,22,51,52,52	RingLPN/Statements.lean#L76,RingLPN/Statements.lean#L108
+8.2	Lemma	exact.tex#L17	16	33,47	-
+8.3	Lemma	exact.tex#L41	16	-	-
+8.4	Proposition	exact.tex#L58	17	33,45,47	-
+8.5	Proposition	exact.tex#L102	18	51	-
+9.1	Remark	hardness.tex#L9	19	23	RingLPN/Statements.lean#L85,RingLPN/Statements.lean#L100

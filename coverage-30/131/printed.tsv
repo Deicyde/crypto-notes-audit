@@ -1,0 +1,14 @@
+number	item	tex_site	pdf_page	guide_lines	statement_file_sites
+1.1	Theorem	intro.tex#L16	2	19	BlackBoxHypothesis/Statements.lean#L15,BlackBoxHypothesis/Statements.lean#L50
+1.2	Theorem	intro.tex#L31	2	20	BlackBoxHypothesis/Statements.lean#L24,BlackBoxHypothesis/Statements.lean#L30
+1.3	Corollary	intro.tex#L39	3	21,43	BlackBoxHypothesis/Statements.lean#L33,BlackBoxHypothesis/Statements.lean#L36
+3.1	Definition	tests.tex#L12	6	23	-
+3.2	Theorem	tests.tex#L22	6	24,44	BlackBoxHypothesis/Statements.lean#L62
+3.3	Definition	tests.tex#L28	7	25	-
+3.4	Lemma	tests.tex#L38	7	25	BlackBoxHypothesis/Statements.lean#L65,BlackBoxHypothesis/Statements.lean#L73
+4.1	Proposition	family.tex#L23	8	-	-
+4.2	Proposition	family.tex#L30	8	-	-
+5.1	Definition	counterexample.tex#L11	8	27	-
+5.2	Lemma	counterexample.tex#L17	8	27	-
+5.3	Lemma	counterexample.tex#L25	8	28,42	-
+6.1	Proposition	queries.tex#L7	10	30,42,42	BlackBoxHypothesis/Statements.lean#L50

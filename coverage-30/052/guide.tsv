@@ -1,0 +1,7 @@
+guide_line	registry_line	statement_site	proof_site
+7	25	notes/000052-one-way-actions-not-enough/lean/OneWayActions/Statements.lean#L58	notes/000052-one-way-actions-not-enough/lean/OneWayActions/Main.lean#L29
+8	26	notes/000052-one-way-actions-not-enough/lean/OneWayActions/Statements.lean#L62	notes/000052-one-way-actions-not-enough/lean/OneWayActions/Main.lean#L38
+9	27	notes/000052-one-way-actions-not-enough/lean/OneWayActions/Statements.lean#L92	notes/000052-one-way-actions-not-enough/lean/OneWayActions/Main.lean#L43
+10	28	notes/000052-one-way-actions-not-enough/lean/OneWayActions/Statements.lean#L104	notes/000052-one-way-actions-not-enough/lean/OneWayActions/Main.lean#L51
+11	29	notes/000052-one-way-actions-not-enough/lean/OneWayActions/Statements.lean#L121	notes/000052-one-way-actions-not-enough/lean/OneWayActions/LinearGroups/Main.lean#L127
+12	30	notes/000052-one-way-actions-not-enough/lean/OneWayActions/Statements.lean#L130	notes/000052-one-way-actions-not-enough/lean/OneWayActions/LinearGroups/ManySamples.lean#L108

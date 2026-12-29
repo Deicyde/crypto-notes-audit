@@ -1,0 +1,20 @@
+Parsed 474 theorem and proposition header pairs. Four parser controls matched.
+Projects: 30
+groups: 33
+named: 474
+steps: 1091
+direct: 434
+no_direct: 40
+ambiguous_tail: 18
+printed: 695
+guide_refs: 542
+statement_refs: 273
+external_refs: 2
+No direct reference: 35 (13), 62 (5), 63 (16), 95 (4), 101 (2)
+Naming rule: 30
+Outside naming rule: 1
+Grouped tests: 9
+Guide commands matched to project directories: 30
+Local inline links in upstream READMEs checked: 313
+Distinct pinned files cited in the 30 reports: 201
+Local report links checked: 30

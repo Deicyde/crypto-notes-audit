@@ -1,0 +1,21 @@
+number	item	tex_site	pdf_page	guide_lines	statement_file_sites
+1.1	Definition	intro.tex#L7	1	-	-
+1.2	Conjecture	intro.tex#L17	2	26	-
+1.3	Theorem	intro.tex#L25	2	11,24,50	PermutedCodes/Statements.lean#L22
+4.1	Open Problem	consequences.tex#L34	7	-	-
+6.1	Definition	lemmas.tex#L9	9	56	-
+6.2	Lemma	lemmas.tex#L31	9	-	-
+6.3	Lemma	lemmas.tex#L48	10	-	-
+6.4	Lemma	lemmas.tex#L66	10	29,47	-
+7.1	Proposition	counterexample.tex#L7	11	4,30	PermutedCodes/Statements.lean#L65
+8.1	Theorem	all-codes.tex#L3	12	31	PermutedCodes/Statements.lean#L84,PermutedCodes/Statements.lean#L90
+8.2	Corollary	all-codes.tex#L50	14	50	PermutedCodes/Statements.lean#L47
+8.3	Corollary	all-codes.tex#L64	15	59	PermutedCodes/Statements.lean#L102
+9.1	Theorem	heavy-noise.tex#L5	15	33	PermutedCodes/Statements.lean#L121,PermutedCodes/Statements.lean#L131
+9.2	Lemma	heavy-noise.tex#L27	15	34	-
+9.3	Proposition	heavy-noise.tex#L47	16	35,47	-
+9.4	Lemma	heavy-noise.tex#L65	16	36,47,47	-
+9.5	Remark	heavy-noise.tex#L84	17	33,59	PermutedCodes/Statements.lean#L139
+10.1	Definition	puzzles.tex#L3	17	-	-
+10.2	Corollary	puzzles.tex#L9	17	37	PermutedCodes/Statements.lean#L148
+11.1	Theorem	raw.tex#L5	18	38,49,59	PermutedCodes/Statements.lean#L178

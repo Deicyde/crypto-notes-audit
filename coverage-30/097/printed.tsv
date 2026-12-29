@@ -1,0 +1,9 @@
+number	item	tex_site	pdf_page	guide_lines	statement_file_sites
+1.1	Theorem	intro.tex#L19	2	15,32	WeightedVote/Statements.lean#L30
+3.1	Definition	proof.tex#L10	4	-	-
+3.2	Definition	proof.tex#L14	4	51	-
+3.3	Theorem	proof.tex#L25	4	33,50	WeightedVote/Statements.lean#L50,WeightedVote/Statements.lean#L56
+3.4	Lemma	proof.tex#L35	5	35	WeightedVote/Statements.lean#L62
+3.5	Theorem	proof.tex#L71	6	36,51	WeightedVote/Statements.lean#L69,WeightedVote/Statements.lean#L72,WeightedVote/Statements.lean#L75,WeightedVote/Statements.lean#L96
+3.6	Corollary	proof.tex#L83	6	37	WeightedVote/Statements.lean#L81
+4.1	Corollary	tree-proof.tex#L1	7	15,42	WeightedVote/Statements.lean#L104

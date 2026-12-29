@@ -1,0 +1,14 @@
+number	item	tex_site	pdf_page	guide_lines	statement_file_sites
+1.1	Theorem	intro.tex#L15	2	8,51	DualDistance/Statements.lean#L23
+1.2	Theorem	intro.tex#L19	2	9	DualDistance/Statements.lean#L34,DualDistance/Statements.lean#L88
+3.1	Lemma	tests.tex#L5	5	27,43	-
+3.2	Lemma	tests.tex#L23	6	29	-
+4.1	Lemma	interpolation.tex#L13	7	30,45	-
+4.2	Proposition	interpolation.tex#L42	7	31,43,45	-
+5.1	Lemma	explicit.tex#L18	9	32	-
+5.2	Proposition	explicit.tex#L31	9	33	-
+5.3	Remark	explicit.tex#L53	10	8,34,45	DualDistance/Statements.lean#L28
+6.1	Proposition	expander.tex#L5	10	35	-
+6.2	Lemma	expander.tex#L44	11	36,43	-
+6.3	Lemma	expander.tex#L94	13	37,43,45	-
+6.4	Proposition	expander.tex#L137	14	15	DualDistance/Statements.lean#L96

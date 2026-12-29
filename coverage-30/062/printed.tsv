@@ -1,0 +1,16 @@
+number	item	tex_site	pdf_page	guide_lines	statement_file_sites
+3.1	Definition	theorem.tex#L5	3	-	-
+3.2	Definition	theorem.tex#L15	3	-	-
+3.3	Definition	theorem.tex#L23	4	10	-
+3.4	Theorem	theorem.tex#L39	4	17	OneUnknown/Statements.lean#L19,OneUnknown/Statements.lean#L92,OneUnknown/Statements.lean#L168
+4.1	Proposition	dither.tex#L13	5	18	OneUnknown/Statements.lean#L35
+5.1	Theorem	schemes.tex#L9	6	19	OneUnknown/Statements.lean#L43
+5.2	Theorem	schemes.tex#L33	6	20	OneUnknown/Statements.lean#L55
+5.3	Theorem	schemes.tex#L56	7	21,45	OneUnknown/Statements.lean#L64
+6.1	Proposition	narrow.tex#L24	8	22,47	OneUnknown/Statements.lean#L92
+6.2	Theorem	narrow.tex#L39	9	23,32,44,45,46	OneUnknown/Statements.lean#L108,OneUnknown/Statements.lean#L124
+6.3	Remark	narrow.tex#L63	10	-	-
+7.1	Lemma	proofs-schemes.tex#L10	10	27,44	-
+8.1	Lemma	proofs-narrow.tex#L9	12	28	-
+8.2	Lemma	proofs-narrow.tex#L46	13	29	-
+8.3	Lemma	proofs-narrow.tex#L68	13	30,48	-

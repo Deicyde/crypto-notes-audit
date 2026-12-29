@@ -1,6 +1,6 @@
 # Follow-up on the other 130 paper projects
 
-The [v1.0 investigation log](../v1-audit/README.md) has entries for 74 of 204 paper projects. We checked how the proofs and statements are connected in the other 130. We also investigated a specific claim in 100 of them. **Thirty projects have import checks only.** They remain open for substantive review.
+The [v1.0 investigation log](../v1-audit/README.md) has entries for 74 of 204 paper projects. We checked how the proofs and statements are connected in the other 130. We also investigated a specific claim in 100 of them. The 30 projects marked “Imports only” below have since received [individual reviews of their documentation and proof records](../coverage-30/README.md). Their main claims remain unassessed.
 
 This is a supplement to the [v1.0 report](../REPORT-v1.0.md). The earlier 111 observations keep their original numbering. Each row below describes one project. A check that confirms a claim does not count as a new issue.
 

@@ -1,0 +1,13 @@
+number	item	tex_site	pdf_page	guide_lines	statement_file_sites
+3.1	Definition	results.tex#L17	6	-	GoldreichFromLpn/Statements.lean#L84
+3.2	Theorem	results.tex#L33	6	16,46	GoldreichFromLpn/Statements.lean#L20
+3.3	Theorem	results.tex#L44	6	17	GoldreichFromLpn/Statements.lean#L33
+3.4	Corollary	results.tex#L50	7	18	GoldreichFromLpn/Statements.lean#L63,GoldreichFromLpn/Statements.lean#L66
+3.5	Corollary	results.tex#L62	7	19,27	GoldreichFromLpn/Statements.lean#L70,GoldreichFromLpn/Statements.lean#L79
+4.1	Definition	predicate.tex#L7	8	-	-
+4.2	Proposition	predicate.tex#L27	8	22	GoldreichFromLpn/Statements.lean#L105
+4.3	Lemma	predicate.tex#L35	9	33	-
+4.4	Lemma	predicate.tex#L45	9	34	-
+5.1	Lemma	reduction.tex#L26	11	36	-
+5.2	Lemma	reduction.tex#L56	12	37,46	-
+6.1	Lemma	consequences.tex#L15	14	40	-

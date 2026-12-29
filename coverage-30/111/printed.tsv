@@ -1,0 +1,40 @@
+number	item	tex_site	pdf_page	guide_lines	statement_file_sites
+1.1	Theorem	intro.tex#L21	2	12	QuantumEvenMansour/Statements.lean#L25
+1.2	Theorem	intro.tex#L33	2	14,45,54	QuantumEvenMansour/Statements.lean#L50
+5.1	Open Problem	limits.tex#L7	7	-	-
+5.2	Open Problem	limits.tex#L13	8	-	-
+5.3	Open Problem	limits.tex#L19	8	-	-
+6.1	Definition	definitions.tex#L31	10	-	-
+6.2	Lemma	definitions.tex#L41	10	-	-
+6.3	Definition	definitions.tex#L64	11	-	-
+6.4	Lemma	definitions.tex#L95	11	-	-
+6.5	Lemma	definitions.tex#L111	12	-	-
+7.1	Definition	majority.tex#L7	12	-	-
+7.2	Definition	majority.tex#L15	13	-	-
+7.3	Lemma	majority.tex#L25	13	-	-
+7.4	Lemma	majority.tex#L49	13	-	-
+8.1	Definition	majority.tex#L62	14	-	-
+8.2	Lemma	majority.tex#L70	14	-	-
+8.3	Lemma	majority.tex#L113	15	-	-
+8.4	Proposition	majority.tex#L151	16	-	-
+9.1	Lemma	independent-keys.tex#L5	17	-	-
+9.2	Lemma	independent-keys.tex#L19	17	-	-
+10.1	Theorem	bad-keys.tex#L7	18	16	QuantumEvenMansour/Statements.lean#L68
+10.2	Theorem	bad-keys.tex#L15	18	17	QuantumEvenMansour/Statements.lean#L77
+11.1	Definition	bad-keys.tex#L55	19	-	-
+11.2	Definition	bad-keys.tex#L61	19	-	-
+11.3	Proposition	bad-keys.tex#L67	19	-	-
+11.4	Definition	bad-keys.tex#L85	20	-	-
+11.5	Lemma	bad-keys.tex#L91	20	55	-
+11.6	Lemma	bad-keys.tex#L106	20	-	-
+11.7	Definition	bad-keys.tex#L123	21	-	-
+11.8	Definition	bad-keys.tex#L129	21	-	-
+11.9	Lemma	bad-keys.tex#L144	22	56	-
+12.1	Definition	ties.tex#L7	23	54	-
+12.2	Definition	ties.tex#L17	23	-	-
+12.3	Lemma	ties.tex#L27	23	54	-
+12.4	Proposition	ties.tex#L68	25	56	-
+13.1	Theorem	conclusion.tex#L5	26	50	-
+13.2	Lemma	conclusion.tex#L19	27	-	-
+13.3	Lemma	conclusion.tex#L62	28	-	-
+13.4	Lemma	conclusion.tex#L77	28	53	-

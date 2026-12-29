@@ -1,0 +1,6 @@
+guide_line	registry_line	statement_site	proof_site
+19	26	notes/000060-quantum-decoding-search-to-decision/lean/AddingPhases/Statements.lean#L19	notes/000060-quantum-decoding-search-to-decision/lean/AddingPhases/Reduction.lean#L82
+20	27	notes/000060-quantum-decoding-search-to-decision/lean/AddingPhases/Statements.lean#L30	notes/000060-quantum-decoding-search-to-decision/lean/AddingPhases/Reduction.lean#L102
+21	28	notes/000060-quantum-decoding-search-to-decision/lean/AddingPhases/Statements.lean#L43	notes/000060-quantum-decoding-search-to-decision/lean/AddingPhases/FewRuns.lean#L107
+27	29	notes/000060-quantum-decoding-search-to-decision/lean/AddingPhases/Statements.lean#L67	notes/000060-quantum-decoding-search-to-decision/lean/AddingPhases/LowerBound.lean#L77
+28	30	notes/000060-quantum-decoding-search-to-decision/lean/AddingPhases/Statements.lean#L75	notes/000060-quantum-decoding-search-to-decision/lean/AddingPhases/LowerBound.lean#L32

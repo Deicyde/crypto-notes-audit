@@ -1,0 +1,15 @@
+number	item	tex_site	pdf_page	guide_lines	statement_file_sites
+1.1	Theorem	intro.tex#L12	2	21	MerkleOptimal/Statements.lean#L15,MerkleOptimal/Statements.lean#L79
+4.1	Theorem	threshold.tex#L4	5	22,23	MerkleOptimal/Statements.lean#L30,MerkleOptimal/Statements.lean#L48
+5.1	Theorem	batches.tex#L4	6	24	MerkleOptimal/Statements.lean#L72,MerkleOptimal/Statements.lean#L79,MerkleOptimal/Statements.lean#L87
+5.2	Open Problem	batches.tex#L18	6	-	-
+6.1	Theorem	forward.tex#L6	7	26,55	MerkleOptimal/Statements.lean#L106,MerkleOptimal/Statements.lean#L114,MerkleOptimal/Statements.lean#L123
+6.2	Open Problem	forward.tex#L13	7	-	-
+8.1	Lemma	proof-views.tex#L16	9	-	-
+8.2	Lemma	proof-views.tex#L27	9	53	-
+8.3	Lemma	proof-views.tex#L40	10	-	-
+9.1	Lemma	proof-sequential.tex#L28	11	-	-
+9.2	Lemma	proof-sequential.tex#L45	12	57	-
+11.1	Lemma	proof-batches.tex#L12	14	-	-
+11.2	Lemma	proof-batches.tex#L17	14	-	-
+12.1	Lemma	proof-forward.tex#L6	15	55,57	-
